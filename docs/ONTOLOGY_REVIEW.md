@@ -53,6 +53,7 @@ The app's own content catalog (`docs/data/*/causes.json`) still uses the older R
 - In `data/sources/systemic-change-stories.json`, 7 tactic references cite a number whose tactic has a different name. These links are skipped rather than guessed.
 - One learning program has a non-Latin title and gets the slug `program-48`.
 - One event has only an approximate date, so it has no `start_date`.
+- Three patterns (Flash Mobs, Sanctuary Spaces, Social Ostracism) appear both in the upstream grassroots patterns and in the local tactics. They are separate records at different levels of detail. Link them, for example with `relates_to` (or `skos:closeMatch` once patterns become concepts), rather than merging them.
 - The records in `examples/` do not validate against current schemas.
 - `geo/layers/*.geojson` have not been reviewed against the data and may reference the moved sample records.
 - The prose pages in `docs/entities/*.md` are hand-written and are not checked against the ontology.
