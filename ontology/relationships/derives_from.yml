@@ -9,14 +9,14 @@ allowed_from:
   - Pattern
   - Methodology
   - Organization
-  - Knowledge
+  - Resource
 
 allowed_to:
   - Initiative
   - Pattern
   - Methodology
   - Organization
-  - Knowledge
+  - Resource
 
 properties:
   derivation_type:

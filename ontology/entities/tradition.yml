@@ -28,6 +28,10 @@ schema:
         - ecological
         - community
         - historical
+        - ritual
+        - dialogue
+        - energy
+        - mentor
     - name: origin
       type: string
       required: false
@@ -72,6 +76,86 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: origins
+      type: object
+      required: false
+      description: Origins and history
+    - name: core_principles
+      type: array[string]
+      required: false
+      description: Core principles of the tradition
+    - name: key_concepts
+      type: array[string]
+      required: false
+      description: Key concepts
+    - name: methods
+      type: array[string]
+      required: false
+      description: Associated methodologies
+    - name: patterns
+      type: array[string]
+      required: false
+      description: Associated patterns
+    - name: influenced_traditions
+      type: array[string]
+      required: false
+      description: Traditions influenced by this one
+    - name: influenced_by
+      type: array[string]
+      required: false
+      description: Traditions that influenced this one
+    - name: related_traditions
+      type: array[string]
+      required: false
+      description: Related traditions
+    - name: key_texts
+      type: array[string]
+      required: false
+      description: Key texts and resources
+    - name: organizations
+      type: array[string]
+      required: false
+      description: Organizations practicing this tradition
+    - name: actors
+      type: array[string]
+      required: false
+      description: Key actors associated with this tradition
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects applying this tradition
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains where applicable
+    - name: contemporary_relevance
+      type: string
+      required: false
+      description: Contemporary relevance and applications
+    - name: critiques
+      type: array[string]
+      required: false
+      description: Critiques and limitations
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

@@ -86,6 +86,109 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: category
+      type: enum
+      required: false
+      description: Category of indicator
+      enum_values:
+        - output
+        - outcome
+        - impact
+        - process
+        - input
+        - contextual
+    - name: data_source
+      type: string
+      required: false
+      description: Source of data
+    - name: baseline
+      type: object
+      required: false
+      description: Baseline information
+    - name: target
+      type: object
+      required: false
+      description: Target information
+    - name: thresholds
+      type: object
+      required: false
+      description: Performance thresholds
+    - name: validity
+      type: object
+      required: false
+      description: Validity information
+    - name: disaggregation
+      type: array[string]
+      required: false
+      description: Disaggregation categories
+    - name: related_outcomes
+      type: array[string]
+      required: false
+      description: Outcomes this indicator measures
+    - name: related_impacts
+      type: array[string]
+      required: false
+      description: Impacts this indicator measures
+    - name: related_indicators
+      type: array[string]
+      required: false
+      description: Related indicators
+    - name: parent_indicator
+      type: string
+      required: false
+      description: Parent indicator if composite
+    - name: child_indicators
+      type: array[string]
+      required: false
+      description: Child indicators if composite
+    - name: initiatives_using
+      type: array[string]
+      required: false
+      description: Initiatives using this indicator
+    - name: projects_using
+      type: array[string]
+      required: false
+      description: Projects using this indicator
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains this indicator applies to
+    - name: sdg_indicator
+      type: string
+      required: false
+      description: Related SDG indicator code
+    - name: international_standard
+      type: string
+      required: false
+      description: International standard reference
+    - name: weight
+      type: number
+      required: false
+      description: Weight if part of composite
+    - name: order
+      type: integer
+      required: false
+      description: Display order
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

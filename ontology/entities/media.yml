@@ -36,7 +36,7 @@ schema:
       description: File format (jpg, mp4, pdf, etc.)
     - name: url
       type: string
-      required: false
+      required: true
       description: URL to access the media
     - name: thumbnail_url
       type: string
@@ -98,6 +98,139 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: false
+      description: URL-friendly identifier
+    - name: title
+      type: string
+      required: false
+      description: Title of the media
+    - name: download_url
+      type: string
+      required: false
+      description: Download URL
+    - name: embed_url
+      type: string
+      required: false
+      description: Embed URL for videos
+    - name: mime_type
+      type: string
+      required: false
+      description: MIME type
+    - name: size
+      type: object
+      required: false
+      description: File size
+    - name: dimensions
+      type: object
+      required: false
+      description: Dimensions for images/videos
+    - name: duration
+      type: integer
+      required: false
+      description: Duration in seconds for audio/video
+    - name: resolution
+      type: string
+      required: false
+      description: Resolution for video
+    - name: fps
+      type: number
+      required: false
+      description: Frames per second for video
+    - name: bitrate
+      type: integer
+      required: false
+      description: Bitrate in kbps
+    - name: captions
+      type: array[object]
+      required: false
+      description: Captions/subtitles
+    - name: transcript
+      type: string
+      required: false
+      description: Transcript for audio/video
+    - name: alt_text
+      type: string
+      required: false
+      description: Alt text for accessibility
+    - name: credit
+      type: string
+      required: false
+      description: Credit/attribution
+    - name: creator
+      type: string
+      required: false
+      description: Creator (actor)
+    - name: copyright_holder
+      type: string
+      required: false
+      description: Copyright holder
+    - name: date_captured
+      type: datetime
+      required: false
+      description: Date/time the media was captured
+    - name: location
+      type: string
+      required: false
+      description: Location where media was captured
+    - name: coordinates
+      type: object
+      required: false
+      description: GPS coordinates
+    - name: people_shown
+      type: array[string]
+      required: false
+      description: People shown in the media
+    - name: event
+      type: string
+      required: false
+      description: Event documented
+    - name: project
+      type: string
+      required: false
+      description: Project associated
+    - name: initiative
+      type: string
+      required: false
+      description: Initiative associated
+    - name: story
+      type: string
+      required: false
+      description: Story associated
+    - name: narrative
+      type: string
+      required: false
+      description: Narrative associated
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: visibility
+      type: enum
+      required: false
+      description: Visibility level
+      enum_values:
+        - public
+        - private
+        - restricted
+        - unlisted
+    - name: featured
+      type: boolean
+      required: false
+      description: Whether this is a featured media
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata (EXIF, etc.)
 validation_rules:
   - field: name
     rule: min_length
@@ -125,8 +258,8 @@ relationships:
     description: Media expresses narratives
 examples:
   - id: media_001
-    name: "Community Solar Launch Celebration"
-    description: "Photo of community members celebrating the launch of the North Portland solar project."
+    name: Community Solar Launch Celebration
+    description: Photo of community members celebrating the launch of the North Portland solar project.
     type: image
     format: jpg
     creator_id: actor_001
@@ -140,13 +273,13 @@ examples:
       - Project team
     rights: Photo by Dr. Maya Chen, used with permission
     license: CC-BY-NC-4.0
-    caption: "Community members gather to celebrate the launch of North Portland's first community-owned solar installation."
+    caption: Community members gather to celebrate the launch of North Portland's first community-owned solar installation.
     created_at: '2024-09-16T10:00:00Z'
     updated_at: '2024-09-16T10:00:00Z'
     source: changemappers.org
   - id: media_002
-    name: "Just Transition Documentary"
-    description: "Short documentary on the just transition movement in Appalachia."
+    name: Just Transition Documentary
+    description: Short documentary on the just transition movement in Appalachia.
     type: video
     format: mp4
     event_id: event_002
@@ -155,13 +288,13 @@ examples:
     location_id: loc_006
     rights: Climate Justice Foundation
     license: CC-BY-4.0
-    caption: "Documentary exploring how coal communities are building new economic futures."
+    caption: Documentary exploring how coal communities are building new economic futures.
     created_at: '2024-06-01T12:00:00Z'
     updated_at: '2024-06-01T12:00:00Z'
     source: changemappers.org
   - id: media_003
-    name: "D-Town Farm Aerial"
-    description: "Aerial photograph of Detroit urban farm network."
+    name: D-Town Farm Aerial
+    description: Aerial photograph of Detroit urban farm network.
     type: image
     format: jpg
     project_id: proj_005
@@ -169,13 +302,13 @@ examples:
     location_id: loc_002
     rights: Detroit Black Community Food Security Network
     license: CC-BY-NC-4.0
-    caption: "Aerial view of D-Town Farm showing the seven-acre urban agriculture site."
+    caption: Aerial view of D-Town Farm showing the seven-acre urban agriculture site.
     created_at: '2024-05-01T09:00:00Z'
     updated_at: '2024-05-01T09:00:00Z'
     source: changemappers.org
   - id: media_004
-    name: "Watershed Restoration Map"
-    description: "Interactive map showing restoration progress in Salmon River watershed."
+    name: Watershed Restoration Map
+    description: Interactive map showing restoration progress in Salmon River watershed.
     type: map
     format: interactive
     project_id: proj_007
@@ -183,32 +316,32 @@ examples:
     location_id: loc_004
     rights: Watershed Guardians
     license: CC-BY-4.0
-    caption: "Interactive map tracking restoration activities and monitoring data."
+    caption: Interactive map tracking restoration activities and monitoring data.
     created_at: '2024-03-01T14:00:00Z'
     updated_at: '2024-06-15T14:00:00Z'
     source: changemappers.org
   - id: media_005
-    name: "Community Energy Infographic"
-    description: "Infographic explaining community energy ownership models."
+    name: Community Energy Infographic
+    description: Infographic explaining community energy ownership models.
     type: infographic
     format: png
     initiative_id: init_001
     rights: Community Power Initiative
     license: CC-BY-4.0
-    caption: "How community-owned energy works: from organizing to operations."
+    caption: 'How community-owned energy works: from organizing to operations.'
     created_at: '2024-04-01T11:00:00Z'
     updated_at: '2024-04-01T11:00:00Z'
     source: changemappers.org
   - id: media_006
-    name: "First Salmon Ceremony Photos"
-    description: "Photo series documenting the First Salmon Ceremony."
+    name: First Salmon Ceremony Photos
+    description: Photo series documenting the First Salmon Ceremony.
     type: image
     format: jpg
     event_id: event_006
     location_id: loc_004
     rights: Used with tribal permission
     license: Restricted
-    caption: "Traditional First Salmon Ceremony honoring the return of salmon and Indigenous stewardship."
+    caption: Traditional First Salmon Ceremony honoring the return of salmon and Indigenous stewardship.
     created_at: '2024-04-16T08:00:00Z'
     updated_at: '2024-04-16T08:00:00Z'
     source: changemappers.org

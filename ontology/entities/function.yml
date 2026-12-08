@@ -68,6 +68,93 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: category
+      type: enum
+      required: true
+      description: Category of function
+      enum_values:
+        - governance
+        - operations
+        - engagement
+        - learning
+        - communication
+        - mobilization
+        - support
+        - coordination
+        - monitoring
+        - financing
+    - name: activities
+      type: array[string]
+      required: false
+      description: Typical activities
+    - name: related_functions
+      type: array[string]
+      required: false
+      description: Related functions
+    - name: parent_function
+      type: string
+      required: false
+      description: Parent function if hierarchical
+    - name: child_functions
+      type: array[string]
+      required: false
+      description: Child functions
+    - name: patterns
+      type: array[string]
+      required: false
+      description: Patterns that fulfill this function
+    - name: methods
+      type: array[string]
+      required: false
+      description: Methods that fulfill this function
+    - name: tools
+      type: array[string]
+      required: false
+      description: Tools that support this function
+    - name: actors_performing
+      type: array[string]
+      required: false
+      description: Actors performing this function
+    - name: organizations_performing
+      type: array[string]
+      required: false
+      description: Organizations performing this function
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains where applicable
+    - name: taxonomy_code
+      type: string
+      required: false
+      description: Taxonomy code from changemappers.org
+    - name: order
+      type: integer
+      required: false
+      description: Display order
+    - name: icon
+      type: string
+      required: false
+      description: Icon identifier
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

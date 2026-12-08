@@ -1,0 +1,507 @@
+{
+  "domains": [
+    {
+      "id": "D1",
+      "name": "Human Development & Inner Capacity",
+      "sort_order": 1,
+      "rdg_range": "RDG01-RDG06"
+    },
+    {
+      "id": "D2",
+      "name": "Living Systems Regeneration",
+      "sort_order": 2,
+      "rdg_range": "RDG07-RDG12"
+    },
+    {
+      "id": "D3",
+      "name": "Regenerative Economy & Infrastructure",
+      "sort_order": 3,
+      "rdg_range": "RDG13-RDG18"
+    },
+    {
+      "id": "D4",
+      "name": "Governance & Collective Intelligence",
+      "sort_order": 4,
+      "rdg_range": "RDG19-RDG24"
+    },
+    {
+      "id": "D5",
+      "name": "Long-Term Stewardship & Civilizational Resilience",
+      "sort_order": 5,
+      "rdg_range": "RDG25-RDG30"
+    }
+  ],
+  "goals": [
+    {
+      "id": "RDG01",
+      "number": 1,
+      "domain_id": "D1",
+      "official_title": "Universal Developmental Foundations",
+      "slug": "universal-developmental-foundations",
+      "sort_order": 1
+    },
+    {
+      "id": "RDG02",
+      "number": 2,
+      "domain_id": "D1",
+      "official_title": "Trauma-Informed Societies",
+      "slug": "trauma-informed-societies",
+      "sort_order": 2
+    },
+    {
+      "id": "RDG03",
+      "number": 3,
+      "domain_id": "D1",
+      "official_title": "Psychological Sovereignty",
+      "slug": "psychological-sovereignty",
+      "sort_order": 3
+    },
+    {
+      "id": "RDG04",
+      "number": 4,
+      "domain_id": "D1",
+      "official_title": "Meaning & Purpose Infrastructure",
+      "slug": "meaning-purpose-infrastructure",
+      "sort_order": 4
+    },
+    {
+      "id": "RDG05",
+      "number": 5,
+      "domain_id": "D1",
+      "official_title": "Relational Competence",
+      "slug": "relational-competence",
+      "sort_order": 5
+    },
+    {
+      "id": "RDG06",
+      "number": 6,
+      "domain_id": "D1",
+      "official_title": "Developmental Leadership",
+      "slug": "developmental-leadership",
+      "sort_order": 6
+    },
+    {
+      "id": "RDG07",
+      "number": 7,
+      "domain_id": "D2",
+      "official_title": "Soil & Land Regeneration",
+      "slug": "soil-land-regeneration",
+      "sort_order": 7
+    },
+    {
+      "id": "RDG08",
+      "number": 8,
+      "domain_id": "D2",
+      "official_title": "Water Cycle Restoration",
+      "slug": "water-cycle-restoration",
+      "sort_order": 8
+    },
+    {
+      "id": "RDG09",
+      "number": 9,
+      "domain_id": "D2",
+      "official_title": "Biodiversity & Ecosystem Function",
+      "slug": "biodiversity-ecosystem-function",
+      "sort_order": 9
+    },
+    {
+      "id": "RDG10",
+      "number": 10,
+      "domain_id": "D2",
+      "official_title": "Atmospheric & Climate Stability",
+      "slug": "atmospheric-climate-stability",
+      "sort_order": 10
+    },
+    {
+      "id": "RDG11",
+      "number": 11,
+      "domain_id": "D2",
+      "official_title": "Urban-Ecological Integration",
+      "slug": "urban-ecological-integration",
+      "sort_order": 11
+    },
+    {
+      "id": "RDG12",
+      "number": 12,
+      "domain_id": "D2",
+      "official_title": "Food System Regeneration",
+      "slug": "food-system-regeneration",
+      "sort_order": 12
+    },
+    {
+      "id": "RDG13",
+      "number": 13,
+      "domain_id": "D3",
+      "official_title": "Regenerative Enterprise",
+      "slug": "regenerative-enterprise",
+      "sort_order": 13
+    },
+    {
+      "id": "RDG14",
+      "number": 14,
+      "domain_id": "D3",
+      "official_title": "Commons & Shared Wealth",
+      "slug": "commons-shared-wealth",
+      "sort_order": 14
+    },
+    {
+      "id": "RDG15",
+      "number": 15,
+      "domain_id": "D3",
+      "official_title": "Circular Material Flows",
+      "slug": "circular-material-flows",
+      "sort_order": 15
+    },
+    {
+      "id": "RDG16",
+      "number": 16,
+      "domain_id": "D3",
+      "official_title": "Distributed Energy Systems",
+      "slug": "distributed-energy-systems",
+      "sort_order": 16
+    },
+    {
+      "id": "RDG17",
+      "number": 17,
+      "domain_id": "D3",
+      "official_title": "Regenerative Finance",
+      "slug": "regenerative-finance",
+      "sort_order": 17
+    },
+    {
+      "id": "RDG18",
+      "number": 18,
+      "domain_id": "D3",
+      "official_title": "Place-Based Infrastructure",
+      "slug": "place-based-infrastructure",
+      "sort_order": 18
+    },
+    {
+      "id": "RDG19",
+      "number": 19,
+      "domain_id": "D4",
+      "official_title": "Participatory Governance",
+      "slug": "participatory-governance",
+      "sort_order": 19
+    },
+    {
+      "id": "RDG20",
+      "number": 20,
+      "domain_id": "D4",
+      "official_title": "Collective Intelligence",
+      "slug": "collective-intelligence",
+      "sort_order": 20
+    },
+    {
+      "id": "RDG21",
+      "number": 21,
+      "domain_id": "D4",
+      "official_title": "Systems Literacy & Civic Sense-Making",
+      "slug": "systems-literacy-civic-sense-making",
+      "sort_order": 21
+    },
+    {
+      "id": "RDG22",
+      "number": 22,
+      "domain_id": "D4",
+      "official_title": "Conflict Transformation",
+      "slug": "conflict-transformation",
+      "sort_order": 22
+    },
+    {
+      "id": "RDG23",
+      "number": 23,
+      "domain_id": "D4",
+      "official_title": "Distributed Power & Anti-Capture",
+      "slug": "distributed-power-anti-capture",
+      "sort_order": 23
+    },
+    {
+      "id": "RDG24",
+      "number": 24,
+      "domain_id": "D4",
+      "official_title": "Intercultural & Interspiritual Governance",
+      "slug": "intercultural-interspiritual-governance",
+      "sort_order": 24
+    },
+    {
+      "id": "RDG25",
+      "number": 25,
+      "domain_id": "D5",
+      "official_title": "Intergenerational Thinking",
+      "slug": "intergenerational-thinking",
+      "sort_order": 25
+    },
+    {
+      "id": "RDG26",
+      "number": 26,
+      "domain_id": "D5",
+      "official_title": "Cultural Memory & Living Heritage",
+      "slug": "cultural-memory-living-heritage",
+      "sort_order": 26
+    },
+    {
+      "id": "RDG27",
+      "number": 27,
+      "domain_id": "D5",
+      "official_title": "Epistemic Diversity",
+      "slug": "epistemic-diversity",
+      "sort_order": 27
+    },
+    {
+      "id": "RDG28",
+      "number": 28,
+      "domain_id": "D5",
+      "official_title": "Technology Stewardship",
+      "slug": "technology-stewardship",
+      "sort_order": 28
+    },
+    {
+      "id": "RDG29",
+      "number": 29,
+      "domain_id": "D5",
+      "official_title": "Civilizational Resilience",
+      "slug": "civilizational-resilience",
+      "sort_order": 29
+    },
+    {
+      "id": "RDG30",
+      "number": 30,
+      "domain_id": "D5",
+      "official_title": "Planetary Stewardship Identity",
+      "slug": "planetary-stewardship-identity",
+      "sort_order": 30
+    }
+  ],
+  "social_causes": [
+    {
+      "slug": "topic-permaculture",
+      "title": "Permaculture",
+      "kind": "topic",
+      "primary_rdg_id": "RDG09",
+      "cross_rdg_ids": []
+    },
+    {
+      "slug": "topic-eco-architecture",
+      "title": "Eco-Architecture",
+      "kind": "topic",
+      "primary_rdg_id": "RDG16",
+      "cross_rdg_ids": []
+    },
+    {
+      "slug": "topic-community-building",
+      "title": "Community Building",
+      "kind": "topic",
+      "primary_rdg_id": "RDG20",
+      "cross_rdg_ids": []
+    },
+    {
+      "slug": "topic-local-economy",
+      "title": "Local Economy",
+      "kind": "topic",
+      "primary_rdg_id": "RDG14",
+      "cross_rdg_ids": []
+    },
+    {
+      "slug": "topic-education",
+      "title": "Education",
+      "kind": "topic",
+      "primary_rdg_id": "RDG03",
+      "cross_rdg_ids": []
+    },
+    {
+      "slug": "topic-health",
+      "title": "Health",
+      "kind": "topic",
+      "primary_rdg_id": "RDG01",
+      "cross_rdg_ids": []
+    },
+    {
+      "slug": "topic-spirituality",
+      "title": "Spirituality",
+      "kind": "topic",
+      "primary_rdg_id": "RDG30",
+      "cross_rdg_ids": []
+    },
+    {
+      "slug": "topic-renewable-energy",
+      "title": "Renewable Energy",
+      "kind": "topic",
+      "primary_rdg_id": "RDG18",
+      "cross_rdg_ids": []
+    },
+    {
+      "slug": "clean-water-access",
+      "title": "Clean Water Access",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG10",
+      "cross_rdg_ids": [
+        "RDG13"
+      ]
+    },
+    {
+      "slug": "basic-sanitation",
+      "title": "Basic Sanitation",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG13",
+      "cross_rdg_ids": [
+        "RDG09"
+      ]
+    },
+    {
+      "slug": "mental-health",
+      "title": "Mental Health",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG02",
+      "cross_rdg_ids": [
+        "RDG01",
+        "RDG03"
+      ]
+    },
+    {
+      "slug": "childrens-rights",
+      "title": "Children's Rights",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG01",
+      "cross_rdg_ids": [
+        "RDG02",
+        "RDG26"
+      ]
+    },
+    {
+      "slug": "dignity-in-old-age",
+      "title": "Dignity in Old Age",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG26",
+      "cross_rdg_ids": [
+        "RDG21"
+      ]
+    },
+    {
+      "slug": "intergenerational-solidarity",
+      "title": "Intergenerational Solidarity",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG26",
+      "cross_rdg_ids": [
+        "RDG01"
+      ]
+    },
+    {
+      "slug": "safe-housing",
+      "title": "Safe Housing",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG13",
+      "cross_rdg_ids": [
+        "RDG16"
+      ]
+    },
+    {
+      "slug": "animal-welfare",
+      "title": "Animal Welfare",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG08",
+      "cross_rdg_ids": [
+        "RDG09",
+        "RDG06"
+      ]
+    },
+    {
+      "slug": "cultural-heritage",
+      "title": "Cultural Heritage",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG06",
+      "cross_rdg_ids": [
+        "RDG30"
+      ]
+    },
+    {
+      "slug": "human-diversity",
+      "title": "Human Diversity",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG21",
+      "cross_rdg_ids": [
+        "RDG22"
+      ]
+    },
+    {
+      "slug": "disaster-preparedness",
+      "title": "Disaster Preparedness",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG27",
+      "cross_rdg_ids": [
+        "RDG07",
+        "RDG25"
+      ]
+    },
+    {
+      "slug": "community-resilience",
+      "title": "Community Resilience",
+      "kind": "social-cause",
+      "primary_rdg_id": "RDG20",
+      "cross_rdg_ids": [
+        "RDG22",
+        "RDG13"
+      ]
+    }
+  ],
+  "legacy_key_aliases": {
+    "FOOD_SOVEREIGNTY": "RDG12",
+    "LAND_RESTORATION": "RDG07",
+    "BIODIVERSITY": "RDG09",
+    "WATER_SECURITY": "RDG08",
+    "CLIMATE_ADAPTATION": "RDG10",
+    "REGENERATIVE_AGRICULTURE": "RDG12",
+    "ECOSYSTEM_RESTORATION": "RDG09",
+    "COMMUNITY_RESILIENCE": "RDG20",
+    "DEMOCRATIC_PARTICIPATION": "RDG19",
+    "EDUCATION_ACCESS": "RDG03",
+    "HEALTH_WELLBEING": "RDG01",
+    "SOCIAL_JUSTICE": "RDG21",
+    "INTERGENERATIONAL_EQUITY": "RDG25",
+    "CULTURAL_HERITAGE": "RDG26",
+    "LOCAL_ECONOMY": "RDG14",
+    "CIRCULAR_ECONOMY": "RDG15",
+    "FAIR_TRADE": "RDG14",
+    "SOCIAL_ENTERPRISE": "RDG13",
+    "COOPERATIVE_MODELS": "RDG14",
+    "ETHICAL_INVESTMENT": "RDG17",
+    "DEGROWTH": "RDG29",
+    "INSTITUTIONAL_TRANSFORMATION": "RDG19",
+    "PARTICIPATORY_GOVERNANCE": "RDG19",
+    "TRANSPARENCY_ACCOUNTABILITY": "RDG19",
+    "POLICY_REFORM": "RDG24",
+    "INDIGENOUS_RIGHTS": "RDG24",
+    "CLIMATE_JUSTICE": "RDG21",
+    "COMMONS_GOVERNANCE": "RDG14",
+    "1_CLIMATE_RESILIENCE": "RDG10",
+    "2_REGENERATIVE_AGRI": "RDG12",
+    "3_LOCAL_ECONOMY": "RDG14",
+    "4_INNER_DEVELOPMENT": "RDG03",
+    "5_HOLISTIC_HEALTH": "RDG01",
+    "6_COMMUNITY_GOVERNANCE": "RDG20",
+    "7_NATURE_CONNECTION": "RDG09",
+    "8_SUSTAINABLE_HOUSING": "RDG18",
+    "9_OPEN_EDUCATION": "RDG03",
+    "10_PEACEFUL_TRANSITION": "RDG22",
+    "11_CLEAN_WATER": "RDG08",
+    "12_BIODIVERSITY": "RDG09",
+    "13_MENTAL_HEALTH": "RDG02",
+    "14_INTEGRAL_EDUCATION": "RDG03",
+    "15_CHILDRENS_RIGHTS": "RDG01",
+    "16_ELDER_DIGNITY": "RDG25",
+    "17_CLEAN_ENERGY": "RDG16",
+    "18_EQUITY": "RDG21",
+    "19_SAFE_HOUSING": "RDG18",
+    "20_MEANINGFUL_WORK": "RDG13",
+    "21_TECH_ETHICS": "RDG28",
+    "22_PEACEBUILDING": "RDG22",
+    "23_ANIMAL_WELFARE": "RDG09",
+    "24_OPEN_SCIENCE": "RDG27",
+    "25_CULTURAL_HERITAGE": "RDG26",
+    "26_DISASTER_RESILIENCE": "RDG29",
+    "27_EXISTENTIAL_RISK": "RDG29",
+    "28_PLANETARY_AWARENESS": "RDG30",
+    "29_COMMUNITY_ECONOMICS": "RDG14",
+    "30_DIGITAL_COMMONS": "RDG23"
+  }
+}

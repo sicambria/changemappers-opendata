@@ -38,7 +38,6 @@
       "enum": [
         "Initiative",
         "Project",
-        "Campaign",
         "Program"
       ]
     },
@@ -49,8 +48,7 @@
         "Pattern",
         "Methodology",
         "Framework",
-        "Approach",
-        "BestPractice"
+        "Practice"
       ]
     },
     "confidence": {

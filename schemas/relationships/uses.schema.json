@@ -39,8 +39,8 @@
         "Initiative",
         "Project",
         "Organization",
-        "Person",
-        "Activity"
+        "Actor",
+        "Story"
       ]
     },
     "target_type": {
@@ -49,10 +49,8 @@
       "enum": [
         "Tool",
         "Resource",
-        "Technology",
-        "Platform",
-        "Infrastructure",
-        "Method"
+        "Methodology",
+        "Pattern"
       ]
     },
     "confidence": {

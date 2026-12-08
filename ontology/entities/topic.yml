@@ -53,6 +53,82 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: subdomain_id
+      type: string
+      required: false
+      description: Parent subdomain
+    - name: parent_topic
+      type: string
+      required: false
+      description: Parent topic if nested
+    - name: child_topics
+      type: array[string]
+      required: false
+      description: Child topics
+    - name: related_topics
+      type: array[string]
+      required: false
+      description: Related topics
+    - name: causes
+      type: array[string]
+      required: false
+      description: Causes related to this topic
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Initiatives addressing this topic
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects addressing this topic
+    - name: resources
+      type: array[string]
+      required: false
+      description: Resources about this topic
+    - name: stories
+      type: array[string]
+      required: false
+      description: Stories about this topic
+    - name: keywords
+      type: array[string]
+      required: false
+      description: Keywords for search
+    - name: taxonomy_code
+      type: string
+      required: false
+      description: Taxonomy code from changemappers.org
+    - name: order
+      type: integer
+      required: false
+      description: Display order
+    - name: icon
+      type: string
+      required: false
+      description: Icon identifier
+    - name: color
+      type: string
+      required: false
+      description: Color code
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

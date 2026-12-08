@@ -1,124 +1,384 @@
 {
   "dataset_info": {
-    "name": "Events",
-    "description": "Gatherings, conferences, and gatherings supporting regenerative development and systemic change.",
-    "version": "1.0.0",
-    "created_at": "2026-04-08T12:00:00Z",
-    "record_count": 7,
-    "schema": "https://changemappers.org/schemas/entities/event.schema.json"
+    "entity_type": "event",
+    "schema": "https://changemappers.org/schemas/entities/event.schema.json",
+    "sources": [
+      "changemappers:docs/data/en/initiatives.json"
+    ],
+    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "record_count": 21,
+    "license": "CC-BY-SA-4.0",
+    "generated_by": "scripts/build_entities.py"
   },
   "records": [
     {
-      "id": "ev1e2n3t4-e5v6-7890-abcd-ef1234567890",
-      "slug": "regenerative-agriculture-summit-2026",
-      "name": "Regenerative Agriculture Summit 2026",
-      "description": "Annual gathering of farmers, practitioners, and researchers advancing regenerative agriculture practices and building movement networks.",
-      "type": "conference",
-      "format": "in-person",
-      "start_date": "2026-06-15",
-      "end_date": "2026-06-18",
-      "location": "l3o4c5a6-t7i8-9012-cdef-123456789012",
-      "organizers": ["b1c2d3e4-f5a6-7890-abcd-ef1234567890"],
-      "participants": ["a2b3c4d5-e6f7-8901-bcde-f12345678901"],
-      "tags": ["regenerative-agriculture", "summit", "farmers", "movement-building"],
-      "created_at": "2026-01-10T08:00:00Z",
-      "updated_at": "2026-04-01T14:00:00Z"
-    },
-    {
-      "id": "ev2e3n4t5-e6v7-8901-bcde-f12345678901",
-      "slug": "inner-development-gathering-2026",
-      "name": "Inner Development Gathering 2026",
-      "description": "Annual global gathering of practitioners exploring inner development frameworks and practices for systems transformation.",
+      "id": "8190dbec-90c8-56cc-9319-03054a06637a",
+      "slug": "animal-protection-pedagogy-day",
+      "name": "Animal Protection Pedagogy Day",
+      "description": "Education, awareness raising",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
       "type": "gathering",
-      "format": "hybrid",
-      "start_date": "2026-09-10",
-      "end_date": "2026-09-14",
-      "location": "l5o6c7a8-t9i0-1234-ef01-234567890123",
-      "organizers": [],
-      "participants": ["a4b5c6d7-e8f9-0123-def0-123456789012"],
-      "tags": ["inner-development", "gathering", "transformation", "practitioners"],
-      "created_at": "2026-01-12T09:00:00Z",
-      "updated_at": "2026-04-02T10:30:00Z"
+      "location": "National",
+      "start_date": "2025-03-10",
+      "extensions": {
+        "date": "2025. Mar. 10.",
+        "topic": "Education, awareness raising",
+        "season": "2025. Spring"
+      }
     },
     {
-      "id": "ev3e4n5t6-e7v8-9012-cdef-123456789012",
-      "slug": "climate-justice-assembly-2026",
-      "name": "Climate Justice Assembly 2026",
-      "description": "Movement-building assembly coordinating youth climate justice campaigns and intergenerational solidarity actions.",
-      "type": "assembly",
-      "format": "hybrid",
-      "start_date": "2026-07-20",
-      "end_date": "2026-07-24",
-      "location": "l6o7c8a9-t0i1-2345-f012-345678901234",
-      "organizers": [],
-      "participants": ["a6b7c8d9-e0f1-2345-f012-345678901234"],
-      "tags": ["climate-justice", "assembly", "youth", "movement-building"],
-      "created_at": "2026-01-15T10:00:00Z",
-      "updated_at": "2026-04-03T11:00:00Z"
+      "id": "491d6f39-5a3a-5669-891a-ba5ba66a4020",
+      "slug": "world-water-day-celebrations",
+      "name": "World Water Day Celebrations",
+      "description": "Environmental protection, water resources",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Szabolcs-Szatmár-Bereg",
+      "start_date": "2025-03-20",
+      "end_date": "2025-03-21",
+      "extensions": {
+        "date": "2025. Mar. 20-21.",
+        "topic": "Environmental protection, water resources",
+        "season": "2025. Spring"
+      }
     },
     {
-      "id": "ev4e5n6t7-e8v9-0123-def0-123456789012",
-      "slug": "bioregional-resilience-convergence",
-      "name": "Bioregional Resilience Convergence",
-      "description": "Regional gathering focused on building bioregional resilience through food systems, energy, and mutual aid networks in the Cascadia bioregion.",
-      "type": "convergence",
-      "format": "in-person",
-      "start_date": "2026-08-05",
-      "end_date": "2026-08-08",
-      "location": "l3o4c5a6-t7i8-9012-cdef-123456789012",
-      "organizers": ["b6c7d8e9-f0a1-2345-0123-456789012345"],
-      "participants": ["a3b4c5d6-e7f8-9012-cdef-123456789012"],
-      "tags": ["bioregional", "resilience", "convergence", "cascadia"],
-      "created_at": "2026-01-18T11:00:00Z",
-      "updated_at": "2026-04-04T12:00:00Z"
+      "id": "40d916b2-643e-5fae-b45e-88d448cc07f1",
+      "slug": "ngo-proposal-workshop",
+      "name": "NGO Proposal Workshop",
+      "description": "Support for the civil sector",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Budapest",
+      "start_date": "2025-04-14",
+      "extensions": {
+        "date": "2025. Apr. 14.",
+        "topic": "Support for the civil sector",
+        "season": "2025. Spring"
+      }
     },
     {
-      "id": "ev5e6n7t8-e9v0-1234-ef01-234567890123",
-      "slug": "indigenous-wisdom-elders-council",
-      "name": "Indigenous Wisdom Elders Council",
-      "description": "Traditional gathering of Indigenous elders sharing wisdom, practices, and guidance for ecological stewardship and intergenerational knowledge transmission.",
-      "type": "council",
-      "format": "in-person",
-      "start_date": "2026-05-01",
-      "end_date": "2026-05-05",
-      "location": "l7o8c9a0-t1i2-3456-0123-456789012345",
-      "organizers": [],
-      "participants": ["a7b8c9d0-e1f2-3456-0123-456789012345"],
-      "tags": ["indigenous", "elders", "wisdom", "traditional-knowledge"],
-      "created_at": "2026-01-20T12:00:00Z",
-      "updated_at": "2026-04-05T13:00:00Z"
+      "id": "0b4fe903-a553-5597-9fd6-5d9961adf275",
+      "slug": "sustainability-theme-week",
+      "name": "Sustainability Theme Week",
+      "description": "Ecological education",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "National (Schools)",
+      "start_date": "2025-04-22",
+      "end_date": "2025-04-26",
+      "extensions": {
+        "date": "2025. Apr. 22-26.",
+        "topic": "Ecological education",
+        "season": "2025. Spring"
+      }
     },
     {
-      "id": "ev6e7n8t9-e0v1-2345-f012-345678901234",
-      "slug": "restorative-justice-training-intensive",
-      "name": "Restorative Justice Training Intensive",
-      "description": "Intensive training program for community facilitators learning restorative justice practices for conflict resolution and community healing.",
-      "type": "training",
-      "format": "in-person",
-      "start_date": "2026-04-20",
-      "end_date": "2026-04-25",
-      "location": "l5o6c7a8-t9i0-1234-ef01-234567890123",
-      "organizers": ["b5c6d7e8-f9a0-1234-ef01-234567890123"],
-      "participants": ["a5b6c7d8-e9f0-1234-ef01-234567890123"],
-      "tags": ["restorative-justice", "training", "facilitators", "healing"],
-      "created_at": "2026-01-22T13:00:00Z",
-      "updated_at": "2026-04-06T14:00:00Z"
+      "id": "8502d8d6-91fc-5b7c-b7dd-bdad94b33bc3",
+      "slug": "civil-may-days",
+      "name": "Civil May Days",
+      "description": "Community building, celebration",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Tolna (Bonyhád, Dombóvár)",
+      "start_date": "2025-05-01",
+      "extensions": {
+        "date": "2025. May 1.",
+        "topic": "Community building, celebration",
+        "season": "2025. Spring"
+      }
     },
     {
-      "id": "ev7e8n9t0-e1v2-3456-0123-456789012345",
-      "slug": "permaculture-design-course-2026",
-      "name": "Permaculture Design Course 2026",
-      "description": "Comprehensive 72-hour permaculture design certification course covering ethics, principles, design methods, and practical implementation.",
-      "type": "training",
-      "format": "in-person",
-      "start_date": "2026-03-01",
-      "end_date": "2026-03-14",
-      "location": "l2o3c4a5-t6i7-8901-bcde-f12345678901",
-      "organizers": ["b3c4d5e6-f7a8-9012-cdef-123456789012"],
-      "participants": ["a2b3c4d5-e6f7-8901-bcde-f12345678901"],
-      "tags": ["permaculture", "training", "certification", "design"],
-      "created_at": "2026-01-25T14:00:00Z",
-      "updated_at": "2026-04-07T10:00:00Z"
+      "id": "d1889e82-111f-587d-8b27-9a90813108fb",
+      "slug": "birds-and-trees-day",
+      "name": "Birds and Trees Day",
+      "description": "Nature conservation",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Budapest Zoo, National",
+      "start_date": "2025-05-09",
+      "end_date": "2025-05-10",
+      "extensions": {
+        "date": "2025. May 9-10.",
+        "topic": "Nature conservation",
+        "season": "2025. Spring"
+      }
+    },
+    {
+      "id": "b4bf633d-8145-59fb-ae9c-bd0859212df9",
+      "slug": "garden-festival",
+      "name": "Garden Festival",
+      "description": "Gardening, Permaculture",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Budapest",
+      "start_date": "2025-05-23",
+      "end_date": "2025-05-24",
+      "extensions": {
+        "date": "2025. May 23-24.",
+        "topic": "Gardening, Permaculture",
+        "season": "2025. Spring"
+      }
+    },
+    {
+      "id": "47a05c1a-47df-54fa-a63e-e35a9eb09015",
+      "slug": "everness-festival",
+      "name": "Everness Festival",
+      "description": "Spirituality, Self-knowledge, Music",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Siófok-Sóstó (Somogy)",
+      "start_date": "2025-06-24",
+      "end_date": "2025-06-30",
+      "extensions": {
+        "date": "2025. Jun. 24-30.",
+        "topic": "Spirituality, Self-knowledge, Music",
+        "season": "2025. Summer"
+      }
+    },
+    {
+      "id": "faceae69-3f3c-5d77-9474-7a59229fb86c",
+      "slug": "danube-bank-fest",
+      "name": "Danube-Bank Fest",
+      "description": "Music, community",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Ráckeve (Pest)",
+      "start_date": "2025-07-03",
+      "end_date": "2025-07-05",
+      "extensions": {
+        "date": "2025. Jul. 3-5.",
+        "topic": "Music, community",
+        "season": "2025. Summer"
+      }
+    },
+    {
+      "id": "92b00e88-8fff-5ad7-89d5-0e0078fa6940",
+      "slug": "nvc-international-training-iit",
+      "name": "NVC International Training (IIT)",
+      "description": "Nonviolent communication",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Bátonyterenye (Nógrád)",
+      "start_date": "2025-07-18",
+      "end_date": "2025-07-27",
+      "extensions": {
+        "date": "2025. Jul. 18-27.",
+        "topic": "Nonviolent communication",
+        "season": "2025. Summer"
+      }
+    },
+    {
+      "id": "7b62141d-7ddb-5e05-869f-c746a5bab508",
+      "slug": "integral-summer-camp",
+      "name": "Integral Summer Camp",
+      "description": "Integral psychology, retreat",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Bölcske (Tolna)",
+      "start_date": "2025-08-26",
+      "end_date": "2025-08-31",
+      "extensions": {
+        "date": "2025. Aug. 26-31.",
+        "topic": "Integral psychology, retreat",
+        "season": "2025. Summer"
+      }
+    },
+    {
+      "id": "43f010c5-4305-55d0-bbba-545f1996fc92",
+      "slug": "european-car-free-day",
+      "name": "European Car-Free Day",
+      "description": "Sustainable transport",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "National",
+      "start_date": "2025-09-22",
+      "extensions": {
+        "date": "2025. Sep. 22.",
+        "topic": "Sustainable transport",
+        "season": "2025. Autumn-Winter"
+      }
+    },
+    {
+      "id": "9f6e67f2-d02d-5cae-bc26-420b4e0ea0ff",
+      "slug": "national-meeting-of-civil-centers",
+      "name": "National Meeting of Civil Centers",
+      "description": "Civil sector coordination",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Kaposvár (Somogy)",
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-03",
+      "extensions": {
+        "date": "2025. Oct. 1-3.",
+        "topic": "Civil sector coordination",
+        "season": "2025. Autumn-Winter"
+      }
+    },
+    {
+      "id": "38c2b4dd-428b-5fde-a5b9-6165dbaed3a1",
+      "slug": "animal-protection-theme-week",
+      "name": "Animal Protection Theme Week",
+      "description": "Animal protection, education",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "National",
+      "start_date": "2025-10-01",
+      "end_date": "2025-10-05",
+      "extensions": {
+        "date": "2025. Oct. 1-5.",
+        "topic": "Animal protection, education",
+        "season": "2025. Autumn-Winter"
+      }
+    },
+    {
+      "id": "9d73ce3d-927d-5a99-a804-96a99dce876c",
+      "slug": "world-animal-day",
+      "name": "World Animal Day",
+      "description": "Open days, adoption",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "National (Shelters)",
+      "start_date": "2025-10-04",
+      "extensions": {
+        "date": "2025. Oct. 4.",
+        "topic": "Open days, adoption",
+        "season": "2025. Autumn-Winter"
+      }
+    },
+    {
+      "id": "00fdd1cb-8fa9-58b4-9893-5e137e54dd4b",
+      "slug": "x-maper-conference",
+      "name": "X. MAPER Conference",
+      "description": "Permaculture science",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Budapest",
+      "start_date": "2025-11-24",
+      "extensions": {
+        "date": "2025. Nov. 24.",
+        "topic": "Permaculture science",
+        "season": "2025. Autumn-Winter"
+      }
+    },
+    {
+      "id": "f1202522-72bb-5c13-8323-c384369394bd",
+      "slug": "integral-winter-camp",
+      "name": "Integral Winter Camp",
+      "description": "Year-end retreat",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Bölcske (Tolna)",
+      "start_date": "2025-12-27",
+      "end_date": "2026-01-01",
+      "extensions": {
+        "date": "2025. Dec. 27. - 2026. Jan. 01.",
+        "topic": "Year-end retreat",
+        "season": "2025. Autumn-Winter"
+      }
+    },
+    {
+      "id": "e10b7782-35ee-5b47-bf72-1618f079389b",
+      "slug": "planet-budapest-2026",
+      "name": "Planet Budapest 2026",
+      "description": "Sustainability Expo",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Budapest (Railway History Park)",
+      "start_date": "2026-02-25",
+      "end_date": "2026-03-01",
+      "extensions": {
+        "date": "2026. Feb. 25 - Mar. 1.",
+        "topic": "Sustainability Expo",
+        "season": "2026. Spring"
+      }
+    },
+    {
+      "id": "02e2aeb4-c7ce-526a-b1ed-62a283d320de",
+      "slug": "penz7-financial-theme-week",
+      "name": "PENZ7 (Financial Theme Week)",
+      "description": "Economic awareness",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "National",
+      "start_date": "2026-03-02",
+      "end_date": "2026-03-06",
+      "extensions": {
+        "date": "2026. Mar. 2-6.",
+        "topic": "Economic awareness",
+        "season": "2026. Spring"
+      }
+    },
+    {
+      "id": "50cf23e2-3a59-5364-a33a-f23789cdcd80",
+      "slug": "sustainability-theme-week-2026",
+      "name": "Sustainability Theme Week 2026",
+      "description": "Ecology, climate protection",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "National",
+      "extensions": {
+        "date": "2026. Apr. (expected)",
+        "topic": "Ecology, climate protection",
+        "season": "2026. Spring"
+      }
+    },
+    {
+      "id": "aaab5e01-e769-574a-8e2f-b7ce6a08cd8b",
+      "slug": "integral-academy-open-day",
+      "name": "Integral Academy Open Day",
+      "description": "Education, Spirituality",
+      "created_at": "2026-05-08T21:21:43+02:00",
+      "updated_at": "2026-05-08T21:21:43+02:00",
+      "source": "changemappers:docs/data/en/initiatives.json",
+      "type": "gathering",
+      "location": "Budapest",
+      "start_date": "2026-04-16",
+      "extensions": {
+        "date": "2026. Apr. 16.",
+        "topic": "Education, Spirituality",
+        "season": "2026. Spring"
+      }
     }
   ]
 }

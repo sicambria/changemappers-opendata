@@ -63,6 +63,54 @@ schema:
       type: array[string]
       required: false
       description: External references and profiles
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: bio
+      type: string
+      required: false
+      description: Biographical description
+    - name: contact
+      type: object
+      required: false
+      description: Contact information
+    - name: affiliations
+      type: array[object]
+      required: false
+      description: Organizations the actor is affiliated with
+    - name: locations
+      type: array[string]
+      required: false
+      description: Geographic locations associated with the actor
+    - name: expertise
+      type: array[string]
+      required: false
+      description: Areas of expertise
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Initiatives the actor is involved in
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects the actor is involved in
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

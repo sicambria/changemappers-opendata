@@ -7,14 +7,10 @@ source: changemappers.org
 allowed_from:
   - Actor
   - Organization
-  - Person
-  - Group
 
 allowed_to:
   - Initiative
   - Project
-  - Campaign
-  - Movement
 
 properties:
   role:

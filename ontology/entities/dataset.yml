@@ -108,6 +108,95 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: url
+      type: string
+      required: false
+      description: URL to access the dataset
+    - name: download_url
+      type: string
+      required: false
+      description: Direct download URL
+    - name: api_url
+      type: string
+      required: false
+      description: API endpoint if available
+    - name: schema
+      type: string
+      required: false
+      description: URL to the dataset schema
+    - name: access
+      type: enum
+      required: false
+      description: Access level
+      enum_values:
+        - open
+        - restricted
+        - private
+        - request_access
+    - name: time_period
+      type: object
+      required: false
+      description: Time period covered
+    - name: variables
+      type: array[object]
+      required: false
+      description: Variables in the dataset
+    - name: file_size
+      type: object
+      required: false
+      description: File size information
+    - name: quality
+      type: object
+      required: false
+      description: Data quality information
+    - name: last_updated
+      type: datetime
+      required: false
+      description: Last update date
+    - name: version
+      type: string
+      required: false
+      description: Dataset version
+    - name: citations
+      type: string
+      required: false
+      description: How to cite this dataset
+    - name: related_datasets
+      type: array[string]
+      required: false
+      description: Related datasets
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains covered
+    - name: indicators
+      type: array[string]
+      required: false
+      description: Indicators derived from this dataset
+    - name: projects_using
+      type: array[string]
+      required: false
+      description: Projects using this dataset
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length
@@ -138,7 +227,7 @@ examples:
     owner_id: org_001
     access_level: public
     license: CC-BY-4.0
-    temporal_coverage: '2010-present'
+    temporal_coverage: 2010-present
     geographic_coverage:
       - United States
     entity_types:
@@ -161,7 +250,7 @@ examples:
     owner_id: org_005
     access_level: public
     license: CC-BY-SA-4.0
-    temporal_coverage: '2000-present'
+    temporal_coverage: 2000-present
     geographic_coverage:
       - North America
     entity_types:
@@ -202,7 +291,7 @@ examples:
     owner_id: org_006
     access_level: public
     license: CC-BY-4.0
-    temporal_coverage: '1990-present'
+    temporal_coverage: 1990-present
     geographic_coverage:
       - Pacific Northwest
     entity_types:
@@ -247,7 +336,7 @@ examples:
     owner_id: org_004
     access_level: restricted
     license: Restricted
-    temporal_coverage: '2015-present'
+    temporal_coverage: 2015-present
     geographic_coverage:
       - Global
     entity_types:

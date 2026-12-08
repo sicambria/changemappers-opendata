@@ -67,6 +67,98 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: order
+      type: integer
+      required: false
+      description: Order in the sequence
+    - name: previous_phase
+      type: string
+      required: false
+      description: Previous phase
+    - name: next_phase
+      type: string
+      required: false
+      description: Next phase
+    - name: objectives
+      type: array[string]
+      required: false
+      description: Key objectives
+    - name: milestones
+      type: array[string]
+      required: false
+      description: Key milestones
+    - name: duration
+      type: object
+      required: false
+      description: Typical duration
+    - name: resources_needed
+      type: array[string]
+      required: false
+      description: Resources typically needed
+    - name: skills_needed
+      type: array[string]
+      required: false
+      description: Skills typically needed
+    - name: challenges
+      type: array[string]
+      required: false
+      description: Common challenges
+    - name: success_criteria
+      type: array[string]
+      required: false
+      description: Success criteria
+    - name: risks
+      type: array[string]
+      required: false
+      description: Common risks
+    - name: patterns
+      type: array[string]
+      required: false
+      description: Patterns applicable in this phase
+    - name: methods
+      type: array[string]
+      required: false
+      description: Methods applicable in this phase
+    - name: tools
+      type: array[string]
+      required: false
+      description: Tools for this phase
+    - name: frameworks
+      type: array[string]
+      required: false
+      description: Frameworks that define this phase
+    - name: taxonomy_code
+      type: string
+      required: false
+      description: Taxonomy code from changemappers.org
+    - name: icon
+      type: string
+      required: false
+      description: Icon identifier
+    - name: color
+      type: string
+      required: false
+      description: Color code
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

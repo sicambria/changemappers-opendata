@@ -19,7 +19,7 @@ schema:
       description: Description of the initiative's purpose and goals
     - name: type
       type: enum
-      required: true
+      required: false
       description: Classification of the initiative
       enum_values:
         - campaign
@@ -29,7 +29,7 @@ schema:
         - collaborative
     - name: status
       type: enum
-      required: true
+      required: false
       description: Current status of the initiative
       enum_values:
         - planning
@@ -93,6 +93,78 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: category
+      type: string
+      required: false
+      description: Thematic category
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: lead_organizations
+      type: array[string]
+      required: false
+      description: Organizations leading the initiative
+    - name: partner_organizations
+      type: array[string]
+      required: false
+      description: Partner organizations
+    - name: actors
+      type: array[string]
+      required: false
+      description: Key actors involved
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects under this initiative
+    - name: causes
+      type: array[string]
+      required: false
+      description: Causes the initiative addresses
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains the initiative operates in
+    - name: locations
+      type: array[string]
+      required: false
+      description: Geographic scope
+    - name: timeline
+      type: object
+      required: false
+      description: Timeline information
+    - name: outcomes
+      type: array[string]
+      required: false
+      description: Expected or achieved outcomes
+    - name: impacts
+      type: array[string]
+      required: false
+      description: Measured impacts
+    - name: resources
+      type: array[string]
+      required: false
+      description: Resources available
+    - name: budget
+      type: object
+      required: false
+      description: Budget information
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

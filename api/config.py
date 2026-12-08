@@ -10,7 +10,7 @@ class Settings(BaseSettings):
     """Application settings"""
     
     app_name: str = "ChangeMappers OpenData API"
-    app_version: str = "1.1.0"
+    app_version: str = "1.2.0"
     app_description: str = "REST API for accessing the ChangeMappers knowledge graph"
     
     data_dir: Path = Path(__file__).parent.parent / "data" / "entities"

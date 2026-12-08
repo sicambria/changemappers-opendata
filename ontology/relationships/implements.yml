@@ -7,15 +7,13 @@ source: changemappers.org
 allowed_from:
   - Initiative
   - Project
-  - Campaign
   - Program
 
 allowed_to:
   - Pattern
   - Methodology
   - Framework
-  - Approach
-  - BestPractice
+  - Practice
 
 properties:
   adaptation_level:

@@ -50,11 +50,8 @@
       "enum": [
         "Resource",
         "Skill",
-        "Knowledge",
-        "Technology",
-        "Funding",
-        "Permission",
-        "Partnership"
+        "Tool",
+        "Initiative"
       ]
     },
     "confidence": {

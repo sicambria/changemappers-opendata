@@ -85,6 +85,139 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: level
+      type: enum
+      required: false
+      description: Level of impact
+      enum_values:
+        - individual
+        - household
+        - community
+        - organizational
+        - sectoral
+        - societal
+        - systemic
+    - name: duration
+      type: enum
+      required: false
+      description: Duration of impact
+      enum_values:
+        - temporary
+        - short_term
+        - medium_term
+        - long_term
+        - permanent
+    - name: reach
+      type: object
+      required: false
+      description: Reach of the impact
+    - name: attribution
+      type: enum
+      required: false
+      description: Attribution confidence
+      enum_values:
+        - fully_attributable
+        - partially_attributable
+        - contributory
+        - uncertain
+    - name: attribution_notes
+      type: string
+      required: false
+      description: Notes on attribution
+    - name: quantification
+      type: object
+      required: false
+      description: Quantified impact data
+    - name: evidence_strength
+      type: enum
+      required: false
+      description: Strength of evidence
+      enum_values:
+        - anecdotal
+        - preliminary
+        - moderate
+        - strong
+        - conclusive
+    - name: evidence
+      type: array[object]
+      required: false
+      description: Supporting evidence
+    - name: initiative
+      type: string
+      required: false
+      description: Related initiative
+    - name: project
+      type: string
+      required: false
+      description: Related project
+    - name: outcomes
+      type: array[string]
+      required: false
+      description: Outcomes contributing to this impact
+    - name: indicators
+      type: array[string]
+      required: false
+      description: Indicators measuring this impact
+    - name: beneficiaries
+      type: array[object]
+      required: false
+      description: Beneficiary groups
+    - name: locations
+      type: array[string]
+      required: false
+      description: Geographic areas affected
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains affected
+    - name: sdg_targets
+      type: array[string]
+      required: false
+      description: SDG targets addressed
+    - name: unintended_consequences
+      type: array[string]
+      required: false
+      description: Unintended consequences
+    - name: sustainability
+      type: string
+      required: false
+      description: Sustainability of the impact
+    - name: stories
+      type: array[string]
+      required: false
+      description: Stories documenting this impact
+    - name: media
+      type: array[string]
+      required: false
+      description: Media documenting this impact
+    - name: verified_by
+      type: string
+      required: false
+      description: Actor who verified this impact
+    - name: verification_date
+      type: date
+      required: false
+      description: Date of verification
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

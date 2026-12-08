@@ -21,7 +21,7 @@ from fastapi.responses import JSONResponse
 from fastapi.staticfiles import StaticFiles
 
 from .config import settings
-from .dependencies import get_all_entity_types, get_entity_data, paginate
+from .dependencies import entity_label, get_all_entity_types, get_entity_data, get_relationships, paginate
 from .models import (
     EntityListResponse,
     ErrorResponse,
@@ -92,59 +92,6 @@ async def health_check():
     )
 
 
-@app.get(f"{API_PREFIX}/{{entity_type}}", response_model=EntityListResponse, tags=["entities"])
-async def list_entities(
-    entity_type: str,
-    limit: int = Query(20, ge=1, le=100, description="Number of results"),
-    offset: int = Query(0, ge=0, description="Pagination offset"),
-    sort: str = Query("name", description="Sort field"),
-    order: str = Query("asc", pattern="^(asc|desc)$", description="Sort order"),
-    name: Optional[str] = Query(None, description="Filter by name (partial match)"),
-):
-    """List entities of a specific type with pagination"""
-    data = get_entity_data(entity_type)
-    
-    if not data:
-        raise HTTPException(
-            status_code=404,
-            detail={"error": "NOT_FOUND", "message": f"Entity type '{entity_type}' not found or has no data"}
-        )
-    
-    if name:
-        data = [d for d in data if name.lower() in d.get("name", "").lower()]
-    
-    reverse = order == "desc"
-    data = sorted(data, key=lambda x: x.get(sort, ""), reverse=reverse)
-    
-    paginated, pagination_meta = paginate(data, limit, offset)
-    
-    return EntityListResponse(
-        data=paginated,
-        pagination=PaginationMeta(**pagination_meta)
-    )
-
-
-@app.get(f"{API_PREFIX}/{{entity_type}}/{{entity_id}}", tags=["entities"])
-async def get_entity(entity_type: str, entity_id: str):
-    """Get a specific entity by ID"""
-    data = get_entity_data(entity_type)
-    
-    if not data:
-        raise HTTPException(
-            status_code=404,
-            detail={"error": "NOT_FOUND", "message": f"Entity type '{entity_type}' not found"}
-        )
-    
-    for entity in data:
-        if entity.get("id") == entity_id or entity.get("slug") == entity_id:
-            return entity
-    
-    raise HTTPException(
-        status_code=404,
-        detail={"error": "NOT_FOUND", "message": f"Entity '{entity_id}' not found in {entity_type}"}
-    )
-
-
 @app.get(f"{API_PREFIX}/search", response_model=SearchResponse, tags=["search"])
 async def search_entities(
     q: str = Query(..., min_length=1, description="Search query"),
@@ -160,15 +107,15 @@ async def search_entities(
     for etype in entity_types:
         data = get_entity_data(etype)
         for entity in data:
-            name = entity.get("name", "").lower()
-            description = entity.get("description", "").lower()
+            name = entity_label(entity).lower()
+            description = (entity.get("description") or "").lower()
             
             score = 0.0
             highlights = {}
             
             if query in name:
                 score += 2.0
-                highlights["name"] = [entity.get("name", "")]
+                highlights["name"] = [entity_label(entity)]
             if query in description:
                 score += 1.0
             
@@ -176,7 +123,7 @@ async def search_entities(
                 results.append(SearchResult(
                     id=entity.get("id", ""),
                     type=etype,
-                    name=entity.get("name", ""),
+                    name=entity_label(entity),
                     description=entity.get("description"),
                     score=score,
                     highlights=highlights,
@@ -235,7 +182,7 @@ async def get_entity_graph(
         nodes.append(GraphNode(
             id=current_id,
             type=entity.get("_type", "unknown"),
-            name=entity.get("name"),
+            name=entity_label(entity),
             properties={k: v for k, v in entity.items() if k not in ["id", "_type", "name"]},
         ))
         node_count += 1
@@ -243,6 +190,13 @@ async def get_entity_graph(
         if current_depth >= depth:
             continue
         
+        for rel in get_relationships(current_id):
+            other = rel["target_id"] if rel["source_id"] == current_id else rel["source_id"]
+            if other in entity_map:
+                edges.append(GraphEdge(source=rel["source_id"], target=rel["target_id"],
+                                       type=rel.get("relationship_type", "related"), properties={}))
+                to_visit.append((other, current_depth + 1))
+
         for key, value in entity.items():
             if key.endswith("_id") and isinstance(value, str) and value in entity_map:
                 edges.append(GraphEdge(
@@ -292,6 +246,60 @@ async def list_taxonomies():
         })
     
     return {"taxonomies": taxonomies, "total_types": len(taxonomies)}
+
+
+# Generic entity routes last: they would otherwise shadow /search, /graph and /taxonomies.
+@app.get(f"{API_PREFIX}/{{entity_type}}", response_model=EntityListResponse, tags=["entities"])
+async def list_entities(
+    entity_type: str,
+    limit: int = Query(20, ge=1, le=100, description="Number of results"),
+    offset: int = Query(0, ge=0, description="Pagination offset"),
+    sort: str = Query("name", description="Sort field"),
+    order: str = Query("asc", pattern="^(asc|desc)$", description="Sort order"),
+    name: Optional[str] = Query(None, description="Filter by name (partial match)"),
+):
+    """List entities of a specific type with pagination"""
+    data = get_entity_data(entity_type)
+    
+    if not data:
+        raise HTTPException(
+            status_code=404,
+            detail={"error": "NOT_FOUND", "message": f"Entity type '{entity_type}' not found or has no data"}
+        )
+    
+    if name:
+        data = [d for d in data if name.lower() in entity_label(d).lower()]
+    
+    reverse = order == "desc"
+    data = sorted(data, key=lambda x: x.get(sort, ""), reverse=reverse)
+    
+    paginated, pagination_meta = paginate(data, limit, offset)
+    
+    return EntityListResponse(
+        data=paginated,
+        pagination=PaginationMeta(**pagination_meta)
+    )
+
+
+@app.get(f"{API_PREFIX}/{{entity_type}}/{{entity_id}}", tags=["entities"])
+async def get_entity(entity_type: str, entity_id: str):
+    """Get a specific entity by ID"""
+    data = get_entity_data(entity_type)
+    
+    if not data:
+        raise HTTPException(
+            status_code=404,
+            detail={"error": "NOT_FOUND", "message": f"Entity type '{entity_type}' not found"}
+        )
+    
+    for entity in data:
+        if entity.get("id") == entity_id or entity.get("slug") == entity_id:
+            return entity
+    
+    raise HTTPException(
+        status_code=404,
+        detail={"error": "NOT_FOUND", "message": f"Entity '{entity_id}' not found in {entity_type}"}
+    )
 
 
 if __name__ == "__main__":

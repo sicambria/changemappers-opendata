@@ -83,6 +83,94 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: geometry
+      type: object
+      required: false
+      description: GeoJSON geometry for boundaries
+    - name: country
+      type: string
+      required: false
+      description: ISO 3166-1 alpha-2 country code
+    - name: country_name
+      type: string
+      required: false
+      description: Full country name
+    - name: region
+      type: string
+      required: false
+      description: Region/state/province
+    - name: parent_location
+      type: string
+      required: false
+      description: Parent location (e.g., country for a city)
+    - name: child_locations
+      type: array[string]
+      required: false
+      description: Child locations
+    - name: timezone
+      type: string
+      required: false
+      description: Timezone
+    - name: languages_spoken
+      type: array[string]
+      required: false
+      description: Languages spoken
+    - name: indigenous_peoples
+      type: array[string]
+      required: false
+      description: Indigenous peoples/territories
+    - name: climate
+      type: string
+      required: false
+      description: Climate classification
+    - name: industries
+      type: array[string]
+      required: false
+      description: Major industries
+    - name: actors
+      type: array[string]
+      required: false
+      description: Actors based in this location
+    - name: organizations
+      type: array[string]
+      required: false
+      description: Organizations based in this location
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects in this location
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Initiatives in this location
+    - name: events
+      type: array[string]
+      required: false
+      description: Events in this location
+    - name: related_locations
+      type: array[string]
+      required: false
+      description: Related locations
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

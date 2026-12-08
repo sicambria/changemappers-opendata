@@ -87,6 +87,102 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: summary
+      type: string
+      required: false
+      description: Brief summary of the story
+    - name: author
+      type: string
+      required: false
+      description: Actor who authored the story
+    - name: organization
+      type: string
+      required: false
+      description: Organization associated with the story
+    - name: project
+      type: string
+      required: false
+      description: Project the story is about
+    - name: initiative
+      type: string
+      required: false
+      description: Initiative the story is about
+    - name: location
+      type: string
+      required: false
+      description: Free-text place description; use location_id for a reference
+    - name: date_range
+      type: object
+      required: false
+      description: Time period covered by the story
+    - name: key_lessons
+      type: array[string]
+      required: false
+      description: Key lessons learned
+    - name: challenges
+      type: array[string]
+      required: false
+      description: Challenges encountered
+    - name: successes
+      type: array[string]
+      required: false
+      description: Successes achieved
+    - name: patterns_used
+      type: array[string]
+      required: false
+      description: Patterns mentioned or used
+    - name: media
+      type: array[string]
+      required: false
+      description: Associated media files
+    - name: citations
+      type: array[string]
+      required: false
+      description: References and citations
+    - name: outcomes
+      type: array[string]
+      required: false
+      description: Outcomes documented
+    - name: impacts
+      type: array[string]
+      required: false
+      description: Impacts documented
+    - name: visibility
+      type: enum
+      required: false
+      description: Visibility level
+      enum_values:
+        - public
+        - private
+        - restricted
+    - name: language
+      type: string
+      required: false
+      description: ISO 639-1 language code
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
+    - name: published_at
+      type: datetime
+      required: false
+      description: Publication timestamp
 validation_rules:
   - field: title
     rule: min_length
@@ -124,8 +220,8 @@ relationships:
     description: Story is structured as narrative
 examples:
   - id: story_001
-    title: "From Coal to Solar: A West Virginia Transition"
-    content: "When the Coal River Mountain was slated for mountaintop removal mining in 2008, local residents organized to propose an alternative: a wind farm that would provide long-term jobs while preserving the mountain. Though the wind farm proposal ultimately failed due to political and economic barriers, the community's organizing planted seeds for a broader transition movement. Today, former coal miners are training for solar installation jobs, and the community is building a new economic future rooted in renewable energy."
+    title: 'From Coal to Solar: A West Virginia Transition'
+    content: 'When the Coal River Mountain was slated for mountaintop removal mining in 2008, local residents organized to propose an alternative: a wind farm that would provide long-term jobs while preserving the mountain. Though the wind farm proposal ultimately failed due to political and economic barriers, the community''s organizing planted seeds for a broader transition movement. Today, former coal miners are training for solar installation jobs, and the community is building a new economic future rooted in renewable energy.'
     type: community
     author_id: actor_002
     location_id: loc_west_virginia
@@ -152,8 +248,8 @@ examples:
     updated_at: '2024-06-20T14:30:00Z'
     source: changemappers.org
   - id: story_002
-    title: "The D-Town Farm Story"
-    content: "In 2006, a group of Detroit residents transformed a two-acre vacant lot into D-Town Farm, now a seven-acre urban agriculture operation growing over 30 crops. Founded by members of the Detroit Black Community Food Security Network, the farm addresses food apartheid while building community wealth and connection. Youth programs train the next generation of farmers and food justice leaders."
+    title: The D-Town Farm Story
+    content: In 2006, a group of Detroit residents transformed a two-acre vacant lot into D-Town Farm, now a seven-acre urban agriculture operation growing over 30 crops. Founded by members of the Detroit Black Community Food Security Network, the farm addresses food apartheid while building community wealth and connection. Youth programs train the next generation of farmers and food justice leaders.
     type: organizational
     author_id: actor_004
     organization_id: org_005
@@ -181,8 +277,8 @@ examples:
     updated_at: '2024-05-25T15:00:00Z'
     source: changemappers.org
   - id: story_003
-    title: "The Standing Rock Effect"
-    content: "The 2016 Standing Rock resistance to the Dakota Access Pipeline sparked a global movement of Indigenous-led climate activism. The encampment brought together over 300 Indigenous nations and thousands of allies in peaceful prayer and resistance. Though the pipeline was ultimately built, Standing Rock catalyzed a new era of Indigenous power and climate activism."
+    title: The Standing Rock Effect
+    content: The 2016 Standing Rock resistance to the Dakota Access Pipeline sparked a global movement of Indigenous-led climate activism. The encampment brought together over 300 Indigenous nations and thousands of allies in peaceful prayer and resistance. Though the pipeline was ultimately built, Standing Rock catalyzed a new era of Indigenous power and climate activism.
     type: movement
     location_id: loc_standing_rock
     domain_ids:
@@ -205,8 +301,8 @@ examples:
     updated_at: '2024-06-15T12:00:00Z'
     source: changemappers.org
   - id: story_004
-    title: "Building Community Solar in Portland"
-    content: "In 2018, the Community Power Initiative partnered with low-income neighborhoods in North Portland to develop community-owned solar. Residents formed a cooperative, secured financing through community investment, and now own a 500kW installation serving 100 households. The project reduced energy bills by 50% for participating families while building local wealth and skills."
+    title: Building Community Solar in Portland
+    content: In 2018, the Community Power Initiative partnered with low-income neighborhoods in North Portland to develop community-owned solar. Residents formed a cooperative, secured financing through community investment, and now own a 500kW installation serving 100 households. The project reduced energy bills by 50% for participating families while building local wealth and skills.
     type: case_study
     organization_id: org_001
     location_id: loc_portland_north
@@ -233,8 +329,8 @@ examples:
     updated_at: '2024-07-01T10:00:00Z'
     source: changemappers.org
   - id: story_005
-    title: "Returning Salmon River to Indigenous Stewardship"
-    content: "After decades of degradation from industrial logging and pollution, the Salmon River watershed is being restored through Indigenous-led stewardship. The local tribe combined traditional ecological knowledge with modern restoration science, involving community members in monitoring and planting. Salmon populations have begun recovering, and the project has become a model for partnership."
+    title: Returning Salmon River to Indigenous Stewardship
+    content: After decades of degradation from industrial logging and pollution, the Salmon River watershed is being restored through Indigenous-led stewardship. The local tribe combined traditional ecological knowledge with modern restoration science, involving community members in monitoring and planting. Salmon populations have begun recovering, and the project has become a model for partnership.
     type: community
     author_id: actor_003
     location_id: loc_salmon_river
@@ -261,8 +357,8 @@ examples:
     updated_at: '2024-07-05T11:00:00Z'
     source: changemappers.org
   - id: story_006
-    title: "Maya's Journey: From Policy Analyst to Solar Advocate"
-    content: "Dr. Maya Chen spent 15 years as a climate policy researcher before realizing that policy alone would not create the change needed. In 2020, she left academia to work directly with communities on community solar projects. Now she bridges policy expertise with on-the-ground implementation, helping communities navigate regulatory barriers while centering equity."
+    title: 'Maya''s Journey: From Policy Analyst to Solar Advocate'
+    content: Dr. Maya Chen spent 15 years as a climate policy researcher before realizing that policy alone would not create the change needed. In 2020, she left academia to work directly with communities on community solar projects. Now she bridges policy expertise with on-the-ground implementation, helping communities navigate regulatory barriers while centering equity.
     type: personal
     author_id: actor_001
     location_id: loc_sf_bay

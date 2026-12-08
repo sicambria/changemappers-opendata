@@ -8,16 +8,13 @@ allowed_from:
   - Initiative
   - Project
   - Organization
-  - Process
-  - Activity
+  - Methodology
 
 allowed_to:
   - Outcome
   - Impact
-  - Product
-  - Deliverable
-  - Knowledge
-  - Data
+  - Resource
+  - Dataset
 
 properties:
   outcome_type:

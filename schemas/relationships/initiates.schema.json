@@ -37,9 +37,7 @@
       "description": "Type of the source entity",
       "enum": [
         "Actor",
-        "Organization",
-        "Person",
-        "Group"
+        "Organization"
       ]
     },
     "target_type": {
@@ -47,9 +45,7 @@
       "description": "Type of the target entity",
       "enum": [
         "Initiative",
-        "Project",
-        "Campaign",
-        "Movement"
+        "Project"
       ]
     },
     "confidence": {

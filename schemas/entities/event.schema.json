@@ -9,7 +9,6 @@
     "slug",
     "name",
     "type",
-    "start_date",
     "created_at",
     "updated_at"
   ],
@@ -93,8 +92,7 @@
     },
     "location": {
       "type": "string",
-      "format": "uuid",
-      "description": "Location of the event"
+      "description": "Free-text place description; use location_id for a reference"
     },
     "virtual": {
       "type": "boolean",
@@ -299,6 +297,14 @@
     "source": {
       "type": "string",
       "description": "Data source"
+    },
+    "source_record_id": {
+      "type": "string",
+      "description": "Identifier of the record inside its source dataset"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Source fields not yet modelled by the ontology, kept verbatim"
     }
   }
 }

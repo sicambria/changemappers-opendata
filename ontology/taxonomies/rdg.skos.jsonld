@@ -1,0 +1,1688 @@
+{
+  "@context": {
+    "skos": "http://www.w3.org/2004/02/skos/core#"
+  },
+  "@graph": [
+    {
+      "@id": "https://changemappers.org/ontology/rdg",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Regenerative Developmental Goals"
+      },
+      "skos:hasTopConcept": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/D1"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/D2"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/D3"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/D4"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/D5"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Social causes and topics"
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/D1",
+      "@type": "skos:Concept",
+      "skos:notation": "D1",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Human Development & Inner Capacity"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/D2",
+      "@type": "skos:Concept",
+      "skos:notation": "D2",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Living Systems Regeneration"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/D3",
+      "@type": "skos:Concept",
+      "skos:notation": "D3",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Regenerative Economy & Infrastructure"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/D4",
+      "@type": "skos:Concept",
+      "skos:notation": "D4",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Governance & Collective Intelligence"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/D5",
+      "@type": "skos:Concept",
+      "skos:notation": "D5",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Long-Term Stewardship & Civilizational Resilience"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG01",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG01",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Universal Developmental Foundations"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 1: Foundations of Human Development"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 1: Fundamentos del Desarrollo Humano"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 1: Az emberi fejlődés alapjai"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D1"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Long-term societal resilience requires guaranteeing conditions for optimal physical, emotional, cognitive and relational maturation. Holistic psychological development, secure attachment, healthy neurological conditions."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG02",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG02",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Trauma-Informed Societies"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 2: Trauma-Informed Societies"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 2: Sociedades Informadas sobre el Trauma"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 2: Trauma-tudatos társadalmak"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D1"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Structural violence and intergenerational wounds actively sabotage peacebuilding. Embedding trauma awareness into public policy, healthcare and justice systems."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG03",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG03",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Psychological Sovereignty"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 3: Inner Development Competencies"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 3: Competencias de Desarrollo Interior"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 3: Belső fejlődési kompetenciák"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D1"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The IDG framework institutionalises 23 core skills into global education and corporate training systems: Being, Thinking, Relating, Collaborating, Acting."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG04",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG04",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Meaning & Purpose Infrastructure"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 4: Leadership Maturity Standards"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 4: Estándares de Madurez en el Liderazgo"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 4: Vezetői érettségi sztenderdek"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D1"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Public-sector and corporate leadership must be evaluated based on vertical development, cultivating leaders who operate from post-conventional, regenerative action logics."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG05",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG05",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Relational Competence"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 5: Epistemic Integrity and Sensemaking"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 5: Integridad Epistémica y Sentido"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 5: Episztemikus integritás és értelemalkotás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D1"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The spread of algorithmic bias, automated disinformation and synthetic media threatens collective intelligence and democratic viability."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG06",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG06",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Developmental Leadership"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 6: Regenerative Cultural Narratives"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 6: Narrativas Culturales Regenerativas"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 6: Regeneratív kulturális narratívák"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D1"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Systemic transformation is preceded by cultural transformation. Active movement away from extractive consumption and hyperindividualism toward responsibility and pluriversal worldviews."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG07",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG07",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Soil & Land Regeneration"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 7: Climate Stabilisation and Adaptation"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 7: Estabilización y Adaptación Climática"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 7: Klímastabilizáció és alkalmazkodás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D2"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Going beyond simple emissions reduction: massive atmospheric carbon drawdown and radical adaptive capacity. Deep climate variability is already locked into the Earth system."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG08",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG08",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Water Cycle Restoration"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 8: Biodiversity and Habitat Restoration"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 8: Biodiversidad y Restauración de Hábitats"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 8: Biodiverzitás és élőhely-helyreállítás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D2"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Scaled, net-positive regeneration of terrestrial, freshwater and marine ecosystems. Creation of continental-scale ecological corridors."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG09",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG09",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Biodiversity & Ecosystem Function"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 9: Regenerative Food and Soil Systems"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 9: Sistemas Regenerativos de Alimentación y Suelo"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 9: Regeneratív élelmiszer- és talajrendszerek"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D2"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Full transition from industrial, chemical-intensive agriculture to agroecological, perennial and soil-regenerating food systems."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG10",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG10",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Atmospheric & Climate Stability"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 10: Water Cycle and Watershed Integrity"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 10: Ciclo del Agua e Integridad de las Cuencas"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 10: Víz körforgása és vízgyűjtők integritása"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D2"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Shifting water management from siloed urban utility regulation toward holistic watershed stewardship."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG11",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG11",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Urban-Ecological Integration"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 11: Bioregional Governance"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 11: Gobernanza Biorregional"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 11: Bioreregionális kormányzás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D2"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Economic and political decision-making aligned with natural bioregions (watersheds, mountain ranges) rather than artificial political boundaries."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG12",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG12",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Food System Regeneration"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 12: Urban-Rural Ecological Integration"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 12: Integración Ecológica Urbano-Rural"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 12: Város-vidék ökológiai integrációja"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D2"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Understanding human settlements as active, functional components within the wider ecosystem. Cities must be designed to restore the natural environment of their hinterlands."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG13",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG13",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Regenerative Enterprise"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 13: Basic Needs Security"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 13: Seguridad de las Necesidades Básicas"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 13: Alapvető szükségletek biztonsága"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D3"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Guaranteeing absolute baseline security — access to clean water, housing, healthcare, energy and education — as an unconditional human right."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG14",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG14",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Commons & Shared Wealth"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 14: Regenerative and Circular Economy"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 14: Economía Regenerativa y Circular"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 14: Regeneratív és körforgásos gazdaság"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D3"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Shifting from the industrial linear \"take-make-dispose\" model to mandatory, systemic circularity. Full internalisation of all ecological and social costs into market prices."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG15",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG15",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Circular Material Flows"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 15: Inclusive Livelihoods and Meaningful Work"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 15: Medios de Vida Inclusivos y Trabajo Significativo"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 15: Befogadó megélhetés és értelmes munka"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D3"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Replacing the simple metric of aggregate job creation with focus on the quality, dignity and purpose of livelihoods. Economic democracy and fair income distribution."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG16",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG16",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Distributed Energy Systems"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 16: Resilient Infrastructure and Engineering"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 16: Infraestructura e Ingeniería Resilientes"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 16: Rugalmas infrastruktúra és mérnöki megoldások"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D3"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Adopting \"regenerative engineering\" principles for every civil, structural and digital project. Infrastructure must achieve net-positive impact."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG17",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG17",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Regenerative Finance"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 17: Responsible Technology Governance"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 17: Gobernanza Tecnológica Responsable"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 17: Felelős technológiai kormányzás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D3"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Advanced technology governed as a critical part of the social commons. Aligning biotechnology, artificial intelligence and digital infrastructure with human dignity."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG18",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG18",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Place-Based Infrastructure"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 18: Distributed Renewable Energy Systems"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 18: Sistemas Distribuidos de Energía Renovable"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 18: Elosztott megújuló energiarendszerek"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D3"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Accelerating the transition to zero-carbon energy through mandatory expansion of decentralised microgrids and community-owned renewable networks."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG19",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG19",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Participatory Governance"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 19: Transparent and Accountable Institutions"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 19: Instituciones Transparentes y Responsables"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 19: Átlátható és elszámoltatható intézmények"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D4"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Strengthening the rule of law and restoring broken public institutional trust through radical transparency and anti-corruption guarantees."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG20",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG20",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Collective Intelligence"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 20: Polycentric and Participatory Governance"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 20: Gobernanza Policéntrica y Participativa"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 20: Policentrikus és részvételi kormányzás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D4"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Operationalising Nobel laureate Elinor Ostrom's principles for managing the commons. Decentralising power through subsidiarity."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG21",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG21",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Systems Literacy & Civic Sense-Making"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 21: Equity and Structural Inclusion"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 21: Equidad e Inclusión Estructural"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 21: Méltányosság és strukturális befogadás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D4"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Addressing the deeper causes of social marginalisation by dismantling systemic inequalities along lines of gender, race, geography and social origin."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG22",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG22",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Conflict Transformation"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 22: Peacebuilding and Conflict Transformation"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 22: Construcción de la Paz y Transformación de Conflictos"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 22: Béképítés és konfliktus-átalakítás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D4"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Transcending militarised security models by foregrounding restorative justice, community mediation and systemic de-escalation."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG23",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG23",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Distributed Power & Anti-Capture"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 23: Open Science and the Knowledge Commons"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 23: Ciencia Abierta y el Pro-común del Conocimiento"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 23: Nyílt tudomány és a közös tudáskincs"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D4"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Defining critical scientific knowledge, environmental data and technological innovations as non-exclusive public goods."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG24",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG24",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Intercultural & Interspiritual Governance"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 24: Feedback-Based Policy Learning"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 24: Aprendizaje de Políticas Basado en la Retroalimentación"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 24: Visszacsatolás-alapú szakpolitikai tanulás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D4"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Introducing robust \"anticipatory governance\" models across all levels of the public sector. Requiring institutions to shift toward flexible, adaptive policy pathways."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG25",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG25",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Intergenerational Thinking"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 25: Existential Risk Reduction"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 25: Reducción del Riesgo Existencial"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 25: Egzisztenciális kockázatok csökkentése"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D5"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Integrating global catastrophic risk (GCR) reduction into development frameworks. Coordinated global protocols for risks from AI, synthetic bioweapons and nuclear proliferation."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG26",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG26",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Cultural Memory & Living Heritage"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 26: Intergenerational Representation"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 26: Representación Intergeneracional"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 26: Intergenerációs képviselet"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D5"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Legal institutionalisation of the rights and systemic representation of future generations. Decade-long impact assessments for all public-institution decisions, modelled on the Welsh Future Generations Act."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG27",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG27",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Epistemic Diversity"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 27: Global Early Warning and Foresight Systems"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 27: Sistemas Globales de Alerta Temprana y Prospectiva"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 27: Globális korai riasztási és előrejelző rendszerek"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D5"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Integrated satellite and field monitoring networks capable of identifying non-linear tipping points in both Earth systems and social systems."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG28",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG28",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Technology Stewardship"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 28: Integrated Inner-Outer Metrics"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 28: Métricas Integradas Interior-Exterior"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 28: Integrált belső-külső mérőszámok"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D5"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Categorically replacing GDP as the primary indicator of national success with comprehensive dashboards measuring structural vulnerability, ecological integrity and human developmental maturity."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG29",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG29",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Civilizational Resilience"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 29: Civilisational-Scale Transition Strategy"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 29: Estrategia de Transición a Escala Civilizatoria"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 29: Civilizációs léptékű átmeneti stratégia"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D5"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Exiting the fossil, hyper-extractive era requires coordinated, gradual and conscious macroeconomic and cultural descent."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/rdg/RDG30",
+      "@type": "skos:Concept",
+      "skos:notation": "RDG30",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Planetary Stewardship Identity"
+      },
+      "skos:altLabel": [
+        {
+          "@language": "en",
+          "@value": "RDG 30: Planetary Stewardship Identity"
+        },
+        {
+          "@language": "es",
+          "@value": "RDG 30: Identidad de Guardianía Planetaria"
+        },
+        {
+          "@language": "hu",
+          "@value": "RDG 30: Bolygó-gondnoksági identitás"
+        }
+      ],
+      "skos:broader": {
+        "@id": "https://changemappers.org/ontology/rdg/D5"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/rdg"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "The ultimate north star of the RDG framework: humanity's shift from dominance and separateness toward interconnectedness and symbiosis."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/topic-permaculture",
+      "@type": "skos:Concept",
+      "skos:notation": "topic-permaculture",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Permaculture"
+        },
+        {
+          "@language": "es",
+          "@value": "Permacultura"
+        },
+        {
+          "@language": "hu",
+          "@value": "Permakultúra"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG09"
+      },
+      "skos:relatedMatch": []
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/topic-eco-architecture",
+      "@type": "skos:Concept",
+      "skos:notation": "topic-eco-architecture",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Eco-Architecture"
+        },
+        {
+          "@language": "es",
+          "@value": "Eco-Arquitectura"
+        },
+        {
+          "@language": "hu",
+          "@value": "Öko-építészet"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG16"
+      },
+      "skos:relatedMatch": []
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/topic-community-building",
+      "@type": "skos:Concept",
+      "skos:notation": "topic-community-building",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Community Building"
+        },
+        {
+          "@language": "es",
+          "@value": "Construcción de Comunidad"
+        },
+        {
+          "@language": "hu",
+          "@value": "Közösségépítés"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG20"
+      },
+      "skos:relatedMatch": []
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/topic-local-economy",
+      "@type": "skos:Concept",
+      "skos:notation": "topic-local-economy",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Local Economy"
+        },
+        {
+          "@language": "es",
+          "@value": "Economía Local"
+        },
+        {
+          "@language": "hu",
+          "@value": "Helyi gazdaság"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG14"
+      },
+      "skos:relatedMatch": []
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/topic-education",
+      "@type": "skos:Concept",
+      "skos:notation": "topic-education",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Education"
+        },
+        {
+          "@language": "es",
+          "@value": "Educación"
+        },
+        {
+          "@language": "hu",
+          "@value": "Oktatás"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG03"
+      },
+      "skos:relatedMatch": []
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/topic-health",
+      "@type": "skos:Concept",
+      "skos:notation": "topic-health",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Health"
+        },
+        {
+          "@language": "es",
+          "@value": "Salud"
+        },
+        {
+          "@language": "hu",
+          "@value": "Egészség"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG01"
+      },
+      "skos:relatedMatch": []
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/topic-spirituality",
+      "@type": "skos:Concept",
+      "skos:notation": "topic-spirituality",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Spirituality"
+        },
+        {
+          "@language": "es",
+          "@value": "Espiritualidad"
+        },
+        {
+          "@language": "hu",
+          "@value": "Spiritualitás"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG30"
+      },
+      "skos:relatedMatch": []
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/topic-renewable-energy",
+      "@type": "skos:Concept",
+      "skos:notation": "topic-renewable-energy",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Renewable Energy"
+        },
+        {
+          "@language": "es",
+          "@value": "Energía Renovable"
+        },
+        {
+          "@language": "hu",
+          "@value": "Megújuló energia"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG18"
+      },
+      "skos:relatedMatch": []
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/clean-water-access",
+      "@type": "skos:Concept",
+      "skos:notation": "clean-water-access",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Clean Water Access"
+        },
+        {
+          "@language": "es",
+          "@value": "Acceso al Agua Potable"
+        },
+        {
+          "@language": "hu",
+          "@value": "Tiszta ivóvízhez való hozzáférés"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG10"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG13"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/basic-sanitation",
+      "@type": "skos:Concept",
+      "skos:notation": "basic-sanitation",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Basic Sanitation"
+        },
+        {
+          "@language": "es",
+          "@value": "Saneamiento Básico"
+        },
+        {
+          "@language": "hu",
+          "@value": "Alapvető higiénia"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG13"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG09"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/mental-health",
+      "@type": "skos:Concept",
+      "skos:notation": "mental-health",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Mental Health"
+        },
+        {
+          "@language": "es",
+          "@value": "Salud Mental"
+        },
+        {
+          "@language": "hu",
+          "@value": "Mentális egészség"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG02"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG01"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG03"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/childrens-rights",
+      "@type": "skos:Concept",
+      "skos:notation": "childrens-rights",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Children's Rights"
+        },
+        {
+          "@language": "es",
+          "@value": "Derechos de la Infancia"
+        },
+        {
+          "@language": "hu",
+          "@value": "Gyermekjogok"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG01"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG02"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG26"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/dignity-in-old-age",
+      "@type": "skos:Concept",
+      "skos:notation": "dignity-in-old-age",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Dignity in Old Age"
+        },
+        {
+          "@language": "es",
+          "@value": "Dignidad en la Vejez"
+        },
+        {
+          "@language": "hu",
+          "@value": "Időskori méltóság"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG26"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG21"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/intergenerational-solidarity",
+      "@type": "skos:Concept",
+      "skos:notation": "intergenerational-solidarity",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Intergenerational Solidarity"
+        },
+        {
+          "@language": "es",
+          "@value": "Solidaridad Intergeneracional"
+        },
+        {
+          "@language": "hu",
+          "@value": "Nemzedékközi szolidaritás"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG26"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG01"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/safe-housing",
+      "@type": "skos:Concept",
+      "skos:notation": "safe-housing",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Safe Housing"
+        },
+        {
+          "@language": "es",
+          "@value": "Vivienda Segura"
+        },
+        {
+          "@language": "hu",
+          "@value": "Biztonságos lakhatás"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG13"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG16"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/animal-welfare",
+      "@type": "skos:Concept",
+      "skos:notation": "animal-welfare",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Animal Welfare"
+        },
+        {
+          "@language": "es",
+          "@value": "Bienestar Animal"
+        },
+        {
+          "@language": "hu",
+          "@value": "Állatjólét"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG08"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG09"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG06"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/cultural-heritage",
+      "@type": "skos:Concept",
+      "skos:notation": "cultural-heritage",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Cultural Heritage"
+        },
+        {
+          "@language": "es",
+          "@value": "Patrimonio Cultural"
+        },
+        {
+          "@language": "hu",
+          "@value": "Kulturális örökség"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG06"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG30"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/human-diversity",
+      "@type": "skos:Concept",
+      "skos:notation": "human-diversity",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Human Diversity"
+        },
+        {
+          "@language": "es",
+          "@value": "Diversidad Humana"
+        },
+        {
+          "@language": "hu",
+          "@value": "Emberi sokszínűség"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG21"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG22"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/disaster-preparedness",
+      "@type": "skos:Concept",
+      "skos:notation": "disaster-preparedness",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Disaster Preparedness"
+        },
+        {
+          "@language": "es",
+          "@value": "Preparación ante Desastres"
+        },
+        {
+          "@language": "hu",
+          "@value": "Katasztrófafelkészültség"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG27"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG07"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG25"
+        }
+      ]
+    },
+    {
+      "@id": "https://changemappers.org/ontology/social-causes/community-resilience",
+      "@type": "skos:Concept",
+      "skos:notation": "community-resilience",
+      "skos:prefLabel": [
+        {
+          "@language": "en",
+          "@value": "Community Resilience"
+        },
+        {
+          "@language": "es",
+          "@value": "Resiliencia Comunitaria"
+        },
+        {
+          "@language": "hu",
+          "@value": "Közösségi reziliencia"
+        }
+      ],
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/ontology/social-causes"
+      },
+      "skos:broadMatch": {
+        "@id": "https://changemappers.org/ontology/rdg/RDG20"
+      },
+      "skos:relatedMatch": [
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG22"
+        },
+        {
+          "@id": "https://changemappers.org/ontology/rdg/RDG13"
+        }
+      ]
+    }
+  ]
+}

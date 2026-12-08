@@ -79,6 +79,117 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: category
+      type: enum
+      required: false
+      description: Category of outcome
+      enum_values:
+        - behavioral
+        - attitudinal
+        - structural
+        - policy
+        - capacity
+        - knowledge
+        - relationship
+        - economic
+        - environmental
+        - social
+    - name: target_value
+      type: number
+      required: false
+      description: Target value if quantifiable
+    - name: actual_value
+      type: number
+      required: false
+      description: Actual value achieved
+    - name: unit
+      type: string
+      required: false
+      description: Unit of measurement
+    - name: baseline
+      type: number
+      required: false
+      description: Baseline value
+    - name: percentage_change
+      type: number
+      required: false
+      description: Percentage change from baseline
+    - name: target_date
+      type: date
+      required: false
+      description: Target date for achievement
+    - name: achieved_date
+      type: date
+      required: false
+      description: Date achieved
+    - name: initiative
+      type: string
+      required: false
+      description: Related initiative
+    - name: project
+      type: string
+      required: false
+      description: Related project
+    - name: activity
+      type: string
+      required: false
+      description: Related activity
+    - name: contributing_factors
+      type: array[string]
+      required: false
+      description: Factors contributing to the outcome
+    - name: barriers
+      type: array[string]
+      required: false
+      description: Barriers to achievement
+    - name: indicators
+      type: array[string]
+      required: false
+      description: Indicators measuring this outcome
+    - name: impacts
+      type: array[string]
+      required: false
+      description: Impacts resulting from this outcome
+    - name: related_outcomes
+      type: array[string]
+      required: false
+      description: Related outcomes
+    - name: beneficiaries
+      type: array[string]
+      required: false
+      description: Who benefits from this outcome
+    - name: locations
+      type: array[string]
+      required: false
+      description: Geographic areas affected
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains affected
+    - name: theory_of_change_link
+      type: string
+      required: false
+      description: Position in theory of change
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

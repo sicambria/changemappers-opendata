@@ -30,6 +30,7 @@ schema:
         - creative
         - facilitation
         - strategic
+        - competency
     - name: domain_ids
       type: array[string]
       required: false
@@ -70,6 +71,85 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: category
+      type: enum
+      required: true
+      description: Category of the skill
+      enum_values:
+        - communication
+        - leadership
+        - technical
+        - analytical
+        - interpersonal
+        - organizational
+        - creative
+        - strategic
+        - advocacy
+        - research
+        - intentional
+        - behavioral
+        - cultural
+        - social_systems
+    - name: sub_category
+      type: string
+      required: false
+      description: Sub-category for more specific classification
+    - name: level_definitions
+      type: object
+      required: false
+      description: Definitions for skill levels
+    - name: learning_resources
+      type: array[string]
+      required: false
+      description: Resources for developing this skill
+    - name: related_skills
+      type: array[string]
+      required: false
+      description: Related skills
+    - name: prerequisite_skills
+      type: array[string]
+      required: false
+      description: Skills that are prerequisites
+    - name: assessment_criteria
+      type: array[string]
+      required: false
+      description: Criteria for assessing skill level
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains where this skill is relevant
+    - name: patterns
+      type: array[string]
+      required: false
+      description: Patterns that use this skill
+    - name: methods
+      type: array[string]
+      required: false
+      description: Methodologies that require this skill
+    - name: actors_with_skill
+      type: array[object]
+      required: false
+      description: Actors who have this skill
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

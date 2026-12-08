@@ -91,6 +91,109 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: scale
+      type: enum
+      required: false
+      description: Scale of the transition
+      enum_values:
+        - individual
+        - organizational
+        - community
+        - regional
+        - national
+        - global
+    - name: start_date
+      type: date
+      required: false
+      description: Start date
+    - name: end_date
+      type: date
+      required: false
+      description: Expected or actual end date
+    - name: duration
+      type: string
+      required: false
+      description: Expected or actual duration
+    - name: phases
+      type: array[object]
+      required: false
+      description: Transition phases
+    - name: enablers
+      type: array[string]
+      required: false
+      description: Key enablers
+    - name: actors
+      type: array[string]
+      required: false
+      description: Key actors involved
+    - name: organizations
+      type: array[string]
+      required: false
+      description: Key organizations
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Related initiatives
+    - name: projects
+      type: array[string]
+      required: false
+      description: Related projects
+    - name: location
+      type: string
+      required: false
+      description: Geographic focus
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains affected
+    - name: outcomes
+      type: array[string]
+      required: false
+      description: Expected outcomes
+    - name: impacts
+      type: array[string]
+      required: false
+      description: Measured impacts
+    - name: indicators
+      type: array[string]
+      required: false
+      description: Transition indicators
+    - name: frameworks
+      type: array[string]
+      required: false
+      description: Frameworks applied
+    - name: related_transitions
+      type: array[string]
+      required: false
+      description: Related transitions
+    - name: lessons_learned
+      type: array[string]
+      required: false
+      description: Lessons learned
+    - name: references
+      type: array[string]
+      required: false
+      description: References
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

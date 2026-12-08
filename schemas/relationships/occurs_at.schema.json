@@ -37,10 +37,7 @@
       "description": "Type of the source entity",
       "enum": [
         "Event",
-        "Activity",
-        "Occurrence",
-        "Incident",
-        "Meeting"
+        "Project"
       ]
     },
     "target_type": {
@@ -48,9 +45,8 @@
       "description": "Type of the target entity",
       "enum": [
         "Location",
-        "Time",
-        "Venue",
-        "Platform"
+        "Timeline",
+        "Tool"
       ]
     },
     "confidence": {

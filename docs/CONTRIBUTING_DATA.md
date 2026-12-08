@@ -65,15 +65,15 @@ Each record should be a valid JSON file following the schema:
 
 ### Step 3: Validate Your Data
 
-#### Using JSON Schema
+#### Using the repository validator
 
 ```bash
-# Install a JSON validator like ajv-cli
-npm install -g ajv-cli
-
-# Validate your file
-ajv validate -s schemas/entities/actor.schema.json -d your-data.json
+pip install -r requirements.txt
+python scripts/validate.py              # data/
+python scripts/validate.py --examples   # data/ and examples/
 ```
+
+New records belong in a source dataset (`data/sources/`, or upstream in the Changemappers app), not directly in the generated `data/entities/` files. See [CONTRIBUTING.md](../CONTRIBUTING.md#where-to-make-a-change).
 
 #### Common Validation Errors
 

@@ -2,7 +2,7 @@
 
 [![License: CC-BY-SA 4.0](https://img.shields.io/badge/Data-CC--BY--SA%204.0-blue.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 [![License: AGPL v3](https://img.shields.io/badge/Code-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
-[![Data Quality](https://img.shields.io/badge/Data%20Quality-Validated-green.svg)](docs/data-quality.md)
+[![CI](https://github.com/sicambria/changemappers-opendata/actions/workflows/ci.yml/badge.svg)](https://github.com/sicambria/changemappers-opendata/actions/workflows/ci.yml)
 [![Website](https://img.shields.io/badge/Changemappers-Open_Data_Hub-blue)](https://changemappers.org/opendata/)
 
 **Part of [changemappers.org](https://changemappers.org/) — Mapping pathways to regenerative futures**
@@ -11,14 +11,43 @@
 
 ## Overview
 
-Changemappers Open Data provides datasets, frameworks, and structured knowledge emerging from regenerative action research and community co-creation. Our goal is to make insights, patterns, and tools openly accessible to accelerate collective impact and avoid duplicated effort across changemaker initiatives.
+Changemappers Open Data publishes the knowledge base behind [changemappers.org](https://changemappers.org/) as open, validated, machine-readable data: causes mapped to the Regenerative Developmental Goals (RDGs), change patterns, stories, skills, learning programs, traditions, frameworks, tools, initiatives and events.
 
-This repository contains:
-- **35 entity types** covering organizations, people, places, resources, and knowledge
-- **20 relationship types** mapping connections across the changemaker ecosystem
-- Archetype frameworks for understanding changemaker identities and dynamics
-- Structured taxonomies for consistent classification
-- API specifications for programmatic access
+The repository contains:
+
+- **An ontology**: 35 entity types and 20 relationship types (`ontology/`), with matching JSON Schemas (`schemas/`).
+- **The RDG taxonomy**: 5 domains, 30 goals and the social cause/topic list, as YAML and as SKOS (`ontology/taxonomies/`).
+- **915 entity records** across 11 populated types, plus 139 story→pattern relationships (`data/entities/`, `data/relationships/`).
+- **A byte-identical mirror** of the Changemappers application's content datasets in English, Spanish and Hungarian (`data/upstream/changemappers/`).
+- **A DCAT catalog** with provenance for every dataset (`catalog/datasets.jsonld`).
+
+---
+
+## How the data flows
+
+```
+changemappers app (docs/data/<locale>/*.json, src/lib/taxonomy/index.ts)
+        │  scripts/sync_upstream.py   (mirror at upstream HEAD + MANIFEST.json with commit and sha256)
+        ▼
+data/upstream/changemappers/  ──►  ontology/taxonomies/{domains.yml, rdg.skos.jsonld}, docs/taxonomies/domains.md
+data/sources/  (datasets maintained here)
+        │  scripts/build_entities.py  (deterministic ids and timestamps)
+        ▼
+data/entities/*.json, data/relationships/uses.json, catalog/datasets.jsonld
+        │  scripts/validate.py
+        ▼
+CI: schemas, referential integrity, domain/range, taxonomy ids, ontology ↔ schema alignment
+```
+
+Everything under `data/upstream/`, `data/entities/`, `data/relationships/`, `catalog/` and `ontology/taxonomies/domains.yml` is generated. To change upstream content, change it in the Changemappers application and re-sync; to change a dataset maintained here, edit `data/sources/` and rebuild.
+
+```bash
+pip install -r requirements.txt
+python scripts/sync_upstream.py --upstream ../changemappers   # refresh the mirror from upstream HEAD
+python scripts/build_entities.py                              # regenerate entities and catalog
+python scripts/validate.py                                    # validate everything
+python scripts/sync_upstream.py --check --upstream ../changemappers   # confirm the mirror matches upstream
+```
 
 ---
 
@@ -26,89 +55,52 @@ This repository contains:
 
 ```
 changemappers-opendata/
-├── api/                    # API specifications and endpoints
-│   ├── endpoints/          # API endpoint definitions
-│   └── graph/              # Graph query interfaces
-├── catalog/                # Data catalog and metadata
-├── data/                   # Core datasets
-│   ├── entities/           # Entity records (JSON)
-│   ├── relationships/      # Relationship records (JSON)
-│   └── legacy/             # Legacy data imports
-├── docs/                   # Documentation
-│   ├── entities/           # Entity documentation
-│   └── taxonomies/         # Taxonomy documentation
-├── geo/                    # Geographic data and boundaries
-├── md/                     # Markdown knowledge base
-│   ├── archetypes/         # Archetype framework documents
-│   └── practices/          # Practice pattern documents
-├── ontology/               # Ontology definitions
-│   ├── entities/           # Entity type schemas
-│   ├── relationships/      # Relationship type schemas
-│   └── taxonomies/         # Taxonomy definitions
-├── research/               # Research outputs and analysis
-├── schemas/                # JSON Schema definitions
-│   ├── entities/           # Entity validation schemas
-│   └── utilities/          # Shared schema utilities
-└── scripts/                # Data processing scripts
+├── api/                    # FastAPI read-only API over data/ (not yet deployed)
+├── catalog/datasets.jsonld # DCAT catalog (generated)
+├── data/
+│   ├── upstream/changemappers/  # mirror of the app's content datasets (generated, never hand-edited)
+│   ├── sources/            # datasets maintained in this repository
+│   ├── entities/           # canonical entity records (generated)
+│   ├── relationships/      # canonical relationship records (generated)
+│   └── crosswalks/         # old → new identifier mappings between releases
+├── docs/                   # guides, data dictionary, ontology review
+├── examples/               # illustrative records showing the full model; not real data
+├── geo/                    # GeoJSON layers
+├── ontology/               # entity, relationship and taxonomy definitions
+├── schemas/                # JSON Schemas (kept aligned with ontology/ by CI)
+├── scripts/                # sync, build, validation and export tooling
+└── visualizer/             # browser visualizations
 ```
-
----
-
-## Quick Start
-
-### Browse the Data
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/changemappers/changemappers-opendata.git
-   cd changemappers-opendata
-   ```
-
-2. Explore entity types in `ontology/entities/`
-3. Browse relationship types in `ontology/relationships/`
-4. View actual data in `data/entities/` and `data/relationships/`
-
-### Use the API
-
-API documentation is available in `api/` directory. See [API Documentation](#api-documentation) below.
-
-### Understand the Framework
-
-Start with the meta-archetype system in `md/archetypes/00_meta_archetype_system.md` to understand the conceptual foundation.
 
 ---
 
 ## Data Catalog
 
-### Entity Types (35)
+### Populated entity types
 
-Our ontology defines 35 entity types organized into the following categories:
+| Type | Records | Built from |
+|------|--------:|-----------|
+| [`cause`](data/entities/causes.json) | 50 | causes.json |
+| [`event`](data/entities/events.json) | 21 | initiatives.json |
+| [`framework`](data/entities/frameworks.json) | 16 | metamodels.json |
+| [`initiative`](data/entities/initiatives.json) | 62 | initiatives.json |
+| [`pattern`](data/entities/patterns.json) | 265 | grassroots-change-patterns.json, power-patterns.json, systemic-change-patterns.json |
+| [`practice`](data/entities/practices.json) | 8 | practice-cards.json |
+| [`program`](data/entities/programs.json) | 63 | learning-programs.json |
+| [`skill`](data/entities/skills.json) | 300 | regenerative-skills.json |
+| [`story`](data/entities/stories.json) | 47 | systemic-change-stories.json |
+| [`tool`](data/entities/tools.json) | 48 | open_source_tools.json |
+| [`tradition`](data/entities/traditions.json) | 35 | traditions.json |
 
-| Category | Entity Types |
-|----------|--------------|
-| **Actors** | Person, Organization, Community, Network, Collective |
-| **Places** | Place, Region, Territory, Bioregion, Watershed |
-| **Resources** | Resource, Tool, Funding, Land, Building |
-| **Knowledge** | Knowledge, Practice, Methodology, Framework, Pattern |
-| **Events** | Event, Campaign, Project, Initiative, Program |
-| **Systems** | System, Sector, Domain, Ecosystem, Transition Pathway |
+Records carry `source` (provenance), `source_record_id`, and `extensions` holding source fields the ontology does not model yet. Causes carry `primary_rdg_id`, `cross_rdg_ids` and `domain_ids` from the [RDG taxonomy](docs/taxonomies/domains.md).
 
-See `ontology/entities/` for detailed definitions and schemas.
+### Ontology
 
-### Relationship Types (20)
+**Entity types (35):** Actor, Cause, Citation, Dataset, Domain, Event, Framework, Function, Impact, Indicator, Initiative, Location, Media, Metamodel, Methodology, Metric, Narrative, Organization, Outcome, Pattern, Phase, Practice, Program, Project, Resource, Scale, Sector, Skill, Story, Subdomain, Timeline, Tool, Topic, Tradition, Transition. Types without records yet are modelled so contributions have a target; [`examples/`](examples/) shows what such records look like.
 
-Our relationship types capture connections across the changemaker ecosystem:
+**Relationship types (20):** addresses, collaborates_with, contradicts, derives_from, enables, follows, funds, implements, initiates, located_in, measures, occurs_at, part_of, precedes, produces, relates_to, requires, supports, transforms_to, uses. Each declares `allowed_from` / `allowed_to` entity types, enforced by validation.
 
-| Category | Relationship Types |
-|----------|-------------------|
-| **Membership** | member_of, affiliated_with, participant_in |
-| **Location** | located_in, serves, operates_in |
-| **Collaboration** | collaborates_with, partnered_with, funded_by |
-| **Knowledge** | created_by, derived_from, applies_to |
-| **Impact** | impacts, enables, transforms |
-| **Lineage** | parent_of, child_of, successor_to |
-
-See `ontology/relationships/` for detailed definitions.
+For a review of the modelling approach and the recommended next steps, see [docs/ONTOLOGY_REVIEW.md](docs/ONTOLOGY_REVIEW.md).
 
 ---
 
@@ -144,12 +136,7 @@ open http://localhost:8000/v1/docs
 
 ### API Specifications
 
-Detailed API endpoint specifications are available in `api/endpoints/` directory.
-
-### Rate Limits (when deployed)
-
-- Anonymous: 100 requests/hour
-- Authenticated: 1000 requests/hour
+The running API serves its OpenAPI description at `/v1/openapi.json`. The files in `api/endpoints/` are earlier hand-written drafts and may differ from the implementation.
 
 ---
 
@@ -201,7 +188,7 @@ See [LICENSE](LICENSE) for full text or visit https://www.gnu.org/licenses/agpl-
 
 - **Website:** https://changemappers.org/
 - **Open Data Portal:** https://changemappers.org/opendata/
-- **Issues:** https://github.com/changemappers/changemappers-opendata/issues
+- **Issues:** https://github.com/sicambria/changemappers-opendata/issues
 
 ---
 

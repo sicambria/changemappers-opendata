@@ -28,13 +28,14 @@ schema:
         - relational
         - economic
         - governance
+        - tactic
     - name: problem_statement
       type: string
-      required: true
+      required: false
       description: The problem this pattern addresses
     - name: solution_statement
       type: string
-      required: true
+      required: false
       description: The solution approach this pattern provides
     - name: context
       type: string
@@ -76,6 +77,95 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: category
+      type: enum
+      required: true
+      description: Category of the pattern
+      enum_values:
+        - engagement
+        - governance
+        - communication
+        - resource_mobilization
+        - capacity_building
+        - advocacy
+        - monitoring
+        - collaboration
+        - decision_making
+        - implementation
+        - administrative_and_political_disobedience
+        - alternative_economies_and_mutual_aid
+        - art_public_space_and_urban_hacking
+        - constructive_programs_and_alternative_systems
+        - dialogue_education_and_community_weaving
+        - dual_power_and_systemic_transformation
+        - ecology_and_local_infrastructure
+        - everyday_defiance_and_protective_action
+        - grassroots_change
+        - nonviolent_intervention_and_disruption
+        - power_dynamics
+        - protest_persuasion_and_symbolic_action
+        - social_and_economic_noncooperation
+    - name: solution
+      type: string
+      required: false
+      description: How the pattern solves the problem
+    - name: evidence
+      type: array[object]
+      required: false
+      description: Evidence of effectiveness
+    - name: steps
+      type: array[object]
+      required: false
+      description: Implementation steps
+    - name: related_methods
+      type: array[string]
+      required: false
+      description: Related methodologies
+    - name: related_tools
+      type: array[string]
+      required: false
+      description: Tools that support this pattern
+    - name: projects_using
+      type: array[string]
+      required: false
+      description: Projects using this pattern
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains where applicable
+    - name: difficulty
+      type: enum
+      required: false
+      description: Difficulty level to implement
+      enum_values:
+        - beginner
+        - intermediate
+        - advanced
+        - expert
+    - name: time_required
+      type: string
+      required: false
+      description: Typical time required
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

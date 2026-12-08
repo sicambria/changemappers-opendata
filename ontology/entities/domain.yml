@@ -71,6 +71,94 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: parent_domain
+      type: string
+      required: false
+      description: Parent domain if hierarchical
+    - name: subdomains
+      type: array[string]
+      required: false
+      description: Subdomains
+    - name: related_domains
+      type: array[string]
+      required: false
+      description: Related domains
+    - name: causes
+      type: array[string]
+      required: false
+      description: Causes in this domain
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Initiatives in this domain
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects in this domain
+    - name: organizations
+      type: array[string]
+      required: false
+      description: Organizations working in this domain
+    - name: actors
+      type: array[string]
+      required: false
+      description: Actors working in this domain
+    - name: patterns
+      type: array[string]
+      required: false
+      description: Patterns applicable to this domain
+    - name: methods
+      type: array[string]
+      required: false
+      description: Methodologies applicable to this domain
+    - name: tools
+      type: array[string]
+      required: false
+      description: Tools for this domain
+    - name: indicators
+      type: array[string]
+      required: false
+      description: Indicators for this domain
+    - name: frameworks
+      type: array[string]
+      required: false
+      description: Frameworks for this domain
+    - name: taxonomy_code
+      type: string
+      required: false
+      description: Taxonomy code from changemappers.org
+    - name: order
+      type: integer
+      required: false
+      description: Display order
+    - name: icon
+      type: string
+      required: false
+      description: Icon identifier
+    - name: color
+      type: string
+      required: false
+      description: Color code
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

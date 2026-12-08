@@ -7,16 +7,10 @@ source: changemappers.org
 allowed_from:
   - Initiative
   - Project
-  - Campaign
-  - Policy
-  - Intervention
+  - Resource
 
 allowed_to:
   - Cause
-  - Problem
-  - Issue
-  - Challenge
-  - Need
 
 properties:
   primary_focus:

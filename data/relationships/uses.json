@@ -1,94 +1,1258 @@
 {
   "relationship_type": "uses",
-  "description": "Entity utilizes a Tool/Resource",
+  "description": "Story uses pattern: tactics named in the historical change stories (data/sources/systemic-change-stories.json).",
+  "generated_by": "scripts/build_entities.py",
   "records": [
     {
-      "source_id": "i1n2i3t4-i5a6-7890-abcd-ef1234567890",
-      "target_id": "t1o2o3l4-s5r6-7890-abcd-ef1234567890",
-      "properties": {
-        "usage_type": "communication",
-        "effectiveness": "high",
-        "accessibility": "medium"
-      },
-      "confidence": 0.88,
-      "source_reference": "Montgomery Bus Boycott used church networks for organizing and communication"
+      "id": "bc4bf276-7bcc-58b5-9fc2-497e7cea84bc",
+      "relationship_type": "uses",
+      "source_id": "80d63e58-8675-59ff-a514-bc7a5edbe01a",
+      "source_type": "Story",
+      "target_id": "db3c2ae7-ca9a-580f-9ca0-8ae003639cd3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
     },
     {
-      "source_id": "i2n3i4t5-i6a7-8901-cdef-234567890abc",
-      "target_id": "t2o3o4l5-s6r7-8901-cdef-234567890abc",
-      "properties": {
-        "usage_type": "digital_knowledge",
-        "effectiveness": "medium",
-        "accessibility": "high"
-      },
-      "confidence": 0.85,
-      "source_reference": "Modern environmental movements use open-source knowledge tools like Logseq for organizing"
+      "id": "a4566038-e13e-5c35-afd8-f040d349d5a9",
+      "relationship_type": "uses",
+      "source_id": "80d63e58-8675-59ff-a514-bc7a5edbe01a",
+      "source_type": "Story",
+      "target_id": "6f27a52f-2024-5d41-a3f9-3e8a6766955c",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
     },
     {
-      "source_id": "p1a2t3t4-e5r6-7890-abcd-ef1234567890",
-      "target_id": "t3o4o5l6-s7r8-8901-cdef-234567890abc",
-      "properties": {
-        "usage_type": "security",
-        "effectiveness": "high",
-        "accessibility": "medium"
-      },
-      "confidence": 0.90,
-      "source_reference": "Resistance movements use encrypted communication tools like Signal/Briar for coordination"
+      "id": "bced0f46-f0cf-52b5-94e2-f159f8d9c07c",
+      "relationship_type": "uses",
+      "source_id": "80d63e58-8675-59ff-a514-bc7a5edbe01a",
+      "source_type": "Story",
+      "target_id": "16913376-2a4e-5005-8a1a-d2617b47fbc4",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
     },
     {
-      "source_id": "i5n6i7t8-i9a0-1234-fabc-567890123def",
-      "target_id": "t4o5o6l7-s8r9-9012-defa-345678901bcd",
-      "properties": {
-        "usage_type": "printing",
-        "effectiveness": "high",
-        "accessibility": "low"
-      },
-      "confidence": 0.92,
-      "source_reference": "Solidarity used underground printing presses for Samizdat publications"
+      "id": "87b5831d-03fc-5191-bdc2-f775b3f4dd1c",
+      "relationship_type": "uses",
+      "source_id": "80d63e58-8675-59ff-a514-bc7a5edbe01a",
+      "source_type": "Story",
+      "target_id": "19594050-6009-5399-8cb3-e3fc6cc314a3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
     },
     {
-      "source_id": "i3n4i5t6-i7a8-9012-defa-345678901bcd",
-      "target_id": "t5o6o7l8-s9r0-0123-efab-456789012cde",
-      "properties": {
-        "usage_type": "symbolic",
-        "effectiveness": "high",
-        "accessibility": "high"
-      },
-      "confidence": 0.94,
-      "source_reference": "Delano Grape Strike used wearable symbols - UFW flag and black eagle"
+      "id": "4ff7246a-62d3-5cce-a27e-114a4436cd42",
+      "relationship_type": "uses",
+      "source_id": "a989902d-41bc-5057-a83e-faf3ca1e3510",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
     },
     {
-      "source_id": "l1e2a3r4-n5i6-7890-abcd-ef1234567890",
-      "target_id": "t6o7o8l9-s0r1-1234-fabc-567890123def",
-      "properties": {
-        "usage_type": "education",
-        "effectiveness": "high",
-        "accessibility": "high"
-      },
-      "confidence": 0.87,
-      "source_reference": "Community organizing trainings use collaborative tools like CryptPad for workshop materials"
+      "id": "186e27e9-caf3-5811-a716-04db94f97e8a",
+      "relationship_type": "uses",
+      "source_id": "a989902d-41bc-5057-a83e-faf3ca1e3510",
+      "source_type": "Story",
+      "target_id": "7be60f95-46d3-5a4e-afce-42a5de392264",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
     },
     {
-      "source_id": "i4n5i6t7-i8a9-0123-efab-456789012cde",
-      "target_id": "t7o8o9l0-s1r2-2345-abcd-ef1234567890",
-      "properties": {
-        "usage_type": "cultural",
-        "effectiveness": "high",
-        "accessibility": "high"
-      },
-      "confidence": 0.91,
-      "source_reference": "Women of Liberia used white T-shirts as unified visual symbol"
+      "id": "b0b1b0c3-16fb-574e-9ae6-c7e6a79c1146",
+      "relationship_type": "uses",
+      "source_id": "514af1bf-c1dc-5d8c-8093-3100e3ae46f8",
+      "source_type": "Story",
+      "target_id": "00197c68-a2d3-5b7e-abe8-d038e522d2b9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
     },
     {
-      "source_id": "i8n9i0t1-i2a3-4567-cdef-123456789012",
-      "target_id": "t8o9o0l1-s2r3-3456-bcde-f12345678901",
-      "properties": {
-        "usage_type": "media",
-        "effectiveness": "high",
-        "accessibility": "medium"
-      },
-      "confidence": 0.93,
-      "source_reference": "Salt March used international press coverage to amplify message globally"
+      "id": "c37cf65a-226e-5632-b12f-c240035ceecf",
+      "relationship_type": "uses",
+      "source_id": "514af1bf-c1dc-5d8c-8093-3100e3ae46f8",
+      "source_type": "Story",
+      "target_id": "39156007-382c-5f02-b319-ffcb7cf67289",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "3fafd578-9c84-5520-a6b6-826282a40538",
+      "relationship_type": "uses",
+      "source_id": "514af1bf-c1dc-5d8c-8093-3100e3ae46f8",
+      "source_type": "Story",
+      "target_id": "1895b239-bc4d-5c38-a334-c15cc62836a9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "83ebf725-0770-5d3d-9052-240824c1f8f6",
+      "relationship_type": "uses",
+      "source_id": "514af1bf-c1dc-5d8c-8093-3100e3ae46f8",
+      "source_type": "Story",
+      "target_id": "1a8ccc76-c281-593b-85d8-67e943032eb6",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "1926bd66-e250-5780-bdd1-8e1534cd58cc",
+      "relationship_type": "uses",
+      "source_id": "f1671f16-e6fd-5d05-ba55-9acb11dbe7dd",
+      "source_type": "Story",
+      "target_id": "56a29c50-aadd-5f81-9e33-a2d84d8bcbb2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "403f11d3-9407-5c8e-ad4b-83a35bd8fd78",
+      "relationship_type": "uses",
+      "source_id": "f1671f16-e6fd-5d05-ba55-9acb11dbe7dd",
+      "source_type": "Story",
+      "target_id": "b10c0e3e-1c30-5796-aa43-f64ed0657816",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "3e1d5a49-4231-525c-9d1f-83716f04a68f",
+      "relationship_type": "uses",
+      "source_id": "f1671f16-e6fd-5d05-ba55-9acb11dbe7dd",
+      "source_type": "Story",
+      "target_id": "a7352624-dddd-57ba-b60b-45d96c90f529",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "db3e8251-4a41-5e3d-acee-4f4654fb1792",
+      "relationship_type": "uses",
+      "source_id": "f1671f16-e6fd-5d05-ba55-9acb11dbe7dd",
+      "source_type": "Story",
+      "target_id": "73c63d8a-73b6-5aa5-be9c-9795f8b5974e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "4cf31ccf-0e5d-5101-a146-ca9e5c01c164",
+      "relationship_type": "uses",
+      "source_id": "6eb7dab6-8b7b-5d7f-b0d9-ad2f66f662b2",
+      "source_type": "Story",
+      "target_id": "de8778ed-04fc-5b92-aee3-8f1e7ee7b8b1",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "5ddf00ec-f108-518c-9b1f-6a6d7242f34f",
+      "relationship_type": "uses",
+      "source_id": "6eb7dab6-8b7b-5d7f-b0d9-ad2f66f662b2",
+      "source_type": "Story",
+      "target_id": "a09a9f24-3c98-53fe-9d60-43afab4357a3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "a66bf8bf-b106-5971-8df4-380a6ccf5287",
+      "relationship_type": "uses",
+      "source_id": "6eb7dab6-8b7b-5d7f-b0d9-ad2f66f662b2",
+      "source_type": "Story",
+      "target_id": "e5eff857-37bb-543d-ad42-48f2a21694e0",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b5955d43-b9be-518d-9624-c8506d70540a",
+      "relationship_type": "uses",
+      "source_id": "504383a6-7ca2-5e79-9be0-116ca5696477",
+      "source_type": "Story",
+      "target_id": "787b1e60-aabb-5f62-b412-df986f4c9fd7",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "76317578-12c5-5bf7-940b-fb53ee1474b1",
+      "relationship_type": "uses",
+      "source_id": "504383a6-7ca2-5e79-9be0-116ca5696477",
+      "source_type": "Story",
+      "target_id": "f9581ee0-6106-5fd0-b4cb-8c81e4172cb5",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "d1f3540f-f369-50e7-8ad3-c810fa2b8e41",
+      "relationship_type": "uses",
+      "source_id": "504383a6-7ca2-5e79-9be0-116ca5696477",
+      "source_type": "Story",
+      "target_id": "db3f60cd-4f57-501b-9eaa-637c740c53bc",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "da46e7a7-af1f-5fbb-8f68-79dee1c75a1d",
+      "relationship_type": "uses",
+      "source_id": "504383a6-7ca2-5e79-9be0-116ca5696477",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "4d8ac2ee-1930-5d39-aa2b-729bf4e1b166",
+      "relationship_type": "uses",
+      "source_id": "48c07a78-b339-5449-9969-1a53e183ac56",
+      "source_type": "Story",
+      "target_id": "f948c4f8-cb2d-569d-a88e-a84aef5fb1b4",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "f6037014-54bf-5ba5-81d6-d61a05371be1",
+      "relationship_type": "uses",
+      "source_id": "48c07a78-b339-5449-9969-1a53e183ac56",
+      "source_type": "Story",
+      "target_id": "fa54fdcf-b9c3-552c-9581-bf5376e3d7d8",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "2111898e-12db-5745-a2f4-e7a6c77298f9",
+      "relationship_type": "uses",
+      "source_id": "48c07a78-b339-5449-9969-1a53e183ac56",
+      "source_type": "Story",
+      "target_id": "cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "39cb7b4f-c10e-523d-a608-e1b536b507d9",
+      "relationship_type": "uses",
+      "source_id": "48c07a78-b339-5449-9969-1a53e183ac56",
+      "source_type": "Story",
+      "target_id": "394cf52b-c950-5cd5-bbbe-fbdf263fe473",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "f2d53c70-07b8-532e-864d-1f279b872fdf",
+      "relationship_type": "uses",
+      "source_id": "0a843fac-b2af-538c-a84e-b5e602c3360d",
+      "source_type": "Story",
+      "target_id": "1cda1723-e3d5-5d23-adcd-6ef342da9e25",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "a0565c06-4fd1-54c0-84ac-91f04a588b39",
+      "relationship_type": "uses",
+      "source_id": "0a843fac-b2af-538c-a84e-b5e602c3360d",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "d189babd-2a38-57a4-869b-9a8b7bff1057",
+      "relationship_type": "uses",
+      "source_id": "0a843fac-b2af-538c-a84e-b5e602c3360d",
+      "source_type": "Story",
+      "target_id": "6d36d5d5-57e6-510b-9ee0-ecee3ea4ede9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "9ac0f843-4380-5f89-afe4-2d4a143b3502",
+      "relationship_type": "uses",
+      "source_id": "50085ee1-4e5d-51db-b048-af3e237baee8",
+      "source_type": "Story",
+      "target_id": "b10c0e3e-1c30-5796-aa43-f64ed0657816",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "27d276cd-9abc-5dd4-995e-feb731c994e0",
+      "relationship_type": "uses",
+      "source_id": "50085ee1-4e5d-51db-b048-af3e237baee8",
+      "source_type": "Story",
+      "target_id": "b2922f11-8cc3-54f3-a994-cded782d6550",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "47d8dfc5-18e0-5ee9-ae89-86be264f357b",
+      "relationship_type": "uses",
+      "source_id": "50085ee1-4e5d-51db-b048-af3e237baee8",
+      "source_type": "Story",
+      "target_id": "4a96e06b-7316-5b51-8b0b-2871453cfaa4",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "febd8de9-4155-5b5d-a86b-60ac0227c141",
+      "relationship_type": "uses",
+      "source_id": "50085ee1-4e5d-51db-b048-af3e237baee8",
+      "source_type": "Story",
+      "target_id": "461b4144-fc79-5c9f-8105-94d48ef50829",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "6dce4c7e-fe25-5a2f-ab0d-1f2e36fe651c",
+      "relationship_type": "uses",
+      "source_id": "1d98f1dd-6d9e-5429-8811-faa50863a323",
+      "source_type": "Story",
+      "target_id": "cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "dc904176-9878-5cab-8daf-fbb96931b522",
+      "relationship_type": "uses",
+      "source_id": "1d98f1dd-6d9e-5429-8811-faa50863a323",
+      "source_type": "Story",
+      "target_id": "13842997-fc10-5eda-bf56-16a07763a581",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "c8207158-38ea-5766-87ad-1021b21200da",
+      "relationship_type": "uses",
+      "source_id": "1d98f1dd-6d9e-5429-8811-faa50863a323",
+      "source_type": "Story",
+      "target_id": "4e53a10b-523c-51ef-a4ed-4050b20f70e7",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "2a6df4c4-a4f7-50f5-be43-841b2d4386fe",
+      "relationship_type": "uses",
+      "source_id": "0203a522-43af-5391-a2ed-c747e31735ca",
+      "source_type": "Story",
+      "target_id": "2b74f199-8be9-5347-bfa2-b5fb1f08b146",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "d3e14d65-a968-5636-a109-14955506a9f6",
+      "relationship_type": "uses",
+      "source_id": "0203a522-43af-5391-a2ed-c747e31735ca",
+      "source_type": "Story",
+      "target_id": "1cda1723-e3d5-5d23-adcd-6ef342da9e25",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "06ab1a2d-4936-5026-a6c7-bfe50d512c3b",
+      "relationship_type": "uses",
+      "source_id": "0203a522-43af-5391-a2ed-c747e31735ca",
+      "source_type": "Story",
+      "target_id": "7133ffd1-3c11-5c16-953b-2ab1b3c84628",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "3c86ca98-9e74-5b3f-b161-ddabc5aae9b1",
+      "relationship_type": "uses",
+      "source_id": "7a1f270f-ea55-5a87-8b48-18b677f6d3d9",
+      "source_type": "Story",
+      "target_id": "07785309-bf90-55f3-ba47-72479da54f20",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "4dabe1e7-6403-54f4-b62b-77ec3a6e2e20",
+      "relationship_type": "uses",
+      "source_id": "7a1f270f-ea55-5a87-8b48-18b677f6d3d9",
+      "source_type": "Story",
+      "target_id": "f948c4f8-cb2d-569d-a88e-a84aef5fb1b4",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "66fba933-9f14-5a56-a9b3-b17f7f0b861a",
+      "relationship_type": "uses",
+      "source_id": "7a1f270f-ea55-5a87-8b48-18b677f6d3d9",
+      "source_type": "Story",
+      "target_id": "8522e7c2-61f4-5b3e-8988-9f849f0203b2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "ce1127c9-367b-5bdf-b20b-840a4b54aa96",
+      "relationship_type": "uses",
+      "source_id": "d7642ca3-aba1-51cf-ad5a-5ac0e183e49e",
+      "source_type": "Story",
+      "target_id": "461b4144-fc79-5c9f-8105-94d48ef50829",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "f03c5d22-530b-5580-8d0c-adec21f95922",
+      "relationship_type": "uses",
+      "source_id": "d7642ca3-aba1-51cf-ad5a-5ac0e183e49e",
+      "source_type": "Story",
+      "target_id": "e2908032-ac38-5aea-9baa-beef00f3dbfe",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b40e3f2b-84bc-5466-b079-48cef186ea18",
+      "relationship_type": "uses",
+      "source_id": "d7642ca3-aba1-51cf-ad5a-5ac0e183e49e",
+      "source_type": "Story",
+      "target_id": "cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "03162e07-e46c-5e1d-92e2-626b6b8ca118",
+      "relationship_type": "uses",
+      "source_id": "d7642ca3-aba1-51cf-ad5a-5ac0e183e49e",
+      "source_type": "Story",
+      "target_id": "9b3ae011-2076-5015-9f30-5e8bca56da5e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "8657c6f2-45c2-5d6f-8f60-3e6df8215c10",
+      "relationship_type": "uses",
+      "source_id": "7b55baa3-0202-5612-ba76-25546b88b6f3",
+      "source_type": "Story",
+      "target_id": "1cda1723-e3d5-5d23-adcd-6ef342da9e25",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b5c4fa8c-ce05-564d-b99c-ecff6dda80a4",
+      "relationship_type": "uses",
+      "source_id": "7b55baa3-0202-5612-ba76-25546b88b6f3",
+      "source_type": "Story",
+      "target_id": "82ee7119-3266-5b8d-b71b-860eefada8c9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "ca366708-eb1b-5340-8bb1-2eeb4c099f11",
+      "relationship_type": "uses",
+      "source_id": "7b55baa3-0202-5612-ba76-25546b88b6f3",
+      "source_type": "Story",
+      "target_id": "4c1184fa-92b9-50aa-b008-d5829ef903a5",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "7fe8533c-5435-5f39-a172-2d6dfcb66bac",
+      "relationship_type": "uses",
+      "source_id": "7b55baa3-0202-5612-ba76-25546b88b6f3",
+      "source_type": "Story",
+      "target_id": "c7149f4f-59bd-5713-af5d-d7edd7e8a79a",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "3a5b87ef-c22f-522a-b1a2-f11f960cfb3c",
+      "relationship_type": "uses",
+      "source_id": "838f7f7e-9f32-5544-8ec0-489ff7be551a",
+      "source_type": "Story",
+      "target_id": "f948c4f8-cb2d-569d-a88e-a84aef5fb1b4",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "306456f6-1ab8-5573-8c1a-5df6d9f737fb",
+      "relationship_type": "uses",
+      "source_id": "838f7f7e-9f32-5544-8ec0-489ff7be551a",
+      "source_type": "Story",
+      "target_id": "a09a9f24-3c98-53fe-9d60-43afab4357a3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "590985ce-f5a4-51b0-8995-396925749eda",
+      "relationship_type": "uses",
+      "source_id": "838f7f7e-9f32-5544-8ec0-489ff7be551a",
+      "source_type": "Story",
+      "target_id": "f5f8f6ed-1457-5350-89b1-431418ace894",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b7e6bfc8-782d-59c8-b8bf-9d7178f416db",
+      "relationship_type": "uses",
+      "source_id": "06d986de-3c94-50bb-ac15-97e77dce1019",
+      "source_type": "Story",
+      "target_id": "07785309-bf90-55f3-ba47-72479da54f20",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "bd84515d-2b44-567b-b684-68975e4305b6",
+      "relationship_type": "uses",
+      "source_id": "06d986de-3c94-50bb-ac15-97e77dce1019",
+      "source_type": "Story",
+      "target_id": "fa54fdcf-b9c3-552c-9581-bf5376e3d7d8",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "d20d13ea-643d-59f8-a169-618c51663237",
+      "relationship_type": "uses",
+      "source_id": "06d986de-3c94-50bb-ac15-97e77dce1019",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "31491f3b-4bde-5e32-b49e-7f17a15bff8a",
+      "relationship_type": "uses",
+      "source_id": "2813aedc-91be-5243-8a9b-b0b1dbff5cf7",
+      "source_type": "Story",
+      "target_id": "5742ebae-dbed-52b3-ada3-c996b829b96d",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "ec9fb992-814d-576e-9135-39f33c870ae0",
+      "relationship_type": "uses",
+      "source_id": "2813aedc-91be-5243-8a9b-b0b1dbff5cf7",
+      "source_type": "Story",
+      "target_id": "43512030-4c7a-5536-a7da-3388713796d2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "74a7a7ea-7fef-5077-ba64-fddb5847f485",
+      "relationship_type": "uses",
+      "source_id": "2813aedc-91be-5243-8a9b-b0b1dbff5cf7",
+      "source_type": "Story",
+      "target_id": "8522e7c2-61f4-5b3e-8988-9f849f0203b2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "95836f46-d60a-5382-b0a3-6928e632fadd",
+      "relationship_type": "uses",
+      "source_id": "2813aedc-91be-5243-8a9b-b0b1dbff5cf7",
+      "source_type": "Story",
+      "target_id": "0234910d-2cba-5b2c-99e5-14ece3f2afd3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b531f745-30a7-5052-a577-d5d00f7c2fa9",
+      "relationship_type": "uses",
+      "source_id": "49d5633b-6650-5b81-9def-66dcf924fb76",
+      "source_type": "Story",
+      "target_id": "9b3ae011-2076-5015-9f30-5e8bca56da5e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "87c4c929-edff-5413-b51d-20ea92ce3a5f",
+      "relationship_type": "uses",
+      "source_id": "49d5633b-6650-5b81-9def-66dcf924fb76",
+      "source_type": "Story",
+      "target_id": "2e990611-741d-5720-964d-5775a3f25203",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "29758d6d-6908-5b86-b805-309a0262a986",
+      "relationship_type": "uses",
+      "source_id": "49d5633b-6650-5b81-9def-66dcf924fb76",
+      "source_type": "Story",
+      "target_id": "db69f1ac-3b39-5917-a4c0-9f0f91d2e734",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "e2d38962-f85f-5d90-a7fb-8671938a21e0",
+      "relationship_type": "uses",
+      "source_id": "f33d1818-81e1-52e5-9743-c9fa95d265a3",
+      "source_type": "Story",
+      "target_id": "07785309-bf90-55f3-ba47-72479da54f20",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "4bdc2536-a1e7-5af3-a6aa-5c745b181eeb",
+      "relationship_type": "uses",
+      "source_id": "f33d1818-81e1-52e5-9743-c9fa95d265a3",
+      "source_type": "Story",
+      "target_id": "5742ebae-dbed-52b3-ada3-c996b829b96d",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "ce12c6a9-2544-5229-9c6a-d0d4e0e125e3",
+      "relationship_type": "uses",
+      "source_id": "f33d1818-81e1-52e5-9743-c9fa95d265a3",
+      "source_type": "Story",
+      "target_id": "e5eff857-37bb-543d-ad42-48f2a21694e0",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b6de9805-e5ce-5b92-8f34-592a132b81a8",
+      "relationship_type": "uses",
+      "source_id": "b011229e-9040-5357-aacb-c8caf6e9254c",
+      "source_type": "Story",
+      "target_id": "8a53e315-2891-56df-8422-d9880cfd5c0f",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "68f61c95-618d-5e39-91c0-efd1b2a050c1",
+      "relationship_type": "uses",
+      "source_id": "b011229e-9040-5357-aacb-c8caf6e9254c",
+      "source_type": "Story",
+      "target_id": "0234910d-2cba-5b2c-99e5-14ece3f2afd3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "98bf2919-9b7e-5c54-93e7-da9a94ae1f14",
+      "relationship_type": "uses",
+      "source_id": "b011229e-9040-5357-aacb-c8caf6e9254c",
+      "source_type": "Story",
+      "target_id": "82ee7119-3266-5b8d-b71b-860eefada8c9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "80bc53d6-8d0a-57eb-9356-f10b15fdf497",
+      "relationship_type": "uses",
+      "source_id": "7dd74de7-5658-5209-976b-fc46e55f84ad",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "dac8b069-8253-5a6a-bc97-2bbde7b9b6de",
+      "relationship_type": "uses",
+      "source_id": "7dd74de7-5658-5209-976b-fc46e55f84ad",
+      "source_type": "Story",
+      "target_id": "1895b239-bc4d-5c38-a334-c15cc62836a9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "bf58df4e-6176-53cc-b4fc-06b23a96fe7f",
+      "relationship_type": "uses",
+      "source_id": "7dd74de7-5658-5209-976b-fc46e55f84ad",
+      "source_type": "Story",
+      "target_id": "4e53a10b-523c-51ef-a4ed-4050b20f70e7",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "5951b368-a0c6-576b-a6e5-59897dfcd8fc",
+      "relationship_type": "uses",
+      "source_id": "77fb3cc3-6a1f-58ad-87f0-876c010118f5",
+      "source_type": "Story",
+      "target_id": "13842997-fc10-5eda-bf56-16a07763a581",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "a8320cfa-f884-5471-85a6-30c6a79848dc",
+      "relationship_type": "uses",
+      "source_id": "77fb3cc3-6a1f-58ad-87f0-876c010118f5",
+      "source_type": "Story",
+      "target_id": "db3f60cd-4f57-501b-9eaa-637c740c53bc",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "90d57d00-feb2-56a8-ada3-a843504a80ef",
+      "relationship_type": "uses",
+      "source_id": "77fb3cc3-6a1f-58ad-87f0-876c010118f5",
+      "source_type": "Story",
+      "target_id": "d5e7a995-8bff-5cee-afb4-5d4c65e409d5",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "5bdbbde5-020b-5544-957f-3f548e408660",
+      "relationship_type": "uses",
+      "source_id": "56fa01b0-6ba0-5af5-a1a5-37c7d8cb963f",
+      "source_type": "Story",
+      "target_id": "1cda1723-e3d5-5d23-adcd-6ef342da9e25",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "0711eeed-b18e-58e6-8441-f3a59bffb9a5",
+      "relationship_type": "uses",
+      "source_id": "56fa01b0-6ba0-5af5-a1a5-37c7d8cb963f",
+      "source_type": "Story",
+      "target_id": "cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "be66a26c-9250-5572-8873-94d23f752c9c",
+      "relationship_type": "uses",
+      "source_id": "56fa01b0-6ba0-5af5-a1a5-37c7d8cb963f",
+      "source_type": "Story",
+      "target_id": "195469a8-35db-57e9-a867-291b05e1712d",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "0f391af0-2cbe-515b-aced-b3279c7c68b1",
+      "relationship_type": "uses",
+      "source_id": "56fa01b0-6ba0-5af5-a1a5-37c7d8cb963f",
+      "source_type": "Story",
+      "target_id": "78d823e0-6c47-5fd7-8b92-888e9e60cc6d",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b708580a-7b53-50c2-8ca0-740c33a8d698",
+      "relationship_type": "uses",
+      "source_id": "ed489091-ecbe-5dde-b8b3-b8ea66b32e3d",
+      "source_type": "Story",
+      "target_id": "461b4144-fc79-5c9f-8105-94d48ef50829",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "05fe7da7-192c-58b7-8785-13709e59e655",
+      "relationship_type": "uses",
+      "source_id": "ed489091-ecbe-5dde-b8b3-b8ea66b32e3d",
+      "source_type": "Story",
+      "target_id": "9b3ae011-2076-5015-9f30-5e8bca56da5e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "e51a4869-6360-5a14-8d3f-e5cb7612d0b4",
+      "relationship_type": "uses",
+      "source_id": "ed489091-ecbe-5dde-b8b3-b8ea66b32e3d",
+      "source_type": "Story",
+      "target_id": "e2908032-ac38-5aea-9baa-beef00f3dbfe",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "3ebd6f56-6f6d-5d48-a2ff-2e963af67651",
+      "relationship_type": "uses",
+      "source_id": "3ca86511-8dec-5bde-9d62-5c98231d481c",
+      "source_type": "Story",
+      "target_id": "e9644a53-4f11-5380-a43f-876f3042b0cb",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "15bd5956-0272-5cac-9cfa-1467a436f449",
+      "relationship_type": "uses",
+      "source_id": "3ca86511-8dec-5bde-9d62-5c98231d481c",
+      "source_type": "Story",
+      "target_id": "e5eff857-37bb-543d-ad42-48f2a21694e0",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "bac87110-42d9-53a7-bb61-8c7456ffbeb0",
+      "relationship_type": "uses",
+      "source_id": "3ca86511-8dec-5bde-9d62-5c98231d481c",
+      "source_type": "Story",
+      "target_id": "6f27a52f-2024-5d41-a3f9-3e8a6766955c",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "a0c98638-f8c5-5e9a-a4af-1d894f624d97",
+      "relationship_type": "uses",
+      "source_id": "60f1c383-4a27-57dc-a7b7-dcf84e045571",
+      "source_type": "Story",
+      "target_id": "1cda1723-e3d5-5d23-adcd-6ef342da9e25",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "6fe1a590-7d24-5345-a513-c4035140ab26",
+      "relationship_type": "uses",
+      "source_id": "60f1c383-4a27-57dc-a7b7-dcf84e045571",
+      "source_type": "Story",
+      "target_id": "70a52951-a43c-54bb-9b87-f2faa71d603c",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "880bdba1-9a61-5c35-9652-dd2214ab036f",
+      "relationship_type": "uses",
+      "source_id": "60f1c383-4a27-57dc-a7b7-dcf84e045571",
+      "source_type": "Story",
+      "target_id": "6f5cd112-a2fa-56b1-a1d7-d3264330eae5",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "fb55bd56-35e2-51ff-bbdb-3181bf86370b",
+      "relationship_type": "uses",
+      "source_id": "7b64b38b-8452-536a-ad79-557867541700",
+      "source_type": "Story",
+      "target_id": "787b1e60-aabb-5f62-b412-df986f4c9fd7",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "df395c35-4203-54cc-ac76-fd1c135842b8",
+      "relationship_type": "uses",
+      "source_id": "7b64b38b-8452-536a-ad79-557867541700",
+      "source_type": "Story",
+      "target_id": "cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "acbfd1b5-3f7e-5e20-a159-559f7f8d40bf",
+      "relationship_type": "uses",
+      "source_id": "7b64b38b-8452-536a-ad79-557867541700",
+      "source_type": "Story",
+      "target_id": "1a8ccc76-c281-593b-85d8-67e943032eb6",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "600a9b2f-84c8-5bba-ade9-602894edd3d0",
+      "relationship_type": "uses",
+      "source_id": "4f94f534-49f7-59ba-8334-8ef6cf58986e",
+      "source_type": "Story",
+      "target_id": "5faa205c-288a-5b5a-8c8b-ff618d964a89",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "56ef6987-87fe-579f-8517-0eea2d2a871b",
+      "relationship_type": "uses",
+      "source_id": "4f94f534-49f7-59ba-8334-8ef6cf58986e",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "dc07f04f-4109-5c28-a741-d7f236b12b65",
+      "relationship_type": "uses",
+      "source_id": "4f94f534-49f7-59ba-8334-8ef6cf58986e",
+      "source_type": "Story",
+      "target_id": "e7cd5676-1457-5ee3-be1d-8890e2e48673",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "4e876cde-5b7e-5152-a756-7597231d885c",
+      "relationship_type": "uses",
+      "source_id": "eb5516fc-d9d8-5139-aa68-0d029c68e39f",
+      "source_type": "Story",
+      "target_id": "39156007-382c-5f02-b319-ffcb7cf67289",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "9df4b04d-888b-5919-956a-f7b011da83ce",
+      "relationship_type": "uses",
+      "source_id": "eb5516fc-d9d8-5139-aa68-0d029c68e39f",
+      "source_type": "Story",
+      "target_id": "db3c2ae7-ca9a-580f-9ca0-8ae003639cd3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "cba454d7-e212-5ce0-adee-3b93fc42c032",
+      "relationship_type": "uses",
+      "source_id": "eb5516fc-d9d8-5139-aa68-0d029c68e39f",
+      "source_type": "Story",
+      "target_id": "99300406-abff-56a6-9010-ad7cba8790e6",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b4c295fc-83ef-57b1-81b8-b74b5a570228",
+      "relationship_type": "uses",
+      "source_id": "50892bd6-02ee-5047-8ec9-b39eacdcb127",
+      "source_type": "Story",
+      "target_id": "b2922f11-8cc3-54f3-a994-cded782d6550",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "1555bb40-4140-50aa-b119-2761ff3684dd",
+      "relationship_type": "uses",
+      "source_id": "50892bd6-02ee-5047-8ec9-b39eacdcb127",
+      "source_type": "Story",
+      "target_id": "39156007-382c-5f02-b319-ffcb7cf67289",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "4aff7716-29b1-5f17-8017-1dc2d64696fe",
+      "relationship_type": "uses",
+      "source_id": "15ed9423-6865-5a23-b855-c47980445c63",
+      "source_type": "Story",
+      "target_id": "451e022c-7bd8-5021-b57f-61db133857cd",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "3223f00a-3eb5-56d0-b751-1158bbe6908e",
+      "relationship_type": "uses",
+      "source_id": "15ed9423-6865-5a23-b855-c47980445c63",
+      "source_type": "Story",
+      "target_id": "4a96e06b-7316-5b51-8b0b-2871453cfaa4",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "855e9928-33fc-515b-a2f1-9c5febdd3279",
+      "relationship_type": "uses",
+      "source_id": "e954b74c-b7c3-514d-bed8-b9232cee5d2b",
+      "source_type": "Story",
+      "target_id": "73c63d8a-73b6-5aa5-be9c-9795f8b5974e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "5fcdc49a-0ed5-58fe-96ec-777148afd3f8",
+      "relationship_type": "uses",
+      "source_id": "e954b74c-b7c3-514d-bed8-b9232cee5d2b",
+      "source_type": "Story",
+      "target_id": "db3f60cd-4f57-501b-9eaa-637c740c53bc",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "73519198-77dd-51a1-b1b7-82b30ceefd73",
+      "relationship_type": "uses",
+      "source_id": "8a80f76b-f9a9-5b04-b7c9-5087a0a93631",
+      "source_type": "Story",
+      "target_id": "1cda1723-e3d5-5d23-adcd-6ef342da9e25",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "3c3498d4-84f0-5359-b0ef-eb99ad5dd1c0",
+      "relationship_type": "uses",
+      "source_id": "8a80f76b-f9a9-5b04-b7c9-5087a0a93631",
+      "source_type": "Story",
+      "target_id": "cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "c47abd0f-f1d1-5bd2-ac5d-7a039c3f0d13",
+      "relationship_type": "uses",
+      "source_id": "8a80f76b-f9a9-5b04-b7c9-5087a0a93631",
+      "source_type": "Story",
+      "target_id": "a09a9f24-3c98-53fe-9d60-43afab4357a3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "bd14f246-e65d-5114-9aa7-899bf008322c",
+      "relationship_type": "uses",
+      "source_id": "374cc0e1-15b5-5085-9aaf-c120886c82ac",
+      "source_type": "Story",
+      "target_id": "82ee7119-3266-5b8d-b71b-860eefada8c9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "79079139-055c-55b2-8a9f-e9280ca9996b",
+      "relationship_type": "uses",
+      "source_id": "36325fce-337d-5d95-bb0b-66faef64c61f",
+      "source_type": "Story",
+      "target_id": "13842997-fc10-5eda-bf56-16a07763a581",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "7cc3b8ae-7e75-5229-b737-e8ac248e8c19",
+      "relationship_type": "uses",
+      "source_id": "36325fce-337d-5d95-bb0b-66faef64c61f",
+      "source_type": "Story",
+      "target_id": "b2922f11-8cc3-54f3-a994-cded782d6550",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "3eb75c31-8a9c-50af-b3f9-72b8f7ed1bed",
+      "relationship_type": "uses",
+      "source_id": "36325fce-337d-5d95-bb0b-66faef64c61f",
+      "source_type": "Story",
+      "target_id": "0234910d-2cba-5b2c-99e5-14ece3f2afd3",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "ec9472c4-def4-5a61-a610-d3b04c4da13f",
+      "relationship_type": "uses",
+      "source_id": "6437e8fc-6d80-5e55-86e7-f7a4bf45dcf2",
+      "source_type": "Story",
+      "target_id": "1895b239-bc4d-5c38-a334-c15cc62836a9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "df9976e0-ae5b-5035-9020-8d0f5f79bb9c",
+      "relationship_type": "uses",
+      "source_id": "6437e8fc-6d80-5e55-86e7-f7a4bf45dcf2",
+      "source_type": "Story",
+      "target_id": "1cda1723-e3d5-5d23-adcd-6ef342da9e25",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "8f65572b-427a-5488-a4f1-d5c855a9fe22",
+      "relationship_type": "uses",
+      "source_id": "6437e8fc-6d80-5e55-86e7-f7a4bf45dcf2",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "d9a5de83-d55b-5199-9c2f-39cad2de3d68",
+      "relationship_type": "uses",
+      "source_id": "1dd861ca-3840-5bbf-b3d7-1d44f4b973cf",
+      "source_type": "Story",
+      "target_id": "787b1e60-aabb-5f62-b412-df986f4c9fd7",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "c9f63594-ed94-55fa-807d-19fef72e1d5a",
+      "relationship_type": "uses",
+      "source_id": "1dd861ca-3840-5bbf-b3d7-1d44f4b973cf",
+      "source_type": "Story",
+      "target_id": "db3f60cd-4f57-501b-9eaa-637c740c53bc",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "450206b4-faae-51e4-91df-eef671d5ac3c",
+      "relationship_type": "uses",
+      "source_id": "1dd861ca-3840-5bbf-b3d7-1d44f4b973cf",
+      "source_type": "Story",
+      "target_id": "fa54fdcf-b9c3-552c-9581-bf5376e3d7d8",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "49d38cc5-4b83-5965-a02a-56f14e5cd75b",
+      "relationship_type": "uses",
+      "source_id": "4f4ebc38-36bd-52b4-82f4-e405f0eecc30",
+      "source_type": "Story",
+      "target_id": "cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "ec22e6c7-29c1-5177-a306-24b8a6fa957c",
+      "relationship_type": "uses",
+      "source_id": "4f4ebc38-36bd-52b4-82f4-e405f0eecc30",
+      "source_type": "Story",
+      "target_id": "461b4144-fc79-5c9f-8105-94d48ef50829",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "17d512af-cf0c-50ee-8ed5-f4fbaaa72dd7",
+      "relationship_type": "uses",
+      "source_id": "4bad6bd4-3429-503f-aed2-2fb74aa0ea60",
+      "source_type": "Story",
+      "target_id": "1a8ccc76-c281-593b-85d8-67e943032eb6",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "d0c22c7f-71ab-52c7-8733-e9406d53d3c4",
+      "relationship_type": "uses",
+      "source_id": "4bad6bd4-3429-503f-aed2-2fb74aa0ea60",
+      "source_type": "Story",
+      "target_id": "e9644a53-4f11-5380-a43f-876f3042b0cb",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "9a9bd3f7-4fc4-56ec-b26f-6321ec92625d",
+      "relationship_type": "uses",
+      "source_id": "4bad6bd4-3429-503f-aed2-2fb74aa0ea60",
+      "source_type": "Story",
+      "target_id": "5742ebae-dbed-52b3-ada3-c996b829b96d",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "ab9615eb-69cc-5747-87d6-5d4f70536154",
+      "relationship_type": "uses",
+      "source_id": "a8c7ebea-5fc1-5861-ab84-04ba342e9289",
+      "source_type": "Story",
+      "target_id": "1a8ccc76-c281-593b-85d8-67e943032eb6",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "721452ca-7051-54e5-8fb1-0f45c7e25ec3",
+      "relationship_type": "uses",
+      "source_id": "efc4250e-08a4-53b0-9c44-8e269ee603d6",
+      "source_type": "Story",
+      "target_id": "56a29c50-aadd-5f81-9e33-a2d84d8bcbb2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "2123e1a3-912c-5820-8570-016f48d9e1fc",
+      "relationship_type": "uses",
+      "source_id": "efc4250e-08a4-53b0-9c44-8e269ee603d6",
+      "source_type": "Story",
+      "target_id": "73c63d8a-73b6-5aa5-be9c-9795f8b5974e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "bd87a493-9bc4-5699-923f-13d0cb75f2e4",
+      "relationship_type": "uses",
+      "source_id": "04d20b4c-f2f0-5372-8e48-830bda086a51",
+      "source_type": "Story",
+      "target_id": "8522e7c2-61f4-5b3e-8988-9f849f0203b2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "851711be-164d-5177-8713-6a4e39fc5db4",
+      "relationship_type": "uses",
+      "source_id": "04d20b4c-f2f0-5372-8e48-830bda086a51",
+      "source_type": "Story",
+      "target_id": "43512030-4c7a-5536-a7da-3388713796d2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b63a0214-5360-5182-a84c-6ee1a1ccd724",
+      "relationship_type": "uses",
+      "source_id": "ee6a17b5-aefd-5926-9b26-2279b31f6b1f",
+      "source_type": "Story",
+      "target_id": "f948c4f8-cb2d-569d-a88e-a84aef5fb1b4",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "581d0d4a-eb38-50e9-a4a2-f05b417cdf79",
+      "relationship_type": "uses",
+      "source_id": "ee6a17b5-aefd-5926-9b26-2279b31f6b1f",
+      "source_type": "Story",
+      "target_id": "f5f8f6ed-1457-5350-89b1-431418ace894",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "939a9ea9-5373-5559-8684-510b7b0d4b5d",
+      "relationship_type": "uses",
+      "source_id": "21d9ffc9-019a-5afd-922d-d1d1f5f49c01",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "72893ec9-de5c-5fbe-9283-09f7925f7b75",
+      "relationship_type": "uses",
+      "source_id": "21d9ffc9-019a-5afd-922d-d1d1f5f49c01",
+      "source_type": "Story",
+      "target_id": "1895b239-bc4d-5c38-a334-c15cc62836a9",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b864000b-9490-5485-8849-f49a748f9f72",
+      "relationship_type": "uses",
+      "source_id": "21d9ffc9-019a-5afd-922d-d1d1f5f49c01",
+      "source_type": "Story",
+      "target_id": "cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "6b7bb1f1-cfd0-5411-b2e5-86978a2dcfb6",
+      "relationship_type": "uses",
+      "source_id": "835abe8a-2a23-5029-9d16-7d1234529254",
+      "source_type": "Story",
+      "target_id": "e5eff857-37bb-543d-ad42-48f2a21694e0",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "b86736e2-2eb1-5c62-b005-ebec6ad1f9a1",
+      "relationship_type": "uses",
+      "source_id": "835abe8a-2a23-5029-9d16-7d1234529254",
+      "source_type": "Story",
+      "target_id": "13842997-fc10-5eda-bf56-16a07763a581",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "eab8806a-1465-5021-9a37-945f7d331174",
+      "relationship_type": "uses",
+      "source_id": "835abe8a-2a23-5029-9d16-7d1234529254",
+      "source_type": "Story",
+      "target_id": "b10c0e3e-1c30-5796-aa43-f64ed0657816",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "c7969201-b81a-52d8-b931-61359b64152e",
+      "relationship_type": "uses",
+      "source_id": "cc1acccc-72cc-58f9-a649-78442e1a78a5",
+      "source_type": "Story",
+      "target_id": "07785309-bf90-55f3-ba47-72479da54f20",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "4f74a093-b39d-5e4b-8fe7-4f3a5dd360af",
+      "relationship_type": "uses",
+      "source_id": "cc1acccc-72cc-58f9-a649-78442e1a78a5",
+      "source_type": "Story",
+      "target_id": "1cda1723-e3d5-5d23-adcd-6ef342da9e25",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "35cf8a6a-05cf-5b70-904b-99da9326e33a",
+      "relationship_type": "uses",
+      "source_id": "cc1acccc-72cc-58f9-a649-78442e1a78a5",
+      "source_type": "Story",
+      "target_id": "7133ffd1-3c11-5c16-953b-2ab1b3c84628",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "1340dba8-ae2f-58d3-8b2b-2157041c48d7",
+      "relationship_type": "uses",
+      "source_id": "d57e6c63-c182-5a47-af21-90672732ce00",
+      "source_type": "Story",
+      "target_id": "f5f8f6ed-1457-5350-89b1-431418ace894",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "7dcc878a-7edf-58d3-81d7-9c6bc0498adf",
+      "relationship_type": "uses",
+      "source_id": "d57e6c63-c182-5a47-af21-90672732ce00",
+      "source_type": "Story",
+      "target_id": "4f54453f-ad68-5d72-ac32-ecc040e0bed2",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "7e80487f-d496-5b25-ba36-9e8e34058667",
+      "relationship_type": "uses",
+      "source_id": "d57e6c63-c182-5a47-af21-90672732ce00",
+      "source_type": "Story",
+      "target_id": "461b4144-fc79-5c9f-8105-94d48ef50829",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
     }
   ]
 }

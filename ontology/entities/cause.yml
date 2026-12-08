@@ -82,6 +82,92 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: problems
+      type: string
+      required: false
+      description: Problems the cause responds to
+    - name: solutions
+      type: string
+      required: false
+      description: Solution directions
+    - name: primary_rdg_id
+      type: string
+      required: false
+      description: Primary RDG id
+    - name: cross_rdg_ids
+      type: array[string]
+      required: false
+      description: Secondary RDG ids
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: category
+      type: string
+      required: false
+      description: Broader category
+    - name: parent_cause
+      type: string
+      required: false
+      description: Parent cause if this is a sub-cause
+    - name: sub_causes
+      type: array[string]
+      required: false
+      description: Sub-causes or specific aspects
+    - name: related_causes
+      type: array[string]
+      required: false
+      description: Related causes
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains affected by this cause
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Initiatives addressing this cause
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects addressing this cause
+    - name: actors
+      type: array[string]
+      required: false
+      description: Key actors working on this cause
+    - name: organizations
+      type: array[string]
+      required: false
+      description: Organizations working on this cause
+    - name: indicators
+      type: array[string]
+      required: false
+      description: Indicators measuring this cause
+    - name: scope
+      type: enum
+      required: false
+      description: Geographic scope of the cause
+      enum_values:
+        - local
+        - regional
+        - national
+        - international
+        - global
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

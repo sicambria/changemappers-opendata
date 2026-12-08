@@ -8,16 +8,14 @@ allowed_from:
   - Initiative
   - Project
   - Organization
-  - Person
-  - Activity
+  - Actor
+  - Story
 
 allowed_to:
   - Tool
   - Resource
-  - Technology
-  - Platform
-  - Infrastructure
-  - Method
+  - Methodology
+  - Pattern
 
 properties:
   usage_frequency:

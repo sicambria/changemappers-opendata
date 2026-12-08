@@ -29,6 +29,7 @@ schema:
         - stewardship
         - economic
         - educational
+        - wellbeing
     - name: methodology_id
       type: string
       required: false
@@ -88,6 +89,106 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: category
+      type: enum
+      required: true
+      description: Category of the practice
+      enum_values:
+        - facilitation
+        - communication
+        - decision_making
+        - reflection
+        - learning
+        - engagement
+        - assessment
+        - planning
+        - documentation
+        - celebration
+        - conflict_resolution
+    - name: tradition
+      type: string
+      required: false
+      description: Associated tradition
+    - name: methodology
+      type: string
+      required: false
+      description: Associated methodology
+    - name: purpose
+      type: string
+      required: false
+      description: Purpose of the practice
+    - name: when_to_use
+      type: string
+      required: false
+      description: When to use this practice
+    - name: duration
+      type: object
+      required: false
+      description: Typical duration
+    - name: materials
+      type: array[string]
+      required: false
+      description: Materials needed
+    - name: space_requirements
+      type: string
+      required: false
+      description: Space requirements
+    - name: variations
+      type: array[object]
+      required: false
+      description: Variations of the practice
+    - name: skills_required
+      type: array[string]
+      required: false
+      description: Skills required to facilitate
+    - name: tools
+      type: array[string]
+      required: false
+      description: Tools that support this practice
+    - name: challenges
+      type: array[string]
+      required: false
+      description: Common challenges
+    - name: tips
+      type: array[string]
+      required: false
+      description: Tips for facilitators
+    - name: related_practices
+      type: array[string]
+      required: false
+      description: Related practices
+    - name: related_patterns
+      type: array[string]
+      required: false
+      description: Related patterns
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains where applicable
+    - name: projects_using
+      type: array[string]
+      required: false
+      description: Projects using this practice
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

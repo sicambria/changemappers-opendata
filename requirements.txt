@@ -1,0 +1,6 @@
+# Data tooling (scripts/). The API has its own api/requirements.txt.
+jsonschema>=4.19
+pyyaml>=6.0
+# Enable format checks (date-time, uri) in jsonschema
+rfc3339-validator>=0.1.4
+rfc3986-validator>=0.1.1

@@ -1,0 +1,113 @@
+{
+  "description": "Cause slugs published before 2026-12 that no longer exist upstream. replaced_by names the current cause; otherwise rdg_id is the RDG that upstream maps the retired topic to (LEGACY_RDG_KEY_ALIASES).",
+  "from_release": "1.1.0",
+  "to_release": "1.2.0",
+  "mappings": [
+    {
+      "old_slug": "animal-welfare-and-compassionate-treatment",
+      "replaced_by": "animal-welfare"
+    },
+    {
+      "old_slug": "childrens-rights-and-safe-development",
+      "replaced_by": "childrens-rights"
+    },
+    {
+      "old_slug": "clean-water-and-sanitation",
+      "replaced_by": "clean-water-access"
+    },
+    {
+      "old_slug": "cultural-heritage-and-diversity",
+      "replaced_by": "cultural-heritage"
+    },
+    {
+      "old_slug": "disaster-preparedness-and-resilience",
+      "replaced_by": "disaster-preparedness"
+    },
+    {
+      "old_slug": "mental-health-and-wellbeing",
+      "replaced_by": "mental-health"
+    },
+    {
+      "old_slug": "safe-and-dignified-housing",
+      "replaced_by": "safe-housing"
+    },
+    {
+      "old_slug": "biodiversity-and-ecosystem-protection",
+      "replaced_by": null,
+      "rdg_id": "RDG09",
+      "via_legacy_key": "12_BIODIVERSITY"
+    },
+    {
+      "old_slug": "circular-economy",
+      "replaced_by": null,
+      "rdg_id": "RDG15",
+      "via_legacy_key": "CIRCULAR_ECONOMY"
+    },
+    {
+      "old_slug": "clean-and-renewable-energy",
+      "replaced_by": null,
+      "rdg_id": "RDG16",
+      "via_legacy_key": "17_CLEAN_ENERGY"
+    },
+    {
+      "old_slug": "holistic-health",
+      "replaced_by": null,
+      "rdg_id": "RDG01",
+      "via_legacy_key": "5_HOLISTIC_HEALTH"
+    },
+    {
+      "old_slug": "human-centered-work-and-livelihoods",
+      "replaced_by": null,
+      "rdg_id": "RDG13",
+      "via_legacy_key": "20_MEANINGFUL_WORK"
+    },
+    {
+      "old_slug": "long-term-existential-risks",
+      "replaced_by": null,
+      "rdg_id": "RDG29",
+      "via_legacy_key": "27_EXISTENTIAL_RISK"
+    },
+    {
+      "old_slug": "open-science-and-knowledge-sharing",
+      "replaced_by": null,
+      "rdg_id": "RDG27",
+      "via_legacy_key": "24_OPEN_SCIENCE"
+    },
+    {
+      "old_slug": "peacebuilding-and-conflict-transformation",
+      "replaced_by": null,
+      "rdg_id": "RDG22",
+      "via_legacy_key": "22_PEACEBUILDING"
+    },
+    {
+      "old_slug": "planetary-awareness",
+      "replaced_by": null,
+      "rdg_id": "RDG30",
+      "via_legacy_key": "28_PLANETARY_AWARENESS"
+    },
+    {
+      "old_slug": "quality-integral-education",
+      "replaced_by": null,
+      "rdg_id": "RDG03",
+      "via_legacy_key": "14_INTEGRAL_EDUCATION"
+    },
+    {
+      "old_slug": "social-equity",
+      "replaced_by": null,
+      "rdg_id": "RDG21",
+      "via_legacy_key": "18_EQUITY"
+    },
+    {
+      "old_slug": "sustainable-food-and-regenerative-agriculture",
+      "replaced_by": null,
+      "rdg_id": "RDG12",
+      "via_legacy_key": "2_REGENERATIVE_AGRI"
+    },
+    {
+      "old_slug": "tech-ethics-and-digital-wellbeing",
+      "replaced_by": null,
+      "rdg_id": "RDG28",
+      "via_legacy_key": "21_TECH_ETHICS"
+    }
+  ]
+}

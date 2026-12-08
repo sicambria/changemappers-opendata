@@ -14,11 +14,6 @@ allowed_from:
 
 allowed_to:
   - Location
-  - Region
-  - Country
-  - City
-  - Neighborhood
-  - Building
 
 properties:
   location_type:

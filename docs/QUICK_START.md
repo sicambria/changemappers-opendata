@@ -50,81 +50,36 @@ graph LR
 
 ### File Structure
 
-```
-changemappers-opendata/
-├── data/
-│   ├── actors/
-│   ├── organizations/
-│   ├── initiatives/
-│   ├── causes/
-│   ├── patterns/
-│   ├── stories/
-│   ├── skills/
-│   ├── tools/
-│   └── locations/
-├── schemas/
-│   └── entities/
-└── docs/
-```
+Each `data/entities/<type>.json` file holds `dataset_info` and a `records` array. See the [README](../README.md#repository-structure) for the full layout.
 
 ## Common Tasks
 
-### 1. Find Organizations by Sector
+### 1. Causes mapped to an RDG domain
 
 ```bash
-# Using jq
-cat data/organizations/*.json | jq '.[] | select(.sectors[]? == "environment")'
+jq '.records[] | select(.domain_ids[]? == "D2") | {name, primary_rdg_id}' data/entities/causes.json
 ```
 
-### 2. Find Initiatives by Location
+### 2. Patterns by category
 
 ```bash
-# Using jq
-cat data/initiatives/*.json | jq '.[] | select(.locations[]? == "location-uuid")'
+jq -r '.records[] | select(.category == "grassroots_change") | .name' data/entities/patterns.json
 ```
 
-### 3. Find Patterns by Category
-
-```bash
-# Using jq
-cat data/patterns/*.json | jq '.[] | select(.category == "engagement")'
-```
-
-### 4. Map Actors to Organizations
+### 3. Which tactics did a historical movement use?
 
 ```python
 import json
-import glob
 
-# Load all actors
-actors = []
-for f in glob.glob('data/actors/*.json'):
-    actors.extend(json.load(open(f)))
-
-# Load all organizations
-orgs = {}
-for f in glob.glob('data/organizations/*.json'):
-    for org in json.load(open(f)):
-        orgs[org['id']] = org
-
-# Map actors to their organizations
-for actor in actors:
-    for aff in actor.get('affiliations', []):
-        org = orgs.get(aff['organization_id'])
-        if org:
-            print(f"{actor['name']} -> {org['name']}")
+stories = {r["id"]: r for r in json.load(open("data/entities/stories.json"))["records"]}
+patterns = {r["id"]: r for r in json.load(open("data/entities/patterns.json"))["records"]}
+for link in json.load(open("data/relationships/uses.json"))["records"]:
+    print(stories[link["source_id"]]["title"], "->", patterns[link["target_id"]]["name"])
 ```
 
-### 5. Find Tools for a Skill
+### 4. Content in Spanish or Hungarian
 
-```sql
--- If using a SQL database
-SELECT t.name, t.description
-FROM tools t
-JOIN tool_skills ts ON t.id = ts.tool_id
-JOIN skills s ON ts.skill_id = s.id
-WHERE s.slug = 'facilitation';
-```
+The upstream datasets are mirrored per locale in `data/upstream/changemappers/{en,es,hu}/`; RDG labels in all three languages are in `ontology/taxonomies/rdg.skos.jsonld`.
 
 ## Understanding the Schema
 

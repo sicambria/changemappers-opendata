@@ -38,9 +38,6 @@
       "description": "Type of the source entity",
       "enum": [
         "Organization",
-        "Foundation",
-        "Government",
-        "Donor",
         "Actor"
       ]
     },
@@ -50,9 +47,7 @@
       "enum": [
         "Initiative",
         "Organization",
-        "Project",
-        "Research",
-        "Campaign"
+        "Project"
       ]
     },
     "confidence": {

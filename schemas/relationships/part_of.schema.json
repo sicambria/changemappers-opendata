@@ -38,9 +38,7 @@
       "enum": [
         "Initiative",
         "Organization",
-        "Project",
-        "Activity",
-        "Movement"
+        "Project"
       ]
     },
     "target_type": {
@@ -48,10 +46,7 @@
       "description": "Type of the target entity",
       "enum": [
         "Initiative",
-        "Organization",
-        "Network",
-        "Movement",
-        "Coalition"
+        "Organization"
       ]
     },
     "confidence": {

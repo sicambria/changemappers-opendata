@@ -1,96 +1,223 @@
 {
   "dataset_info": {
-    "name": "Practices",
-    "description": "Specific activities and behaviors for implementing regenerative development.",
-    "version": "1.0.0",
-    "created_at": "2026-04-08T12:00:00Z",
-    "record_count": 6,
-    "schema": "https://changemappers.org/schemas/entities/practice.schema.json"
+    "entity_type": "practice",
+    "schema": "https://changemappers.org/schemas/entities/practice.schema.json",
+    "sources": [
+      "changemappers:docs/data/en/practice-cards.json"
+    ],
+    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "record_count": 8,
+    "license": "CC-BY-SA-4.0",
+    "generated_by": "scripts/build_entities.py"
   },
   "records": [
     {
-      "id": "pr1a2c3t4-i5c6-7890-abcd-ef1234567890",
-      "slug": "cover-cropping",
-      "name": "Cover Cropping",
-      "description": "Growing crops primarily to benefit the soil rather than for harvest. Cover crops protect soil from erosion, fix nitrogen, suppress weeds, and increase organic matter.",
-      "category": "Agricultural",
-      "type": "regenerative",
-      "key_benefits": ["Soil Protection", "Nitrogen Fixation", "Weed Suppression", "Organic Matter"],
-      "implementation_complexity": "Beginner",
-      "related_practices": ["pr2a3c4t5-i6c7-8901-bcde-f12345678901", "pr3a4c5t6-i7c8-9012-cdef-123456789012"],
-      "tags": ["cover-crops", "soil-health", "regenerative-agriculture", "erosion-control"],
-      "created_at": "2026-01-10T08:00:00Z",
-      "updated_at": "2026-04-01T14:00:00Z"
+      "id": "829092ac-399e-5924-ba4c-2cb1f99a8641",
+      "slug": "arrive",
+      "name": "Arrive where you are",
+      "description": "A few minutes for your body, before anything else.",
+      "created_at": "2026-12-06T01:24:26+01:00",
+      "updated_at": "2026-12-06T01:24:26+01:00",
+      "source": "changemappers:docs/data/en/practice-cards.json",
+      "source_record_id": "arrive",
+      "type": "wellbeing",
+      "category": "reflection",
+      "steps": [
+        {
+          "order": 1,
+          "description": "Notice where your body is supported: feet, seat, back."
+        },
+        {
+          "order": 2,
+          "description": "Let your out-breath be a little longer than your in-breath, if that feels comfortable."
+        },
+        {
+          "order": 3,
+          "description": "Ask yourself what would help right now: water, food, rest, warmth or movement. Choose one if you can."
+        }
+      ]
     },
     {
-      "id": "pr2a3c4t5-i6c7-8901-bcde-f12345678901",
-      "slug": "no-till-farming",
-      "name": "No-Till Farming",
-      "description": "Agricultural practice of growing crops without disturbing the soil through tillage. Preserves soil structure, retains moisture, and reduces erosion while building soil carbon.",
-      "category": "Agricultural",
-      "type": "regenerative",
-      "key_benefits": ["Soil Structure Preservation", "Carbon Sequestration", "Moisture Retention", "Erosion Reduction"],
-      "implementation_complexity": "Intermediate",
-      "related_practices": ["pr1a2c3t4-i5c6-7890-abcd-ef1234567890", "pr4a5c6t7-i8c9-0123-def0-123456789012"],
-      "tags": ["no-till", "soil-health", "carbon-sequestration", "regenerative"],
-      "created_at": "2026-01-12T09:00:00Z",
-      "updated_at": "2026-04-02T10:30:00Z"
+      "id": "e2ca023f-6ae3-5a50-8956-367e12f97aa2",
+      "slug": "belong",
+      "name": "A small ritual of belonging",
+      "description": "Belonging often grows from small things done again and again.",
+      "created_at": "2026-12-06T01:24:26+01:00",
+      "updated_at": "2026-12-06T01:24:26+01:00",
+      "source": "changemappers:docs/data/en/practice-cards.json",
+      "source_record_id": "belong",
+      "type": "wellbeing",
+      "category": "reflection",
+      "steps": [
+        {
+          "order": 1,
+          "description": "Think of someone or some group you feel at home with."
+        },
+        {
+          "order": 2,
+          "description": "Offer a simple gesture: a greeting, a shared cup of tea, a message that says you are thinking of them."
+        },
+        {
+          "order": 3,
+          "description": "If you like, choose a moment when you could do it again."
+        }
+      ]
     },
     {
-      "id": "pr3a4c5t6-i7c8-9012-cdef-123456789012",
-      "slug": "community-gardening",
-      "name": "Community Gardening",
-      "description": "Collective cultivation of food and plants in shared spaces. Builds community connections, increases food security, and transforms urban spaces into productive landscapes.",
-      "category": "Community",
-      "type": "social",
-      "key_benefits": ["Community Building", "Food Security", "Urban Greening", "Knowledge Sharing"],
-      "implementation_complexity": "Beginner",
-      "related_practices": ["pr1a2c3t4-i5c6-7890-abcd-ef1234567890", "pr6a7c8t9-i0c1-2345-f012-345678901234"],
-      "tags": ["community-gardens", "urban-agriculture", "food-security", "community-building"],
-      "created_at": "2026-01-15T10:00:00Z",
-      "updated_at": "2026-04-03T11:00:00Z"
+      "id": "f26c7400-6fed-5a7e-8023-be60b211c0b4",
+      "slug": "voice",
+      "name": "Find your clear voice",
+      "description": "Your yes means more when your no is possible.",
+      "created_at": "2026-12-06T01:24:26+01:00",
+      "updated_at": "2026-12-06T01:24:26+01:00",
+      "source": "changemappers:docs/data/en/practice-cards.json",
+      "source_record_id": "voice",
+      "type": "wellbeing",
+      "category": "reflection",
+      "steps": [
+        {
+          "order": 1,
+          "description": "Think of one small thing you would rather not take on."
+        },
+        {
+          "order": 2,
+          "description": "Try saying it kindly and briefly: “Thank you for asking. I will not this time.”"
+        },
+        {
+          "order": 3,
+          "description": "Choose a low-risk moment with someone you feel safe with. You decide whether to use it."
+        }
+      ]
     },
     {
-      "id": "pr4a5c6t7-i8c9-0123-def0-123456789012",
-      "slug": "restorative-circles-practice",
-      "name": "Restorative Circles Practice",
-      "description": "Facilitated gatherings where community members address harm and conflict through dialogue. Centers the voices of those affected and focuses on healing and accountability.",
-      "category": "Social",
-      "type": "healing",
-      "key_benefits": ["Conflict Resolution", "Community Healing", "Accountability", "Relationship Repair"],
-      "implementation_complexity": "Intermediate",
-      "related_practices": ["pr5a6c7t8-i9c0-1234-ef01-234567890123"],
-      "tags": ["restorative-justice", "circles", "healing", "conflict-resolution"],
-      "created_at": "2026-01-18T11:00:00Z",
-      "updated_at": "2026-04-04T12:00:00Z"
+      "id": "900c9ab6-fb83-5795-bdf1-36e3f9712f97",
+      "slug": "promise",
+      "name": "One promise to yourself",
+      "description": "A little steadiness can make room for the rest.",
+      "created_at": "2026-12-06T01:24:26+01:00",
+      "updated_at": "2026-12-06T01:24:26+01:00",
+      "source": "changemappers:docs/data/en/practice-cards.json",
+      "source_record_id": "promise",
+      "type": "wellbeing",
+      "category": "reflection",
+      "steps": [
+        {
+          "order": 1,
+          "description": "Pick something very small that matters to you."
+        },
+        {
+          "order": 2,
+          "description": "Decide when and where it could happen."
+        },
+        {
+          "order": 3,
+          "description": "If it does not happen, adjust it with kindness. It is yours to shape."
+        }
+      ]
     },
     {
-      "id": "pr5a6c7t8-i9c0-1234-ef01-234567890123",
-      "slug": "regular-gratitude-circles",
-      "name": "Regular Gratitude Circles",
-      "description": "Regular community gatherings focused on expressing gratitude and appreciation. Builds social bonds, shifts culture toward appreciation, and strengthens community resilience.",
-      "category": "Community",
-      "type": "social",
-      "key_benefits": ["Community Bonding", "Positive Culture", "Resilience Building", "Mental Health"],
-      "implementation_complexity": "Beginner",
-      "related_practices": ["pr4a5c6t7-i8c9-0123-def0-123456789012", "pr6a7c8t9-i0c1-2345-f012-345678901234"],
-      "tags": ["gratitude", "community", "resilience", "well-being"],
-      "created_at": "2026-01-20T12:00:00Z",
-      "updated_at": "2026-04-05T13:00:00Z"
+      "id": "0ba0f0d7-cb74-5cb2-8e42-cfa3f6a34ffd",
+      "slug": "experiment",
+      "name": "A small experiment",
+      "description": "Curiosity can be lighter than getting it right.",
+      "created_at": "2026-12-06T01:24:26+01:00",
+      "updated_at": "2026-12-06T01:24:26+01:00",
+      "source": "changemappers:docs/data/en/practice-cards.json",
+      "source_record_id": "experiment",
+      "type": "wellbeing",
+      "category": "reflection",
+      "steps": [
+        {
+          "order": 1,
+          "description": "Name something you would like to be different."
+        },
+        {
+          "order": 2,
+          "description": "Try one change small enough to undo."
+        },
+        {
+          "order": 3,
+          "description": "Afterwards, ask what you learned. Any answer is useful."
+        }
+      ]
     },
     {
-      "id": "pr6a7c8t9-i0c1-2345-f012-345678901234",
-      "slug": "seed-saving-networks",
-      "name": "Seed Saving Networks",
-      "description": "Community-based systems for preserving, exchanging, and adapting local seed varieties. Maintains agricultural biodiversity and food sovereignty.",
-      "category": "Agricultural",
-      "type": "regenerative",
-      "key_benefits": ["Biodiversity Preservation", "Food Sovereignty", "Climate Adaptation", "Community Resilience"],
-      "implementation_complexity": "Intermediate",
-      "related_practices": ["pr1a2c3t4-i5c6-7890-abcd-ef1234567890", "pr3a4c5t6-i7c8-9012-cdef-123456789012"],
-      "tags": ["seed-saving", "biodiversity", "food-sovereignty", "community-networks"],
-      "created_at": "2026-01-22T13:00:00Z",
-      "updated_at": "2026-04-06T14:00:00Z"
+      "id": "d6a5830c-9d30-5ba9-82da-a2975e9ecc37",
+      "slug": "listen",
+      "name": "Listen to understand",
+      "description": "Being heard is a gift you can offer and receive.",
+      "created_at": "2026-12-06T01:24:26+01:00",
+      "updated_at": "2026-12-06T01:24:26+01:00",
+      "source": "changemappers:docs/data/en/practice-cards.json",
+      "source_record_id": "listen",
+      "type": "wellbeing",
+      "category": "reflection",
+      "steps": [
+        {
+          "order": 1,
+          "description": "Invite someone to tell you about something that matters to them."
+        },
+        {
+          "order": 2,
+          "description": "Listen without advising or correcting for a few minutes."
+        },
+        {
+          "order": 3,
+          "description": "Say back what you heard, and ask what you missed."
+        }
+      ]
+    },
+    {
+      "id": "cfa8dab5-8a04-5072-a3a8-0a8308e2676e",
+      "slug": "sides",
+      "name": "Look from three sides",
+      "description": "A situation often has more than one true story.",
+      "created_at": "2026-12-06T01:24:26+01:00",
+      "updated_at": "2026-12-06T01:24:26+01:00",
+      "source": "changemappers:docs/data/en/practice-cards.json",
+      "source_record_id": "sides",
+      "type": "wellbeing",
+      "category": "reflection",
+      "steps": [
+        {
+          "order": 1,
+          "description": "Choose a mild, everyday disagreement or puzzle."
+        },
+        {
+          "order": 2,
+          "description": "Describe it from your side, from another person's side, and from someone who cares about you both."
+        },
+        {
+          "order": 3,
+          "description": "Notice whether any new option appears."
+        }
+      ]
+    },
+    {
+      "id": "bee13aa1-c1c0-5d6e-a314-33e651e7b1c5",
+      "slug": "web",
+      "name": "Notice the wider web",
+      "description": "Many hands and living things are part of an ordinary day.",
+      "created_at": "2026-12-06T01:24:26+01:00",
+      "updated_at": "2026-12-06T01:24:26+01:00",
+      "source": "changemappers:docs/data/en/practice-cards.json",
+      "source_record_id": "web",
+      "type": "wellbeing",
+      "category": "reflection",
+      "steps": [
+        {
+          "order": 1,
+          "description": "Pick one thing near you, such as your meal or a window view."
+        },
+        {
+          "order": 2,
+          "description": "Wonder about the people, places and living beings connected to it."
+        },
+        {
+          "order": 3,
+          "description": "If you wish, choose one small way to give something back."
+        }
+      ]
     }
   ]
 }

@@ -48,12 +48,7 @@
       "type": "string",
       "description": "Type of the target entity",
       "enum": [
-        "Location",
-        "Region",
-        "Country",
-        "City",
-        "Neighborhood",
-        "Building"
+        "Location"
       ]
     },
     "confidence": {

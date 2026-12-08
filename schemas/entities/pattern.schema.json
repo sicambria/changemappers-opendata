@@ -12,8 +12,6 @@
     "created_at",
     "description",
     "type",
-    "problem_statement",
-    "solution_statement",
     "updated_at"
   ],
   "additionalProperties": false,
@@ -55,7 +53,20 @@
         "monitoring",
         "collaboration",
         "decision_making",
-        "implementation"
+        "implementation",
+        "administrative_and_political_disobedience",
+        "alternative_economies_and_mutual_aid",
+        "art_public_space_and_urban_hacking",
+        "constructive_programs_and_alternative_systems",
+        "dialogue_education_and_community_weaving",
+        "dual_power_and_systemic_transformation",
+        "ecology_and_local_infrastructure",
+        "everyday_defiance_and_protective_action",
+        "grassroots_change",
+        "nonviolent_intervention_and_disruption",
+        "power_dynamics",
+        "protest_persuasion_and_symbolic_action",
+        "social_and_economic_noncooperation"
       ],
       "description": "Category of the pattern",
       "example": "engagement"
@@ -228,7 +239,8 @@
         "structural",
         "relational",
         "economic",
-        "governance"
+        "governance",
+        "tactic"
       ],
       "description": "Classification of the pattern"
     },
@@ -267,6 +279,14 @@
     "source": {
       "type": "string",
       "description": "Data source"
+    },
+    "source_record_id": {
+      "type": "string",
+      "description": "Identifier of the record inside its source dataset"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Source fields not yet modelled by the ontology, kept verbatim"
     }
   }
 }

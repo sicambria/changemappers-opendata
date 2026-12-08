@@ -63,7 +63,9 @@
         "analysis",
         "visualization",
         "collaboration",
-        "documentation"
+        "documentation",
+        "knowledge_research",
+        "privacy_security"
       ],
       "description": "Category of the tool",
       "example": "data_collection"
@@ -260,6 +262,14 @@
     "source": {
       "type": "string",
       "description": "Data source"
+    },
+    "source_record_id": {
+      "type": "string",
+      "description": "Identifier of the record inside its source dataset"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Source fields not yet modelled by the ontology, kept verbatim"
     }
   }
 }

@@ -90,6 +90,149 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: title
+      type: string
+      required: true
+      description: Title of the resource
+    - name: format
+      type: enum
+      required: false
+      description: Format of the resource
+      enum_values:
+        - pdf
+        - web
+        - video
+        - audio
+        - interactive
+        - print
+        - downloadable
+    - name: url
+      type: string
+      required: false
+      description: URL to access the resource
+    - name: author
+      type: string
+      required: false
+      description: Author(s)
+    - name: publisher
+      type: string
+      required: false
+      description: Publisher
+    - name: publication_date
+      type: date
+      required: false
+      description: Publication date
+    - name: language
+      type: string
+      required: false
+      description: ISO 639-1 language code
+    - name: languages_available
+      type: array[string]
+      required: false
+      description: Languages available
+    - name: access
+      type: enum
+      required: false
+      description: Access type
+      enum_values:
+        - free
+        - paid
+        - subscription
+        - restricted
+        - open_access
+    - name: cost
+      type: object
+      required: false
+      description: Cost information
+    - name: license
+      type: string
+      required: false
+      description: License type
+    - name: isbn
+      type: string
+      required: false
+      description: ISBN if applicable
+    - name: doi
+      type: string
+      required: false
+      description: DOI if applicable
+    - name: pages
+      type: integer
+      required: false
+      description: Number of pages
+    - name: duration
+      type: string
+      required: false
+      description: Duration for video/audio
+    - name: topics
+      type: array[string]
+      required: false
+      description: Topics covered
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains covered
+    - name: related_resources
+      type: array[string]
+      required: false
+      description: Related resources
+    - name: related_tools
+      type: array[string]
+      required: false
+      description: Related tools
+    - name: related_patterns
+      type: array[string]
+      required: false
+      description: Related patterns
+    - name: related_methods
+      type: array[string]
+      required: false
+      description: Related methodologies
+    - name: target_audience
+      type: array[string]
+      required: false
+      description: Target audience
+    - name: difficulty
+      type: enum
+      required: false
+      description: Difficulty level
+      enum_values:
+        - beginner
+        - intermediate
+        - advanced
+        - all_levels
+    - name: rating
+      type: number
+      required: false
+      description: User rating
+    - name: reviews_count
+      type: integer
+      required: false
+      description: Number of reviews
+    - name: downloads_count
+      type: integer
+      required: false
+      description: Number of downloads
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

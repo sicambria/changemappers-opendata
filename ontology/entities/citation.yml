@@ -99,6 +99,132 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: false
+      description: URL-friendly identifier
+    - name: publication_date
+      type: date
+      required: false
+      description: Publication date
+    - name: year
+      type: integer
+      required: false
+      description: Year of publication
+    - name: publisher
+      type: string
+      required: false
+      description: Publisher name
+    - name: journal
+      type: string
+      required: false
+      description: Journal name if applicable
+    - name: issue
+      type: string
+      required: false
+      description: Issue number
+    - name: issn
+      type: string
+      required: false
+      description: ISSN
+    - name: pdf_url
+      type: string
+      required: false
+      description: PDF URL if available
+    - name: citation_key
+      type: string
+      required: false
+      description: Citation key for reference management
+    - name: abstract
+      type: string
+      required: false
+      description: Abstract or summary
+    - name: keywords
+      type: array[string]
+      required: false
+      description: Keywords
+    - name: language
+      type: string
+      required: false
+      description: ISO 639-1 language code
+    - name: access
+      type: enum
+      required: false
+      description: Access type
+      enum_values:
+        - open_access
+        - subscription
+        - free
+        - restricted
+    - name: peer_reviewed
+      type: boolean
+      required: false
+      description: Whether peer reviewed
+    - name: citation_count
+      type: integer
+      required: false
+      description: Number of citations
+    - name: quality
+      type: enum
+      required: false
+      description: Quality assessment
+      enum_values:
+        - high
+        - medium
+        - low
+        - unverified
+    - name: quote
+      type: string
+      required: false
+      description: Specific quote if citing a passage
+    - name: page_quoted
+      type: string
+      required: false
+      description: Page number of quote
+    - name: context
+      type: string
+      required: false
+      description: Context of how this citation is used
+    - name: entities_citing
+      type: array[object]
+      required: false
+      description: Entities citing this source
+    - name: related_citations
+      type: array[string]
+      required: false
+      description: Related citations
+    - name: bibtex
+      type: string
+      required: false
+      description: BibTeX formatted citation
+    - name: apa
+      type: string
+      required: false
+      description: APA formatted citation
+    - name: mla
+      type: string
+      required: false
+      description: MLA formatted citation
+    - name: chicago
+      type: string
+      required: false
+      description: Chicago formatted citation
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: title
     rule: min_length
@@ -121,7 +247,7 @@ relationships:
 examples:
   - id: cite_001
     type: report
-    title: "Community Solar Initiative Impact Assessment"
+    title: Community Solar Initiative Impact Assessment
     authors:
       - Community Power Initiative
     publication: Community Power Initiative
@@ -136,15 +262,15 @@ examples:
     source: changemappers.org
   - id: cite_002
     type: academic
-    title: "Just Transition: A Framework for Equity in Environmental Policy"
+    title: 'Just Transition: A Framework for Equity in Environmental Policy'
     authors:
       - Dr. Sarah Martinez
       - Dr. James Wilson
     publication: Journal of Environmental Justice
     date: '2022-06-15'
-    volume: "15(2)"
-    pages: "45-78"
-    doi: "10.1234/jej.2022.0015"
+    volume: 15(2)
+    pages: 45-78
+    doi: 10.1234/jej.2022.0015
     description: Academic paper analyzing just transition frameworks
     relevance: Theoretical foundation for just transition initiatives
     domain_ids:
@@ -154,7 +280,7 @@ examples:
     source: changemappers.org
   - id: cite_003
     type: news
-    title: "Detroit Urban Farms Feed Thousands During Pandemic"
+    title: Detroit Urban Farms Feed Thousands During Pandemic
     authors:
       - Maria Rodriguez
     publication: Detroit Free Press
@@ -170,7 +296,7 @@ examples:
     source: changemappers.org
   - id: cite_004
     type: government
-    title: "Pacific Northwest Watershed Health Report 2023"
+    title: Pacific Northwest Watershed Health Report 2023
     publication: Environmental Protection Agency
     date: '2023-12-01'
     url: https://example.gov/watershed-report
@@ -184,12 +310,12 @@ examples:
     source: changemappers.org
   - id: cite_005
     type: book
-    title: "The Indigenous Stewardship Model: Traditional Ecological Knowledge in Practice"
+    title: 'The Indigenous Stewardship Model: Traditional Ecological Knowledge in Practice'
     authors:
       - Dr. Robin Kimmerer
     publication: Oregon State University Press
     date: '2020-09-01'
-    isbn: "978-0-123456-78-9"
+    isbn: 978-0-123456-78-9
     description: Book on Indigenous stewardship practices
     relevance: Foundational text for understanding TEK and stewardship
     domain_ids:
@@ -200,7 +326,7 @@ examples:
     source: changemappers.org
   - id: cite_006
     type: interview
-    title: "Interview with Standing Rock Water Protectors"
+    title: Interview with Standing Rock Water Protectors
     authors:
       - Indigenous Environmental Network
     date: '2022-04-15'
@@ -214,7 +340,7 @@ examples:
     source: changemappers.org
   - id: cite_007
     type: documentary
-    title: "Power to the People: Energy Democracy in Action"
+    title: 'Power to the People: Energy Democracy in Action'
     authors:
       - Climate Justice Films
     date: '2023-06-01'

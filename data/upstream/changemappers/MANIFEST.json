@@ -1,0 +1,178 @@
+{
+  "upstream": "changemappers",
+  "commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+  "commit_date": "2026-12-08T22:42:10+01:00",
+  "license": "CC-BY-SA-4.0",
+  "taxonomy_source": {
+    "upstream_path": "src/lib/taxonomy/index.ts",
+    "sha256": "e2509f7aa2ed6eb4f73a2ac20017650f44ad412369db7e2b2dc903dc86c34199",
+    "last_modified": "2026-11-16T00:37:08+01:00"
+  },
+  "files": {
+    "en/causes.json": {
+      "upstream_path": "docs/data/en/causes.json",
+      "sha256": "6d495c3bea35fa64ff7880611a0f7bb1f5757ee3dccaf4f1a37beaf9062e53d4",
+      "last_modified": "2026-05-29T00:40:28+02:00"
+    },
+    "en/connection-guide.json": {
+      "upstream_path": "docs/data/en/connection-guide.json",
+      "sha256": "c1f8d5bb0783ab1fc98c395dbf06f5614c9ec043f4aa70533ab0eaddff3431eb",
+      "last_modified": "2026-12-08T00:12:05+01:00"
+    },
+    "en/grassroots-change-patterns.json": {
+      "upstream_path": "docs/data/en/grassroots-change-patterns.json",
+      "sha256": "0b81b93f367bd0d0a998fd39146a41952c924a58d325f96e1078e9246550922b",
+      "last_modified": "2026-04-28T03:06:14+02:00"
+    },
+    "en/initiatives.json": {
+      "upstream_path": "docs/data/en/initiatives.json",
+      "sha256": "6256b5dd1e3de12e3e78a80ec1870dbdc831a727d0efd241c7c6476905b319d3",
+      "last_modified": "2026-05-08T21:21:43+02:00"
+    },
+    "en/learning-programs.json": {
+      "upstream_path": "docs/data/en/learning-programs.json",
+      "sha256": "767532c166cfa5ae2adcbf6c68bb849a3d6238cca063a7ea56b7fb36a0ccde68",
+      "last_modified": "2026-03-16T15:36:23+01:00"
+    },
+    "en/metamodels.json": {
+      "upstream_path": "docs/data/en/metamodels.json",
+      "sha256": "cb0dd1604590c509ca978cf39283bbddd4a86566a064e77732544e054ccb66dc",
+      "last_modified": "2026-03-16T15:36:23+01:00"
+    },
+    "en/power-patterns.json": {
+      "upstream_path": "docs/data/en/power-patterns.json",
+      "sha256": "3867e7f8d4dfc3f638c184477f04b407fc58a3848917adf1f97092251591c885",
+      "last_modified": "2026-04-16T11:13:07+02:00"
+    },
+    "en/practice-cards.json": {
+      "upstream_path": "docs/data/en/practice-cards.json",
+      "sha256": "8bfa78045e184c4b35cf60d87d8f87556089046a8153f7e1036ea77c61c84172",
+      "last_modified": "2026-12-06T01:24:26+01:00"
+    },
+    "en/pre-meeting-audit.json": {
+      "upstream_path": "docs/data/en/pre-meeting-audit.json",
+      "sha256": "8dd3ec7877d0d51eca81806f8f1420f9a8a65d5cbb186f7d534e14b03306544c",
+      "last_modified": "2026-04-11T22:29:49+02:00"
+    },
+    "en/regenerative-skills.json": {
+      "upstream_path": "docs/data/en/regenerative-skills.json",
+      "sha256": "b6cf073783c27c98bc2c069359e74ec2edd2d2c867f484cc79e99fab1793f03c",
+      "last_modified": "2026-04-28T03:06:14+02:00"
+    },
+    "en/traditions.json": {
+      "upstream_path": "docs/data/en/traditions.json",
+      "sha256": "8fd940f926073985983edc1950c1f32733124c10d4cb678ece72854da21e435f",
+      "last_modified": "2026-12-04T00:15:45+01:00"
+    },
+    "es/causes.json": {
+      "upstream_path": "docs/data/es/causes.json",
+      "sha256": "c9dd42f17f058d1208a352337e62699e24947dc56b0178865abf1379060f5c61",
+      "last_modified": "2026-05-29T00:40:28+02:00"
+    },
+    "es/connection-guide.json": {
+      "upstream_path": "docs/data/es/connection-guide.json",
+      "sha256": "aba3cb97fcb1004b8bb39563ed88557d8b8eb53f09fe7af2f1c6789940a0df2c",
+      "last_modified": "2026-12-08T00:12:05+01:00"
+    },
+    "es/grassroots-change-patterns.json": {
+      "upstream_path": "docs/data/es/grassroots-change-patterns.json",
+      "sha256": "bf0fdfab85f0532580ed49a69e8e17412a1197422422b9ed3e3e61abc96c7b8e",
+      "last_modified": "2026-12-04T16:39:05+01:00"
+    },
+    "es/initiatives.json": {
+      "upstream_path": "docs/data/es/initiatives.json",
+      "sha256": "910e9d3b8e942a2c3f5c44321ae9c35e2d061d40d2d35a1ab378e1a9203c3c20",
+      "last_modified": "2026-05-08T21:21:43+02:00"
+    },
+    "es/learning-programs.json": {
+      "upstream_path": "docs/data/es/learning-programs.json",
+      "sha256": "02334da788334c6a3faf777866a28183908cc34c2909a385a3b1898a25bff3e5",
+      "last_modified": "2026-12-04T16:39:05+01:00"
+    },
+    "es/metamodels.json": {
+      "upstream_path": "docs/data/es/metamodels.json",
+      "sha256": "836eed3b6ee206f39fbfc8674ca834598092a8b2f0139cafe523c069ae26b0aa",
+      "last_modified": "2026-12-04T16:39:05+01:00"
+    },
+    "es/power-patterns.json": {
+      "upstream_path": "docs/data/es/power-patterns.json",
+      "sha256": "f93a472193307b63e7ff7b3d397787fb6f154a9bb19912f350113541aca01b95",
+      "last_modified": "2026-04-16T11:13:07+02:00"
+    },
+    "es/practice-cards.json": {
+      "upstream_path": "docs/data/es/practice-cards.json",
+      "sha256": "0b6b779f75de0acfa578ef1291e65294e044f4c4b2ff885540debce51f7c8192",
+      "last_modified": "2026-12-06T01:24:26+01:00"
+    },
+    "es/pre-meeting-audit.json": {
+      "upstream_path": "docs/data/es/pre-meeting-audit.json",
+      "sha256": "c787eb85f2a9dbb6b7d68d404ff6c1dd1fee87d13c843a3f8f62ff5ea627dccc",
+      "last_modified": "2026-04-11T22:29:49+02:00"
+    },
+    "es/regenerative-skills.json": {
+      "upstream_path": "docs/data/es/regenerative-skills.json",
+      "sha256": "2cf6939b309f8df9575b4ade9fd3d2d6f818903075d9f03ee4f7251959e374b8",
+      "last_modified": "2026-12-04T16:39:05+01:00"
+    },
+    "es/traditions.json": {
+      "upstream_path": "docs/data/es/traditions.json",
+      "sha256": "ebe783937537c774e7e7d73db58a1dba404b3ad4e978a1e7a17fcb8c109ffeaa",
+      "last_modified": "2026-12-04T00:15:45+01:00"
+    },
+    "hu/causes.json": {
+      "upstream_path": "docs/data/hu/causes.json",
+      "sha256": "b9a58950a54d56aad438267b22012dfbdba41b6d8d43274c0611ad9a477b9833",
+      "last_modified": "2026-05-29T00:40:28+02:00"
+    },
+    "hu/connection-guide.json": {
+      "upstream_path": "docs/data/hu/connection-guide.json",
+      "sha256": "894c9c86b8839709b9d0ac9c9e2ce5dffd964a279a15c5275beed8c98522e9a3",
+      "last_modified": "2026-12-08T00:12:05+01:00"
+    },
+    "hu/grassroots-change-patterns.json": {
+      "upstream_path": "docs/data/hu/grassroots-change-patterns.json",
+      "sha256": "4a49c58702ac45dabce7c24c8a10ac5dd38777a65a418b40900ca55fd0650e36",
+      "last_modified": "2026-12-04T16:38:28+01:00"
+    },
+    "hu/initiatives.json": {
+      "upstream_path": "docs/data/hu/initiatives.json",
+      "sha256": "55291db1e274e2dfa1abe6d2397d7d2ba78593d11972716f2ada1b055c5a8175",
+      "last_modified": "2026-06-23T00:14:36+02:00"
+    },
+    "hu/learning-programs.json": {
+      "upstream_path": "docs/data/hu/learning-programs.json",
+      "sha256": "bdf4e5d45a68173886227a03fbb2563083e87843f666a6ea63501a40024d05f4",
+      "last_modified": "2026-12-04T16:38:28+01:00"
+    },
+    "hu/metamodels.json": {
+      "upstream_path": "docs/data/hu/metamodels.json",
+      "sha256": "17f77a94e8f3567d2bbf02c26007ba320dfd201072054125795b16a586618ac7",
+      "last_modified": "2026-12-04T16:38:28+01:00"
+    },
+    "hu/power-patterns.json": {
+      "upstream_path": "docs/data/hu/power-patterns.json",
+      "sha256": "4357cb810177d1ed80db2b4daf4202a762488b85cc0b056693d3b8307d82e863",
+      "last_modified": "2026-06-03T15:44:09+02:00"
+    },
+    "hu/practice-cards.json": {
+      "upstream_path": "docs/data/hu/practice-cards.json",
+      "sha256": "24f323f058ffe09c6fecea51a9ab2cdb3bc7cf6ff50425861506e02317974e04",
+      "last_modified": "2026-12-06T01:24:26+01:00"
+    },
+    "hu/pre-meeting-audit.json": {
+      "upstream_path": "docs/data/hu/pre-meeting-audit.json",
+      "sha256": "99e1fe5eed0f197f6b21525df12c5cafdeefd9b3c45549b962988a49342f019d",
+      "last_modified": "2026-06-03T15:44:09+02:00"
+    },
+    "hu/regenerative-skills.json": {
+      "upstream_path": "docs/data/hu/regenerative-skills.json",
+      "sha256": "a29260c521d8dbdb732475f3c336aaafd0860da66ea15098b50f77ae323c9423",
+      "last_modified": "2026-12-04T16:38:28+01:00"
+    },
+    "hu/traditions.json": {
+      "upstream_path": "docs/data/hu/traditions.json",
+      "sha256": "7b259e8173722f68532c84c59436cc6cc13f296373f291f245c30668e884bd98",
+      "last_modified": "2026-12-04T00:15:45+01:00"
+    }
+  }
+}

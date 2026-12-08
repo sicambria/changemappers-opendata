@@ -6,17 +6,12 @@ source: changemappers.org
 
 allowed_from:
   - Organization
-  - Foundation
-  - Government
-  - Donor
   - Actor
 
 allowed_to:
   - Initiative
   - Organization
   - Project
-  - Research
-  - Campaign
 
 properties:
   funding_type:

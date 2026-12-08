@@ -38,20 +38,14 @@
       "enum": [
         "Initiative",
         "Project",
-        "Campaign",
-        "Policy",
-        "Intervention"
+        "Resource"
       ]
     },
     "target_type": {
       "type": "string",
       "description": "Type of the target entity",
       "enum": [
-        "Cause",
-        "Problem",
-        "Issue",
-        "Challenge",
-        "Need"
+        "Cause"
       ]
     },
     "confidence": {

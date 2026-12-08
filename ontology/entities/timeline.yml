@@ -71,6 +71,42 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: events
+      type: array[object]
+      required: false
+      description: Events in the timeline
+    - name: phases
+      type: array[object]
+      required: false
+      description: Timeline phases
+    - name: related_entity
+      type: object
+      required: false
+      description: Related entity (project, initiative, etc.)
+    - name: sources
+      type: array[string]
+      required: false
+      description: Sources
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

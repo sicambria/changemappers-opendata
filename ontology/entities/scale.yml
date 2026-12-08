@@ -58,6 +58,86 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: parent_scale
+      type: string
+      required: false
+      description: Parent scale (broader)
+    - name: child_scales
+      type: array[string]
+      required: false
+      description: Child scales (narrower)
+    - name: population_range
+      type: object
+      required: false
+      description: Population range if geographic
+    - name: geographic_scope
+      type: string
+      required: false
+      description: Geographic scope description
+    - name: typical_actors
+      type: array[string]
+      required: false
+      description: Typical actors at this scale
+    - name: typical_organizations
+      type: array[string]
+      required: false
+      description: Typical organizations at this scale
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Initiatives at this scale
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects at this scale
+    - name: strategies
+      type: array[string]
+      required: false
+      description: Typical strategies at this scale
+    - name: challenges
+      type: array[string]
+      required: false
+      description: Typical challenges at this scale
+    - name: opportunities
+      type: array[string]
+      required: false
+      description: Typical opportunities at this scale
+    - name: patterns
+      type: array[string]
+      required: false
+      description: Patterns applicable at this scale
+    - name: taxonomy_code
+      type: string
+      required: false
+      description: Taxonomy code from changemappers.org
+    - name: order
+      type: integer
+      required: false
+      description: Display order
+    - name: icon
+      type: string
+      required: false
+      description: Icon identifier
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

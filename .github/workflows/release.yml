@@ -18,19 +18,16 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Validate all JSON files
-        run: |
-          echo "Running full JSON validation..."
-          find . -name "*.json" | while read -r file; do
-            python3 -c "import json; json.load(open('$file'))" && echo "✓ $file"
-          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
-      - name: Validate all YAML files
+      - name: Validate
         run: |
-          echo "Running full YAML validation..."
-          find . -name "*.yaml" -o -name "*.yml" | while read -r file; do
-            python3 -c "import yaml; yaml.safe_load(open('$file'))" && echo "✓ $file"
-          done
+          pip install -r requirements.txt
+          python scripts/sync_upstream.py --check
+          python scripts/build_entities.py --check
+          python scripts/validate.py
 
   build:
     name: Build Release Artifacts
@@ -43,14 +40,13 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
+          python-version: '3.12'
 
       - name: Create data archive
         run: |
-          echo "Creating data archive..."
           mkdir -p dist
-          tar -czvf dist/changemappers-data.tar.gz -C . data/ schemas/ 2>/dev/null || tar -czvf dist/changemappers-data.tar.gz data/ 2>/dev/null || echo "Archive creation skipped"
-          zip -r dist/changemappers-data.zip data/ schemas/ 2>/dev/null || zip -r dist/changemappers-data.zip data/ 2>/dev/null || echo "Archive creation skipped"
+          tar -czf dist/changemappers-opendata.tar.gz data ontology schemas catalog LICENSE README.md CHANGELOG.md
+          zip -qr dist/changemappers-opendata.zip data ontology schemas catalog LICENSE README.md CHANGELOG.md
 
       - name: Generate release notes
         run: |
@@ -79,7 +75,7 @@ jobs:
           See LICENSE file for details.
 
           ## Changelog
-          See COMMIT_HISTORY for detailed changes.
+          See CHANGELOG.md.
           EOF
 
       - name: Upload artifacts

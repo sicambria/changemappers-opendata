@@ -6,16 +6,12 @@ source: changemappers.org
 
 allowed_from:
   - Event
-  - Activity
-  - Occurrence
-  - Incident
-  - Meeting
+  - Project
 
 allowed_to:
   - Location
-  - Time
-  - Venue
-  - Platform
+  - Timeline
+  - Tool
 
 properties:
   start_time:

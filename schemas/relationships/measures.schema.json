@@ -38,8 +38,7 @@
       "enum": [
         "Indicator",
         "Metric",
-        "Assessment",
-        "Index"
+        "Methodology"
       ]
     },
     "target_type": {
@@ -48,9 +47,7 @@
       "enum": [
         "Impact",
         "Outcome",
-        "Progress",
-        "Change",
-        "Goal"
+        "Transition"
       ]
     },
     "confidence": {

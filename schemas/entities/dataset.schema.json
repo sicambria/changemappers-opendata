@@ -354,6 +354,14 @@
         "type": "string"
       },
       "description": "Domains covered"
+    },
+    "source_record_id": {
+      "type": "string",
+      "description": "Identifier of the record inside its source dataset"
+    },
+    "extensions": {
+      "type": "object",
+      "description": "Source fields not yet modelled by the ontology, kept verbatim"
     }
   }
 }

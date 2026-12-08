@@ -76,6 +76,168 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: title
+      type: string
+      required: true
+      description: Title of the narrative
+    - name: summary
+      type: string
+      required: false
+      description: Brief summary
+    - name: content
+      type: string
+      required: false
+      description: Full narrative content
+    - name: format
+      type: enum
+      required: false
+      description: Format of the narrative
+      enum_values:
+        - text
+        - video
+        - audio
+        - interactive
+        - multimedia
+    - name: perspective
+      type: enum
+      required: false
+      description: Narrative perspective
+      enum_values:
+        - first_person
+        - third_person
+        - collective
+        - organizational
+    - name: tone
+      type: enum
+      required: false
+      description: Tone of the narrative
+      enum_values:
+        - inspirational
+        - informative
+        - analytical
+        - critical
+        - celebratory
+        - cautionary
+    - name: characters
+      type: array[object]
+      required: false
+      description: Key characters/actors
+    - name: organizations
+      type: array[string]
+      required: false
+      description: Organizations featured
+    - name: initiative
+      type: string
+      required: false
+      description: Related initiative
+    - name: project
+      type: string
+      required: false
+      description: Related project
+    - name: time_period
+      type: object
+      required: false
+      description: Time period covered
+    - name: locations
+      type: array[string]
+      required: false
+      description: Geographic settings
+    - name: outcomes
+      type: array[string]
+      required: false
+      description: Outcomes described
+    - name: impacts
+      type: array[string]
+      required: false
+      description: Impacts described
+    - name: lessons
+      type: array[string]
+      required: false
+      description: Lessons learned
+    - name: challenges
+      type: array[string]
+      required: false
+      description: Challenges described
+    - name: call_to_action
+      type: string
+      required: false
+      description: Call to action if applicable
+    - name: media
+      type: array[string]
+      required: false
+      description: Associated media
+    - name: citations
+      type: array[string]
+      required: false
+      description: References and citations
+    - name: related_narratives
+      type: array[string]
+      required: false
+      description: Related narratives
+    - name: audience
+      type: array[string]
+      required: false
+      description: Target audience
+    - name: purpose
+      type: enum
+      required: false
+      description: Purpose of the narrative
+      enum_values:
+        - awareness
+        - mobilization
+        - education
+        - advocacy
+        - documentation
+        - inspiration
+        - reflection
+    - name: language
+      type: string
+      required: false
+      description: ISO 639-1 language code
+    - name: translations
+      type: array[string]
+      required: false
+      description: Available translations
+    - name: visibility
+      type: enum
+      required: false
+      description: Visibility level
+      enum_values:
+        - public
+        - private
+        - restricted
+    - name: author
+      type: string
+      required: false
+      description: Author of the narrative
+    - name: verified
+      type: boolean
+      required: false
+      description: Whether the narrative has been verified
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
+    - name: published_at
+      type: datetime
+      required: false
+      description: Publication timestamp
 validation_rules:
   - field: name
     rule: min_length

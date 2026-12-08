@@ -43,10 +43,10 @@ scales:
       - Behavioral change consistency
       - Self-reported sense of agency and purpose
     related_rdgs:
-      - rdg-1-foundations-of-human-development
-      - rdg-2-trauma-informed-societies
-      - rdg-3-inner-development-competencies
-      - rdg-30-planetary-stewardship-identity
+      - RDG01
+      - RDG02
+      - RDG03
+      - RDG30
     functions_involved:
       - education-training
       - healthcare-provision
@@ -84,10 +84,10 @@ scales:
       - Social capital measurements
       - Community resilience assessments
     related_rdgs:
-      - rdg-11-bioregional-governance
-      - rdg-20-polycentric-and-participatory-governance
-      - rdg-22-peacebuilding-and-conflict-transformation
-      - rdg-12-urban-rural-ecological-integration
+      - RDG11
+      - RDG20
+      - RDG22
+      - RDG12
     functions_involved:
       - community-organizing
       - education-training
@@ -126,10 +126,10 @@ scales:
       - Regional economic resilience scores
       - Biodiversity corridor connectivity
     related_rdgs:
-      - rdg-11-bioregional-governance
-      - rdg-10-water-cycle-and-watershed-integrity
-      - rdg-8-biodiversity-and-habitat-restoration
-      - rdg-9-regenerative-food-and-soil-systems
+      - RDG11
+      - RDG10
+      - RDG08
+      - RDG09
     functions_involved:
       - policy-advocacy
       - infrastructure-deployment
@@ -169,10 +169,10 @@ scales:
       - Institutional trust surveys
       - National renewable energy percentages
     related_rdgs:
-      - rdg-19-transparent-and-accountable-institutions
-      - rdg-21-equity-and-structural-inclusion
-      - rdg-24-feedback-based-policy-learning
-      - rdg-13-basic-needs-security
+      - RDG19
+      - RDG21
+      - RDG24
+      - RDG13
     functions_involved:
       - policy-advocacy
       - technology-governance
@@ -212,10 +212,10 @@ scales:
       - Existential risk assessments
       - Global wellbeing measures
     related_rdgs:
-      - rdg-25-existential-risk-reduction
-      - rdg-27-global-early-warning-and-foresight-systems
-      - rdg-28-integrated-inner-outer-metrics
-      - rdg-30-planetary-stewardship-identity
+      - RDG25
+      - RDG27
+      - RDG28
+      - RDG30
     functions_involved:
       - policy-advocacy
       - technology-governance

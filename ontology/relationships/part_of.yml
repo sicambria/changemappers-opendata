@@ -8,15 +8,10 @@ allowed_from:
   - Initiative
   - Organization
   - Project
-  - Activity
-  - Movement
 
 allowed_to:
   - Initiative
   - Organization
-  - Network
-  - Movement
-  - Coalition
 
 properties:
   role:

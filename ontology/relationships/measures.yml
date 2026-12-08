@@ -7,15 +7,12 @@ source: changemappers.org
 allowed_from:
   - Indicator
   - Metric
-  - Assessment
-  - Index
+  - Methodology
 
 allowed_to:
   - Impact
   - Outcome
-  - Progress
-  - Change
-  - Goal
+  - Transition
 
 properties:
   measurement_frequency:

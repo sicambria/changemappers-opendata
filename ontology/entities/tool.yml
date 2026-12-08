@@ -41,6 +41,8 @@ schema:
         - visualization
         - collaboration
         - documentation
+        - knowledge_research
+        - privacy_security
     - name: url
       type: string
       required: false
@@ -86,6 +88,82 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: website
+      type: string
+      required: false
+      description: Website URL
+    - name: documentation_url
+      type: string
+      required: false
+      description: Documentation URL
+    - name: repository_url
+      type: string
+      required: false
+      description: Source code repository URL
+    - name: license
+      type: string
+      required: false
+      description: License type
+    - name: platforms
+      type: array[string]
+      required: false
+      description: Supported platforms
+    - name: features
+      type: array[string]
+      required: false
+      description: Key features
+    - name: integration_capabilities
+      type: array[string]
+      required: false
+      description: Integration capabilities
+    - name: related_tools
+      type: array[string]
+      required: false
+      description: Related tools
+    - name: related_patterns
+      type: array[string]
+      required: false
+      description: Patterns that use this tool
+    - name: related_methods
+      type: array[string]
+      required: false
+      description: Methodologies that use this tool
+    - name: projects_using
+      type: array[string]
+      required: false
+      description: Projects using this tool
+    - name: skills_required
+      type: array[string]
+      required: false
+      description: Skills required to use this tool
+    - name: domains
+      type: array[string]
+      required: false
+      description: Domains where applicable
+    - name: maintainer
+      type: string
+      required: false
+      description: Organization maintaining the tool
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

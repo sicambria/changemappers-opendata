@@ -49,6 +49,86 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: domain_id
+      type: string
+      required: true
+      description: Parent domain
+    - name: parent_subdomain
+      type: string
+      required: false
+      description: Parent subdomain if nested
+    - name: child_subdomains
+      type: array[string]
+      required: false
+      description: Child subdomains
+    - name: related_subdomains
+      type: array[string]
+      required: false
+      description: Related subdomains
+    - name: causes
+      type: array[string]
+      required: false
+      description: Causes in this subdomain
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Initiatives in this subdomain
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects in this subdomain
+    - name: organizations
+      type: array[string]
+      required: false
+      description: Organizations working in this subdomain
+    - name: actors
+      type: array[string]
+      required: false
+      description: Actors working in this subdomain
+    - name: topics
+      type: array[string]
+      required: false
+      description: Topics within this subdomain
+    - name: indicators
+      type: array[string]
+      required: false
+      description: Indicators for this subdomain
+    - name: taxonomy_code
+      type: string
+      required: false
+      description: Taxonomy code from changemappers.org
+    - name: order
+      type: integer
+      required: false
+      description: Display order
+    - name: icon
+      type: string
+      required: false
+      description: Icon identifier
+    - name: color
+      type: string
+      required: false
+      description: Color code
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length

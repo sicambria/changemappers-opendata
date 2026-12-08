@@ -172,16 +172,20 @@ All data must include sources:
 
 ### Validation
 
-All data is validated against JSON schemas in `schemas/`. Validation is automated in our CI pipeline.
+All data is validated in CI against the JSON Schemas in `schemas/`, the relationship rules in `ontology/relationships/` and the RDG taxonomy.
 
 To validate locally:
 ```bash
-# Using Python
-python scripts/validate.py data/entities/
-
-# Using Node.js
-npm run validate
+pip install -r requirements.txt
+python scripts/validate.py
 ```
+
+### Where to make a change
+
+- **Content that comes from the Changemappers app** (anything under `data/upstream/changemappers/`, and the entities built from it): propose the change in the Changemappers application, then re-run `scripts/sync_upstream.py`. Files in the mirror must stay byte-identical to upstream; CI checks this.
+- **Datasets maintained here** (`data/sources/`): edit the source file, then run `python scripts/build_entities.py`.
+- **Ontology changes**: edit `ontology/entities/<type>.yml` and `schemas/entities/<type>.schema.json` together; CI fails when their fields, required fields or enums disagree. For relationships, edit the YAML and run `python scripts/generate_relationship_schemas.py --fix`.
+- Never edit generated files (`data/entities/`, `data/relationships/`, `catalog/`, `ontology/taxonomies/domains.yml`, `ontology/taxonomies/rdg.skos.jsonld`, `docs/taxonomies/domains.md`) by hand.
 
 ---
 

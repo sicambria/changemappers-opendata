@@ -88,6 +88,70 @@ schema:
       type: string
       required: false
       description: Data source
+    - name: source_record_id
+      type: string
+      required: false
+      description: Identifier inside the source dataset
+    - name: extensions
+      type: object
+      required: false
+      description: Unmodelled source fields kept verbatim
+    - name: slug
+      type: string
+      required: true
+      description: URL-friendly identifier
+    - name: founded_date
+      type: date
+      required: false
+      description: Date the organization was founded
+    - name: contact
+      type: object
+      required: false
+      description: Contact information
+    - name: locations
+      type: array[string]
+      required: false
+      description: Geographic locations where the organization operates
+    - name: sectors
+      type: array[string]
+      required: false
+      description: Sectors the organization operates in
+    - name: initiatives
+      type: array[string]
+      required: false
+      description: Initiatives the organization leads or participates in
+    - name: projects
+      type: array[string]
+      required: false
+      description: Projects the organization is involved in
+    - name: members
+      type: array[string]
+      required: false
+      description: Actor members of the organization
+    - name: parent_organization
+      type: string
+      required: false
+      description: Parent organization ID if this is a subsidiary
+    - name: child_organizations
+      type: array[string]
+      required: false
+      description: Child/subsidiary organizations
+    - name: partners
+      type: array[string]
+      required: false
+      description: Partner organizations
+    - name: funding_sources
+      type: array[object]
+      required: false
+      description: Sources of funding
+    - name: tags
+      type: array[string]
+      required: false
+      description: Freeform tags
+    - name: metadata
+      type: object
+      required: false
+      description: Additional metadata
 validation_rules:
   - field: name
     rule: min_length
