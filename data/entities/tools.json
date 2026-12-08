@@ -12,7 +12,7 @@
     "sources": [
       "opendata:data/sources/open_source_tools.json"
     ],
-    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
+    "upstream_commit": "a570dc3b6e978bcc5e45b9471df6b8052d150b16",
     "record_count": 48,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"

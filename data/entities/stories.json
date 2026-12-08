@@ -12,7 +12,7 @@
     "sources": [
       "opendata:data/sources/systemic-change-stories.json"
     ],
-    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
+    "upstream_commit": "a570dc3b6e978bcc5e45b9471df6b8052d150b16",
     "record_count": 47,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -51,7 +51,7 @@
       "result": "A 15-year ban on commercial felling in the region, fundamentally shifting Indian environmental policy.",
       "extensions": {
         "country": "India",
-        "patternsUsed": "#43 (Physical Obstruction), #88 (Tree Sitting), #140 (Neighborhood Watch for Infrastructure)."
+        "patternsUsed": "#43 (Physical Obstruction), #88 (Tree Sitting), #166 (Neighborhood Watch for Infrastructure)."
       }
     },
     {
@@ -555,7 +555,7 @@
       "result": "Forced the government to hold multiparty elections, heavily breaking the single-party monopoly, though Biya ultimately retained power through deeply flawed elections.",
       "extensions": {
         "country": "Cameroon",
-        "patternsUsed": "#27 (General Strikes), #107 (Community Mobility Slowdowns), #20 (Producers' Boycotts)."
+        "patternsUsed": "#27 (General Strikes), #167 (Community Mobility Slowdowns), #20 (Producers' Boycotts)."
       }
     },
     {
@@ -591,7 +591,7 @@
       "result": "Their relentless, highly visible sorrow shattered the junta's domestic and international legitimacy, eventually leading to the fall of the dictatorship.",
       "extensions": {
         "country": "Argentina",
-        "patternsUsed": "#13 (Community Vigils), #7 (Wearable Symbols), #12 (Invisible/Silent Theater)."
+        "patternsUsed": "#13 (Community Vigils), #7 (Wearable Symbols), #171 (Silent Theater)."
       }
     },
     {
@@ -627,7 +627,7 @@
       "result": "Managed to sustain community organizing and delay some mining expansions in a profoundly authoritarian context where direct protest meant death.",
       "extensions": {
         "country": "Zimbabwe (early 2000s)",
-        "patternsUsed": "#42 (The Pray-in), #141 (Strategic Cultural Deference)."
+        "patternsUsed": "#42 (The Pray-in), #168 (Strategic Cultural Deference)."
       }
     },
     {
@@ -699,7 +699,7 @@
       "result": "Established and defended a functioning, multi-ethnic, feminist democratic society of millions in the middle of a brutal warzone.",
       "extensions": {
         "country": "Syria",
-        "patternsUsed": "#51 (Community Assemblies/Communes), #60 (Alternative Economies), #142 (Constitutional Prefiguration)."
+        "patternsUsed": "#51 (Community Assemblies/Communes), #60 (Alternative Economies), #169 (Constitutional Prefiguration)."
       }
     },
     {
@@ -735,7 +735,7 @@
       "result": "One of the first mass public demonstrations by Black Americans, deeply shocking the white public with its discipline and establishing a foundational tactic for the civil rights movement.",
       "extensions": {
         "country": "USA",
-        "patternsUsed": "#16 (Neighborhood Marches), #12 (Invisible / Silent Theater)."
+        "patternsUsed": "#16 (Neighborhood Marches), #171 (Silent Theater)."
       }
     },
     {
@@ -771,7 +771,7 @@
       "result": "Completely defused police aggression, made it impossible for media to portray protesters as violent rioters, and broke the tension of terrifying standoffs with humor.",
       "extensions": {
         "country": "UK / Global (2003–Present)",
-        "patternsUsed": "#14 (Guerrilla Theater), #11 (Washable Paint / Costumes), #141 (Strategic Deflection)."
+        "patternsUsed": "#14 (Guerrilla Theater), #11 (Washable Paint / Costumes), #170 (Strategic Deflection)."
       }
     },
     {

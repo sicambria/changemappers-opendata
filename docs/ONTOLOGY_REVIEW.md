@@ -1,6 +1,6 @@
 # Ontology and Repository Review
 
-**Date:** 2026-12-08, updated 2026-12-09 · **Releases:** 1.2.0 and 2.0.0 · **Upstream:** changemappers @ `f50bd0a`
+**Date:** 2026-12-08, updated 2026-12-09 · **Releases:** 1.2.0 and 2.0.0 · **Upstream:** changemappers @ `a570dc3`
 
 This review compares the modelling approach and repository structure with current practice for open knowledge graphs. Section 2 lists what release 1.2.0 fixed. Section 3 lists the gaps the review found next, and section 4 records how release 2.0.0 addressed each of them. Section 5 lists what remains open.
 
@@ -67,18 +67,21 @@ The app's own content catalog (`docs/data/*/causes.json`) still uses the older R
 | 3.3 Classifications as types | The 7 concept-like entity types were removed. RDG goals and domains, functions and scales are SKOS concept schemes, referenced by id in JSON and by concept IRI in RDF. Functions and scales stay opendata-only for now; `function_ids` (Initiative, Organization) and `scale_id` (Initiative) can refer to them. |
 | 3.4 Competency questions | 14 questions in `ontology/competency/questions.yaml`, run in CI as SPARQL ([list](COMPETENCY_QUESTIONS.md)). Ten are answered today. Four are marked as gaps, which makes the next relationships to populate explicit: `addresses` and `implements` for initiatives, `scale_id`, organizations with `collaborates_with`, and `requires` from tactics to skills. |
 | 3.5 Multilingual records | Records keep English in their fields and other locales under `translations`. In RDF these become language-tagged literals, and the SHACL shapes allow one value per language. Coverage: causes and patterns (es, hu), skills (134 with es and hu), initiatives and events (es). |
-| 3.7 Source data quality | "Invisible/Silent Theater" now resolves to Invisible Theater (2 more links). The other 5 story references cite tactics that are not in the catalog (#107, #140–#142 with other names) and stay unlinked. The three duplicate patterns are linked with `relates_to`. `examples/` validates in CI. The `geo/` layers referenced no published record and moved to `examples/geo/`. The hand-written `docs/entities/` pages were replaced by generated ones. |
+| 3.6 Upstream naming drift | Measured: for 28 of 30 goals the content record describes a different goal than the canonical taxonomy under the same id, which is more than a naming issue. [docs/upstream/rdg-title-drift.md](upstream/rdg-title-drift.md) lists them, regenerates on every sync, and proposes the steps for the app. |
+| 3.7 Source data quality | All 146 story → tactic references link. The seven mismatches cited tactics missing from the local catalog, so six were added (#166–#171) and the citations corrected; the build now fails on any unresolved reference. The three duplicate patterns are linked with `relates_to`. `examples/` validates in CI. The `geo/` layers referenced no published record and moved to `examples/geo/`. The hand-written `docs/entities/` pages were replaced by generated ones. |
+| Hungarian initiatives | The Hungarian `initiatives.json` turned out to be a separate catalog, not a translation. It is now built as 21 initiatives and 20 events of its own. |
 | Structure (old section 5) | `md/`, `research/` and `html/` moved into `docs/` and `visualizer/`. `datapackage.json` (Frictionless v2) accompanies the DCAT catalog. A weekly workflow checks for upstream drift. |
 
 ## 5. What remains open
 
+These items need someone outside this repository; [docs/upstream/](upstream/README.md) sets out the proposals for the app.
+
 - **Register the w3id redirect.** Submitting `w3id/.htaccess` to perma-id/w3id.org needs a maintainer's GitHub account. Until it is merged, the IRIs are stable but do not resolve.
 - **Upstream drift check needs a token.** The app repository is private, so the weekly workflow needs an `UPSTREAM_TOKEN` secret with read access; without it the workflow skips.
-- **Upstream naming drift (3.6)** belongs in the app.
-- **Populate the gap competency questions.** They need real records for organizations, locations and initiatives' links to causes and tactics, ideally from upstream.
-- **Hungarian initiatives and events.** The Hungarian `initiatives.json` is a different catalog from the English one, so its records are not matched as translations. Matching them needs a shared key upstream.
-- **Decide the future of functions and scales**: move them upstream into the app's taxonomy, or keep them here.
-- **Kept as they are, on purpose:** the learning program titled in Japanese keeps the slug `program-48` (from its source row), because a romanized slug would be a guess; a maintainer who reads Japanese can add one, with a crosswalk entry if the id changes. The event dated only "2026 April (expected)" has no `start_date`, because the schema needs a full date; the source text stays in `extensions`.
+- **RDG goal meanings (3.6)**: the app maintainers decide which description is authoritative for each id.
+- **Functions and scales**: maintained here until the app adopts them; the proposal says how.
+- **Populate the gap competency questions** with records from the app or contributors.
+- **Kept as they are, on purpose:** the learning program titled in Japanese keeps the slug `program-48` (from its source row), because a romanized slug would be a guess; a maintainer who reads Japanese can add one, with a crosswalk entry if the id changes. The event dated only "2026 April (expected)" has no `start_date`, because the schema needs a full date; the source text stays in `extensions`. Hungarian-catalog events with only estimated dates keep them in `extensions` for the same reason.
 
 ## References
 

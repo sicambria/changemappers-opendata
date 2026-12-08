@@ -10,10 +10,11 @@
     "entity_type": "initiative",
     "schema": "https://w3id.org/changemappers/schemas/entities/initiative.schema.json",
     "sources": [
-      "changemappers:docs/data/en/initiatives.json"
+      "changemappers:docs/data/en/initiatives.json",
+      "changemappers:docs/data/hu/initiatives.json"
     ],
-    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
-    "record_count": 62,
+    "upstream_commit": "a570dc3b6e978bcc5e45b9471df6b8052d150b16",
+    "record_count": 83,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
   },
@@ -920,7 +921,15 @@
       ],
       "extensions": {
         "region": "Tolna",
-        "city": "Nagyszékely"
+        "city": "Nagyszékely",
+        "ecovillage_catalog": {
+          "communityType": "NATURE_CONNECTED_ECO_HUB",
+          "city": "Nagyszékely",
+          "region": "Tolna",
+          "country": "Magyarország",
+          "latitude": 46.649,
+          "longitude": 18.532
+        }
       },
       "translations": {
         "es": {
@@ -1594,6 +1603,562 @@
           "name": "Comunidad de Energía Service Nonprofit Kft. (KESZ)",
           "description": "Red mentorizada por MTVSZ, promoviendo el intercambio de energía (SSE) a nivel de condominios y municipios."
         }
+      }
+    },
+    {
+      "id": "b2da9063-910a-5e2d-bca5-b8e7f245c5e2",
+      "slug": "galgafarm-galgahvz-kofalu",
+      "name": "Galgafarm / Galgahévíz Ökofalu",
+      "description": "An organic farming and intentional community in the Galga valley north of Budapest focused on biodynamic agriculture, community resilience, and ecological education.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "1",
+      "category": "regenerative_economic",
+      "tags": [
+        "organic farming",
+        "biodynamic agriculture",
+        "community resilience",
+        "ecological education"
+      ],
+      "extensions": {
+        "communityType": "REGENERATIVE_ECONOMIC",
+        "city": "Galgahévíz",
+        "region": "Pest",
+        "country": "Magyarország",
+        "latitude": 47.617,
+        "longitude": 19.567,
+        "foundingYear": 1993
+      }
+    },
+    {
+      "id": "0101ff29-e247-5c60-8365-d022ac585f8d",
+      "slug": "mag-magfalva-community",
+      "name": "MAG / Magfalva Community",
+      "description": "A Hungarian intentional community and seed-saving network focused on seed sovereignty, permaculture, and sustainable rural living.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "2",
+      "category": "regenerative_economic",
+      "tags": [
+        "seed saving",
+        "permaculture",
+        "sustainable agriculture",
+        "community living"
+      ],
+      "extensions": {
+        "communityType": "REGENERATIVE_ECONOMIC",
+        "city": "Magfalva",
+        "region": "Pest",
+        "country": "Magyarország",
+        "latitude": 47.3611,
+        "longitude": 19.5055,
+        "website": "https://magtar.hu/"
+      }
+    },
+    {
+      "id": "41af7bb6-2ed3-55e1-a5ce-38e92611a469",
+      "slug": "gmrszls-kofalu",
+      "name": "Gömörszőlős Ökofalu",
+      "description": "A sustainable-village development led by the Ecological Institute (Ökológiai Intézet) in a small northern Hungarian village, combining renewable energy, traditional crafts, and environmental education.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "3",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "renewable energy",
+        "environmental education",
+        "traditional crafts",
+        "sustainable village"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Gömörszőlős",
+        "region": "Borsod-Abaúj-Zemplén",
+        "country": "Magyarország",
+        "latitude": 48.383,
+        "longitude": 20.433,
+        "foundingYear": 1993,
+        "website": "https://ecolinst.hu"
+      }
+    },
+    {
+      "id": "ba25424b-4a8e-5888-8606-1a636dbb40ed",
+      "slug": "agostyn-goston-liget-kofalu",
+      "name": "Agostyán / Ágoston-liget Ökofalu",
+      "description": "A pioneer Hungarian ecovillage tied to the Natural Lifestyle Foundation (Természetes Életmód Alapítvány) and the Ágoston-liget arboretum, focused on natural building, organic gardening, and nature-based living near Tata.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "4",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "natural building",
+        "organic gardening",
+        "arboretum",
+        "sustainable living"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Agostyán",
+        "region": "Komárom-Esztergom",
+        "country": "Magyarország",
+        "latitude": 47.6634,
+        "longitude": 18.4009,
+        "foundingYear": 1995
+      }
+    },
+    {
+      "id": "99dedb80-89e8-5934-961d-3e2cc7a4d803",
+      "slug": "cserdi-kzssgi-program",
+      "name": "Cserdi Közösségi Program",
+      "description": "A Roma village-renewal and social-regeneration project in Baranya built on community agriculture, self-sufficiency, and empowerment, internationally recognized as a rural regeneration model.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "6",
+      "category": "inclusive_support_network",
+      "tags": [
+        "social regeneration",
+        "community agriculture",
+        "Roma empowerment",
+        "self-sufficiency"
+      ],
+      "extensions": {
+        "communityType": "INCLUSIVE_SUPPORT_NETWORK",
+        "city": "Cserdi",
+        "region": "Baranya",
+        "country": "Magyarország",
+        "latitude": 46.07,
+        "longitude": 18.05,
+        "foundingYear": 2011
+      }
+    },
+    {
+      "id": "d6a31eb6-236a-542b-9f42-788fe344a939",
+      "slug": "rozsly-nfenntart-falu",
+      "name": "Rozsály Önfenntartó Falu",
+      "description": "A self-sustaining village regeneration model in Szabolcs-Szatmár-Bereg built on local food production and a public-work-based local economy.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "7",
+      "category": "regenerative_economic",
+      "tags": [
+        "local food systems",
+        "local economy",
+        "self-sufficiency",
+        "rural regeneration"
+      ],
+      "extensions": {
+        "communityType": "REGENERATIVE_ECONOMIC",
+        "city": "Rozsály",
+        "region": "Szabolcs-Szatmár-Bereg",
+        "country": "Magyarország",
+        "latitude": 47.9,
+        "longitude": 22.87
+      }
+    },
+    {
+      "id": "0457a9cd-243a-5768-89d8-bc3d1ae488d5",
+      "slug": "mandala-kofalu",
+      "name": "Mandala Ökofalu",
+      "description": "A permaculture-focused ecovillage and learning community in Somogy county practicing natural building and regenerative land use.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "8",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "permaculture",
+        "natural building",
+        "regenerative land use",
+        "community living"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Kisbárapáti",
+        "region": "Somogy",
+        "country": "Magyarország",
+        "latitude": 46.55,
+        "longitude": 17.8
+      }
+    },
+    {
+      "id": "9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7",
+      "slug": "nyim-kokzssg",
+      "name": "Nyim Ökoközösség",
+      "description": "A small intentional eco-community in a Somogy village centered on a community house, permaculture gardening, and sustainable rural living.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "9",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "permaculture",
+        "community living",
+        "sustainable agriculture",
+        "rural revitalization"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Nyim",
+        "region": "Somogy",
+        "country": "Magyarország",
+        "latitude": 46.78,
+        "longitude": 18.05
+      }
+    },
+    {
+      "id": "75a62502-025b-52a4-912a-f79cb8aa5cde",
+      "slug": "findhorn-foundation",
+      "name": "Findhorn Foundation",
+      "description": "One of the world's most celebrated spiritual ecovillages, founded in 1962 on the Moray coast of Scotland, blending spiritual practice with ecological living and education. A GEN flagship and UN-recognized model of sustainability.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "10",
+      "category": "spiritual_haven",
+      "tags": [
+        "spiritual practice",
+        "ecovillage living",
+        "sustainability education",
+        "community living"
+      ],
+      "extensions": {
+        "communityType": "SPIRITUAL_HAVEN",
+        "city": "Forres",
+        "region": "Moray, Scotland",
+        "country": "United Kingdom",
+        "latitude": 57.658,
+        "longitude": -3.627,
+        "foundingYear": 1962,
+        "website": "https://www.findhorn.org"
+      }
+    },
+    {
+      "id": "412e3550-9b99-540c-a070-2872a5e1b275",
+      "slug": "tamera",
+      "name": "Tamera",
+      "description": "A peace research village and healing biotope in southern Portugal developing models for sustainable coexistence, water retention landscapes, and nonviolent conflict resolution.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "11",
+      "category": "healing_sanctuary",
+      "tags": [
+        "peace research",
+        "water retention",
+        "regenerative landscapes",
+        "community healing"
+      ],
+      "extensions": {
+        "communityType": "HEALING_SANCTUARY",
+        "city": "Colos",
+        "region": "Alentejo",
+        "country": "Portugal",
+        "latitude": 37.614,
+        "longitude": -8.631,
+        "foundingYear": 1995,
+        "website": "https://www.tamera.org"
+      }
+    },
+    {
+      "id": "d8f8f63f-5e4d-54ca-86a7-e601983f1f24",
+      "slug": "kodorf-sieben-linden",
+      "name": "Ökodorf Sieben Linden",
+      "description": "A well-established German ecovillage of around 150 residents practicing low-impact living with straw-bale construction, permaculture, and consensus governance. A flagship of GEN Europe.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "12",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "straw-bale building",
+        "permaculture",
+        "low-impact living",
+        "consensus governance"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Poppau (Beetzendorf)",
+        "region": "Saxony-Anhalt",
+        "country": "Germany",
+        "latitude": 52.715,
+        "longitude": 11.166,
+        "foundingYear": 1997,
+        "website": "https://siebenlinden.org"
+      }
+    },
+    {
+      "id": "2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e",
+      "slug": "damanhur",
+      "name": "Damanhur",
+      "description": "A spiritual eco-society and federation of communities in the Italian Alpine foothills, renowned for its hand-carved underground Temples of Humankind and its blend of art, spirituality, and sustainable living.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "13",
+      "category": "spiritual_haven",
+      "tags": [
+        "spiritual practice",
+        "art",
+        "sustainable living",
+        "alternative currency"
+      ],
+      "extensions": {
+        "communityType": "SPIRITUAL_HAVEN",
+        "city": "Vidracco",
+        "region": "Piedmont",
+        "country": "Italy",
+        "latitude": 45.48,
+        "longitude": 7.79,
+        "foundingYear": 1975,
+        "website": "https://www.damanhur.it"
+      }
+    },
+    {
+      "id": "cdf1e037-9194-554d-a6fb-e468e47ee3d1",
+      "slug": "auroville",
+      "name": "Auroville",
+      "description": "An international township of around 3,500 residents from 60+ nations near Pondicherry, dedicated to human unity and conscious living per the vision of Sri Aurobindo and The Mother. A UNESCO-supported model for sustainable development.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "14",
+      "category": "visionary_model_city",
+      "tags": [
+        "human unity",
+        "sustainable development",
+        "afforestation",
+        "conscious living"
+      ],
+      "extensions": {
+        "communityType": "VISIONARY_MODEL_CITY",
+        "city": "Auroville",
+        "region": "Tamil Nadu",
+        "country": "India",
+        "latitude": 11.9342,
+        "longitude": 79.8071,
+        "foundingYear": 1968,
+        "website": "https://www.auroville.org"
+      }
+    },
+    {
+      "id": "7721884a-835a-5ffb-a336-25b40881cac6",
+      "slug": "schloss-tempelhof",
+      "name": "Schloss Tempelhof",
+      "description": "A fast-growing ecovillage community of 150+ adults and children on a historic castle estate in southern Germany, practicing permaculture, nonviolent communication, and sociocracy.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "15",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "permaculture",
+        "nonviolent communication",
+        "sociocracy",
+        "community living"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Kreßberg",
+        "region": "Baden-Württemberg",
+        "country": "Germany",
+        "latitude": 49.072,
+        "longitude": 10.181,
+        "foundingYear": 2010,
+        "website": "https://www.schloss-tempelhof.de"
+      }
+    },
+    {
+      "id": "1348da26-2a89-5ac2-acd0-11ab2bf6236d",
+      "slug": "zegg",
+      "name": "ZEGG",
+      "description": "The Centre for Experimental Cultural Design near Berlin, a pioneering community known for developing the ZEGG Forum method and integrating ecology, community, and conscious relationships.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "16",
+      "category": "knowledge_hub",
+      "tags": [
+        "community building",
+        "ZEGG Forum",
+        "ecology",
+        "conscious relationships"
+      ],
+      "extensions": {
+        "communityType": "KNOWLEDGE_HUB",
+        "city": "Bad Belzig",
+        "region": "Brandenburg",
+        "country": "Germany",
+        "latitude": 52.14,
+        "longitude": 12.592,
+        "foundingYear": 1991,
+        "website": "https://www.zegg.de"
+      }
+    },
+    {
+      "id": "81e56d12-7d9a-596e-b6b6-ec64aa5765aa",
+      "slug": "longo-ma",
+      "name": "Longo Maï",
+      "description": "A network of self-managed cooperative farming communities spanning France, Switzerland, Austria, and beyond, founded after May 1968 to build rural autonomy through organic farming, crafts, and political solidarity.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "17",
+      "category": "egalitarian_living",
+      "tags": [
+        "cooperative farming",
+        "self-management",
+        "traditional crafts",
+        "political solidarity"
+      ],
+      "extensions": {
+        "communityType": "EGALITARIAN_LIVING",
+        "city": "Limans",
+        "region": "Provence-Alpes-Côte d'Azur",
+        "country": "France",
+        "latitude": 43.95,
+        "longitude": 5.78,
+        "foundingYear": 1973,
+        "website": "https://www.prolongomai.ch"
+      }
+    },
+    {
+      "id": "ca35cada-a67c-500b-82b3-5b8bed578fbf",
+      "slug": "lakabe",
+      "name": "Lakabe",
+      "description": "One of Spain's oldest and most influential ecovillages, an abandoned medieval hamlet in the Navarrese Pyrenees revived in 1980 and known for self-sufficiency, renewable energy, and communal economy.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "18",
+      "category": "egalitarian_living",
+      "tags": [
+        "self-sufficiency",
+        "renewable energy",
+        "communal economy",
+        "permaculture"
+      ],
+      "extensions": {
+        "communityType": "EGALITARIAN_LIVING",
+        "city": "Lakabe (Arce/Artzibar)",
+        "region": "Navarre",
+        "country": "Spain",
+        "latitude": 42.9,
+        "longitude": -1.48,
+        "foundingYear": 1980
+      }
+    },
+    {
+      "id": "ec868f69-bad6-504a-85b6-ef640e420cfc",
+      "slug": "lebensgarten-steyerberg",
+      "name": "Lebensgarten Steyerberg",
+      "description": "A spiritual-ecological community in a former munitions-factory complex in Lower Saxony, one of Germany's first ecovillages and a founding member of GEN, integrating holistic health and ecological building.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "19",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "holistic health",
+        "ecological building",
+        "community living",
+        "spiritual practice"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Steyerberg",
+        "region": "Lower Saxony",
+        "country": "Germany",
+        "latitude": 52.57,
+        "longitude": 9.03,
+        "foundingYear": 1985,
+        "website": "https://www.lebensgarten.de"
+      }
+    },
+    {
+      "id": "c956adb7-92e0-53c4-88b2-92e2577a30da",
+      "slug": "kibbutz-lotan",
+      "name": "Kibbutz Lotan",
+      "description": "An ecological kibbutz of the Reform Jewish movement in the Arava Desert, internationally known for its permaculture centre and mud-brick eco-campus. A GEN member and frequent host of ecovillage gatherings.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "20",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "permaculture",
+        "desert ecology",
+        "natural building",
+        "ecotourism"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Kibbutz Lotan",
+        "region": "Southern District (Arava)",
+        "country": "Israel",
+        "latitude": 30.866,
+        "longitude": 35.066,
+        "foundingYear": 1983,
+        "website": "https://www.kibbutzlotan.com"
+      }
+    },
+    {
+      "id": "cb2986fc-723c-52db-a26c-a875f6c0a15b",
+      "slug": "torri-superiore",
+      "name": "Torri Superiore",
+      "description": "A restored medieval hamlet in the Maritime Alps near the French-Italian border housing an ecovillage focused on ecological restoration, permaculture, and intercultural exchange. A GEN Europe member.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "21",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "ecological restoration",
+        "permaculture",
+        "intercultural exchange",
+        "ecotourism"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Ventimiglia",
+        "region": "Liguria",
+        "country": "Italy",
+        "latitude": 43.833,
+        "longitude": 7.567,
+        "foundingYear": 1989,
+        "website": "https://www.torri-superiore.org"
+      }
+    },
+    {
+      "id": "e335d72c-f33c-5329-a25d-08a2e8b01ea2",
+      "slug": "crystal-waters",
+      "name": "Crystal Waters",
+      "description": "The world's first permaculture-designed ecovillage, in the Sunshine Coast hinterland of Queensland, a UN-awarded landmark in intentional community and sustainable land-use planning.",
+      "created_at": "2026-06-23T00:14:36+02:00",
+      "updated_at": "2026-06-23T00:14:36+02:00",
+      "source": "changemappers:docs/data/hu/initiatives.json",
+      "source_record_id": "22",
+      "category": "nature_connected_eco_hub",
+      "tags": [
+        "permaculture",
+        "sustainable land use",
+        "ecovillage design",
+        "community living"
+      ],
+      "extensions": {
+        "communityType": "NATURE_CONNECTED_ECO_HUB",
+        "city": "Conondale (near Maleny)",
+        "region": "Queensland",
+        "country": "Australia",
+        "latitude": -26.768,
+        "longitude": 152.861,
+        "foundingYear": 1987,
+        "website": "https://crystalwaters.org.au"
       }
     }
   ]

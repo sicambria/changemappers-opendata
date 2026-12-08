@@ -17,10 +17,12 @@ The repository contains:
 
 - **An ontology** written in [LinkML](https://linkml.io/) (`ontology/schema/`): 28 entity types and 20 relationship types. JSON Schemas, a JSON-LD context, SHACL shapes, OWL and the [class reference](docs/ontology/README.md) are all generated from it.
 - **Classification schemes as SKOS**: the RDG taxonomy (5 domains, 30 goals), organizational functions and scales (`ontology/taxonomies/`).
-- **915 entity records** across 11 populated types, 141 story→pattern and 3 pattern→pattern relationships (`data/entities/`, `data/relationships/`), with Spanish and Hungarian names where upstream provides them.
+- **962 entity records** across 11 populated types, 146 story→pattern and 3 pattern→pattern relationships (`data/entities/`, `data/relationships/`), with Spanish and Hungarian names where upstream provides them.
 - **A knowledge graph**: every record as RDF (`data/rdf/changemappers.nt`), validated against the SHACL shapes and queried by [competency questions](docs/COMPETENCY_QUESTIONS.md).
 - **A byte-identical mirror** of the Changemappers application's content datasets in English, Spanish and Hungarian (`data/upstream/changemappers/`).
 - **A DCAT catalog** (`catalog/datasets.jsonld`) and a **Frictionless Data Package** (`datapackage.json`), both with provenance.
+
+Some issues can only be fixed in the Changemappers app; [docs/upstream/](docs/upstream/README.md) collects them as proposals.
 
 Identifiers are persistent IRIs under `https://w3id.org/changemappers/` (registration is prepared in [`w3id/`](w3id/README.md)).
 
@@ -32,7 +34,8 @@ Identifiers are persistent IRIs under `https://w3id.org/changemappers/` (registr
 changemappers app (docs/data/<locale>/*.json, src/lib/taxonomy/index.ts)
         │  scripts/sync_upstream.py   (mirror at upstream HEAD + MANIFEST.json with commit and sha256)
         ▼
-data/upstream/changemappers/  ──►  ontology/taxonomies/{domains.yml, rdg.skos.jsonld}, ontology/schema/rdg.yaml
+data/upstream/changemappers/  ──►  ontology/taxonomies/{domains.yml, rdg.skos.jsonld}, ontology/schema/rdg.yaml,
+                                   docs/upstream/rdg-title-drift.md
 
 ontology/schema/*.yaml  (LinkML: the single source of truth for the model)
         │  scripts/generate_artifacts.py
@@ -76,7 +79,7 @@ changemappers-opendata/
 │   ├── relationships/      # canonical relationship records (generated)
 │   ├── rdf/                # the same records as an RDF knowledge graph (generated)
 │   └── crosswalks/         # old → new identifier mappings between releases
-├── docs/                   # guides, data dictionary, class reference, competency questions, knowledge base
+├── docs/                   # guides, data dictionary, class reference, competency questions, proposals for the app
 ├── examples/               # invented records (and GeoJSON layers) showing the full model; not real data
 ├── ontology/
 │   ├── schema/             # LinkML ontology: the source of truth
@@ -98,10 +101,10 @@ changemappers-opendata/
 | Type | Records | Built from |
 |------|--------:|-----------|
 | [`cause`](data/entities/causes.json) | 50 | causes.json |
-| [`event`](data/entities/events.json) | 21 | initiatives.json |
+| [`event`](data/entities/events.json) | 41 | initiatives.json (en, and the separate hu catalog) |
 | [`framework`](data/entities/frameworks.json) | 16 | metamodels.json |
-| [`initiative`](data/entities/initiatives.json) | 62 | initiatives.json |
-| [`pattern`](data/entities/patterns.json) | 265 | grassroots-change-patterns.json, power-patterns.json, systemic-change-patterns.json |
+| [`initiative`](data/entities/initiatives.json) | 83 | initiatives.json (en, and the separate hu catalog) |
+| [`pattern`](data/entities/patterns.json) | 271 | grassroots-change-patterns.json, power-patterns.json, systemic-change-patterns.json |
 | [`practice`](data/entities/practices.json) | 8 | practice-cards.json |
 | [`program`](data/entities/programs.json) | 63 | learning-programs.json |
 | [`skill`](data/entities/skills.json) | 300 | regenerative-skills.json |

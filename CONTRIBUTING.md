@@ -189,7 +189,7 @@ python scripts/check_competency.py
 - **Ontology changes**: edit the LinkML modules in `ontology/schema/` (`core.yaml` for shared slots, `entities/<type>.yaml`, `relationships.yaml`), then run `python scripts/generate_artifacts.py` and `python scripts/build_entities.py`. Reuse an existing slot or an established vocabulary term (schema.org, ORG, PROV, DCAT, SKOS) before minting a new one, and give every class and slot a description; `linkml-lint` runs in CI.
 - **Functions and scales**: edit `ontology/taxonomies/functions.yml` or `scales.yml`, then run `python scripts/generate_artifacts.py`.
 - **A new question the graph should answer**: add it to `ontology/competency/questions.yaml`. A question the data cannot answer yet is welcome too; mark it `gap` and say what would answer it.
-- Never edit generated files by hand: `schemas/`, `ontology/generated/`, `ontology/schema/rdg.yaml`, `ontology/schema/taxonomies.yaml`, `ontology/taxonomies/*.skos.jsonld`, `ontology/taxonomies/domains.yml`, `docs/ontology/`, `docs/taxonomies/domains.md`, `docs/COMPETENCY_QUESTIONS.md`, `data/entities/`, `data/relationships/`, `data/rdf/`, `catalog/` and `datapackage.json`. CI regenerates each one and fails if it differs.
+- Never edit generated files by hand: `schemas/`, `ontology/generated/`, `ontology/schema/rdg.yaml`, `ontology/schema/taxonomies.yaml`, `ontology/taxonomies/*.skos.jsonld`, `ontology/taxonomies/domains.yml`, `docs/ontology/`, `docs/taxonomies/domains.md`, `docs/upstream/rdg-title-drift.md`, `docs/COMPETENCY_QUESTIONS.md`, `data/entities/`, `data/relationships/`, `data/rdf/`, `catalog/` and `datapackage.json`. CI regenerates each one and fails if it differs.
 
 ---
 

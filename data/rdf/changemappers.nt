@@ -70,6 +70,19 @@
 <https://w3id.org/changemappers/id/00fdd1cb-8fa9-58b4-9893-5e137e54dd4b> <https://w3id.org/changemappers/ontology/source_record_id> "16" .
 <https://w3id.org/changemappers/id/00fdd1cb-8fa9-58b4-9893-5e137e54dd4b> <https://w3id.org/changemappers/ontology/start_date> "2025-11-24"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/changemappers/id/00fdd1cb-8fa9-58b4-9893-5e137e54dd4b> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://schema.org/description> "A Hungarian intentional community and seed-saving network focused on seed sovereignty, permaculture, and sustainable rural living." .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://schema.org/keywords> "community living" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://schema.org/keywords> "seed saving" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://schema.org/keywords> "sustainable agriculture" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://schema.org/name> "MAG / Magfalva Community" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <https://w3id.org/changemappers/ontology/category> "regenerative_economic" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <https://w3id.org/changemappers/ontology/slug> "mag-magfalva-community" .
+<https://w3id.org/changemappers/id/0101ff29-e247-5c60-8365-d022ac585f8d> <https://w3id.org/changemappers/ontology/source_record_id> "2" .
 <https://w3id.org/changemappers/id/0154d8d5-4bc1-50ef-8d09-02dd9a03df79> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/0154d8d5-4bc1-50ef-8d09-02dd9a03df79> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/0154d8d5-4bc1-50ef-8d09-02dd9a03df79> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -113,6 +126,18 @@
 <https://w3id.org/changemappers/id/017e0a64-a27e-50dd-8daa-dbc556f19dac> <https://w3id.org/changemappers/ontology/source_record_id> "27" .
 <https://w3id.org/changemappers/id/017e0a64-a27e-50dd-8daa-dbc556f19dac> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
 <https://w3id.org/changemappers/id/017e0a64-a27e-50dd-8daa-dbc556f19dac> <https://w3id.org/changemappers/ontology/type> "educational" .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <http://schema.org/description> "The 2027 edition of the biennial academic-practitioner conference on social innovation and systemic change co-organised by the ERUA university network; theme, location and exact dates estimated from prior editions." .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <http://schema.org/name> "SOCIN 2027 — Scientific Conference on Social Innovation" .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <http://schema.org/url> <https://erua-eui.eu/> .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/location> "Europe (host TBC)" .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/slug> "socin-2027-scientific-conference-on-social-innovation" .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/source_record_id> "20" .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/01f31172-2a96-5701-8a27-0f62c514281f> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/01f31172-2a96-5701-8a27-0f62c514281f> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/01f31172-2a96-5701-8a27-0f62c514281f> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -243,6 +268,19 @@
 <https://w3id.org/changemappers/id/03c92310-32c5-5423-8467-8c3dc6c78e50> <https://w3id.org/changemappers/ontology/slug> "adopt-a-politician" .
 <https://w3id.org/changemappers/id/03c92310-32c5-5423-8467-8c3dc6c78e50> <https://w3id.org/changemappers/ontology/source_record_id> "140" .
 <https://w3id.org/changemappers/id/03c92310-32c5-5423-8467-8c3dc6c78e50> <https://w3id.org/changemappers/ontology/type> "tactic" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://schema.org/description> "A permaculture-focused ecovillage and learning community in Somogy county practicing natural building and regenerative land use." .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://schema.org/keywords> "community living" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://schema.org/keywords> "natural building" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://schema.org/keywords> "regenerative land use" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://schema.org/name> "Mandala Ökofalu" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <https://w3id.org/changemappers/ontology/slug> "mandala-kofalu" .
+<https://w3id.org/changemappers/id/0457a9cd-243a-5768-89d8-bc3d1ae488d5> <https://w3id.org/changemappers/ontology/source_record_id> "8" .
 <https://w3id.org/changemappers/id/048108a8-05f0-5a4f-a0b7-ee3662d2d228> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/048108a8-05f0-5a4f-a0b7-ee3662d2d228> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/048108a8-05f0-5a4f-a0b7-ee3662d2d228> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -265,6 +303,7 @@
 <https://w3id.org/changemappers/id/04d20b4c-f2f0-5372-8e48-830bda086a51> <https://w3id.org/changemappers/ontology/source_record_id> "42" .
 <https://w3id.org/changemappers/id/04d20b4c-f2f0-5372-8e48-830bda086a51> <https://w3id.org/changemappers/ontology/summary> "The militarization of police at anti-globalization and anti-war protests, and the aggressive posturing of riot squads." .
 <https://w3id.org/changemappers/id/04d20b4c-f2f0-5372-8e48-830bda086a51> <https://w3id.org/changemappers/ontology/type> "case_study" .
+<https://w3id.org/changemappers/id/04d20b4c-f2f0-5372-8e48-830bda086a51> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> .
 <https://w3id.org/changemappers/id/04d20b4c-f2f0-5372-8e48-830bda086a51> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/43512030-4c7a-5536-a7da-3388713796d2> .
 <https://w3id.org/changemappers/id/04d20b4c-f2f0-5372-8e48-830bda086a51> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/8522e7c2-61f4-5b3e-8988-9f849f0203b2> .
 <https://w3id.org/changemappers/id/04d4cd0f-7d25-572a-b683-5b429060a569> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
@@ -288,6 +327,20 @@
 <https://w3id.org/changemappers/id/04da60d6-18e4-5b41-bf54-9e283cac82ac> <https://w3id.org/changemappers/ontology/slug> "pay-what-you-can-cafes" .
 <https://w3id.org/changemappers/id/04da60d6-18e4-5b41-bf54-9e283cac82ac> <https://w3id.org/changemappers/ontology/source_record_id> "111" .
 <https://w3id.org/changemappers/id/04da60d6-18e4-5b41-bf54-9e283cac82ac> <https://w3id.org/changemappers/ontology/type> "tactic" .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <http://schema.org/description> "Europe's largest annual ecovillage festival, hosted by Nature Community in Upper Palatinate Bavaria, gathering 800+ people from 40+ countries under the theme 'Dare to Trust'. Organised by GEN Europe." .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <http://schema.org/name> "European Ecovillage Gathering 2026 — Dare to Trust" .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <http://schema.org/url> <https://ecovillagegathering.org/> .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://w3id.org/changemappers/ontology/end_date> "2026-07-18"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://w3id.org/changemappers/ontology/location> "Schönsee, Germany" .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://w3id.org/changemappers/ontology/slug> "european-ecovillage-gathering-2026-dare-to-trust" .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://w3id.org/changemappers/ontology/source_record_id> "1" .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://w3id.org/changemappers/ontology/start_date> "2026-07-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
@@ -427,6 +480,20 @@
 <https://w3id.org/changemappers/id/06d986de-3c94-50bb-ac15-97e77dce1019> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/07785309-bf90-55f3-ba47-72479da54f20> .
 <https://w3id.org/changemappers/id/06d986de-3c94-50bb-ac15-97e77dce1019> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/4f54453f-ad68-5d72-ac32-ecc040e0bed2> .
 <https://w3id.org/changemappers/id/06d986de-3c94-50bb-ac15-97e77dce1019> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/fa54fdcf-b9c3-552c-9581-bf5376e3d7d8> .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <http://schema.org/description> "The 19th annual ECTN conference on regenerative, smart and resilient cultural tourism, culminating in the Destination of Sustainable Cultural Tourism Awards." .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <http://schema.org/name> "ECTN International Conference for Cultural & Sustainable Tourism 2026" .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <http://schema.org/url> <https://www.culturaltourism-network.eu/> .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <https://w3id.org/changemappers/ontology/end_date> "2026-09-26"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <https://w3id.org/changemappers/ontology/location> "Skiathos, Greece" .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <https://w3id.org/changemappers/ontology/slug> "ectn-international-conference-for-cultural-and-sustainable-tourism-2026" .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <https://w3id.org/changemappers/ontology/source_record_id> "13" .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <https://w3id.org/changemappers/ontology/start_date> "2026-09-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/0703ff67-7334-5f05-9373-49e4d231ab6d> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/0711eeed-b18e-58e6-8441-f3a59bffb9a5> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/0711eeed-b18e-58e6-8441-f3a59bffb9a5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/0711eeed-b18e-58e6-8441-f3a59bffb9a5> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -472,6 +539,20 @@
 <https://w3id.org/changemappers/id/07721336-80fa-5242-97b7-dad98c2924b9> <https://w3id.org/changemappers/ontology/slug> "potluck-assemblies" .
 <https://w3id.org/changemappers/id/07721336-80fa-5242-97b7-dad98c2924b9> <https://w3id.org/changemappers/ontology/source_record_id> "145" .
 <https://w3id.org/changemappers/id/07721336-80fa-5242-97b7-dad98c2924b9> <https://w3id.org/changemappers/ontology/type> "tactic" .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <http://schema.org/description> "A two-week hands-on Permaculture Design Certificate course at one of Europe's oldest and largest ecovillages, facilitated by Gaia Education certified instructors with a head/heart/hands approach." .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <http://schema.org/name> "Findhorn Permaculture Design Certificate (PDC) 2026" .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <http://schema.org/url> <https://www.gaiaeducation.org/permaculture-design-certificate-findhorn> .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <https://w3id.org/changemappers/ontology/end_date> "2026-08-16"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <https://w3id.org/changemappers/ontology/location> "Findhorn, Scotland, United Kingdom" .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <https://w3id.org/changemappers/ontology/slug> "findhorn-permaculture-design-certificate-pdc-2026" .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <https://w3id.org/changemappers/ontology/source_record_id> "6" .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <https://w3id.org/changemappers/ontology/start_date> "2026-08-03"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <https://w3id.org/changemappers/ontology/type> "training" .
+<https://w3id.org/changemappers/id/07723488-6360-580b-a744-21b0f265c2f5> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/07785309-bf90-55f3-ba47-72479da54f20> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/07785309-bf90-55f3-ba47-72479da54f20> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/07785309-bf90-55f3-ba47-72479da54f20> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -648,6 +729,20 @@
 <https://w3id.org/changemappers/id/0aac0cd7-3c87-5da6-93cc-640f7f4a7bbd> <https://w3id.org/changemappers/ontology/slug> "reverse-town-halls" .
 <https://w3id.org/changemappers/id/0aac0cd7-3c87-5da6-93cc-640f7f4a7bbd> <https://w3id.org/changemappers/ontology/source_record_id> "142" .
 <https://w3id.org/changemappers/id/0aac0cd7-3c87-5da6-93cc-640f7f4a7bbd> <https://w3id.org/changemappers/ontology/type> "tactic" .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <http://schema.org/description> "A self-organising, open-agenda weekend gathering of European permaculture practitioners at Afrinoon Permaculture farm (a registered EuPN Permahub), limited to ~38 participants for deep peer-to-peer learning and network weaving." .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <http://schema.org/name> "EuPN Permaculture Gathering — Afrinoon, Brittany" .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <http://schema.org/url> <https://gathering.permaculture-network.eu/> .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <https://w3id.org/changemappers/ontology/end_date> "2026-09-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <https://w3id.org/changemappers/ontology/location> "Priziac, Brittany, France" .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <https://w3id.org/changemappers/ontology/slug> "eupn-permaculture-gathering-afrinoon-brittany" .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <https://w3id.org/changemappers/ontology/source_record_id> "10" .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <https://w3id.org/changemappers/ontology/start_date> "2026-09-04"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/0af00f61-0242-5266-b3fa-5d481320561b> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/0b0b9ac0-da3b-5fc1-8a35-b82215271c3b> <http://purl.org/dc/terms/created> "2026-04-16T11:13:07+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/0b0b9ac0-da3b-5fc1-8a35-b82215271c3b> <http://purl.org/dc/terms/modified> "2026-04-16T11:13:07+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/0b0b9ac0-da3b-5fc1-8a35-b82215271c3b> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/power-patterns.json" .
@@ -962,6 +1057,20 @@
 <https://w3id.org/changemappers/id/125dd0c5-9a2c-578f-a82c-456d7c61fc73> <https://w3id.org/changemappers/ontology/source_record_id> "288" .
 <https://w3id.org/changemappers/id/125dd0c5-9a2c-578f-a82c-456d7c61fc73> <https://w3id.org/changemappers/ontology/sub_category> "Carbon Governance" .
 <https://w3id.org/changemappers/id/125dd0c5-9a2c-578f-a82c-456d7c61fc73> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <http://schema.org/description> "The 5th International Transition Design Conference, co-organised by TEC de Monterrey, University of Palermo and Carnegie Mellon, bringing together academics and practitioners in systems-change, design and regenerative futures." .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <http://schema.org/name> "Transition Design Conference 2026 — Weaving Regenerative Futures" .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <http://schema.org/url> <https://transitiondesigninstitute.net/2026-transition-design-conference/> .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <https://w3id.org/changemappers/ontology/end_date> "2026-07-11"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <https://w3id.org/changemappers/ontology/location> "Mexico City, Mexico" .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <https://w3id.org/changemappers/ontology/slug> "transition-design-conference-2026-weaving-regenerative-futures" .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <https://w3id.org/changemappers/ontology/source_record_id> "3" .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <https://w3id.org/changemappers/ontology/start_date> "2026-07-08"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/12bb3e55-fe10-5b78-83a2-141676f134f6> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/12e02ac5-8f9f-53bd-a9ae-ebfc795bf5d1> <http://purl.org/dc/terms/created> "2026-12-04T00:15:45+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/12e02ac5-8f9f-53bd-a9ae-ebfc795bf5d1> <http://purl.org/dc/terms/modified> "2026-12-04T00:15:45+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/12e02ac5-8f9f-53bd-a9ae-ebfc795bf5d1> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/traditions.json" .
@@ -1012,6 +1121,19 @@
 <https://w3id.org/changemappers/id/1340dba8-ae2f-58d3-8b2b-2157041c48d7> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
 <https://w3id.org/changemappers/id/1340dba8-ae2f-58d3-8b2b-2157041c48d7> <https://w3id.org/changemappers/ontology/target_id> "f5f8f6ed-1457-5350-89b1-431418ace894" .
 <https://w3id.org/changemappers/id/1340dba8-ae2f-58d3-8b2b-2157041c48d7> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://schema.org/description> "The Centre for Experimental Cultural Design near Berlin, a pioneering community known for developing the ZEGG Forum method and integrating ecology, community, and conscious relationships." .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://schema.org/keywords> "ZEGG Forum" .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://schema.org/keywords> "community building" .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://schema.org/keywords> "conscious relationships" .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://schema.org/keywords> "ecology" .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://schema.org/name> "ZEGG" .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <https://w3id.org/changemappers/ontology/category> "knowledge_hub" .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <https://w3id.org/changemappers/ontology/slug> "zegg" .
+<https://w3id.org/changemappers/id/1348da26-2a89-5ac2-acd0-11ab2bf6236d> <https://w3id.org/changemappers/ontology/source_record_id> "16" .
 <https://w3id.org/changemappers/id/13842997-fc10-5eda-bf56-16a07763a581> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/13842997-fc10-5eda-bf56-16a07763a581> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/13842997-fc10-5eda-bf56-16a07763a581> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -1349,6 +1471,20 @@
 <https://w3id.org/changemappers/id/1b4019bc-7920-57c7-b220-20b0b252b4c3> <https://w3id.org/changemappers/ontology/category> "permaculture" .
 <https://w3id.org/changemappers/id/1b4019bc-7920-57c7-b220-20b0b252b4c3> <https://w3id.org/changemappers/ontology/slug> "maper-west-transdanubia-circle" .
 <https://w3id.org/changemappers/id/1b4019bc-7920-57c7-b220-20b0b252b4c3> <https://w3id.org/changemappers/ontology/source_record_id> "5" .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <http://schema.org/description> "Academic and practitioner conference at SWPS University co-organised by the ERUA network, with streams on systemic change, social imaginaries, technology for transformation and impact-oriented organisations." .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <http://schema.org/name> "SOCIN 2026 — Scientific Conference on Social Innovation" .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <http://schema.org/url> <https://erua-eui.eu/> .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <https://w3id.org/changemappers/ontology/end_date> "2026-10-23"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <https://w3id.org/changemappers/ontology/location> "Warsaw, Poland" .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <https://w3id.org/changemappers/ontology/slug> "socin-2026-scientific-conference-on-social-innovation" .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <https://w3id.org/changemappers/ontology/source_record_id> "15" .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <https://w3id.org/changemappers/ontology/start_date> "2026-10-21"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/1b656a77-ee60-5c7d-8d99-0c6e88623801> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/1bc9ebca-0195-5dc4-8977-87d6d33e8278> <http://purl.org/dc/terms/created> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/1bc9ebca-0195-5dc4-8977-87d6d33e8278> <http://purl.org/dc/terms/modified> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/1bc9ebca-0195-5dc4-8977-87d6d33e8278> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/learning-programs.json" .
@@ -1366,6 +1502,16 @@
 <https://w3id.org/changemappers/id/1bc9ebca-0195-5dc4-8977-87d6d33e8278> <https://w3id.org/changemappers/ontology/source_record_id> "23" .
 <https://w3id.org/changemappers/id/1bc9ebca-0195-5dc4-8977-87d6d33e8278> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
 <https://w3id.org/changemappers/id/1bc9ebca-0195-5dc4-8977-87d6d33e8278> <https://w3id.org/changemappers/ontology/type> "educational" .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <http://schema.org/description> "Villes Mortes (Ghost Town): From Monday to Friday citizens stayed home, markets closed and taxis stopped, leaving cities deserted to cut off government revenue." .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <http://schema.org/name> "Community Mobility Slowdowns" .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <https://w3id.org/changemappers/ontology/category> "social_and_economic_noncooperation" .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <https://w3id.org/changemappers/ontology/slug> "community-mobility-slowdowns" .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <https://w3id.org/changemappers/ontology/source_record_id> "167" .
+<https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> <https://w3id.org/changemappers/ontology/type> "tactic" .
 <https://w3id.org/changemappers/id/1c43b36f-8db6-5613-ab3a-a03e84bca0e9> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/1c43b36f-8db6-5613-ab3a-a03e84bca0e9> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/1c43b36f-8db6-5613-ab3a-a03e84bca0e9> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -1596,6 +1742,20 @@
 <https://w3id.org/changemappers/id/1f33b422-4a17-5d85-913a-c03cef0e1c0d> <https://w3id.org/changemappers/ontology/category> "collaboration" .
 <https://w3id.org/changemappers/id/1f33b422-4a17-5d85-913a-c03cef0e1c0d> <https://w3id.org/changemappers/ontology/slug> "mumble" .
 <https://w3id.org/changemappers/id/1f33b422-4a17-5d85-913a-c03cef0e1c0d> <https://w3id.org/changemappers/ontology/type> "software" .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <http://schema.org/description> "A seven-day residential retreat at Ecovillage Findhorn blending piano concerts, community singing, sacred dance and shared stillness, cultivating connection and healing through music in an intentional-community setting." .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <http://schema.org/name> "Findhorn Musical Retreat — Sound, Community & Healing" .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <http://schema.org/url> <https://www.findhorn.org/experiences> .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <https://w3id.org/changemappers/ontology/end_date> "2026-07-19"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <https://w3id.org/changemappers/ontology/location> "Findhorn, Scotland, United Kingdom" .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <https://w3id.org/changemappers/ontology/slug> "findhorn-musical-retreat-sound-community-and-healing" .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <https://w3id.org/changemappers/ontology/source_record_id> "5" .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <https://w3id.org/changemappers/ontology/start_date> "2026-07-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/1f5c8ed5-0b73-5105-9d40-38db0aedcb0b> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/1f7e5939-d84d-5d56-b710-882d16e3994e> <http://purl.org/dc/terms/created> "2026-12-04T00:15:45+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/1f7e5939-d84d-5d56-b710-882d16e3994e> <http://purl.org/dc/terms/modified> "2026-12-04T00:15:45+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/1f7e5939-d84d-5d56-b710-882d16e3994e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/traditions.json" .
@@ -2378,6 +2538,19 @@
 <https://w3id.org/changemappers/id/2d684172-5735-5e3b-b920-79eed06b2732> <https://w3id.org/changemappers/ontology/slug> "zikr-halqa-chains" .
 <https://w3id.org/changemappers/id/2d684172-5735-5e3b-b920-79eed06b2732> <https://w3id.org/changemappers/ontology/source_record_id> "22" .
 <https://w3id.org/changemappers/id/2d684172-5735-5e3b-b920-79eed06b2732> <https://w3id.org/changemappers/ontology/type> "mentor" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://schema.org/description> "A spiritual eco-society and federation of communities in the Italian Alpine foothills, renowned for its hand-carved underground Temples of Humankind and its blend of art, spirituality, and sustainable living." .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://schema.org/keywords> "alternative currency" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://schema.org/keywords> "art" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://schema.org/keywords> "spiritual practice" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://schema.org/keywords> "sustainable living" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://schema.org/name> "Damanhur" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <https://w3id.org/changemappers/ontology/category> "spiritual_haven" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <https://w3id.org/changemappers/ontology/slug> "damanhur" .
+<https://w3id.org/changemappers/id/2d6b3a4d-6f77-50d9-9ecc-1e92e820c38e> <https://w3id.org/changemappers/ontology/source_record_id> "13" .
 <https://w3id.org/changemappers/id/2d925110-1069-55fd-8546-4a5f4048fd54> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/2d925110-1069-55fd-8546-4a5f4048fd54> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/2d925110-1069-55fd-8546-4a5f4048fd54> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -2422,6 +2595,13 @@
 <https://w3id.org/changemappers/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <https://w3id.org/changemappers/ontology/solutions> "Pedagogías alternativas (Waldorf, Montessori, escuelas democráticas); aprendizaje basado en proyectos; educación basada en la naturaleza; sistemas de mentoría."@es .
 <https://w3id.org/changemappers/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <https://w3id.org/changemappers/ontology/source_record_id> "topic-education" .
 <https://w3id.org/changemappers/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <https://w3id.org/changemappers/ontology/type> "social" .
+<https://w3id.org/changemappers/id/2e74cfd2-3ab7-5328-9cef-1f09b979c1df> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
+<https://w3id.org/changemappers/id/2e74cfd2-3ab7-5328-9cef-1f09b979c1df> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
+<https://w3id.org/changemappers/id/2e74cfd2-3ab7-5328-9cef-1f09b979c1df> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
+<https://w3id.org/changemappers/id/2e74cfd2-3ab7-5328-9cef-1f09b979c1df> <https://w3id.org/changemappers/ontology/source_id> "4f4ebc38-36bd-52b4-82f4-e405f0eecc30" .
+<https://w3id.org/changemappers/id/2e74cfd2-3ab7-5328-9cef-1f09b979c1df> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
+<https://w3id.org/changemappers/id/2e74cfd2-3ab7-5328-9cef-1f09b979c1df> <https://w3id.org/changemappers/ontology/target_id> "dacaf8bd-95b5-51f1-897b-f3aad339ed68" .
+<https://w3id.org/changemappers/id/2e74cfd2-3ab7-5328-9cef-1f09b979c1df> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
 <https://w3id.org/changemappers/id/2e990611-741d-5720-964d-5775a3f25203> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/2e990611-741d-5720-964d-5775a3f25203> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/2e990611-741d-5720-964d-5775a3f25203> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -2457,13 +2637,6 @@
 <https://w3id.org/changemappers/id/2ee2ef24-074c-5506-b14c-65ed66c290cc> <https://w3id.org/changemappers/ontology/source_record_id> "208" .
 <https://w3id.org/changemappers/id/2ee2ef24-074c-5506-b14c-65ed66c290cc> <https://w3id.org/changemappers/ontology/sub_category> "Climate Adaptation" .
 <https://w3id.org/changemappers/id/2ee2ef24-074c-5506-b14c-65ed66c290cc> <https://w3id.org/changemappers/ontology/type> "competency" .
-<https://w3id.org/changemappers/id/2ef5aa73-ee56-5fc2-9344-e6cf5bddafc7> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
-<https://w3id.org/changemappers/id/2ef5aa73-ee56-5fc2-9344-e6cf5bddafc7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
-<https://w3id.org/changemappers/id/2ef5aa73-ee56-5fc2-9344-e6cf5bddafc7> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
-<https://w3id.org/changemappers/id/2ef5aa73-ee56-5fc2-9344-e6cf5bddafc7> <https://w3id.org/changemappers/ontology/source_id> "e954b74c-b7c3-514d-bed8-b9232cee5d2b" .
-<https://w3id.org/changemappers/id/2ef5aa73-ee56-5fc2-9344-e6cf5bddafc7> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
-<https://w3id.org/changemappers/id/2ef5aa73-ee56-5fc2-9344-e6cf5bddafc7> <https://w3id.org/changemappers/ontology/target_id> "6453aac8-2f4b-588d-bbc2-463e6c2947da" .
-<https://w3id.org/changemappers/id/2ef5aa73-ee56-5fc2-9344-e6cf5bddafc7> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
 <https://w3id.org/changemappers/id/2f7382f8-7ee7-53ae-9c9f-9be2b455891f> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/2f7382f8-7ee7-53ae-9c9f-9be2b455891f> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/2f7382f8-7ee7-53ae-9c9f-9be2b455891f> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -2527,6 +2700,18 @@
 <https://w3id.org/changemappers/id/300d216e-de0f-535c-a13e-681d76f1a2d4> <https://w3id.org/changemappers/ontology/use_cases> "Institutional Analysis" .
 <https://w3id.org/changemappers/id/300d216e-de0f-535c-a13e-681d76f1a2d4> <https://w3id.org/changemappers/ontology/use_cases> "Organizational Reform" .
 <https://w3id.org/changemappers/id/300d216e-de0f-535c-a13e-681d76f1a2d4> <https://w3id.org/changemappers/ontology/use_cases> "Policy Design" .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <http://schema.org/description> "Annual summer gathering at Tamera Healing Biotope, a peace research and education centre in southern Portugal working on ecological restoration, community living and a new planetary culture." .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <http://schema.org/name> "Tamera Summer Gathering 2026" .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <http://schema.org/url> <https://www.tamera.org/event-calendar/> .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/location> "Tamera, Portugal" .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/slug> "tamera-summer-gathering-2026" .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/source_record_id> "4" .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/3042f950-67a9-5d7e-b839-d6534c8d43be> <http://purl.org/dc/terms/created> "2026-04-16T11:13:07+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/3042f950-67a9-5d7e-b839-d6534c8d43be> <http://purl.org/dc/terms/modified> "2026-04-16T11:13:07+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/3042f950-67a9-5d7e-b839-d6534c8d43be> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/power-patterns.json" .
@@ -2782,6 +2967,7 @@
 <https://w3id.org/changemappers/id/374cc0e1-15b5-5085-9aaf-c120886c82ac> <https://w3id.org/changemappers/ontology/summary> "Rampant political violence and the destruction of the local river ecology by state-backed diamond mining operations." .
 <https://w3id.org/changemappers/id/374cc0e1-15b5-5085-9aaf-c120886c82ac> <https://w3id.org/changemappers/ontology/type> "case_study" .
 <https://w3id.org/changemappers/id/374cc0e1-15b5-5085-9aaf-c120886c82ac> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/82ee7119-3266-5b8d-b71b-860eefada8c9> .
+<https://w3id.org/changemappers/id/374cc0e1-15b5-5085-9aaf-c120886c82ac> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> .
 <https://w3id.org/changemappers/id/37bfccd3-ba51-55cf-a775-60d28c0038cb> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/37bfccd3-ba51-55cf-a775-60d28c0038cb> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/37bfccd3-ba51-55cf-a775-60d28c0038cb> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -3264,6 +3450,16 @@
 <https://w3id.org/changemappers/id/3f22a395-3b71-576a-ae10-3dbd48fc5c1e> <https://w3id.org/changemappers/ontology/source_record_id> "12" .
 <https://w3id.org/changemappers/id/3f22a395-3b71-576a-ae10-3dbd48fc5c1e> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
 <https://w3id.org/changemappers/id/3f22a395-3b71-576a-ae10-3dbd48fc5c1e> <https://w3id.org/changemappers/ontology/type> "educational" .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <http://schema.org/description> "Clandestine Insurgent Rebel Clown Army: Activists in clown fatigues mimicked riot police with feather dusters, defusing aggression and denying the media images of violent protesters." .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <http://schema.org/name> "Strategic Deflection" .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <https://w3id.org/changemappers/ontology/category> "art_public_space_and_urban_hacking" .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <https://w3id.org/changemappers/ontology/slug> "strategic-deflection" .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <https://w3id.org/changemappers/ontology/source_record_id> "170" .
+<https://w3id.org/changemappers/id/3f555c13-6a96-5d0c-a1fa-7f7ec348d967> <https://w3id.org/changemappers/ontology/type> "tactic" .
 <https://w3id.org/changemappers/id/3f71c52a-c41a-5853-9b3e-812e2da2d28e> <http://purl.org/dc/terms/created> "2026-04-16T11:13:07+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/3f71c52a-c41a-5853-9b3e-812e2da2d28e> <http://purl.org/dc/terms/modified> "2026-04-16T11:13:07+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/3f71c52a-c41a-5853-9b3e-812e2da2d28e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/power-patterns.json" .
@@ -3288,6 +3484,20 @@
 <https://w3id.org/changemappers/id/3fafd578-9c84-5520-a6b6-826282a40538> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
 <https://w3id.org/changemappers/id/3fafd578-9c84-5520-a6b6-826282a40538> <https://w3id.org/changemappers/ontology/target_id> "1895b239-bc4d-5c38-a334-c15cc62836a9" .
 <https://w3id.org/changemappers/id/3fafd578-9c84-5520-a6b6-826282a40538> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <http://schema.org/description> "The world's largest impact-investing and social-enterprise convening, bringing together investors, foundation leaders, impact entrepreneurs and systems-change practitioners to unlock capital for climate, justice and regenerative futures." .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <http://schema.org/name> "SOCAP26 — Social Capital Markets Conference" .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <http://schema.org/url> <https://socapglobal.com/event-socap-26/> .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <https://w3id.org/changemappers/ontology/end_date> "2026-10-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <https://w3id.org/changemappers/ontology/location> "Chicago, USA" .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <https://w3id.org/changemappers/ontology/slug> "socap26-social-capital-markets-conference" .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <https://w3id.org/changemappers/ontology/source_record_id> "14" .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <https://w3id.org/changemappers/ontology/start_date> "2026-10-12"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/400ae102-8e2a-593d-83e9-151cb2da5c17> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/403f11d3-9407-5c8e-ad4b-83a35bd8fd78> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/403f11d3-9407-5c8e-ad4b-83a35bd8fd78> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/403f11d3-9407-5c8e-ad4b-83a35bd8fd78> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -3330,6 +3540,19 @@
 <https://w3id.org/changemappers/id/40d916b2-643e-5fae-b45e-88d448cc07f1> <https://w3id.org/changemappers/ontology/source_record_id> "3" .
 <https://w3id.org/changemappers/id/40d916b2-643e-5fae-b45e-88d448cc07f1> <https://w3id.org/changemappers/ontology/start_date> "2025-04-14"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/changemappers/id/40d916b2-643e-5fae-b45e-88d448cc07f1> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://schema.org/description> "A peace research village and healing biotope in southern Portugal developing models for sustainable coexistence, water retention landscapes, and nonviolent conflict resolution." .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://schema.org/keywords> "community healing" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://schema.org/keywords> "peace research" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://schema.org/keywords> "regenerative landscapes" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://schema.org/keywords> "water retention" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://schema.org/name> "Tamera" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <https://w3id.org/changemappers/ontology/category> "healing_sanctuary" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <https://w3id.org/changemappers/ontology/slug> "tamera" .
+<https://w3id.org/changemappers/id/412e3550-9b99-540c-a070-2872a5e1b275> <https://w3id.org/changemappers/ontology/source_record_id> "11" .
 <https://w3id.org/changemappers/id/4131a196-1e4b-53d0-991e-07d475285707> <http://purl.org/dc/terms/created> "2026-12-04T00:15:45+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/4131a196-1e4b-53d0-991e-07d475285707> <http://purl.org/dc/terms/modified> "2026-12-04T00:15:45+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/4131a196-1e4b-53d0-991e-07d475285707> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/traditions.json" .
@@ -3359,6 +3582,19 @@
 <https://w3id.org/changemappers/id/4198350b-77fb-5706-9cbe-8f6d5f76de07> <https://w3id.org/changemappers/ontology/sub_category> "De-eszkaláció"@hu .
 <https://w3id.org/changemappers/id/4198350b-77fb-5706-9cbe-8f6d5f76de07> <https://w3id.org/changemappers/ontology/sub_category> "Desescalada"@es .
 <https://w3id.org/changemappers/id/4198350b-77fb-5706-9cbe-8f6d5f76de07> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://schema.org/description> "A sustainable-village development led by the Ecological Institute (Ökológiai Intézet) in a small northern Hungarian village, combining renewable energy, traditional crafts, and environmental education." .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://schema.org/keywords> "environmental education" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://schema.org/keywords> "renewable energy" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://schema.org/keywords> "sustainable village" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://schema.org/keywords> "traditional crafts" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://schema.org/name> "Gömörszőlős Ökofalu" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <https://w3id.org/changemappers/ontology/slug> "gmrszls-kofalu" .
+<https://w3id.org/changemappers/id/41af7bb6-2ed3-55e1-a5ce-38e92611a469> <https://w3id.org/changemappers/ontology/source_record_id> "3" .
 <https://w3id.org/changemappers/id/41b0244e-8b11-5326-97e8-016e78a537bd> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/41b0244e-8b11-5326-97e8-016e78a537bd> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/41b0244e-8b11-5326-97e8-016e78a537bd> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -3423,6 +3659,16 @@
 <https://w3id.org/changemappers/id/42170f46-926c-5e74-be06-5dea76e2cd25> <https://w3id.org/changemappers/ontology/slug> "geo-fenced-blasts" .
 <https://w3id.org/changemappers/id/42170f46-926c-5e74-be06-5dea76e2cd25> <https://w3id.org/changemappers/ontology/source_record_id> "158" .
 <https://w3id.org/changemappers/id/42170f46-926c-5e74-be06-5dea76e2cd25> <https://w3id.org/changemappers/ontology/type> "tactic" .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <http://schema.org/description> "Silent Parade: In 1917 nearly 10,000 Black New Yorkers marched down Fifth Avenue in complete silence to protest lynchings, letting discipline and silence carry the message." .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <http://schema.org/name> "Silent Theater" .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <https://w3id.org/changemappers/ontology/category> "protest_persuasion_and_symbolic_action" .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <https://w3id.org/changemappers/ontology/slug> "silent-theater" .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <https://w3id.org/changemappers/ontology/source_record_id> "171" .
+<https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> <https://w3id.org/changemappers/ontology/type> "tactic" .
 <https://w3id.org/changemappers/id/424dfe7c-5f1b-5312-94f2-f77055febfff> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/424dfe7c-5f1b-5312-94f2-f77055febfff> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/424dfe7c-5f1b-5312-94f2-f77055febfff> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/grassroots-change-patterns.json" .
@@ -3700,6 +3946,13 @@
 <https://w3id.org/changemappers/id/456ba34a-176a-5613-a0be-90d39a246945> <https://w3id.org/changemappers/ontology/sub_category> "Biomimetikus Életmód"@hu .
 <https://w3id.org/changemappers/id/456ba34a-176a-5613-a0be-90d39a246945> <https://w3id.org/changemappers/ontology/sub_category> "Estilo de Vida Biomimético"@es .
 <https://w3id.org/changemappers/id/456ba34a-176a-5613-a0be-90d39a246945> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/4583da4e-7bee-5771-9ab2-963a202f20ca> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
+<https://w3id.org/changemappers/id/4583da4e-7bee-5771-9ab2-963a202f20ca> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
+<https://w3id.org/changemappers/id/4583da4e-7bee-5771-9ab2-963a202f20ca> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
+<https://w3id.org/changemappers/id/4583da4e-7bee-5771-9ab2-963a202f20ca> <https://w3id.org/changemappers/ontology/source_id> "e954b74c-b7c3-514d-bed8-b9232cee5d2b" .
+<https://w3id.org/changemappers/id/4583da4e-7bee-5771-9ab2-963a202f20ca> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
+<https://w3id.org/changemappers/id/4583da4e-7bee-5771-9ab2-963a202f20ca> <https://w3id.org/changemappers/ontology/target_id> "4248bfe5-6642-52ab-aac0-af9c2f3e9629" .
+<https://w3id.org/changemappers/id/4583da4e-7bee-5771-9ab2-963a202f20ca> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
 <https://w3id.org/changemappers/id/461b4144-fc79-5c9f-8105-94d48ef50829> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/461b4144-fc79-5c9f-8105-94d48ef50829> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/461b4144-fc79-5c9f-8105-94d48ef50829> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -4258,6 +4511,7 @@
 <https://w3id.org/changemappers/id/4f4ebc38-36bd-52b4-82f4-e405f0eecc30> <https://w3id.org/changemappers/ontology/type> "case_study" .
 <https://w3id.org/changemappers/id/4f4ebc38-36bd-52b4-82f4-e405f0eecc30> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/461b4144-fc79-5c9f-8105-94d48ef50829> .
 <https://w3id.org/changemappers/id/4f4ebc38-36bd-52b4-82f4-e405f0eecc30> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e> .
+<https://w3id.org/changemappers/id/4f4ebc38-36bd-52b4-82f4-e405f0eecc30> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> .
 <https://w3id.org/changemappers/id/4f54453f-ad68-5d72-ac32-ecc040e0bed2> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/4f54453f-ad68-5d72-ac32-ecc040e0bed2> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/4f54453f-ad68-5d72-ac32-ecc040e0bed2> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -4375,6 +4629,7 @@
 <https://w3id.org/changemappers/id/50892bd6-02ee-5047-8ec9-b39eacdcb127> <https://w3id.org/changemappers/ontology/source_record_id> "30" .
 <https://w3id.org/changemappers/id/50892bd6-02ee-5047-8ec9-b39eacdcb127> <https://w3id.org/changemappers/ontology/summary> "The authoritarian, single-party rule of President Paul Biya." .
 <https://w3id.org/changemappers/id/50892bd6-02ee-5047-8ec9-b39eacdcb127> <https://w3id.org/changemappers/ontology/type> "case_study" .
+<https://w3id.org/changemappers/id/50892bd6-02ee-5047-8ec9-b39eacdcb127> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/1c090ef7-d6f1-5a1d-b688-adb68e1d07f4> .
 <https://w3id.org/changemappers/id/50892bd6-02ee-5047-8ec9-b39eacdcb127> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/39156007-382c-5f02-b319-ffcb7cf67289> .
 <https://w3id.org/changemappers/id/50892bd6-02ee-5047-8ec9-b39eacdcb127> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/b2922f11-8cc3-54f3-a994-cded782d6550> .
 <https://w3id.org/changemappers/id/50cf23e2-3a59-5364-a33a-f23789cdcd80> <http://purl.org/dc/terms/created> "2026-05-08T21:21:43+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
@@ -5892,6 +6147,18 @@
 <https://w3id.org/changemappers/id/6f27a52f-2024-5d41-a3f9-3e8a6766955c> <https://w3id.org/changemappers/ontology/slug> "the-ride-in" .
 <https://w3id.org/changemappers/id/6f27a52f-2024-5d41-a3f9-3e8a6766955c> <https://w3id.org/changemappers/ontology/source_record_id> "41" .
 <https://w3id.org/changemappers/id/6f27a52f-2024-5d41-a3f9-3e8a6766955c> <https://w3id.org/changemappers/ontology/type> "tactic" .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <http://schema.org/description> "The biennial global permaculture convergence following IPC16 Thailand (2026); host nation not yet announced. Dates estimated from the biennial cadence and typical autumn timing of previous editions." .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <http://schema.org/name> "IPC17 — 17th International Permaculture Convergence (2027)" .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <http://schema.org/url> <https://internationalpermacultureconvergence.org/> .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/location> "Host TBC" .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/slug> "ipc17-17th-international-permaculture-convergence-2027" .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/source_record_id> "19" .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/6f5cd112-a2fa-56b1-a1d7-d3264330eae5> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/6f5cd112-a2fa-56b1-a1d7-d3264330eae5> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/6f5cd112-a2fa-56b1-a1d7-d3264330eae5> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -6251,6 +6518,40 @@
 <https://w3id.org/changemappers/id/74a8b57e-f4a2-56fd-8ceb-1590b23ac1b5> <https://w3id.org/changemappers/ontology/sub_category> "Hospicing Old Systems" .
 <https://w3id.org/changemappers/id/74a8b57e-f4a2-56fd-8ceb-1590b23ac1b5> <https://w3id.org/changemappers/ontology/sub_category> "Régi Rendszerek Búcsúztatása"@hu .
 <https://w3id.org/changemappers/id/74a8b57e-f4a2-56fd-8ceb-1590b23ac1b5> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/751b4c56-7399-5153-a336-280580eb7696> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
+<https://w3id.org/changemappers/id/751b4c56-7399-5153-a336-280580eb7696> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
+<https://w3id.org/changemappers/id/751b4c56-7399-5153-a336-280580eb7696> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
+<https://w3id.org/changemappers/id/751b4c56-7399-5153-a336-280580eb7696> <https://w3id.org/changemappers/ontology/source_id> "374cc0e1-15b5-5085-9aaf-c120886c82ac" .
+<https://w3id.org/changemappers/id/751b4c56-7399-5153-a336-280580eb7696> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
+<https://w3id.org/changemappers/id/751b4c56-7399-5153-a336-280580eb7696> <https://w3id.org/changemappers/ontology/target_id> "ffc5a361-b70e-5527-b47e-8d5eb45f9d0f" .
+<https://w3id.org/changemappers/id/751b4c56-7399-5153-a336-280580eb7696> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <http://schema.org/description> "The 3rd international conference on sustainable and regenerative farming, exploring research and practice across soil health, agroecology and food-system transition; onsite and online participation." .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <http://schema.org/name> "CSRF 2026 — Conference on Sustainable and Regenerative Farming" .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <http://schema.org/url> <https://www.iaria.org/conferences2026/CSRF26.html> .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <https://w3id.org/changemappers/ontology/end_date> "2026-10-29"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <https://w3id.org/changemappers/ontology/location> "Lisbon, Portugal" .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <https://w3id.org/changemappers/ontology/slug> "csrf-2026-conference-on-sustainable-and-regenerative-farming" .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <https://w3id.org/changemappers/ontology/source_record_id> "16" .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <https://w3id.org/changemappers/ontology/start_date> "2026-10-25"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/758ebe9d-61fd-59d3-b87c-e1586f3b9ab5> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://schema.org/description> "One of the world's most celebrated spiritual ecovillages, founded in 1962 on the Moray coast of Scotland, blending spiritual practice with ecological living and education. A GEN flagship and UN-recognized model of sustainability." .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://schema.org/keywords> "community living" .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://schema.org/keywords> "ecovillage living" .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://schema.org/keywords> "spiritual practice" .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://schema.org/keywords> "sustainability education" .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://schema.org/name> "Findhorn Foundation" .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <https://w3id.org/changemappers/ontology/category> "spiritual_haven" .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <https://w3id.org/changemappers/ontology/slug> "findhorn-foundation" .
+<https://w3id.org/changemappers/id/75a62502-025b-52a4-912a-f79cb8aa5cde> <https://w3id.org/changemappers/ontology/source_record_id> "10" .
 <https://w3id.org/changemappers/id/75dc3625-a70e-5850-a370-d99ed5ba4dc3> <http://purl.org/dc/terms/created> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/75dc3625-a70e-5850-a370-d99ed5ba4dc3> <http://purl.org/dc/terms/modified> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/75dc3625-a70e-5850-a370-d99ed5ba4dc3> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/learning-programs.json" .
@@ -6325,6 +6626,19 @@
 <https://w3id.org/changemappers/id/76e15cd7-2003-5657-8298-fc9a60998892> <https://w3id.org/changemappers/ontology/sub_category> "Radical Empathy" .
 <https://w3id.org/changemappers/id/76e15cd7-2003-5657-8298-fc9a60998892> <https://w3id.org/changemappers/ontology/sub_category> "Radikális Empátia"@hu .
 <https://w3id.org/changemappers/id/76e15cd7-2003-5657-8298-fc9a60998892> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://schema.org/description> "A fast-growing ecovillage community of 150+ adults and children on a historic castle estate in southern Germany, practicing permaculture, nonviolent communication, and sociocracy." .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://schema.org/keywords> "community living" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://schema.org/keywords> "nonviolent communication" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://schema.org/keywords> "sociocracy" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://schema.org/name> "Schloss Tempelhof" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <https://w3id.org/changemappers/ontology/slug> "schloss-tempelhof" .
+<https://w3id.org/changemappers/id/7721884a-835a-5ffb-a336-25b40881cac6> <https://w3id.org/changemappers/ontology/source_record_id> "15" .
 <https://w3id.org/changemappers/id/77227af8-6e87-5b8e-af33-d52b1f7dc390> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/77227af8-6e87-5b8e-af33-d52b1f7dc390> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/77227af8-6e87-5b8e-af33-d52b1f7dc390> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -6959,6 +7273,19 @@
 <https://w3id.org/changemappers/id/8190dbec-90c8-56cc-9319-03054a06637a> <https://w3id.org/changemappers/ontology/source_record_id> "1" .
 <https://w3id.org/changemappers/id/8190dbec-90c8-56cc-9319-03054a06637a> <https://w3id.org/changemappers/ontology/start_date> "2025-03-10"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/changemappers/id/8190dbec-90c8-56cc-9319-03054a06637a> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://schema.org/description> "A network of self-managed cooperative farming communities spanning France, Switzerland, Austria, and beyond, founded after May 1968 to build rural autonomy through organic farming, crafts, and political solidarity." .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://schema.org/keywords> "cooperative farming" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://schema.org/keywords> "political solidarity" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://schema.org/keywords> "self-management" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://schema.org/keywords> "traditional crafts" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://schema.org/name> "Longo Maï" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <https://w3id.org/changemappers/ontology/category> "egalitarian_living" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <https://w3id.org/changemappers/ontology/slug> "longo-ma" .
+<https://w3id.org/changemappers/id/81e56d12-7d9a-596e-b6b6-ec64aa5765aa> <https://w3id.org/changemappers/ontology/source_record_id> "17" .
 <https://w3id.org/changemappers/id/8239c28e-073a-54d7-91ab-42eb7c5cfa5d> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/8239c28e-073a-54d7-91ab-42eb7c5cfa5d> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/8239c28e-073a-54d7-91ab-42eb7c5cfa5d> <http://purl.org/dc/terms/source> "opendata:data/sources/open_source_tools.json" .
@@ -7258,6 +7585,16 @@
 <https://w3id.org/changemappers/id/86278889-8f24-5783-ac7b-af3e690d8757> <https://w3id.org/changemappers/ontology/use_cases> "Organizational Reform" .
 <https://w3id.org/changemappers/id/86278889-8f24-5783-ac7b-af3e690d8757> <https://w3id.org/changemappers/ontology/use_cases> "Policy Design" .
 <https://w3id.org/changemappers/id/86278889-8f24-5783-ac7b-af3e690d8757> <https://w3id.org/changemappers/ontology/use_cases> "Systems Intervention" .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <http://schema.org/description> "Chipko Movement: Village women kept night watches over their forest so that loggers could not fell trees unobserved." .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <http://schema.org/name> "Neighborhood Watch for Infrastructure" .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <https://w3id.org/changemappers/ontology/category> "everyday_defiance_and_protective_action" .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <https://w3id.org/changemappers/ontology/slug> "neighborhood-watch-for-infrastructure" .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <https://w3id.org/changemappers/ontology/source_record_id> "166" .
+<https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> <https://w3id.org/changemappers/ontology/type> "tactic" .
 <https://w3id.org/changemappers/id/8642f6e8-85e7-529c-9708-bdce7eb9142e> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/8642f6e8-85e7-529c-9708-bdce7eb9142e> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/8642f6e8-85e7-529c-9708-bdce7eb9142e> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -7405,6 +7742,18 @@
 <https://w3id.org/changemappers/id/89466a6c-a5bb-53e6-a500-abed8e28de10> <https://w3id.org/changemappers/ontology/category> "knowledge_research" .
 <https://w3id.org/changemappers/id/89466a6c-a5bb-53e6-a500-abed8e28de10> <https://w3id.org/changemappers/ontology/slug> "tomboy" .
 <https://w3id.org/changemappers/id/89466a6c-a5bb-53e6-a500-abed8e28de10> <https://w3id.org/changemappers/ontology/type> "software" .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <http://schema.org/description> "The annual GEN Europe ecovillage gathering; host location for 2027 is under open call as of mid-2026. Dates estimated from the established mid-July pattern of prior editions." .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <http://schema.org/name> "European Ecovillage Gathering 2027" .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <http://schema.org/url> <https://gen-europe.org/> .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/location> "Europe (host TBC)" .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/slug> "european-ecovillage-gathering-2027" .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/source_record_id> "18" .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/89c8b798-9d7f-5572-917d-af51145e4a69> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/89c8b798-9d7f-5572-917d-af51145e4a69> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/89c8b798-9d7f-5572-917d-af51145e4a69> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -7416,6 +7765,13 @@
 <https://w3id.org/changemappers/id/89c8b798-9d7f-5572-917d-af51145e4a69> <https://w3id.org/changemappers/ontology/source_record_id> "286" .
 <https://w3id.org/changemappers/id/89c8b798-9d7f-5572-917d-af51145e4a69> <https://w3id.org/changemappers/ontology/sub_category> "Horticulture" .
 <https://w3id.org/changemappers/id/89c8b798-9d7f-5572-917d-af51145e4a69> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/8a42d8f9-adc1-5e71-a7ae-9ae0ca039312> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
+<https://w3id.org/changemappers/id/8a42d8f9-adc1-5e71-a7ae-9ae0ca039312> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
+<https://w3id.org/changemappers/id/8a42d8f9-adc1-5e71-a7ae-9ae0ca039312> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
+<https://w3id.org/changemappers/id/8a42d8f9-adc1-5e71-a7ae-9ae0ca039312> <https://w3id.org/changemappers/ontology/source_id> "a989902d-41bc-5057-a83e-faf3ca1e3510" .
+<https://w3id.org/changemappers/id/8a42d8f9-adc1-5e71-a7ae-9ae0ca039312> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
+<https://w3id.org/changemappers/id/8a42d8f9-adc1-5e71-a7ae-9ae0ca039312> <https://w3id.org/changemappers/ontology/target_id> "863595fc-68dd-50e3-b966-c0ebed44e180" .
+<https://w3id.org/changemappers/id/8a42d8f9-adc1-5e71-a7ae-9ae0ca039312> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
 <https://w3id.org/changemappers/id/8a53e315-2891-56df-8422-d9880cfd5c0f> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/8a53e315-2891-56df-8422-d9880cfd5c0f> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/8a53e315-2891-56df-8422-d9880cfd5c0f> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -7864,6 +8220,20 @@
 <https://w3id.org/changemappers/id/92b00e88-8fff-5ad7-89d5-0e0078fa6940> <https://w3id.org/changemappers/ontology/source_record_id> "10" .
 <https://w3id.org/changemappers/id/92b00e88-8fff-5ad7-89d5-0e0078fa6940> <https://w3id.org/changemappers/ontology/start_date> "2025-07-18"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://w3id.org/changemappers/id/92b00e88-8fff-5ad7-89d5-0e0078fa6940> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <http://schema.org/description> "A five-day immersive gathering at the historic Caux Palace in the Swiss Alps exploring inner development and systemic-change leadership through contemplative practice. Co-organised by Initiatives of Change and the IDG network." .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <http://schema.org/name> "Caux Inner Development Goals (IDG) Forum 2026" .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <http://schema.org/url> <https://www.iofc.ch/caux-idg-2026> .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <https://w3id.org/changemappers/ontology/end_date> "2026-07-17"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <https://w3id.org/changemappers/ontology/location> "Caux, Switzerland" .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <https://w3id.org/changemappers/ontology/slug> "caux-inner-development-goals-idg-forum-2026" .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <https://w3id.org/changemappers/ontology/source_record_id> "2" .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <https://w3id.org/changemappers/ontology/start_date> "2026-07-13"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/932cfd7b-bd70-5061-9d27-aad6469b300f> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/939a9ea9-5373-5559-8684-510b7b0d4b5d> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/939a9ea9-5373-5559-8684-510b7b0d4b5d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/939a9ea9-5373-5559-8684-510b7b0d4b5d> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -8165,6 +8535,13 @@
 <https://w3id.org/changemappers/id/97e442fc-ddf4-50e3-8677-88bb531fff61> <https://w3id.org/changemappers/ontology/source_record_id> "45" .
 <https://w3id.org/changemappers/id/97e442fc-ddf4-50e3-8677-88bb531fff61> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
 <https://w3id.org/changemappers/id/97e442fc-ddf4-50e3-8677-88bb531fff61> <https://w3id.org/changemappers/ontology/type> "educational" .
+<https://w3id.org/changemappers/id/9860570e-7a08-5414-9631-22029f5e0091> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
+<https://w3id.org/changemappers/id/9860570e-7a08-5414-9631-22029f5e0091> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
+<https://w3id.org/changemappers/id/9860570e-7a08-5414-9631-22029f5e0091> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
+<https://w3id.org/changemappers/id/9860570e-7a08-5414-9631-22029f5e0091> <https://w3id.org/changemappers/ontology/source_id> "a8c7ebea-5fc1-5861-ab84-04ba342e9289" .
+<https://w3id.org/changemappers/id/9860570e-7a08-5414-9631-22029f5e0091> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
+<https://w3id.org/changemappers/id/9860570e-7a08-5414-9631-22029f5e0091> <https://w3id.org/changemappers/ontology/target_id> "4248bfe5-6642-52ab-aac0-af9c2f3e9629" .
+<https://w3id.org/changemappers/id/9860570e-7a08-5414-9631-22029f5e0091> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
 <https://w3id.org/changemappers/id/98bf2919-9b7e-5c54-93e7-da9a94ae1f14> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/98bf2919-9b7e-5c54-93e7-da9a94ae1f14> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/98bf2919-9b7e-5c54-93e7-da9a94ae1f14> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -8235,6 +8612,19 @@
 <https://w3id.org/changemappers/id/99ce82d9-704d-5260-82b0-a53900ad3213> <https://w3id.org/changemappers/ontology/slug> "risk-offloading" .
 <https://w3id.org/changemappers/id/99ce82d9-704d-5260-82b0-a53900ad3213> <https://w3id.org/changemappers/ontology/source_record_id> "FP-D-10" .
 <https://w3id.org/changemappers/id/99ce82d9-704d-5260-82b0-a53900ad3213> <https://w3id.org/changemappers/ontology/type> "structural" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://schema.org/description> "A Roma village-renewal and social-regeneration project in Baranya built on community agriculture, self-sufficiency, and empowerment, internationally recognized as a rural regeneration model." .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://schema.org/keywords> "Roma empowerment" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://schema.org/keywords> "community agriculture" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://schema.org/keywords> "self-sufficiency" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://schema.org/keywords> "social regeneration" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://schema.org/name> "Cserdi Közösségi Program" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <https://w3id.org/changemappers/ontology/category> "inclusive_support_network" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <https://w3id.org/changemappers/ontology/slug> "cserdi-kzssgi-program" .
+<https://w3id.org/changemappers/id/99dedb80-89e8-5934-961d-3e2cc7a4d803> <https://w3id.org/changemappers/ontology/source_record_id> "6" .
 <https://w3id.org/changemappers/id/99e9a863-9d60-5d41-9832-776d46a4781d> <http://purl.org/dc/terms/created> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/99e9a863-9d60-5d41-9832-776d46a4781d> <http://purl.org/dc/terms/modified> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/99e9a863-9d60-5d41-9832-776d46a4781d> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/learning-programs.json" .
@@ -8371,6 +8761,33 @@
 <https://w3id.org/changemappers/id/9b9eaeef-bf67-52aa-b16b-6f46dc033e0a> <https://w3id.org/changemappers/ontology/source_record_id> "46" .
 <https://w3id.org/changemappers/id/9b9eaeef-bf67-52aa-b16b-6f46dc033e0a> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
 <https://w3id.org/changemappers/id/9b9eaeef-bf67-52aa-b16b-6f46dc033e0a> <https://w3id.org/changemappers/ontology/type> "educational" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://schema.org/description> "A small intentional eco-community in a Somogy village centered on a community house, permaculture gardening, and sustainable rural living." .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://schema.org/keywords> "community living" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://schema.org/keywords> "rural revitalization" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://schema.org/keywords> "sustainable agriculture" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://schema.org/name> "Nyim Ökoközösség" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <https://w3id.org/changemappers/ontology/slug> "nyim-kokzssg" .
+<https://w3id.org/changemappers/id/9bc35304-bc5d-5d70-ba7c-2eebeaeec6f7> <https://w3id.org/changemappers/ontology/source_record_id> "9" .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <http://schema.org/description> "The flagship annual academic conference of the Sustainability Transitions Research Network (STRN), drawing 500+ researchers from 30+ countries on socio-technical transformation across energy, food, mobility and social-innovation systems." .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <http://schema.org/name> "IST 2026 — International Sustainability Transitions Conference" .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <http://schema.org/url> <https://www.transitionsnetwork.org/ist-2026/> .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://w3id.org/changemappers/ontology/end_date> "2026-09-02"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://w3id.org/changemappers/ontology/location> "Europe (host TBC)" .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://w3id.org/changemappers/ontology/slug> "ist-2026-international-sustainability-transitions-conference" .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://w3id.org/changemappers/ontology/source_record_id> "9" .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://w3id.org/changemappers/ontology/start_date> "2026-08-31"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
@@ -9065,7 +9482,7 @@
 <https://w3id.org/changemappers/id/a8c7ebea-5fc1-5861-ab84-04ba342e9289> <https://w3id.org/changemappers/ontology/summary> "Rampant lynchings and racial violence against Black Americans, specifically the East St. Louis massacres." .
 <https://w3id.org/changemappers/id/a8c7ebea-5fc1-5861-ab84-04ba342e9289> <https://w3id.org/changemappers/ontology/type> "case_study" .
 <https://w3id.org/changemappers/id/a8c7ebea-5fc1-5861-ab84-04ba342e9289> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/1a8ccc76-c281-593b-85d8-67e943032eb6> .
-<https://w3id.org/changemappers/id/a8c7ebea-5fc1-5861-ab84-04ba342e9289> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/6453aac8-2f4b-588d-bbc2-463e6c2947da> .
+<https://w3id.org/changemappers/id/a8c7ebea-5fc1-5861-ab84-04ba342e9289> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> .
 <https://w3id.org/changemappers/id/a8fd6615-73d3-5301-b35e-2274b9d7bb0d> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/a8fd6615-73d3-5301-b35e-2274b9d7bb0d> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/a8fd6615-73d3-5301-b35e-2274b9d7bb0d> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -9091,6 +9508,7 @@
 <https://w3id.org/changemappers/id/a989902d-41bc-5057-a83e-faf3ca1e3510> <https://w3id.org/changemappers/ontology/type> "case_study" .
 <https://w3id.org/changemappers/id/a989902d-41bc-5057-a83e-faf3ca1e3510> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/4f54453f-ad68-5d72-ac32-ecc040e0bed2> .
 <https://w3id.org/changemappers/id/a989902d-41bc-5057-a83e-faf3ca1e3510> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/7be60f95-46d3-5a4e-afce-42a5de392264> .
+<https://w3id.org/changemappers/id/a989902d-41bc-5057-a83e-faf3ca1e3510> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/863595fc-68dd-50e3-b966-c0ebed44e180> .
 <https://w3id.org/changemappers/id/a9a8a3c2-9206-5af6-8454-e859b7cd3136> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/a9a8a3c2-9206-5af6-8454-e859b7cd3136> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/a9a8a3c2-9206-5af6-8454-e859b7cd3136> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -9601,6 +10019,19 @@
 <https://w3id.org/changemappers/id/b2d70d07-d840-5f4d-841d-08de7316dc9b> <https://w3id.org/changemappers/ontology/slug> "sensemaking-collectives" .
 <https://w3id.org/changemappers/id/b2d70d07-d840-5f4d-841d-08de7316dc9b> <https://w3id.org/changemappers/ontology/source_record_id> "IP-C-11" .
 <https://w3id.org/changemappers/id/b2d70d07-d840-5f4d-841d-08de7316dc9b> <https://w3id.org/changemappers/ontology/type> "structural" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://schema.org/description> "An organic farming and intentional community in the Galga valley north of Budapest focused on biodynamic agriculture, community resilience, and ecological education." .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://schema.org/keywords> "biodynamic agriculture" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://schema.org/keywords> "community resilience" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://schema.org/keywords> "ecological education" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://schema.org/keywords> "organic farming" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://schema.org/name> "Galgafarm / Galgahévíz Ökofalu" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <https://w3id.org/changemappers/ontology/category> "regenerative_economic" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <https://w3id.org/changemappers/ontology/slug> "galgafarm-galgahvz-kofalu" .
+<https://w3id.org/changemappers/id/b2da9063-910a-5e2d-bca5-b8e7f245c5e2> <https://w3id.org/changemappers/ontology/source_record_id> "1" .
 <https://w3id.org/changemappers/id/b3fcf433-d133-5ab2-a4b5-99395ed1602e> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/b3fcf433-d133-5ab2-a4b5-99395ed1602e> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/b3fcf433-d133-5ab2-a4b5-99395ed1602e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -9972,6 +10403,19 @@
 <https://w3id.org/changemappers/id/ba1ea207-45c6-56c4-b18b-5016443366e8> <https://w3id.org/changemappers/ontology/category> "ecovillage" .
 <https://w3id.org/changemappers/id/ba1ea207-45c6-56c4-b18b-5016443366e8> <https://w3id.org/changemappers/ontology/slug> "gmrszls" .
 <https://w3id.org/changemappers/id/ba1ea207-45c6-56c4-b18b-5016443366e8> <https://w3id.org/changemappers/ontology/source_record_id> "35" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://schema.org/description> "A pioneer Hungarian ecovillage tied to the Natural Lifestyle Foundation (Természetes Életmód Alapítvány) and the Ágoston-liget arboretum, focused on natural building, organic gardening, and nature-based living near Tata." .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://schema.org/keywords> "arboretum" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://schema.org/keywords> "natural building" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://schema.org/keywords> "organic gardening" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://schema.org/keywords> "sustainable living" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://schema.org/name> "Agostyán / Ágoston-liget Ökofalu" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <https://w3id.org/changemappers/ontology/slug> "agostyn-goston-liget-kofalu" .
+<https://w3id.org/changemappers/id/ba25424b-4a8e-5888-8606-1a636dbb40ed> <https://w3id.org/changemappers/ontology/source_record_id> "4" .
 <https://w3id.org/changemappers/id/ba5d750c-961b-5293-8d97-9621f9fd4440> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/ba5d750c-961b-5293-8d97-9621f9fd4440> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/ba5d750c-961b-5293-8d97-9621f9fd4440> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -10720,6 +11164,20 @@
 <https://w3id.org/changemappers/id/c6d4aef8-131b-5c5b-9693-bef480392863> <https://w3id.org/changemappers/ontology/category> "privacy_security" .
 <https://w3id.org/changemappers/id/c6d4aef8-131b-5c5b-9693-bef480392863> <https://w3id.org/changemappers/ontology/slug> "bleachbit" .
 <https://w3id.org/changemappers/id/c6d4aef8-131b-5c5b-9693-bef480392863> <https://w3id.org/changemappers/ontology/type> "software" .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <http://schema.org/description> "A two-day in-person convening for business leaders, changemakers and entrepreneurs organised by the Inner Development Goals initiative, focused on embedding inner development into organisations and leadership to drive systemic change." .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <http://schema.org/name> "IDG Business Forum 2026" .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <http://schema.org/url> <https://innerdevelopmentgoals.org/events/> .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <https://w3id.org/changemappers/ontology/end_date> "2026-09-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <https://w3id.org/changemappers/ontology/location> "Stockholm, Sweden" .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <https://w3id.org/changemappers/ontology/slug> "idg-business-forum-2026" .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <https://w3id.org/changemappers/ontology/source_record_id> "12" .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <https://w3id.org/changemappers/ontology/start_date> "2026-09-14"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <https://w3id.org/changemappers/ontology/type> "conference" .
+<https://w3id.org/changemappers/id/c6d635df-059f-5f86-9f16-facfe8fc7998> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/c7096b7c-558b-5ef0-aedb-bbb147161004> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/c7096b7c-558b-5ef0-aedb-bbb147161004> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/c7096b7c-558b-5ef0-aedb-bbb147161004> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -10821,6 +11279,19 @@
 <https://w3id.org/changemappers/id/c91ce73b-5a65-5ed8-9700-a0ad68ca5266> <https://w3id.org/changemappers/ontology/source_record_id> "233" .
 <https://w3id.org/changemappers/id/c91ce73b-5a65-5ed8-9700-a0ad68ca5266> <https://w3id.org/changemappers/ontology/sub_category> "Bushcraft" .
 <https://w3id.org/changemappers/id/c91ce73b-5a65-5ed8-9700-a0ad68ca5266> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://schema.org/description> "An ecological kibbutz of the Reform Jewish movement in the Arava Desert, internationally known for its permaculture centre and mud-brick eco-campus. A GEN member and frequent host of ecovillage gatherings." .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://schema.org/keywords> "desert ecology" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://schema.org/keywords> "ecotourism" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://schema.org/keywords> "natural building" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://schema.org/name> "Kibbutz Lotan" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <https://w3id.org/changemappers/ontology/slug> "kibbutz-lotan" .
+<https://w3id.org/changemappers/id/c956adb7-92e0-53c4-88b2-92e2577a30da> <https://w3id.org/changemappers/ontology/source_record_id> "20" .
 <https://w3id.org/changemappers/id/c9f63594-ed94-55fa-807d-19fef72e1d5a> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/c9f63594-ed94-55fa-807d-19fef72e1d5a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/c9f63594-ed94-55fa-807d-19fef72e1d5a> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -10870,6 +11341,19 @@
 <https://w3id.org/changemappers/id/ca0c0f99-1699-59b9-b6da-37150a003c44> <https://w3id.org/changemappers/ontology/source_record_id> "186" .
 <https://w3id.org/changemappers/id/ca0c0f99-1699-59b9-b6da-37150a003c44> <https://w3id.org/changemappers/ontology/sub_category> "Urban Planning" .
 <https://w3id.org/changemappers/id/ca0c0f99-1699-59b9-b6da-37150a003c44> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://schema.org/description> "One of Spain's oldest and most influential ecovillages, an abandoned medieval hamlet in the Navarrese Pyrenees revived in 1980 and known for self-sufficiency, renewable energy, and communal economy." .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://schema.org/keywords> "communal economy" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://schema.org/keywords> "renewable energy" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://schema.org/keywords> "self-sufficiency" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://schema.org/name> "Lakabe" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <https://w3id.org/changemappers/ontology/category> "egalitarian_living" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <https://w3id.org/changemappers/ontology/slug> "lakabe" .
+<https://w3id.org/changemappers/id/ca35cada-a67c-500b-82b3-5b8bed578fbf> <https://w3id.org/changemappers/ontology/source_record_id> "18" .
 <https://w3id.org/changemappers/id/ca366708-eb1b-5340-8bb1-2eeb4c099f11> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/ca366708-eb1b-5340-8bb1-2eeb4c099f11> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/ca366708-eb1b-5340-8bb1-2eeb4c099f11> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -10911,13 +11395,6 @@
 <https://w3id.org/changemappers/id/cac7ffd2-74c7-5a13-812b-1023e0137502> <https://w3id.org/changemappers/ontology/slug> "hiding-targeted-neighbors" .
 <https://w3id.org/changemappers/id/cac7ffd2-74c7-5a13-812b-1023e0137502> <https://w3id.org/changemappers/ontology/source_record_id> "37" .
 <https://w3id.org/changemappers/id/cac7ffd2-74c7-5a13-812b-1023e0137502> <https://w3id.org/changemappers/ontology/type> "tactic" .
-<https://w3id.org/changemappers/id/caed9c0f-4726-516d-862e-a2f337b1ca32> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
-<https://w3id.org/changemappers/id/caed9c0f-4726-516d-862e-a2f337b1ca32> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
-<https://w3id.org/changemappers/id/caed9c0f-4726-516d-862e-a2f337b1ca32> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
-<https://w3id.org/changemappers/id/caed9c0f-4726-516d-862e-a2f337b1ca32> <https://w3id.org/changemappers/ontology/source_id> "a8c7ebea-5fc1-5861-ab84-04ba342e9289" .
-<https://w3id.org/changemappers/id/caed9c0f-4726-516d-862e-a2f337b1ca32> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
-<https://w3id.org/changemappers/id/caed9c0f-4726-516d-862e-a2f337b1ca32> <https://w3id.org/changemappers/ontology/target_id> "6453aac8-2f4b-588d-bbc2-463e6c2947da" .
-<https://w3id.org/changemappers/id/caed9c0f-4726-516d-862e-a2f337b1ca32> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
 <https://w3id.org/changemappers/id/cafb64bc-5ddc-5eb5-93aa-fcfee212f567> <http://purl.org/dc/terms/created> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/cafb64bc-5ddc-5eb5-93aa-fcfee212f567> <http://purl.org/dc/terms/modified> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/cafb64bc-5ddc-5eb5-93aa-fcfee212f567> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/learning-programs.json" .
@@ -10935,6 +11412,19 @@
 <https://w3id.org/changemappers/id/cafb64bc-5ddc-5eb5-93aa-fcfee212f567> <https://w3id.org/changemappers/ontology/source_record_id> "41" .
 <https://w3id.org/changemappers/id/cafb64bc-5ddc-5eb5-93aa-fcfee212f567> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
 <https://w3id.org/changemappers/id/cafb64bc-5ddc-5eb5-93aa-fcfee212f567> <https://w3id.org/changemappers/ontology/type> "educational" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://schema.org/description> "A restored medieval hamlet in the Maritime Alps near the French-Italian border housing an ecovillage focused on ecological restoration, permaculture, and intercultural exchange. A GEN Europe member." .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://schema.org/keywords> "ecological restoration" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://schema.org/keywords> "ecotourism" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://schema.org/keywords> "intercultural exchange" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://schema.org/name> "Torri Superiore" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <https://w3id.org/changemappers/ontology/slug> "torri-superiore" .
+<https://w3id.org/changemappers/id/cb2986fc-723c-52db-a26c-a875f6c0a15b> <https://w3id.org/changemappers/ontology/source_record_id> "21" .
 <https://w3id.org/changemappers/id/cb77ce22-85d7-5551-9426-af71cc326ec3> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/cb77ce22-85d7-5551-9426-af71cc326ec3> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/cb77ce22-85d7-5551-9426-af71cc326ec3> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -11033,6 +11523,13 @@
 <https://w3id.org/changemappers/id/cd0bb945-7f20-5c77-bea2-d3356f43b18d> <https://w3id.org/changemappers/ontology/sub_category> "Megfelelő Technológia"@hu .
 <https://w3id.org/changemappers/id/cd0bb945-7f20-5c77-bea2-d3356f43b18d> <https://w3id.org/changemappers/ontology/sub_category> "Tecnología Apropiada"@es .
 <https://w3id.org/changemappers/id/cd0bb945-7f20-5c77-bea2-d3356f43b18d> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/cd10779c-de3b-59e6-a7ff-17fade260aff> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
+<https://w3id.org/changemappers/id/cd10779c-de3b-59e6-a7ff-17fade260aff> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
+<https://w3id.org/changemappers/id/cd10779c-de3b-59e6-a7ff-17fade260aff> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
+<https://w3id.org/changemappers/id/cd10779c-de3b-59e6-a7ff-17fade260aff> <https://w3id.org/changemappers/ontology/source_id> "50892bd6-02ee-5047-8ec9-b39eacdcb127" .
+<https://w3id.org/changemappers/id/cd10779c-de3b-59e6-a7ff-17fade260aff> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
+<https://w3id.org/changemappers/id/cd10779c-de3b-59e6-a7ff-17fade260aff> <https://w3id.org/changemappers/ontology/target_id> "1c090ef7-d6f1-5a1d-b688-adb68e1d07f4" .
+<https://w3id.org/changemappers/id/cd10779c-de3b-59e6-a7ff-17fade260aff> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
 <https://w3id.org/changemappers/id/cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -11138,6 +11635,19 @@
 <https://w3id.org/changemappers/id/cdd4123e-79cd-5008-a362-68e8e75e775c> <https://w3id.org/changemappers/ontology/sub_category> "Medicina de Emergencia"@es .
 <https://w3id.org/changemappers/id/cdd4123e-79cd-5008-a362-68e8e75e775c> <https://w3id.org/changemappers/ontology/sub_category> "Sürgősségi Orvoslás"@hu .
 <https://w3id.org/changemappers/id/cdd4123e-79cd-5008-a362-68e8e75e775c> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://schema.org/description> "An international township of around 3,500 residents from 60+ nations near Pondicherry, dedicated to human unity and conscious living per the vision of Sri Aurobindo and The Mother. A UNESCO-supported model for sustainable development." .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://schema.org/keywords> "afforestation" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://schema.org/keywords> "conscious living" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://schema.org/keywords> "human unity" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://schema.org/keywords> "sustainable development" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://schema.org/name> "Auroville" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <https://w3id.org/changemappers/ontology/category> "visionary_model_city" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <https://w3id.org/changemappers/ontology/slug> "auroville" .
+<https://w3id.org/changemappers/id/cdf1e037-9194-554d-a6fb-e468e47ee3d1> <https://w3id.org/changemappers/ontology/source_record_id> "14" .
 <https://w3id.org/changemappers/id/ce1127c9-367b-5bdf-b20b-840a4b54aa96> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/ce1127c9-367b-5bdf-b20b-840a4b54aa96> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/ce1127c9-367b-5bdf-b20b-840a4b54aa96> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -11586,6 +12096,19 @@
 <https://w3id.org/changemappers/id/d63d4b68-21e5-57a7-8b13-7618d5639a51> <https://w3id.org/changemappers/ontology/source_record_id> "33" .
 <https://w3id.org/changemappers/id/d63d4b68-21e5-57a7-8b13-7618d5639a51> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
 <https://w3id.org/changemappers/id/d63d4b68-21e5-57a7-8b13-7618d5639a51> <https://w3id.org/changemappers/ontology/type> "educational" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://schema.org/description> "A self-sustaining village regeneration model in Szabolcs-Szatmár-Bereg built on local food production and a public-work-based local economy." .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://schema.org/keywords> "local economy" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://schema.org/keywords> "local food systems" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://schema.org/keywords> "rural regeneration" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://schema.org/keywords> "self-sufficiency" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://schema.org/name> "Rozsály Önfenntartó Falu" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <https://w3id.org/changemappers/ontology/category> "regenerative_economic" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <https://w3id.org/changemappers/ontology/slug> "rozsly-nfenntart-falu" .
+<https://w3id.org/changemappers/id/d6a31eb6-236a-542b-9f42-788fe344a939> <https://w3id.org/changemappers/ontology/source_record_id> "7" .
 <https://w3id.org/changemappers/id/d6a5830c-9d30-5ba9-82da-a2975e9ecc37/steps/1> <http://schema.org/description> "Invite someone to tell you about something that matters to them." .
 <https://w3id.org/changemappers/id/d6a5830c-9d30-5ba9-82da-a2975e9ecc37/steps/1> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/PracticeStep> .
 <https://w3id.org/changemappers/id/d6a5830c-9d30-5ba9-82da-a2975e9ecc37/steps/1> <https://w3id.org/changemappers/ontology/order> "1"^^<http://www.w3.org/2001/XMLSchema#integer> .
@@ -11654,6 +12177,19 @@
 <https://w3id.org/changemappers/id/d8f7c0e5-adfb-5055-a8b3-70c5dac7c7db> <https://w3id.org/changemappers/ontology/sub_category> "Navegación de la Complejidad"@es .
 <https://w3id.org/changemappers/id/d8f7c0e5-adfb-5055-a8b3-70c5dac7c7db> <https://w3id.org/changemappers/ontology/sub_category> "Navigáció az Összetettségben"@hu .
 <https://w3id.org/changemappers/id/d8f7c0e5-adfb-5055-a8b3-70c5dac7c7db> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://schema.org/description> "A well-established German ecovillage of around 150 residents practicing low-impact living with straw-bale construction, permaculture, and consensus governance. A flagship of GEN Europe." .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://schema.org/keywords> "consensus governance" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://schema.org/keywords> "low-impact living" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://schema.org/keywords> "straw-bale building" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://schema.org/name> "Ökodorf Sieben Linden" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <https://w3id.org/changemappers/ontology/slug> "kodorf-sieben-linden" .
+<https://w3id.org/changemappers/id/d8f8f63f-5e4d-54ca-86a7-e601983f1f24> <https://w3id.org/changemappers/ontology/source_record_id> "12" .
 <https://w3id.org/changemappers/id/d9189d8f-417d-5615-b0bf-2ab36f9c009e> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/d9189d8f-417d-5615-b0bf-2ab36f9c009e> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/d9189d8f-417d-5615-b0bf-2ab36f9c009e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/grassroots-change-patterns.json" .
@@ -11708,6 +12244,16 @@
 <https://w3id.org/changemappers/id/dac8b069-8253-5a6a-bc97-2bbde7b9b6de> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
 <https://w3id.org/changemappers/id/dac8b069-8253-5a6a-bc97-2bbde7b9b6de> <https://w3id.org/changemappers/ontology/target_id> "1895b239-bc4d-5c38-a334-c15cc62836a9" .
 <https://w3id.org/changemappers/id/dac8b069-8253-5a6a-bc97-2bbde7b9b6de> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <http://schema.org/description> "Rojava: Communities expelled state forces and governed themselves through local communes founded on women's liberation, ecology and decentralization." .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <http://schema.org/name> "Constitutional Prefiguration" .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <https://w3id.org/changemappers/ontology/category> "dual_power_and_systemic_transformation" .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <https://w3id.org/changemappers/ontology/slug> "constitutional-prefiguration" .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <https://w3id.org/changemappers/ontology/source_record_id> "169" .
+<https://w3id.org/changemappers/id/dacaf8bd-95b5-51f1-897b-f3aad339ed68> <https://w3id.org/changemappers/ontology/type> "tactic" .
 <https://w3id.org/changemappers/id/dadebb89-6656-52f1-a9d5-34bedd1554e4> <http://purl.org/dc/terms/source> "opendata:scripts/build_entities.py (exact name match)" .
 <https://w3id.org/changemappers/id/dadebb89-6656-52f1-a9d5-34bedd1554e4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/RelatesTo> .
 <https://w3id.org/changemappers/id/dadebb89-6656-52f1-a9d5-34bedd1554e4> <https://w3id.org/changemappers/ontology/relationship_nature> "analogous" .
@@ -11778,6 +12324,20 @@
 <https://w3id.org/changemappers/id/dc07f04f-4109-5c28-a741-d7f236b12b65> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
 <https://w3id.org/changemappers/id/dc07f04f-4109-5c28-a741-d7f236b12b65> <https://w3id.org/changemappers/ontology/target_id> "e7cd5676-1457-5ee3-be1d-8890e2e48673" .
 <https://w3id.org/changemappers/id/dc07f04f-4109-5c28-a741-d7f236b12b65> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <http://schema.org/description> "The flagship global permaculture gathering held every two years: a 10-day event spanning a conference near Bangkok and a convergence in Korat, under the theme 'Beyond Sustainability — Many Paths'." .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <http://schema.org/name> "IPC16 — 16th International Permaculture Convergence: Beyond Sustainability" .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <http://schema.org/url> <https://thaipermaculture.org/events/ipc16/> .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <https://w3id.org/changemappers/ontology/end_date> "2026-11-15"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <https://w3id.org/changemappers/ontology/location> "Pathum Thani / Wang Nam Khiao, Thailand" .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <https://w3id.org/changemappers/ontology/slug> "ipc16-16th-international-permaculture-convergence-beyond-sustainability" .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <https://w3id.org/changemappers/ontology/source_record_id> "17" .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <https://w3id.org/changemappers/ontology/start_date> "2026-11-06"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/dc0f7f05-9bd4-5bab-8dde-33ca507d2ac9> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/dc11b2bb-5c63-5d36-a56f-46c90d293207> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/dc11b2bb-5c63-5d36-a56f-46c90d293207> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/dc11b2bb-5c63-5d36-a56f-46c90d293207> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/grassroots-change-patterns.json" .
@@ -11891,6 +12451,20 @@
 <https://w3id.org/changemappers/id/dd2a4ff7-1a1e-5a89-b8d8-943d487da91f> <https://w3id.org/changemappers/ontology/slug> "knowledge-brokering" .
 <https://w3id.org/changemappers/id/dd2a4ff7-1a1e-5a89-b8d8-943d487da91f> <https://w3id.org/changemappers/ontology/source_record_id> "IP-C-02" .
 <https://w3id.org/changemappers/id/dd2a4ff7-1a1e-5a89-b8d8-943d487da91f> <https://w3id.org/changemappers/ontology/type> "structural" .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <http://schema.org/description> "A five-day co-creative retreat spiraling through Joanna Macy's Work That Reconnects at Bekkola gård in Finnskogen forest, bringing together practitioners in deep ecology, grief work and systemic healing." .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <http://schema.org/name> "Work That Reconnects Retreat — Bekkola gård, Norway" .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <http://schema.org/url> <https://workthatreconnects.org/> .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <https://w3id.org/changemappers/ontology/end_date> "2026-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <https://w3id.org/changemappers/ontology/location> "Finnskogen, Norway" .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <https://w3id.org/changemappers/ontology/slug> "work-that-reconnects-retreat-bekkola-grd-norway" .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <https://w3id.org/changemappers/ontology/source_record_id> "7" .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <https://w3id.org/changemappers/ontology/start_date> "2026-08-26"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/ddcd3517-4a92-56d0-94ef-8afac1b2eda7> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/ddd2d62a-abbe-5a61-8ed5-91e84f50d9fc> <http://purl.org/dc/terms/created> "2026-05-08T21:21:43+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/ddd2d62a-abbe-5a61-8ed5-91e84f50d9fc> <http://purl.org/dc/terms/modified> "2026-05-08T21:21:43+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/ddd2d62a-abbe-5a61-8ed5-91e84f50d9fc> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/initiatives.json" .
@@ -12326,6 +12900,19 @@
 <https://w3id.org/changemappers/id/e2dc4c20-7ef9-5681-9a8c-38a309675e37> <https://w3id.org/changemappers/ontology/source_record_id> "243" .
 <https://w3id.org/changemappers/id/e2dc4c20-7ef9-5681-9a8c-38a309675e37> <https://w3id.org/changemappers/ontology/sub_category> "Web3 Incentives" .
 <https://w3id.org/changemappers/id/e2dc4c20-7ef9-5681-9a8c-38a309675e37> <https://w3id.org/changemappers/ontology/type> "competency" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://schema.org/description> "The world's first permaculture-designed ecovillage, in the Sunshine Coast hinterland of Queensland, a UN-awarded landmark in intentional community and sustainable land-use planning." .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://schema.org/keywords> "community living" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://schema.org/keywords> "ecovillage design" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://schema.org/keywords> "permaculture" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://schema.org/keywords> "sustainable land use" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://schema.org/name> "Crystal Waters" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <https://w3id.org/changemappers/ontology/slug> "crystal-waters" .
+<https://w3id.org/changemappers/id/e335d72c-f33c-5329-a25d-08a2e8b01ea2> <https://w3id.org/changemappers/ontology/source_record_id> "22" .
 <https://w3id.org/changemappers/id/e362c392-e3de-588b-9a44-37a2ca8a0b17> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/e362c392-e3de-588b-9a44-37a2ca8a0b17> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/e362c392-e3de-588b-9a44-37a2ca8a0b17> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -12490,6 +13077,20 @@
 <https://w3id.org/changemappers/id/e7cd5676-1457-5ee3-be1d-8890e2e48673> <https://w3id.org/changemappers/ontology/slug> "local-skill-shares" .
 <https://w3id.org/changemappers/id/e7cd5676-1457-5ee3-be1d-8890e2e48673> <https://w3id.org/changemappers/ontology/source_record_id> "53" .
 <https://w3id.org/changemappers/id/e7cd5676-1457-5ee3-be1d-8890e2e48673> <https://w3id.org/changemappers/ontology/type> "tactic" .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <http://schema.org/description> "A multi-week residential retreat at Ecovillage Findhorn drawing on Joanna Macy's Work That Reconnects methodology — deep ecology, systems thinking and collective ritual cultivating capacity to engage in the healing of the world." .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <http://schema.org/name> "Work That Reconnects Retreat at Findhorn" .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <http://schema.org/url> <https://workthatreconnects.org/> .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <https://w3id.org/changemappers/ontology/end_date> "2026-10-01"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <https://w3id.org/changemappers/ontology/location> "Findhorn, Scotland, United Kingdom" .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <https://w3id.org/changemappers/ontology/slug> "work-that-reconnects-retreat-at-findhorn" .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <https://w3id.org/changemappers/ontology/source_record_id> "11" .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <https://w3id.org/changemappers/ontology/start_date> "2026-09-10"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/e827c76b-027d-5c6f-91b6-e26467cfaa7e> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/e84df3ab-663d-5a2b-94b6-5703d5b83bc1> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/e84df3ab-663d-5a2b-94b6-5703d5b83bc1> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/e84df3ab-663d-5a2b-94b6-5703d5b83bc1> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -12557,7 +13158,7 @@
 <https://w3id.org/changemappers/id/e954b74c-b7c3-514d-bed8-b9232cee5d2b> <https://w3id.org/changemappers/ontology/source_record_id> "32" .
 <https://w3id.org/changemappers/id/e954b74c-b7c3-514d-bed8-b9232cee5d2b> <https://w3id.org/changemappers/ontology/summary> "The brutal military junta responsible for the secret kidnapping, torture, and \"disappearance\" of up to 30,000 citizens." .
 <https://w3id.org/changemappers/id/e954b74c-b7c3-514d-bed8-b9232cee5d2b> <https://w3id.org/changemappers/ontology/type> "case_study" .
-<https://w3id.org/changemappers/id/e954b74c-b7c3-514d-bed8-b9232cee5d2b> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/6453aac8-2f4b-588d-bbc2-463e6c2947da> .
+<https://w3id.org/changemappers/id/e954b74c-b7c3-514d-bed8-b9232cee5d2b> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/4248bfe5-6642-52ab-aac0-af9c2f3e9629> .
 <https://w3id.org/changemappers/id/e954b74c-b7c3-514d-bed8-b9232cee5d2b> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/73c63d8a-73b6-5aa5-be9c-9795f8b5974e> .
 <https://w3id.org/changemappers/id/e954b74c-b7c3-514d-bed8-b9232cee5d2b> <https://w3id.org/changemappers/ontology/uses> <https://w3id.org/changemappers/id/db3f60cd-4f57-501b-9eaa-637c740c53bc> .
 <https://w3id.org/changemappers/id/e9644a53-4f11-5380-a43f-876f3042b0cb> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
@@ -12731,6 +13332,19 @@
 <https://w3id.org/changemappers/id/ec709371-3e8b-543d-a716-d753c1cfcb8e> <https://w3id.org/changemappers/ontology/slug> "institutional-integrity" .
 <https://w3id.org/changemappers/id/ec709371-3e8b-543d-a716-d753c1cfcb8e> <https://w3id.org/changemappers/ontology/source_record_id> "FP-C-02" .
 <https://w3id.org/changemappers/id/ec709371-3e8b-543d-a716-d753c1cfcb8e> <https://w3id.org/changemappers/ontology/type> "structural" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://schema.org/description> "A spiritual-ecological community in a former munitions-factory complex in Lower Saxony, one of Germany's first ecovillages and a founding member of GEN, integrating holistic health and ecological building." .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://schema.org/keywords> "community living" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://schema.org/keywords> "ecological building" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://schema.org/keywords> "holistic health" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://schema.org/keywords> "spiritual practice" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://schema.org/name> "Lebensgarten Steyerberg" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Initiative> .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <https://w3id.org/changemappers/ontology/category> "nature_connected_eco_hub" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <https://w3id.org/changemappers/ontology/slug> "lebensgarten-steyerberg" .
+<https://w3id.org/changemappers/id/ec868f69-bad6-504a-85b6-ef640e420cfc> <https://w3id.org/changemappers/ontology/source_record_id> "19" .
 <https://w3id.org/changemappers/id/ec9472c4-def4-5a61-a610-d3b04c4da13f> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/ec9472c4-def4-5a61-a610-d3b04c4da13f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/ec9472c4-def4-5a61-a610-d3b04c4da13f> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -13573,6 +14187,13 @@
 <https://w3id.org/changemappers/id/fa54fdcf-b9c3-552c-9581-bf5376e3d7d8> <https://w3id.org/changemappers/ontology/slug> "targeted-blockades" .
 <https://w3id.org/changemappers/id/fa54fdcf-b9c3-552c-9581-bf5376e3d7d8> <https://w3id.org/changemappers/ontology/source_record_id> "57" .
 <https://w3id.org/changemappers/id/fa54fdcf-b9c3-552c-9581-bf5376e3d7d8> <https://w3id.org/changemappers/ontology/type> "tactic" .
+<https://w3id.org/changemappers/id/fa9d3d88-217b-51f6-9575-68fe2ecb8f05> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
+<https://w3id.org/changemappers/id/fa9d3d88-217b-51f6-9575-68fe2ecb8f05> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
+<https://w3id.org/changemappers/id/fa9d3d88-217b-51f6-9575-68fe2ecb8f05> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
+<https://w3id.org/changemappers/id/fa9d3d88-217b-51f6-9575-68fe2ecb8f05> <https://w3id.org/changemappers/ontology/source_id> "04d20b4c-f2f0-5372-8e48-830bda086a51" .
+<https://w3id.org/changemappers/id/fa9d3d88-217b-51f6-9575-68fe2ecb8f05> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
+<https://w3id.org/changemappers/id/fa9d3d88-217b-51f6-9575-68fe2ecb8f05> <https://w3id.org/changemappers/ontology/target_id> "3f555c13-6a96-5d0c-a1fa-7f7ec348d967" .
+<https://w3id.org/changemappers/id/fa9d3d88-217b-51f6-9575-68fe2ecb8f05> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
 <https://w3id.org/changemappers/id/facd3b4a-f508-50a5-81f0-3bacaf48fbd7> <http://purl.org/dc/terms/created> "2026-05-08T21:21:43+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/facd3b4a-f508-50a5-81f0-3bacaf48fbd7> <http://purl.org/dc/terms/modified> "2026-05-08T21:21:43+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/facd3b4a-f508-50a5-81f0-3bacaf48fbd7> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/initiatives.json" .
@@ -13625,6 +14246,20 @@
 <https://w3id.org/changemappers/id/fb55bd56-35e2-51ff-bbdb-3181bf86370b> <https://w3id.org/changemappers/ontology/source_type> <https://w3id.org/changemappers/ontology/Story> .
 <https://w3id.org/changemappers/id/fb55bd56-35e2-51ff-bbdb-3181bf86370b> <https://w3id.org/changemappers/ontology/target_id> "787b1e60-aabb-5f62-b412-df986f4c9fd7" .
 <https://w3id.org/changemappers/id/fb55bd56-35e2-51ff-bbdb-3181bf86370b> <https://w3id.org/changemappers/ontology/target_type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <http://purl.org/dc/terms/created> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <http://purl.org/dc/terms/modified> "2026-06-23T00:14:36+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <http://purl.org/dc/terms/source> "changemappers:docs/data/hu/initiatives.json" .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <http://schema.org/description> "Hungary's annual gathering of ecological lifestyle changers and rural re-settlers at the historic Csobánkapuszta estate — workshops, nature-based-living knowledge sharing, crafts marketplace and community connection; a zero-waste event." .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <http://schema.org/name> "Gyüttment Találkozó 2026" .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <http://schema.org/url> <https://gyuttmentfesztival.hu/> .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Event> .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <https://w3id.org/changemappers/ontology/end_date> "2026-08-30"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <https://w3id.org/changemappers/ontology/location> "Csobánkapuszta, Magyarország" .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <https://w3id.org/changemappers/ontology/slug> "gyttment-tallkoz-2026" .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <https://w3id.org/changemappers/ontology/source_record_id> "8" .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <https://w3id.org/changemappers/ontology/start_date> "2026-08-27"^^<http://www.w3.org/2001/XMLSchema#date> .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <https://w3id.org/changemappers/ontology/type> "gathering" .
+<https://w3id.org/changemappers/id/fb66fd20-3fd1-5aaa-8d1a-7b217fdb59c4> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/fb6e9ef5-b393-5f99-b76e-c0bba61113bb> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/fb6e9ef5-b393-5f99-b76e-c0bba61113bb> <http://purl.org/dc/terms/modified> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/fb6e9ef5-b393-5f99-b76e-c0bba61113bb> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/regenerative-skills.json" .
@@ -13791,3 +14426,13 @@
 <https://w3id.org/changemappers/id/ffab6774-a43c-5655-bcb9-2d9719f77d50> <https://w3id.org/changemappers/ontology/category> "knowledge_research" .
 <https://w3id.org/changemappers/id/ffab6774-a43c-5655-bcb9-2d9719f77d50> <https://w3id.org/changemappers/ontology/slug> "notallyx" .
 <https://w3id.org/changemappers/id/ffab6774-a43c-5655-bcb9-2d9719f77d50> <https://w3id.org/changemappers/ontology/type> "software" .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <http://schema.org/description> "Save the Save: Where open protest was too dangerous, villagers held apolitical-looking prayer meetings for rain by the river that served as environmental defense and solidarity meetings." .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <http://schema.org/name> "Strategic Cultural Deference" .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Pattern> .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <https://w3id.org/changemappers/ontology/category> "everyday_defiance_and_protective_action" .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <https://w3id.org/changemappers/ontology/slug> "strategic-cultural-deference" .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <https://w3id.org/changemappers/ontology/source_record_id> "168" .
+<https://w3id.org/changemappers/id/ffc5a361-b70e-5527-b47e-8d5eb45f9d0f> <https://w3id.org/changemappers/ontology/type> "tactic" .

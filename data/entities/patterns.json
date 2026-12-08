@@ -14,8 +14,8 @@
       "changemappers:docs/data/en/power-patterns.json",
       "opendata:data/sources/systemic-change-patterns.json"
     ],
-    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
-    "record_count": 265,
+    "upstream_commit": "a570dc3b6e978bcc5e45b9471df6b8052d150b16",
+    "record_count": 271,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
   },
@@ -6688,6 +6688,96 @@
         "c": 10,
         "s": 8,
         "t": 9
+      }
+    },
+    {
+      "id": "863595fc-68dd-50e3-b966-c0ebed44e180",
+      "slug": "neighborhood-watch-for-infrastructure",
+      "name": "Neighborhood Watch for Infrastructure",
+      "description": "Chipko Movement: Village women kept night watches over their forest so that loggers could not fell trees unobserved.",
+      "created_at": "2026-04-08T00:00:00Z",
+      "updated_at": "2026-04-08T00:00:00Z",
+      "source": "opendata:data/sources/systemic-change-patterns.json",
+      "source_record_id": "166",
+      "type": "tactic",
+      "category": "everyday_defiance_and_protective_action",
+      "extensions": {
+        "country": "India"
+      }
+    },
+    {
+      "id": "1c090ef7-d6f1-5a1d-b688-adb68e1d07f4",
+      "slug": "community-mobility-slowdowns",
+      "name": "Community Mobility Slowdowns",
+      "description": "Villes Mortes (Ghost Town): From Monday to Friday citizens stayed home, markets closed and taxis stopped, leaving cities deserted to cut off government revenue.",
+      "created_at": "2026-04-08T00:00:00Z",
+      "updated_at": "2026-04-08T00:00:00Z",
+      "source": "opendata:data/sources/systemic-change-patterns.json",
+      "source_record_id": "167",
+      "type": "tactic",
+      "category": "social_and_economic_noncooperation",
+      "extensions": {
+        "country": "Cameroon"
+      }
+    },
+    {
+      "id": "ffc5a361-b70e-5527-b47e-8d5eb45f9d0f",
+      "slug": "strategic-cultural-deference",
+      "name": "Strategic Cultural Deference",
+      "description": "Save the Save: Where open protest was too dangerous, villagers held apolitical-looking prayer meetings for rain by the river that served as environmental defense and solidarity meetings.",
+      "created_at": "2026-04-08T00:00:00Z",
+      "updated_at": "2026-04-08T00:00:00Z",
+      "source": "opendata:data/sources/systemic-change-patterns.json",
+      "source_record_id": "168",
+      "type": "tactic",
+      "category": "everyday_defiance_and_protective_action",
+      "extensions": {
+        "country": "Zimbabwe"
+      }
+    },
+    {
+      "id": "dacaf8bd-95b5-51f1-897b-f3aad339ed68",
+      "slug": "constitutional-prefiguration",
+      "name": "Constitutional Prefiguration",
+      "description": "Rojava: Communities expelled state forces and governed themselves through local communes founded on women's liberation, ecology and decentralization.",
+      "created_at": "2026-04-08T00:00:00Z",
+      "updated_at": "2026-04-08T00:00:00Z",
+      "source": "opendata:data/sources/systemic-change-patterns.json",
+      "source_record_id": "169",
+      "type": "tactic",
+      "category": "dual_power_and_systemic_transformation",
+      "extensions": {
+        "country": "Syria"
+      }
+    },
+    {
+      "id": "3f555c13-6a96-5d0c-a1fa-7f7ec348d967",
+      "slug": "strategic-deflection",
+      "name": "Strategic Deflection",
+      "description": "Clandestine Insurgent Rebel Clown Army: Activists in clown fatigues mimicked riot police with feather dusters, defusing aggression and denying the media images of violent protesters.",
+      "created_at": "2026-04-08T00:00:00Z",
+      "updated_at": "2026-04-08T00:00:00Z",
+      "source": "opendata:data/sources/systemic-change-patterns.json",
+      "source_record_id": "170",
+      "type": "tactic",
+      "category": "art_public_space_and_urban_hacking",
+      "extensions": {
+        "country": "UK"
+      }
+    },
+    {
+      "id": "4248bfe5-6642-52ab-aac0-af9c2f3e9629",
+      "slug": "silent-theater",
+      "name": "Silent Theater",
+      "description": "Silent Parade: In 1917 nearly 10,000 Black New Yorkers marched down Fifth Avenue in complete silence to protest lynchings, letting discipline and silence carry the message.",
+      "created_at": "2026-04-08T00:00:00Z",
+      "updated_at": "2026-04-08T00:00:00Z",
+      "source": "opendata:data/sources/systemic-change-patterns.json",
+      "source_record_id": "171",
+      "type": "tactic",
+      "category": "protest_persuasion_and_symbolic_action",
+      "extensions": {
+        "country": "USA"
       }
     }
   ]

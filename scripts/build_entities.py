@@ -66,9 +66,9 @@ def load(path: Path):
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def upstream(name: str):
-    meta = MANIFEST["files"][f"en/{name}"]
-    return load(UPSTREAM / "en" / name), f"changemappers:{meta['upstream_path']}", meta["last_modified"]
+def upstream(name: str, locale: str = "en"):
+    meta = MANIFEST["files"][f"{locale}/{name}"]
+    return load(UPSTREAM / locale / name), f"changemappers:{meta['upstream_path']}", meta["last_modified"]
 
 
 def source(name: str):
@@ -233,6 +233,18 @@ def build_tools():
     return out
 
 
+# The Hungarian initiatives.json is not a translation of the English one: it is a separate catalog of
+# ecovillages and intentional communities, with international events for 2026-2027. Its records are built
+# as their own initiatives and events; a record whose name already exists in the English catalog is merged.
+ECO_FIELDS = ["communityType", "city", "region", "country", "latitude", "longitude", "foundingYear", "website"]
+EVENT_TYPES = {"CONFERENCE": "conference", "CONVERGENCE": "gathering", "GATHERING": "gathering",
+               "RETREAT": "gathering", "TRAINING": "training"}
+
+
+def name_key(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", name.lower())
+
+
 def build_initiatives():
     data, src, ts = upstream("initiatives.json")
     out = []
@@ -241,6 +253,17 @@ def build_initiatives():
         rec = base("initiative", slug, slug, r["name"], r.get("description"), src, ts, row)
         rec.update({"category": snake(r["type"]), "tags": r.get("tags", [])})
         rec.update(ext(r, ["region", "city"]))
+        out.append(rec)
+    by_name = {name_key(r["name"]): r for r in out}
+    eco, src, ts = upstream("initiatives.json", "hu")
+    for row, r in enumerate(eco["initiatives"], 1):
+        fields = {k: r[k] for k in ECO_FIELDS if r.get(k) not in (None, "", [])}
+        if name_key(r["name"]) in by_name:
+            by_name[name_key(r["name"])].setdefault("extensions", {})["ecovillage_catalog"] = fields
+            continue
+        slug = slugify(r["name"])
+        rec = base("initiative", f"eco-{slug}", slug, r["name"], r.get("description"), src, ts, row)
+        rec.update({"category": snake(r["communityType"]), "tags": r.get("focusAreas", []), "extensions": fields})
         out.append(rec)
     return dedupe_slugs(out)
 
@@ -258,6 +281,17 @@ def build_events():
         if end:
             rec["end_date"] = end
         rec.update(ext(r, ["date", "topic", "season"]))
+        out.append(rec)
+    eco, src, ts = upstream("initiatives.json", "hu")
+    for row, r in enumerate(eco["events"], 1):
+        slug = slugify(r["name"])
+        rec = base("event", f"eco-{slug}", slug, r["name"], r.get("description"), src, ts, row)
+        rec.update({"type": EVENT_TYPES[r["category"]], "location": r.get("location"), "virtual": r.get("isOnline")})
+        if r.get("website"):
+            rec["website"] = r["website"]
+        if r.get("dateConfidence") == "confirmed":  # estimated dates stay in extensions only
+            rec.update({k: r[v] for k, v in (("start_date", "startDate"), ("end_date", "endDate")) if r.get(v)})
+        rec.update(ext(r, ["category", "latitude", "longitude", "startDate", "endDate", "dateConfidence"]))
         out.append(rec)
     return dedupe_slugs(out)
 
@@ -296,7 +330,8 @@ TRANSLATED = [
                                                                         "mechanism": "solution_statement"}, ("es", "hu")),
     ("patterns", "power-patterns.json", lambda d: d, "id", {"name": "name", "essence": "description",
                                                             "tension": "problem_statement"}, ("es", "hu")),
-    # The Hungarian initiatives file is a different catalog, not a translation, so only Spanish is aligned.
+    # The Hungarian initiatives file is a separate catalog (built by build_initiatives and build_events),
+    # not a translation, so only Spanish is aligned.
     ("initiatives", "initiatives.json", lambda d: d["initiatives"], None, {"name": "name", "description": "description"}, ("es",)),
     ("events", "initiatives.json", lambda d: d["events"], None, {"name": "name", "topic": "description"}, ("es",)),
     ("practices", "practice-cards.json", lambda d: d["cards"], "id", {"title": "name", "invitation": "description"}, ("es", "hu")),
@@ -319,17 +354,11 @@ def add_translations(name: str, records: list) -> None:
                     rec.setdefault("translations", {})[lang] = vals
 
 
-# Story references whose name is a variant of a catalog tactic's name (reviewed by hand).
-TACTIC_ALIASES = {"invisible-silent-theater": "invisible-theater"}
-
-
 def build_story_pattern_links(stories: list, patterns: list) -> list:
     """story --uses--> pattern, from the '#19 (Name)' references in systemic-change-stories.
 
-    A reference is linked when the cited number and name agree (share a word), or when the name alone, or
-    its alias in TACTIC_ALIASES, identifies a tactic. The remaining references cite tactics that are not in
-    the catalog (for example #140-#142), so they are skipped rather than guessed; see
-    docs/ONTOLOGY_REVIEW.md, section 3.7.
+    A reference is linked when the cited number and name agree (share a word), or when the name alone
+    identifies a tactic. Anything else is reported as an error, so a mismatched citation cannot slip in.
     """
     tactics = [p for p in patterns if p["type"] == "tactic"]
     by_num = {p["source_record_id"]: p for p in tactics}
@@ -340,11 +369,12 @@ def build_story_pattern_links(stories: list, patterns: list) -> list:
         for num, name in re.findall(r"#(\d+) \(([^)]*)\)", s.get("extensions", {}).get("patternsUsed", "")):
             p = by_num.get(num)
             if not (p and words(name) & words(p["name"])):
-                p = by_name.get(TACTIC_ALIASES.get(slugify(name), slugify(name)))
-            if p:
-                links.append({"id": uid(f"uses-{s['id']}-{p['id']}"), "relationship_type": "uses",
-                              "source_id": s["id"], "source_type": "Story",
-                              "target_id": p["id"], "target_type": "Pattern", "source": s["source"]})
+                p = by_name.get(slugify(name))
+            if not p:
+                raise SystemExit(f"story {s['slug']!r}: tactic reference #{num} ({name}) matches no tactic")
+            links.append({"id": uid(f"uses-{s['id']}-{p['id']}"), "relationship_type": "uses",
+                          "source_id": s["id"], "source_type": "Story",
+                          "target_id": p["id"], "target_type": "Pattern", "source": s["source"]})
     return list({l["id"]: l for l in links}.values())
 
 

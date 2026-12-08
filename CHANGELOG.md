@@ -22,11 +22,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Repository layout: `md/` → `docs/knowledge/`, `research/` → `docs/research/`, `html/` → `visualizer/pages/`, `geo/` → `examples/geo/` (its features referenced no published record).
 
 ### Added
-- `data/rdf/changemappers.nt`: all records and relationships as RDF (13.8k triples), validated against the SHACL shapes in CI (`scripts/check_shacl.py`).
+- `data/rdf/changemappers.nt`: all records and relationships as RDF (14.4k triples), validated against the SHACL shapes in CI (`scripts/check_shacl.py`).
 - Competency questions (`ontology/competency/questions.yaml`, [docs/COMPETENCY_QUESTIONS.md](docs/COMPETENCY_QUESTIONS.md)): 14 SPARQL queries that CI runs over the graph. Ten are answered by today's data; four mark gaps and say what data would answer them.
 - Translations: skills (Spanish and Hungarian, 134 records), causes, patterns, initiatives and events carry `translations` from the upstream locales; in RDF they are language-tagged literals.
 - 3 `relates_to` links between patterns that two source datasets describe under the same name (Flash Mobs, Sanctuary Spaces, Social Ostracism).
-- 2 more story → tactic links: "Invisible/Silent Theater" now resolves to Invisible Theater (141 links).
+- All 146 story → tactic references now link (was 139). Seven cited a number belonging to another tactic, because the tactic itself was missing from `data/sources/systemic-change-patterns.json`. Six tactics were added there (#166–#171, described from the stories that cite them) and the citations corrected; the build now stops on any reference it cannot resolve.
+- The Hungarian `initiatives.json`, a separate catalog of ecovillages and 2026–2027 events, is built as its own records: 21 initiatives and 20 events with websites and coordinates (initiatives 62 → 83, events 21 → 41). Nagyszékely, present in both catalogs, is merged.
+- `docs/upstream/`: proposals for the app, including a generated table of the RDG goals whose content describes a different goal than the canonical taxonomy (28 of 30), and the case for moving functions and scales upstream.
 - `datapackage.json`: Frictionless Data Package (v2) with sizes and sha256 hashes, validated in CI.
 - `.github/workflows/upstream-drift.yml`: weekly check that the mirror still matches the app repository (needs an `UPSTREAM_TOKEN` secret).
 - `w3id/`: redirect rules and instructions for registering `https://w3id.org/changemappers/`.

@@ -8,15 +8,15 @@ A question marked *gap* can be expressed in the ontology but has no data yet. It
 
 | Id | Question | Status | Notes |
 |---|---|---|---|
-| CQ01 | Which tactics did each systemic-change story use, and where did it take place? | answered | 141 rows |
-| CQ02 | Which tactics are used by the most stories? | answered | 58 rows |
+| CQ01 | Which tactics did each systemic-change story use, and where did it take place? | answered | 146 rows |
+| CQ02 | Which tactics are used by the most stories? | answered | 63 rows |
 | CQ03 | Which causes belong to each RDG domain, through their primary goal? | answered | 50 rows |
 | CQ04 | Which RDG goals have no cause in the catalog yet? | answered | 0 rows |
 | CQ05 | Which skills can be shown in Hungarian, and under which name? | answered | 134 rows |
-| CQ06 | Which records still lack a Spanish name? | answered | 379 rows |
+| CQ06 | Which records still lack a Spanish name? | answered | 426 rows |
 | CQ07 | Is there any record whose source dataset is unknown? | answered | 0 rows |
 | CQ08 | Which patterns in different source datasets describe the same practice? | answered | 3 rows |
-| CQ09 | Which gatherings start on or after 1 January 2026? | answered | 3 rows |
+| CQ09 | Which gatherings start on or after 1 January 2026? | answered | 19 rows |
 | CQ10 | Which practices give step-by-step guidance, and in what order? | answered | 24 rows |
 | CQ11 | Which tactics did initiatives addressing a given RDG goal (here RDG22) implement? | gap | addresses (Initiative to Cause) and implements (Initiative to Pattern) relationships |
 | CQ12 | Which initiatives work at the community scale? | gap | scale_id on initiative records |

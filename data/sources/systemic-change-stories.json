@@ -32,7 +32,7 @@
       "problem": "Deforestation by commercial loggers threatening the ecological survival and livelihoods of rural villages.",
       "story": "When government-backed loggers arrived to clear-cut the forests, local women, led by figures like Gaura Devi, physically hugged the trees to prevent them from being chopped down. They maintained night watches and tied sacred threads around the trunks to signify their willingness to die for the forest.",
       "result": "A 15-year ban on commercial felling in the region, fundamentally shifting Indian environmental policy.",
-      "patternsUsed": "#43 (Physical Obstruction), #88 (Tree Sitting), #140 (Neighborhood Watch for Infrastructure)."
+      "patternsUsed": "#43 (Physical Obstruction), #88 (Tree Sitting), #166 (Neighborhood Watch for Infrastructure)."
     },
     {
       "id": 3,
@@ -312,7 +312,7 @@
       "problem": "The authoritarian, single-party rule of President Paul Biya.",
       "story": "The opposition called for a nationwide \"Ghost Town\" campaign. From Monday to Friday, all economic activity ceased. Citizens refused to go to work, markets closed, and taxis stopped running, turning bustling cities into entirely deserted zones to financially starve the government.",
       "result": "Forced the government to hold multiparty elections, heavily breaking the single-party monopoly, though Biya ultimately retained power through deeply flawed elections.",
-      "patternsUsed": "#27 (General Strikes), #107 (Community Mobility Slowdowns), #20 (Producers' Boycotts)."
+      "patternsUsed": "#27 (General Strikes), #167 (Community Mobility Slowdowns), #20 (Producers' Boycotts)."
     },
     {
       "id": 31,
@@ -332,7 +332,7 @@
       "problem": "The brutal military junta responsible for the secret kidnapping, torture, and \"disappearance\" of up to 30,000 citizens.",
       "story": "Mothers of the disappeared began walking in silent circles around the central plaza, wearing white headscarves made from their children's cloth diapers. They defied strict bans on public gatherings by claiming they were just \"walking, not congregating.\"",
       "result": "Their relentless, highly visible sorrow shattered the junta's domestic and international legitimacy, eventually leading to the fall of the dictatorship.",
-      "patternsUsed": "#13 (Community Vigils), #7 (Wearable Symbols), #12 (Invisible/Silent Theater)."
+      "patternsUsed": "#13 (Community Vigils), #7 (Wearable Symbols), #171 (Silent Theater)."
     },
     {
       "id": 33,
@@ -352,7 +352,7 @@
       "problem": "Rampant political violence and the destruction of the local river ecology by state-backed diamond mining operations.",
       "story": "Local villagers, unable to safely organize formal political protests under the Mugabe regime, used deep cultural metaphors. They organized massive, apolitical \"prayer meetings\" by the river, nominally praying for rain but actually functioning as highly organized environmental defense meetings and community solidarity networks.",
       "result": "Managed to sustain community organizing and delay some mining expansions in a profoundly authoritarian context where direct protest meant death.",
-      "patternsUsed": "#42 (The Pray-in), #141 (Strategic Cultural Deference)."
+      "patternsUsed": "#42 (The Pray-in), #168 (Strategic Cultural Deference)."
     },
     {
       "id": 35,
@@ -392,7 +392,7 @@
       "problem": "The oppressive Syrian state regime and the violent onslaught of ISIS.",
       "story": "During the Syrian Civil War, Kurdish, Arab, and Assyrian communities expelled state forces and established an autonomous, stateless democracy. They built local communes based on women's liberation, ecological sustainability, and radical decentralization, successfully governing themselves while simultaneously defeating ISIS.",
       "result": "Established and defended a functioning, multi-ethnic, feminist democratic society of millions in the middle of a brutal warzone.",
-      "patternsUsed": "#51 (Community Assemblies/Communes), #60 (Alternative Economies), #142 (Constitutional Prefiguration)."
+      "patternsUsed": "#51 (Community Assemblies/Communes), #60 (Alternative Economies), #169 (Constitutional Prefiguration)."
     },
     {
       "id": 39,
@@ -412,7 +412,7 @@
       "problem": "Rampant lynchings and racial violence against Black Americans, specifically the East St. Louis massacres.",
       "story": "Organized by the NAACP, nearly 10,000 Black men, women, and children marched down Fifth Avenue in total silence. They carried no banners of hatred, only simple signs asking for justice, while the only sound was the muffled beat of drums.",
       "result": "One of the first mass public demonstrations by Black Americans, deeply shocking the white public with its discipline and establishing a foundational tactic for the civil rights movement.",
-      "patternsUsed": "#16 (Neighborhood Marches), #12 (Invisible / Silent Theater)."
+      "patternsUsed": "#16 (Neighborhood Marches), #171 (Silent Theater)."
     },
     {
       "id": 41,
@@ -432,7 +432,7 @@
       "problem": "The militarization of police at anti-globalization and anti-war protests, and the aggressive posturing of riot squads.",
       "story": "Activists dressed in military fatigue clown suits. Instead of fighting police, they engaged in highly disciplined, absurd mimicry. If police stood at attention, the clowns stood at attention with feather dusters. If police marched forward, the clowns marched alongside them, making honking noises.",
       "result": "Completely defused police aggression, made it impossible for media to portray protesters as violent rioters, and broke the tension of terrifying standoffs with humor.",
-      "patternsUsed": "#14 (Guerrilla Theater), #11 (Washable Paint / Costumes), #141 (Strategic Deflection)."
+      "patternsUsed": "#14 (Guerrilla Theater), #11 (Washable Paint / Costumes), #170 (Strategic Deflection)."
     },
     {
       "id": 43,

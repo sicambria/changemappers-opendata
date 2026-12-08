@@ -26,7 +26,7 @@
       "mediatype": "application/json",
       "encoding": "utf-8",
       "bytes": 102388,
-      "hash": "sha256:776064af9bf83e971f37126aa353de22015c0885ad91ec69d4d3b3910b5a5b14",
+      "hash": "sha256:c75c905dbc3ece16ffc55eccb7966da6953de956ec9bac13fc5b93fc5f3ae41f",
       "title": "Cause entities",
       "jsonSchema": "schemas/entities/cause.schema.json"
     },
@@ -36,8 +36,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 17743,
-      "hash": "sha256:1e66c2b1f683e713509605547a38856d4fbf3d7dc99bd5ce9fc698646873671f",
+      "bytes": 38821,
+      "hash": "sha256:ac7ada14fb6b00223ad2b41b665e396b14586c5077538e5353410e1dd84f8aa8",
       "title": "Event entities",
       "jsonSchema": "schemas/entities/event.schema.json"
     },
@@ -48,7 +48,7 @@
       "mediatype": "application/json",
       "encoding": "utf-8",
       "bytes": 76762,
-      "hash": "sha256:b23a61dbf6db0a5d942085d81ccaf60450909c53ed6b402104106db818e166c2",
+      "hash": "sha256:7bc1da5b2f3334b5fcf1d484e5be5326064fa5e7e25582f93e7a4316fe9bd529",
       "title": "Framework entities",
       "jsonSchema": "schemas/entities/framework.schema.json"
     },
@@ -58,8 +58,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 52207,
-      "hash": "sha256:9e416cd53aec99fd7dc9fb4eada637441167e1f73cb2b735bdbd2266b1fe4dce",
+      "bytes": 73693,
+      "hash": "sha256:184f0b393670d39f8be053e7a9157a4ca9efccac3b4c55abcb14186bc5bc8864",
       "title": "Initiative entities",
       "jsonSchema": "schemas/entities/initiative.schema.json"
     },
@@ -69,8 +69,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 275671,
-      "hash": "sha256:383ac8cda89857f6004925bfa180714113b81b96d096d3646d170744d3d6e1af",
+      "bytes": 279695,
+      "hash": "sha256:4ee0058bfc7e38ad6fa79c988a5522dad5ec152d1d9d30571149466f6df084b4",
       "title": "Pattern entities",
       "jsonSchema": "schemas/entities/pattern.schema.json"
     },
@@ -81,7 +81,7 @@
       "mediatype": "application/json",
       "encoding": "utf-8",
       "bytes": 10424,
-      "hash": "sha256:cfe0626996254c084cdb13ec579668f29be9cbfeb28534f6521a77795379660a",
+      "hash": "sha256:141077fb1c2257828f77fadd58e050bf92cfbe138d3da210b0184215130612c2",
       "title": "Practice entities",
       "jsonSchema": "schemas/entities/practice.schema.json"
     },
@@ -92,7 +92,7 @@
       "mediatype": "application/json",
       "encoding": "utf-8",
       "bytes": 93834,
-      "hash": "sha256:20ea4b69c0f1628fcd270222500ca72e22494ac7962579bcda33eaccf139fa02",
+      "hash": "sha256:dd5490479e9f711df6dc45a89ca44e00e498f7e968fb701838923579bd8a7be4",
       "title": "Program entities",
       "jsonSchema": "schemas/entities/program.schema.json"
     },
@@ -103,7 +103,7 @@
       "mediatype": "application/json",
       "encoding": "utf-8",
       "bytes": 299889,
-      "hash": "sha256:cfb44b06c22e015539b16287fa52a2391df97018e4da59bfddc8821f46d2e884",
+      "hash": "sha256:748df591c20a15bced11c529f5740498ec1e5db9121fb1a1b1515a4dd6532c39",
       "title": "Skill entities",
       "jsonSchema": "schemas/entities/skill.schema.json"
     },
@@ -113,8 +113,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 56805,
-      "hash": "sha256:24dada772da91fdecc906efd81392a0983d4920fce43d5adc4d325398b27588a",
+      "bytes": 56785,
+      "hash": "sha256:d912fa0f56fb5ac995f18f2faaf43da459bbb2645da8c04bfe27d0f503d8da0a",
       "title": "Story entities",
       "jsonSchema": "schemas/entities/story.schema.json"
     },
@@ -125,7 +125,7 @@
       "mediatype": "application/json",
       "encoding": "utf-8",
       "bytes": 31690,
-      "hash": "sha256:c06af6fcb028de65c55f25ea8e92b1b239ca0c470783959ba64fbea1bf283b40",
+      "hash": "sha256:459b5111fcfc369de0431285e3115ad8f96229cba49fdab336c3bb631dbe7ad0",
       "title": "Tool entities",
       "jsonSchema": "schemas/entities/tool.schema.json"
     },
@@ -136,7 +136,7 @@
       "mediatype": "application/json",
       "encoding": "utf-8",
       "bytes": 47655,
-      "hash": "sha256:d33365d6ea0c52613db5f2abf8d303a73419406f39818520fad0b94d8ef0148e",
+      "hash": "sha256:d2c8eea3e0644c16c08addbef1a8c5a07ea3288ffc8038cadfdddb057f901aec",
       "title": "Tradition entities",
       "jsonSchema": "schemas/entities/tradition.schema.json"
     },
@@ -146,8 +146,8 @@
       "format": "nt",
       "mediatype": "application/n-triples",
       "encoding": "utf-8",
-      "bytes": 2347036,
-      "hash": "sha256:c1e7a5a5ff4ff6fbb85c109e0349baed64def481cc9317cbf862e01bc8626892",
+      "bytes": 2454283,
+      "hash": "sha256:0edc0ee36deb96a8a8841ff35a11bcf329d1b18ef265de1868ebf18ba9cadf41",
       "title": "Knowledge graph (RDF)"
     },
     {
@@ -167,8 +167,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 49441,
-      "hash": "sha256:0a0b9e101952e747d8f6735c6e06771be5df696db460e3f3b35c77b37f793bdc",
+      "bytes": 51186,
+      "hash": "sha256:6a34ebc660ca730c3fa6b3211265e7dd73f2ce7a9fb3c96b84669558d05d0de1",
       "title": "'uses' relationships",
       "jsonSchema": "schemas/relationships/uses.schema.json"
     },

@@ -1,8 +1,8 @@
 {
   "datasetInfo": {
     "title": "Nonviolent Change Tactics",
-    "description": "A comprehensive collection of 165 tactical patterns for nonviolent social change, categorized by action type and historical context.",
-    "recordCount": 165,
+    "description": "A comprehensive collection of 171 tactical patterns for nonviolent social change, categorized by action type and historical context.",
+    "recordCount": 171,
     "primaryFields": [
       {
         "field": "id",
@@ -1709,6 +1709,48 @@
       "c": 10,
       "s": 8,
       "t": 9
+    },
+    {
+      "id": 166,
+      "name": "Neighborhood Watch for Infrastructure",
+      "country": "India",
+      "type": "Everyday Defiance and Protective Action",
+      "description": "Chipko Movement: Village women kept night watches over their forest so that loggers could not fell trees unobserved."
+    },
+    {
+      "id": 167,
+      "name": "Community Mobility Slowdowns",
+      "country": "Cameroon",
+      "type": "Social and Economic Noncooperation",
+      "description": "Villes Mortes (Ghost Town): From Monday to Friday citizens stayed home, markets closed and taxis stopped, leaving cities deserted to cut off government revenue."
+    },
+    {
+      "id": 168,
+      "name": "Strategic Cultural Deference",
+      "country": "Zimbabwe",
+      "type": "Everyday Defiance and Protective Action",
+      "description": "Save the Save: Where open protest was too dangerous, villagers held apolitical-looking prayer meetings for rain by the river that served as environmental defense and solidarity meetings."
+    },
+    {
+      "id": 169,
+      "name": "Constitutional Prefiguration",
+      "country": "Syria",
+      "type": "Dual Power and Systemic Transformation",
+      "description": "Rojava: Communities expelled state forces and governed themselves through local communes founded on women's liberation, ecology and decentralization."
+    },
+    {
+      "id": 170,
+      "name": "Strategic Deflection",
+      "country": "UK",
+      "type": "Art, Public Space, and Urban Hacking",
+      "description": "Clandestine Insurgent Rebel Clown Army: Activists in clown fatigues mimicked riot police with feather dusters, defusing aggression and denying the media images of violent protesters."
+    },
+    {
+      "id": 171,
+      "name": "Silent Theater",
+      "country": "USA",
+      "type": "Protest, Persuasion, and Symbolic Action",
+      "description": "Silent Parade: In 1917 nearly 10,000 Black New Yorkers marched down Fifth Avenue in complete silence to protest lynchings, letting discipline and silence carry the message."
     }
   ]
 }
