@@ -1,0 +1,48 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema
+name: changemappers
+title: Changemappers ontology
+description: >-
+  Entities and relationships for mapping systemic change: causes, patterns, stories, skills, programs,
+  traditions, frameworks, tools, initiatives, events and the actors and places around them.
+  Classification schemes (RDG domains and goals, functions, scales) are SKOS concept schemes in
+  ontology/taxonomies/, referenced from records by id.
+version: 2.0.0
+license: https://creativecommons.org/licenses/by-sa/4.0/
+default_prefix: cm
+default_range: string
+prefixes:
+  linkml: https://w3id.org/linkml/
+  cm: https://w3id.org/changemappers/ontology/
+imports:
+  - linkml:types
+  - core
+  - relationships
+  - entities/actor
+  - entities/cause
+  - entities/citation
+  - entities/dataset
+  - entities/event
+  - entities/framework
+  - entities/impact
+  - entities/indicator
+  - entities/initiative
+  - entities/location
+  - entities/media
+  - entities/metamodel
+  - entities/methodology
+  - entities/metric
+  - entities/narrative
+  - entities/organization
+  - entities/outcome
+  - entities/pattern
+  - entities/practice
+  - entities/program
+  - entities/project
+  - entities/resource
+  - entities/skill
+  - entities/story
+  - entities/timeline
+  - entities/tool
+  - entities/tradition
+  - entities/transition

@@ -1,0 +1,300 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/metric
+name: changemappers-entities-metric
+title: Metric entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Metric:
+    is_a: Entity
+    description: A quantified measure that tracks specific aspects of change initiatives, projects, or outcomes.
+    class_uri: cm:Metric
+    close_mappings:
+      - sosa:Observation
+    annotations:
+      category: measurement
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the metric
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440031
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: carbon-emissions-reduced
+        required: true
+      name:
+        description: Name of the metric
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Carbon Emissions Reduced
+        required: true
+      description:
+        description: Description of the metric
+        pattern: ^[\s\S]{0,2000}$
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      value_type:
+        description: Type of value
+        range: MetricValueTypeEnum
+        examples:
+          - value: number
+        required: true
+      value:
+        description: Current value
+        range: float
+      unit:
+        description: Unit of measurement
+        range: string
+        examples:
+          - value: tons CO2e
+        required: true
+      currency:
+        description: Currency code if monetary
+        range: string
+        pattern: ^[A-Z]{3}$
+      calculation_method:
+        description: How the metric is calculated
+        range: string
+      formula:
+        description: Formula if calculated
+        range: string
+      data_sources:
+        description: Data sources used
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      indicator:
+        description: Related indicator
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      measurements:
+        description: Historical measurements
+        multivalued: true
+        inlined_as_list: true
+        range: MetricMeasurement
+        inlined: true
+      trend:
+        description: Current trend
+        range: MetricTrendEnum
+      change_percentage:
+        description: Percentage change from previous period
+        range: float
+      period:
+        description: Reporting period
+        range: string
+      comparison_period:
+        description: Period for comparison
+        range: string
+      target:
+        description: Target information
+        range: MetricTarget
+        inlined: true
+      benchmark:
+        description: Benchmark information
+        range: MetricBenchmark
+        inlined: true
+      confidence_interval:
+        description: Confidence interval
+        range: MetricConfidenceInterval
+        inlined: true
+      quality:
+        description: Data quality
+        range: MetricQualityEnum
+      limitations:
+        description: Limitations
+        multivalued: true
+        range: string
+      related_metrics:
+        description: Related metrics
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      initiative:
+        description: Related initiative
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      project:
+        description: Related project
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      outcome:
+        description: Related outcome
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      impact:
+        description: Related impact
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      visualization:
+        description: Visualization preferences
+        range: MetricVisualization
+        inlined: true
+      type:
+        description: Classification of the metric
+        range: MetricTypeEnum
+        required: true
+      baseline:
+        description: Baseline value
+        range: float
+      data_source:
+        description: Source of metric data
+        range: string
+      collection_method:
+        description: How data is collected
+        range: string
+      frequency:
+        description: Collection frequency
+        range: MetricFrequencyEnum
+      project_id:
+        description: Related project
+        range: string
+      indicator_id:
+        description: Related indicator
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+  MetricMeasurement:
+    attributes:
+      value:
+        description: Value
+        range: float
+        required: true
+      date:
+        description: Date
+        range: date
+        required: true
+      source:
+        description: Source
+        range: string
+        slot_uri: dct:source
+      notes:
+        description: Notes
+        range: string
+  MetricTarget:
+    attributes:
+      value:
+        description: Value
+        range: float
+      date:
+        description: Date
+        range: date
+      percentage_progress:
+        description: Percentage progress
+        range: float
+  MetricBenchmark:
+    attributes:
+      value:
+        description: Value
+        range: float
+      source:
+        description: Source
+        range: string
+        slot_uri: dct:source
+      percentile:
+        description: Percentile
+        range: integer
+        minimum_value: 0
+        maximum_value: 100
+  MetricConfidenceInterval:
+    attributes:
+      lower:
+        description: Lower
+        range: float
+      upper:
+        description: Upper
+        range: float
+      confidence_level:
+        description: Confidence level
+        range: float
+  MetricVisualization:
+    attributes:
+      type:
+        description: Type
+        range: MetricVisualizationTypeEnum
+      color:
+        description: Color
+        range: string
+        pattern: ^#[0-9a-fA-F]{6}$
+enums:
+  MetricValueTypeEnum:
+    permissible_values:
+      number: {}
+      percentage: {}
+      ratio: {}
+      currency: {}
+      count: {}
+      score: {}
+      index: {}
+  MetricTrendEnum:
+    permissible_values:
+      improving: {}
+      stable: {}
+      declining: {}
+  MetricQualityEnum:
+    permissible_values:
+      high: {}
+      medium: {}
+      low: {}
+      estimated: {}
+  MetricVisualizationTypeEnum:
+    permissible_values:
+      line: {}
+      bar: {}
+      gauge: {}
+      number: {}
+      pie: {}
+  MetricTypeEnum:
+    permissible_values:
+      performance: {}
+      process: {}
+      output: {}
+      efficiency: {}
+      quality: {}
+      coverage: {}
+  MetricFrequencyEnum:
+    permissible_values:
+      realtime: {}
+      daily: {}
+      weekly: {}
+      monthly: {}
+      quarterly: {}
+      annually: {}

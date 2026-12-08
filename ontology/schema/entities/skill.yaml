@@ -1,0 +1,221 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/skill
+name: changemappers-entities-skill
+title: Skill entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Skill:
+    is_a: Entity
+    description: A capability, competency, or area of expertise that actors possess and apply in change processes.
+    class_uri: cm:Skill
+    close_mappings:
+      - esco:Skill
+    annotations:
+      category: capability
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the skill
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440007
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: facilitation
+        required: true
+      name:
+        description: Name of the skill
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Group Facilitation
+        required: true
+      description:
+        description: Description of the skill
+        pattern: ^[\s\S]{0,2000}$
+        examples:
+          - value: The ability to guide groups through processes to achieve productive outcomes.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      category:
+        description: Category of the skill
+        range: SkillCategoryEnum
+        examples:
+          - value: interpersonal
+        required: true
+      sub_category:
+        description: Sub-category for more specific classification
+        range: string
+      level_definitions:
+        description: Definitions for skill levels
+        range: SkillLevelDefinitions
+        inlined: true
+      learning_resources:
+        description: Resources for developing this skill
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_skills:
+        description: Related skills
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      prerequisite_skills:
+        description: Skills that are prerequisites
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      applications:
+        description: How this skill can be applied
+        multivalued: true
+        range: string
+      assessment_criteria:
+        description: Criteria for assessing skill level
+        multivalued: true
+        range: string
+      domains:
+        description: Domains where this skill is relevant
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      patterns:
+        description: Patterns that use this skill
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      methods:
+        description: Methodologies that require this skill
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      actors_with_skill:
+        description: Actors who have this skill
+        multivalued: true
+        inlined_as_list: true
+        range: SkillActorsWithSkill
+        inlined: true
+      type:
+        description: Classification of the skill
+        range: SkillTypeEnum
+        required: true
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      level_options:
+        description: Possible proficiency levels
+        multivalued: true
+        range: string
+      related_skill_ids:
+        description: Related skills
+        multivalued: true
+        range: string
+      learned_from:
+        description: How this skill is typically acquired
+        multivalued: true
+        range: string
+      program_ids:
+        description: Programs that teach this skill
+        multivalued: true
+        range: string
+      tool_ids:
+        description: Tools used with this skill
+        multivalued: true
+        range: string
+  SkillLevelDefinitions:
+    attributes:
+      beginner:
+        description: Beginner
+        range: string
+      intermediate:
+        description: Intermediate
+        range: string
+      advanced:
+        description: Advanced
+        range: string
+      expert:
+        description: Expert
+        range: string
+  SkillActorsWithSkill:
+    attributes:
+      actor_id:
+        description: Actor id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        required: true
+      level:
+        description: Level
+        range: SkillActorsWithSkillLevelEnum
+        required: true
+      verified:
+        description: Verified
+        range: boolean
+enums:
+  SkillCategoryEnum:
+    permissible_values:
+      communication: {}
+      leadership: {}
+      technical: {}
+      analytical: {}
+      interpersonal: {}
+      organizational: {}
+      creative: {}
+      strategic: {}
+      advocacy: {}
+      research: {}
+      intentional: {}
+      behavioral: {}
+      cultural: {}
+      social_systems: {}
+  SkillActorsWithSkillLevelEnum:
+    permissible_values:
+      beginner: {}
+      intermediate: {}
+      advanced: {}
+      expert: {}
+  SkillTypeEnum:
+    permissible_values:
+      technical: {}
+      organizing: {}
+      leadership: {}
+      communication: {}
+      analytical: {}
+      creative: {}
+      facilitation: {}
+      strategic: {}
+      competency: {}

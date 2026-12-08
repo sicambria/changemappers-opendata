@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "cause",
-    "schema": "https://changemappers.org/schemas/entities/cause.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/cause.schema.json",
     "sources": [
       "changemappers:docs/data/en/causes.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 50,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -19,6 +26,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-1-foundations-of-human-development",
       "type": "social",
       "category": "rdg-goal",
       "problems": "Education focuses only on basic literacy, neglecting holistic psychological development.",
@@ -30,6 +38,20 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:1"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 1: Fundamentos del Desarrollo Humano",
+          "description": "La resiliencia societal a largo plazo requiere garantizar las condiciones para una maduración física, emocional, cognitiva y relacional óptima. Desarrollo psicológico holístico, apego seguro, condiciones neurológicas saludables.",
+          "problems": "La educación se centra solo en la alfabetización básica, descuidando el desarrollo psicológico holístico.",
+          "solutions": "Rediseño holístico de los sistemas educativos; mentoría intergeneracional; intervenciones en la primera infancia; Marco IDG."
+        },
+        "hu": {
+          "name": "RDG 1: Az emberi fejlődés alapjai",
+          "description": "A hosszú távú társadalmi rugalmasság megköveteli az optimális fizikai, érzelmi, kognitív és kapcsolati érés feltételeinek biztosítását. Holisztikus pszichológiai fejlődés, biztonságos kötődés, egészséges neurológiai feltételek.",
+          "problems": "Az oktatás csak az alapvető műveltségre összpontosít, elhanyagolva a holisztikus pszichológiai fejlődést.",
+          "solutions": "Az oktatási rendszerek holisztikus újratervezése; generációk közötti mentorálás; kora gyermekkori beavatkozások; IDG Keretrendszer."
+        }
       }
     },
     {
@@ -40,6 +62,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-2-trauma-informed-societies",
       "type": "social",
       "category": "rdg-goal",
       "problems": "State institutions often re-traumatise the vulnerable. Collective trauma is excluded from decision-making.",
@@ -51,6 +74,20 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:2"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 2: Sociedades Informadas sobre el Trauma",
+          "description": "La violencia estructural y las heridas intergeneracionales sabotean activamente la construcción de la paz. Integrar la conciencia del trauma en las políticas públicas, la salud y los sistemas de justicia.",
+          "problems": "Las instituciones estatales a menudo re-traumatizan a los vulnerables. El trauma colectivo se excluye de la toma de decisiones.",
+          "solutions": "Principios de SAMHSA en la política pública; justicia informada sobre el trauma; procesamiento del trauma a nivel comunitario."
+        },
+        "hu": {
+          "name": "RDG 2: Trauma-tudatos társadalmak",
+          "description": "A strukturális erőszak és a generációkon átívelő sebek aktívan szabotálják a béképítést. A trauma-tudatosság integrálása a közpolitikába, az egészségügybe és az igazságszolgáltatási rendszerekbe.",
+          "problems": "Az állami intézmények gyakran újra traumatizálják a sebezhetőket. A kollektív trauma ki van zárva a döntéshozatalból.",
+          "solutions": "SAMHSA elvek a közpolitikában; trauma-tudatos igazságszolgáltatás; közösségi szintű traumafeldolgozás."
+        }
       }
     },
     {
@@ -61,6 +98,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-3-inner-development-competencies",
       "type": "social",
       "category": "rdg-goal",
       "problems": "Education neglects inner development skills, leading to tribal polarisation.",
@@ -72,6 +110,20 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:3"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 3: Competencias de Desarrollo Interior",
+          "description": "El marco IDG institucionaliza 23 habilidades básicas en la educación global y los sistemas de formación corporativa: Ser, Pensar, Relacionarse, Colaborar, Actuar.",
+          "problems": "La educación descuida las habilidades de desarrollo interior, lo que lleva a la polarización tribal.",
+          "solutions": "Institucionalización del marco IDG; evaluación basada en competencias; habilidades de autoconocimiento y colaboración en los currículos."
+        },
+        "hu": {
+          "name": "RDG 3: Belső fejlődési kompetenciák",
+          "description": "Az IDG keretrendszer 23 alapvető készséget intézményesít a globális oktatási és vállalati képzési rendszerekben: Létezés, Gondolkodás, Kapcsolódás, Együttműködés, Cselekvés.",
+          "problems": "Az oktatás elhanyagolja a belső fejlődési készségeket, ami törzsi polarizációhoz vezet.",
+          "solutions": "Az IDG keretrendszer intézményesítése; kompetencia-alapú értékelés; önismereti és együttműködési készségek a tantervekben."
+        }
       }
     },
     {
@@ -82,6 +134,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-4-leadership-maturity-standards",
       "type": "social",
       "category": "rdg-goal",
       "problems": "Current leaders act from short-term thinking, unable to dissolve their own immunity to change.",
@@ -93,6 +146,20 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:4"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 4: Estándares de Madurez en el Liderazgo",
+          "description": "El liderazgo del sector público y corporativo debe ser evaluado en función del desarrollo vertical, cultivando líderes que operen desde lógicas de acción posconvencionales y regenerativas.",
+          "problems": "Los líderes actuales actúan desde un pensamiento a corto plazo, incapaces de disolver su propia inmunidad al cambio.",
+          "solutions": "Programas de liderazgo de desarrollo vertical; evaluaciones de madurez; desarrollo de la lógica posconvencional."
+        },
+        "hu": {
+          "name": "RDG 4: Vezetői érettségi sztenderdek",
+          "description": "A közszféra és a vállalati vezetés értékelését a vertikális fejlődésre kell alapozni, olyan vezetőket nevelve, akik poszt-konvencionális, regeneratív cselekvési logikák szerint működnek.",
+          "problems": "A jelenlegi vezetők rövid távú gondolkodás szerint cselekszenek, képtelenek feloldani saját változással szembeni immunitásukat.",
+          "solutions": "Vertikálisan fejlesztő vezetői programok; érettségi felmérések; poszt-konvencionális logika fejlesztése."
+        }
       }
     },
     {
@@ -103,6 +170,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-5-epistemic-integrity-and-sensemaking",
       "type": "social",
       "category": "rdg-goal",
       "problems": "False narratives, AI-generated disinformation and cognitive biases undermine democracy.",
@@ -114,6 +182,20 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:5"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 5: Integridad Epistémica y Sentido",
+          "description": "La difusión del sesgo algorítmico, la desinformación automatizada y los medios sintéticos representan una amenaza para la inteligencia colectiva y la viabilidad democrática.",
+          "problems": "Las narrativas falsas, la desinformación generada por IA y los sesgos cognitivos socavan la democracia.",
+          "solutions": "Requisitos obligatorios de transparencia de la IA; competencias metacognitivas; protección del pro-común del conocimiento."
+        },
+        "hu": {
+          "name": "RDG 5: Episztemikus integritás és értelemalkotás",
+          "description": "Az algoritmikus elfogultság, az automatizált dezinformáció és a szintetikus média terjedése veszélyezteti a kollektív intelligenciát és a demokratikus életképességet.",
+          "problems": "A hamis narratívák, az AI-generált dezinformáció és a kognitív torzítások aláássák a demokráciát.",
+          "solutions": "Kötelező AI átláthatósági követelmények; metakognitív kompetenciák; a közös tudáskincs védelme."
+        }
       }
     },
     {
@@ -124,6 +206,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-6-regenerative-cultural-narratives",
       "type": "social",
       "category": "rdg-goal",
       "problems": "Dominant cultural narratives reinforce extraction and individualism.",
@@ -135,6 +218,20 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:6"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 6: Narrativas Culturales Regenerativas",
+          "description": "La transformación sistémica es precedida por la transformación cultural. Movimiento activo desde el consumo extractivo y el hiperindividualismo hacia la responsabilidad y las visiones del mundo pluriversales.",
+          "problems": "Las narrativas culturales dominantes refuerzan la extracción y el individualismo.",
+          "solutions": "Arte y medios de comunicación que portan narrativas regenerativas; educación pluriversal; identidad de guardianía de la Tierra."
+        },
+        "hu": {
+          "name": "RDG 6: Regeneratív kulturális narratívák",
+          "description": "A rendszerszintű átalakulást kulturális átalakulás előzi meg. Aktív elmozdulás a kizsákmányoló fogyasztástól és a hiper-individualizmustól a felelősségvállalás és a pluriverzális világképek felé.",
+          "problems": "A domináns kulturális narratívák erősítik a kizsákmányolást és az individualizmust.",
+          "solutions": "Regeneratív narratívákat hordozó művészet és média; pluriverzális oktatás; föld-gondnoksági identitás."
+        }
       }
     },
     {
@@ -145,6 +242,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-7-climate-stabilisation-and-adaptation",
       "type": "environmental",
       "category": "rdg-goal",
       "problems": "Carbon emission reductions alone are insufficient — massive drawdown and adaptation to extreme events are simultaneously required.",
@@ -156,6 +254,20 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:7"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 7: Estabilización y Adaptación Climática",
+          "description": "Yendo más allá de la simple reducción de emisiones: captura masiva de carbono atmosférico y capacidad adaptativa radical. La variabilidad climática profunda ya está fijada en el sistema terrestre.",
+          "problems": "La reducción de las emisiones de carbono por sí sola es insuficiente; se requiere simultáneamente una captura masiva y una adaptación a eventos extremos.",
+          "solutions": "Soluciones climáticas naturales; tecnologías de eliminación de carbono; gobernanza climática anticipatoria; adaptación de infraestructuras."
+        },
+        "hu": {
+          "name": "RDG 7: Klímastabilizáció és alkalmazkodás",
+          "description": "Túlmutatva az egyszerű kibocsátáscsökkentésen: tömeges légköri szén-dioxid kivonás és radikális alkalmazkodóképesség. A mély éghajlati variabilitás már rögzült a Föld rendszerében.",
+          "problems": "A szén-dioxid-kibocsátás csökkentése önmagában nem elegendő — tömeges kivonásra és a szélsőséges eseményekhez való alkalmazkodásra egyszerre van szükség.",
+          "solutions": "Természetes klímamegoldások; szén-dioxid-eltávolító technológiák; anticipatív klímavédelem; infrastruktúra-alkalmazkodás."
+        }
       }
     },
     {
@@ -166,6 +278,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-8-biodiversity-and-habitat-restoration",
       "type": "environmental",
       "category": "rdg-goal",
       "problems": "Habitat fragmentation, invasive species, industrial agriculture and urbanisation are drivers of the planet's sixth mass extinction.",
@@ -177,6 +290,20 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:8"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 8: Biodiversidad y Restauración de Hábitats",
+          "description": "Regeneración neta positiva a escala de los ecosistemas terrestres, de agua dulce y marinos. Creación de corredores ecológicos a escala continental.",
+          "problems": "La fragmentación del hábitat, las especies invasoras, la agricultura industrial y la urbanización son motores de la sexta extinción masiva del planeta.",
+          "solutions": "Corredores ecológicos continentales; programas de re-asilvestramiento (rewilding); extensión de la conservación al 30% de la tierra y el océano."
+        },
+        "hu": {
+          "name": "RDG 8: Biodiverzitás és élőhely-helyreállítás",
+          "description": "A szárazföldi, édesvízi és tengeri ökoszisztémák léptékváltó, nettó pozitív regenerációja. Kontinentális léptékű ökológiai folyosók létrehozása.",
+          "problems": "Az élőhelyek feldarabolódása, az invazív fajok, az ipari mezőgazdaság és az urbanizáció a bolygó hatodik tömeges kihalási hullámának mozgatórugói.",
+          "solutions": "Kontinentális ökológiai folyosók; újravadóítási (rewilding) programok; a természetvédelem kiterjesztése a szárazföldek és óceánok 30%-ára."
+        }
       }
     },
     {
@@ -187,6 +314,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-9-regenerative-food-and-soil-systems",
       "type": "environmental",
       "category": "rdg-goal",
       "problems": "Industrial agriculture destroys soil by depleting organic carbon content while threatening biodiversity.",
@@ -198,6 +326,20 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:9"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 9: Sistemas Regenerativos de Alimentación y Suelo",
+          "description": "Transición total de la agricultura industrial e intensiva en químicos hacia sistemas alimentarios agroecológicos, perennes y regeneradores del suelo.",
+          "problems": "La agricultura industrial destruye el suelo al agotar el contenido de carbono orgánico, mientras amenaza la biodiversidad.",
+          "solutions": "Agricultura regenerativa (en al menos el 40% de las tierras de cultivo mundiales); agrosilvicultura; sistemas de medición de carbono en el suelo."
+        },
+        "hu": {
+          "name": "RDG 9: Regeneratív élelmiszer- és talajrendszerek",
+          "description": "Teljes átmenet az ipari, vegyszerintenzív mezőgazdaságról az agroökológiai, évelő és talajregeneráló élelmiszerrendszerekre.",
+          "problems": "Az ipari mezőgazdaság tönkreteszi a talajt azáltal, hogy kimeríti annak szerves széntartalmát, miközben veszélyezteti a biodiverzitást.",
+          "solutions": "Regeneratív mezőgazdaság (a globális termőföldek legalább 40%-án); agrárerdészet; talajszén-mérési rendszerek."
+        }
       }
     },
     {
@@ -208,6 +350,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-10-water-cycle-and-watershed-integrity",
       "type": "environmental",
       "category": "rdg-goal",
       "problems": "Water management is fragmented, groundwater levels are falling, and wetland degradation has accelerated.",
@@ -219,6 +362,20 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:10"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 10: Ciclo del Agua e Integridad de las Cuencas",
+          "description": "Cambiar la gestión del agua de la regulación de servicios urbanos aislados hacia una gestión integral de las cuencas hidrográficas.",
+          "problems": "La gestión del agua está fragmentada, los niveles freáticos están bajando y la degradación de los humedales se ha acelerado.",
+          "solutions": "Gobernanza a nivel de cuenca; restauración de zonas de recarga de aguas subterráneas; renaturalización de ríos."
+        },
+        "hu": {
+          "name": "RDG 10: Víz körforgása és vízgyűjtők integritása",
+          "description": "A vízgazdálkodás elmozdulása a széttagolt városi közműszabályozástól a holisztikus vízgyűjtő-gondnokság felé.",
+          "problems": "A vízgazdálkodás széttagolt, a talajvízszintek süllyednek, a vizes élőhelyek pusztulása pedig felgyorsult.",
+          "solutions": "Vízgyűjtő-szintű kormányzás; talajvíz-visszapótló zónák helyreállítása; folyók renaturálása."
+        }
       }
     },
     {
@@ -229,6 +386,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-11-bioregional-governance",
       "type": "environmental",
       "category": "rdg-goal",
       "problems": "Nation-state borders cut across ecosystems, leading to the tragedy of the commons.",
@@ -240,6 +398,20 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:11"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 11: Gobernanza Biorregional",
+          "description": "Toma de decisiones económica y política alineada con las biorregiones naturales (cuencas, cordilleras) en lugar de fronteras políticas artificiales.",
+          "problems": "Las fronteras de los estados-nación atraviesan los ecosistemas, lo que lleva a la tragedia de los comunes.",
+          "solutions": "Toma de decisiones biorregional; fortalecimiento de la identidad ecológico-cultural local; asociaciones ecológicas transfronterizas."
+        },
+        "hu": {
+          "name": "RDG 11: Bioreregionális kormányzás",
+          "description": "A gazdasági és politikai döntéshozatal összehangolása a természetes bioregiókkal (vízgyűjtők, hegyláncok), nem pedig mesterséges politikai határokkal.",
+          "problems": "A nemzetállami határok kettévágják az ökoszisztémákat, ami a közösek tragédiájához vezet.",
+          "solutions": "Bioreregionális döntéshozatal; a helyi ökológiai-kulturális identitás erősítése; határokon átnyúló ökológiai partnerségek."
+        }
       }
     },
     {
@@ -250,6 +422,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-12-urban-rural-ecological-integration",
       "type": "environmental",
       "category": "rdg-goal",
       "problems": "Cities currently burden ecosystems rather than being part of them.",
@@ -261,6 +434,20 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:12"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 12: Integración Ecológica Urbano-Rural",
+          "description": "Entender los asentamientos humanos como componentes activos y funcionales dentro del ecosistema más amplio. Las ciudades deben diseñarse para restaurar el entorno natural de sus zonas de influencia.",
+          "problems": "Actualmente, las ciudades cargan los ecosistemas en lugar de formar parte de ellos.",
+          "solutions": "Soluciones basadas en la naturaleza en las ciudades; redes de infraestructura verde; flujos de recursos urbanos de circuito cerrado."
+        },
+        "hu": {
+          "name": "RDG 12: Város-vidék ökológiai integrációja",
+          "description": "Az emberi települések értelmezése a tágabb ökoszisztéma aktív, funkcionális elemeiként. A városokat úgy kell megtervezni, hogy helyreállítsák hátországuk természeti környezetét.",
+          "problems": "A városok jelenleg terhelik az ökoszisztémákat, ahelyett, hogy részei lennének azoknak.",
+          "solutions": "Természet-alapú megoldások a városokban; zöld infrastruktúra hálózatok; zárt körfolyamatú városi erőforrás-áramlások."
+        }
       }
     },
     {
@@ -271,6 +458,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-13-basic-needs-security",
       "type": "economic",
       "category": "rdg-goal",
       "problems": "Millions' biological survival depends on unstable labour markets, creating poverty traps and vulnerability.",
@@ -282,6 +470,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:13"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 13: Seguridad de las Necesidades Básicas",
+          "description": "Garantizar la seguridad de base absoluta — acceso a agua limpia, vivienda, salud, energía y educación — como un derecho humano incondicional.",
+          "problems": "La supervivencia biológica de millones de personas depende de mercados laborales inestables, lo que crea trampas de pobreza y vulnerabilidad.",
+          "solutions": "Pilotos de renta básica incondicional; programas de garantía de vivienda (Housing First); suministro de energía descentralizado."
+        },
+        "hu": {
+          "name": "RDG 13: Alapvető szükségletek biztonsága",
+          "description": "Az abszolút alapvető biztonság — tiszta vízhez, lakhatáshoz, egészségügyhöz, energiához és oktatáshoz való hozzáférés — garantálása feltétel nélküli emberi jogként.",
+          "problems": "Milliók biológiai túlélése függ a kiszámíthatatlan munkaerőpiacoktól, ami szegénységi csapdákat és sebezhetőséget szül.",
+          "solutions": "Feltétel nélküli alapjövedelem tesztprogramok; lakhatási garancia programok (Első a lakhatás); decentralizált energiaellátás."
+        }
       }
     },
     {
@@ -292,6 +494,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-14-regenerative-and-circular-economy",
       "type": "economic",
       "category": "rdg-goal",
       "problems": "Material throughput strains planetary boundaries. External social and ecological costs are not reflected in profits.",
@@ -303,6 +506,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:14"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 14: Economía Regenerativa y Circular",
+          "description": "Cambio del modelo industrial lineal de \"extraer-fabricar-desechar\" a la circularidad sistémica obligatoria. Internalización total de todos los costos ecológicos y sociales en los precios de mercado.",
+          "problems": "El flujo de materiales tensa los límites planetarios. Los costos sociales y ecológicos externos no se reflejan en los beneficios.",
+          "solutions": "Sistemas industriales circulares; responsabilidad extendida del productor; sistemas de impuestos ecológicos; Economía del Dónut."
+        },
+        "hu": {
+          "name": "RDG 14: Regeneratív és körforgásos gazdaság",
+          "description": "Elmozdulás az ipari lineáris \"kitermel-gyárt-eldob\" modellről a kötelező, rendszerszintű körforgásra. Minden ökológiai és társadalmi költség teljes beépítése a piaci árakba.",
+          "problems": "Az anyagi átbocsátás feszíti a planetáris határokat. A külső társadalmi és ökológiai költségek nem tükröződnek a profitban.",
+          "solutions": "Körforgásos ipari rendszerek; kiterjesztett gyártói felelősség; ökológiai adórendszerek; Fánk-gazdaságtan."
+        }
       }
     },
     {
@@ -313,6 +530,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-15-inclusive-livelihoods-and-meaningful-work",
       "type": "economic",
       "category": "rdg-goal",
       "problems": "The quantitative focus on job creation obscures work quality and worker dignity.",
@@ -324,6 +542,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:15"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 15: Medios de Vida Inclusivos y Trabajo Significativo",
+          "description": "Reemplazar la métrica simple de creación de empleo agregado con un enfoque en la calidad, la dignidad y el propósito de los medios de vida. Democracia económica y distribución justa del ingreso.",
+          "problems": "El enfoque cuantitativo en la creación de empleo oscurece la calidad del trabajo y la dignidad del trabajador.",
+          "solutions": "Empresas sociales; modelos de propiedad de los trabajadores; estándares salariales justos; programas de re-entrenamiento."
+        },
+        "hu": {
+          "name": "RDG 15: Befogadó megélhetés és értelmes munka",
+          "description": "A munkahelyteremtés egyszerű mérőszámának felváltása a megélhetés minőségére, méltóságára és céljára való összpontosítással. Gazdasági demokrácia és igazságos jövedelemelosztás.",
+          "problems": "A munkahelyteremtésre irányuló kvantitatív fókusz elhomályosítja a munka minőségét és a munkavállalói méltóságot.",
+          "solutions": "Társadalmi vállalkozások; munkavállalói tulajdonlási modellek; tisztességes bérszabályok; átképzési programok."
+        }
       }
     },
     {
@@ -334,6 +566,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-16-resilient-infrastructure-and-engineering",
       "type": "economic",
       "category": "rdg-goal",
       "problems": "Current infrastructure design is linear and fails catastrophically in extreme weather events.",
@@ -345,6 +578,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:16"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 16: Infraestructura e Ingeniería Resilientes",
+          "description": "Adoptar principios de \"ingeniería regenerativa\" para cada proyecto civil, estructural y digital. La infraestructura debe lograr un impacto neto positivo.",
+          "problems": "El diseño de la infraestructura actual es lineal y falla catastróficamente en eventos climáticos extremos.",
+          "solutions": "Materiales de construcción biológicos con capacidad de secuestro de carbono; sistemas modulares y reparables; diseño preparado para la volatilidad climática."
+        },
+        "hu": {
+          "name": "RDG 16: Rugalmas infrastruktúra és mérnöki megoldások",
+          "description": "A \"regeneratív mérnöki\" elvek alkalmazása minden polgári, szerkezeti és digitális projektben. Az infrastruktúrának nettó pozitív hatást kell elérnie.",
+          "problems": "A jelenlegi infrastrukturális tervezés lineáris, és katasztrofálisan megbukik a szélsőséges időjárási események során.",
+          "solutions": "Biológiai alapú, szénmegkötő képességű építőanyagok; moduláris és javítható rendszerek; klímaváltozékonyságra felkészített tervezés."
+        }
       }
     },
     {
@@ -355,6 +602,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-17-responsible-technology-governance",
       "type": "economic",
       "category": "rdg-goal",
       "problems": "Technological monopolisation and \"digital enclosure\" threaten data sovereignty and technology access.",
@@ -366,6 +614,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:17"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 17: Gobernanza Tecnológica Responsable",
+          "description": "La tecnología avanzada gobernada como una parte crítica del pro-común social. Alinear la biotecnología, la inteligencia artificial y la infraestructura digital con la dignidad humana.",
+          "problems": "El monopolio tecnológico y el \"cercamiento digital\" amenazan la soberanía de los datos y el acceso a la tecnología.",
+          "solutions": "Regulación participativa de la IA; soberanía de los datos; ecosistemas de código abierto; salvaguardas éticas de la IA."
+        },
+        "hu": {
+          "name": "RDG 17: Felelős technológiai kormányzás",
+          "description": "A fejlett technológia kormányzása mint a társadalmi közjavak kritikus része. A biotechnológia, a mesterséges intelligencia és a digitális infrastruktúra összehangolása az emberi méltósággal.",
+          "problems": "A technológiai monopolizáció és a \"digitális bekerítés\" veszélyezteti az adatszuverenitást és a technológiához való hozzáférést.",
+          "solutions": "Részvételi alapú AI szabályozás; adatszuverenitás; nyílt forráskódú ökoszisztémák; etikus AI biztosítékok."
+        }
       }
     },
     {
@@ -376,6 +638,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-18-distributed-renewable-energy-systems",
       "type": "economic",
       "category": "rdg-goal",
       "problems": "Dependence on monolithic energy monopolies makes systems fragile. The fossil energy transition is not fast enough.",
@@ -387,6 +650,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:18"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 18: Sistemas Distribuidos de Energía Renovable",
+          "description": "Acelerar la transición a energía cero carbono mediante la expansión obligatoria de microrredes descentralizadas y redes renovables de propiedad comunitaria.",
+          "problems": "La dependencia de monopolios energéticos monolíticos hace que los sistemas sean frágiles. La transición energética fósil no es lo suficientemente rápida.",
+          "solutions": "Proyectos de energía renovable de propiedad comunitaria; tecnologías de microrredes; capacidad de almacenamiento descentralizada; comunidades energéticas."
+        },
+        "hu": {
+          "name": "RDG 18: Elosztott megújuló energiarendszerek",
+          "description": "A zéró karbonemissziós energiára való átállás felgyorsítása a decentralizált mikrohálózatok és a közösségi tulajdonú megújuló hálózatok kötelező bővítése révén.",
+          "problems": "A monolitikus energiamonopóliumoktól való függés törékennyé teszi a rendszereket. A fosszilis energiaátmenet nem elég gyors.",
+          "solutions": "Közösségi tulajdonú megújulóenergia-projektek; mikrohálózat-technológiák; decentralizált tárolási kapacitás; energiaközösségek."
+        }
       }
     },
     {
@@ -397,6 +674,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-19-transparent-and-accountable-institutions",
       "type": "political",
       "category": "rdg-goal",
       "problems": "Regulatory capture, institutional corruption and lack of accountability undermine sustainable development.",
@@ -408,6 +686,20 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:19"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 19: Instituciones Transparentes y Responsables",
+          "description": "Fortalecer el estado de derecho y restaurar la confianza rota en las instituciones públicas a través de la transparencia radical y las garantías anticorrupción.",
+          "problems": "La captura regulatoria, la corrupción institucional y la falta de rendición de cuentas socavan el desarrollo sostenible.",
+          "solutions": "Mandatos gubernamentales de datos abiertos; instituciones anticorrupción fuertes; participación de la sociedad civil en la supervisión."
+        },
+        "hu": {
+          "name": "RDG 19: Átlátható és elszámoltatható intézmények",
+          "description": "A jogállamiság megerősítése és a megromlott közintézményi bizalom helyreállítása radikális átláthatóság és korrupcióellenes garanciák révén.",
+          "problems": "Az érdekcsoportok általi befolyásolás, az intézményi korrupció és az elszámoltathatóság hiánya aláássa a fenntartható fejlődést.",
+          "solutions": "Kormányzati nyílt-adat mandátumok; erős korrupcióellenes intézmények; a civil társadalom bevonása a felügyeletbe."
+        }
       }
     },
     {
@@ -418,6 +710,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-20-polycentric-and-participatory-governance",
       "type": "political",
       "category": "rdg-goal",
       "problems": "One-size-fits-all national mandates fail to adapt to local ecological and social diversity.",
@@ -429,6 +722,20 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:20"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 20: Gobernanza Policéntrica y Participativa",
+          "description": "Poner en práctica los principios de la Premio Nobel Elinor Ostrom para la gestión de los comunes. Descentralizar el poder mediante la subsidiariedad.",
+          "problems": "Los mandatos nacionales de talla única no se adaptan a la diversidad ecológica y social local.",
+          "solutions": "Institucionalizar los principios de Ostrom; plataformas de toma de decisiones participativas; reglas desarrolladas por la comunidad."
+        },
+        "hu": {
+          "name": "RDG 20: Policentrikus és részvételi kormányzás",
+          "description": "Elinor Ostrom Nobel-díjas közgazdász elveinek gyakorlatba ültetése a közjavak kezelésében. A hatalom decentralizálása a szubszidiaritás révén.",
+          "problems": "Az egyenméretű nemzeti szabályozások nem képesek alkalmazkodni a helyi ökológiai és társadalmi sokféleséghez.",
+          "solutions": "Ostrom elveinek intézményesítése; részvételi döntéshozatali platformok; közösség által kidolgozott szabályok."
+        }
       }
     },
     {
@@ -439,6 +746,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-21-equity-and-structural-inclusion",
       "type": "political",
       "category": "rdg-goal",
       "problems": "Superficial equal opportunities are insufficient — systemic inequality destabilises society.",
@@ -450,6 +758,20 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:21"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 21: Equidad e Inclusión Estructural",
+          "description": "Abordar las causas más profundas de la marginación social mediante el desmantelamiento de las desigualdades sistémicas por motivos de género, raza, geografía y origen social.",
+          "problems": "La igualdad de oportunidades superficial es insuficiente; la desigualdad sistémica desestabiliza la sociedad.",
+          "solutions": "Políticas de equidad específicas; redistribución del poder económico; estándares de base social fuertes."
+        },
+        "hu": {
+          "name": "RDG 21: Méltányosság és strukturális befogadás",
+          "description": "A társadalmi marginalizáció mélyebb okainak kezelése a nemi, faji, földrajzi és társadalmi származás mentén kialakult rendszerszintű egyenlőtlenségek lebontásával.",
+          "problems": "A felszínes esélyegyenlőség nem elegendő — a rendszerszintű egyenlőtlenség destabilizálja a társadalmat.",
+          "solutions": "Célzott méltányossági politikák; a gazdasági hatalom újraelosztása; erős társadalmi alapfeltételek."
+        }
       }
     },
     {
@@ -460,6 +782,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-22-peacebuilding-and-conflict-transformation",
       "type": "political",
       "category": "rdg-goal",
       "problems": "Climate-change-induced resource scarcity increasingly leads to inter-group violence.",
@@ -471,6 +794,20 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:22"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 22: Construcción de la Paz y Transformación de Conflictos",
+          "description": "Trascender los modelos de seguridad militarizados anteponiendo la justicia restaurativa, la mediación comunitaria y la desescalada sistémica.",
+          "problems": "La escasez de recursos provocada por el cambio climático conduce cada vez más a la violencia entre grupos.",
+          "solutions": "Sistemas de justicia restaurativa; mediación comunitaria; gestión de conflictos centrada en la prevención."
+        },
+        "hu": {
+          "name": "RDG 22: Béképítés és konfliktus-átalakítás",
+          "description": "A militarizált biztonsági modellek meghaladása a helyreállító igazságszolgáltatás, a közösségi mediáció és a rendszerszintű de-eszkaláció előtérbe helyezésével.",
+          "problems": "A klímaváltozás okozta erőforráshiány egyre inkább csoportok közötti erőszakhoz vezet.",
+          "solutions": "Helyreállító igazságszolgáltatási rendszerek; közösségi mediáció; megelőzés-központú konfliktuskezelés."
+        }
       }
     },
     {
@@ -481,6 +818,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-23-open-science-and-the-knowledge-commons",
       "type": "political",
       "category": "rdg-goal",
       "problems": "Patent accumulation and paywalled journals prevent the rapid spread of necessary technologies.",
@@ -492,6 +830,20 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:23"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 23: Ciencia Abierta y el Pro-común del Conocimiento",
+          "description": "Definir el conocimiento científico crítico, los datos ambientales y las innovaciones tecnológicas como bienes públicos no exclusivos.",
+          "problems": "La acumulación de patentes y las revistas de pago impiden la rápida difusión de las tecnologías necesarias.",
+          "solutions": "Comunidades de investigación de código abierto; estándares de publicación de acceso abierto; transferencia de tecnología al Sur Global."
+        },
+        "hu": {
+          "name": "RDG 23: Nyílt tudomány és a közös tudáskincs",
+          "description": "A kritikus tudományos ismeretek, környezetvédelmi adatok és technológiai innovációk közjavakká nyilvánítása.",
+          "problems": "A szabadalmak felhalmozása és a fizetős folyóiratok gátolják a szükséges technológiák gyors terjedését.",
+          "solutions": "Nyílt forráskódú kutatóközösségek; nyílt hozzáférésű (open access) publikálási sztenderdek; technológiatranszfer a globális dél számára."
+        }
       }
     },
     {
@@ -502,6 +854,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-24-feedback-based-policy-learning",
       "type": "political",
       "category": "rdg-goal",
       "problems": "Rigid, long-term legislative planning does not adapt to highly uncertain futures.",
@@ -513,6 +866,20 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:24"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 24: Aprendizaje de Políticas Basado en la Retroalimentación",
+          "description": "Introducir modelos robustos de \"gobernanza anticipatoria\" en todos los niveles del sector público. Exigir que las instituciones cambien hacia vías de política flexibles y adaptativas.",
+          "problems": "La planificación legislativa rígida a largo plazo no se adapta a los futuros altamente inciertos.",
+          "solutions": "Sistemas de escaneo de horizontes; pruebas piloto rápidas; bucles de retroalimentación iterativos; marcos de política anticipatorios."
+        },
+        "hu": {
+          "name": "RDG 24: Visszacsatolás-alapú szakpolitikai tanulás",
+          "description": "Robusztus \"anticipatív kormányzási\" modellek bevezetése a közszféra minden szintjén. Az intézményektől rugalmas, adaptív szakpolitikai utak megkövetelése.",
+          "problems": "A merev, hosszú távú törvényhozási tervezés nem alkalmazkodik a rendkívül bizonytalan jövőhöz.",
+          "solutions": "Jövő-szkennelő rendszerek; gyors tesztprogramok; iteratív visszacsatolási hurkok; anticipatív szakpolitikai keretrendszerek."
+        }
       }
     },
     {
@@ -523,6 +890,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-25-existential-risk-reduction",
       "type": "systemic",
       "category": "rdg-goal",
       "problems": "Development frameworks ignore existential risks threatening civilisational survival.",
@@ -534,6 +902,20 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:25"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 25: Reducción del Riesgo Existencial",
+          "description": "Integrar la reducción del riesgo catastrófico global (GCR) en los marcos de desarrollo. Protocolos globales coordinados para riesgos de IA, armas biológicas sintéticas y proliferación nuclear.",
+          "problems": "Los marcos de desarrollo ignoran los riesgos existenciales que amenazan la supervivencia de la civilización.",
+          "solutions": "Sistemas globales de monitoreo de riesgos existenciales; protocolos proactivos de seguridad de la IA; marcos de bioseguridad."
+        },
+        "hu": {
+          "name": "RDG 25: Egzisztenciális kockázatok csökkentése",
+          "description": "A globális katasztrofális kockázatok (GCR) csökkentésének integrálása a fejlesztési keretrendszerekbe. Koordinált globális protokollok az AI, a szintetikus biofegyverek és a nukleáris proliferáció kockázataira.",
+          "problems": "A fejlesztési keretek figyelmen kívül hagyják a civilizáció túlélését fenyegető egzisztenciális kockázatokat.",
+          "solutions": "Globális egzisztenciális kockázatfigyelő rendszerek; proaktív AI-biztonsági protokollok; biobiztonsági keretrendszerek."
+        }
       }
     },
     {
@@ -544,6 +926,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-26-intergenerational-representation",
       "type": "systemic",
       "category": "rdg-goal",
       "problems": "Political decision-making is short-sighted, focused on electoral cycles while ignoring future generations.",
@@ -555,6 +938,20 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:26"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 26: Representación Intergeneracional",
+          "description": "Institucionalización legal de los derechos y representación sistémica de las generaciones futuras. Evaluaciones de impacto a lo largo de décadas para todas las decisiones de las instituciones públicas.",
+          "problems": "La toma de decisiones políticas es miope, se centra en los ciclos electorales e ignora a las generaciones futuras.",
+          "solutions": "Institución del Comisionado para las Generaciones Futuras; obligaciones legales de evaluación de impacto a largo plazo; representación legal de los niños."
+        },
+        "hu": {
+          "name": "RDG 26: Intergenerációs képviselet",
+          "description": "A jövő generációk jogainak és rendszerszintű képviseletének jogi intézményesítése. Évtizedes hatásvizsgálatok minden közintézményi döntéshez.",
+          "problems": "A politikai döntéshozatal rövidlátó, a választási ciklusokra összpontosít, miközben figyelmen kívül hagyja a jövő generációkat.",
+          "solutions": "Jövő Nemzedékek Biztosának intézménye; törvényi hosszú távú hatásvizsgálati kötelezettségek; a gyermekek jogi képviselete."
+        }
       }
     },
     {
@@ -565,6 +962,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-27-global-early-warning-and-foresight-systems",
       "type": "systemic",
       "category": "rdg-goal",
       "problems": "Systemic early warning systems for ecological tipping points and social system collapse are absent.",
@@ -576,6 +974,20 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:27"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 27: Sistemas Globales de Alerta Temprana y Prospectiva",
+          "description": "Redes integradas de monitoreo satelital y de campo capaces de identificar puntos de inflexión no lineales tanto en los sistemas terrestres como en los sociales.",
+          "problems": "Ausencia de sistemas sistémicos de alerta temprana para los puntos de inflexión ecológicos y el colapso de los sistemas sociales.",
+          "solutions": "Redes integradas de monitoreo satelital; detección de señales tempranas basada en aprendizaje automático; panel global de puntos de inflexión."
+        },
+        "hu": {
+          "name": "RDG 27: Globális korai riasztási és előrejelző rendszerek",
+          "description": "Integrált műholdas és terepi figyelőhálózatok, amelyek képesek azonosítani a nem-lineáris billenőpontokat mind a földi rendszerekben, mind a társadalmi rendszerekben.",
+          "problems": "Hiányoznak az ökológiai billenőpontokat és a társadalmi rendszerek összeomlását előrejelző szisztematikus riasztórendszerek.",
+          "solutions": "Integrált műholdas figyelőhálózatok; gépi tanuláson alapuló korai jeldetektálás; globális billenőpont-műszerfal."
+        }
       }
     },
     {
@@ -586,6 +998,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-28-integrated-inner-outer-metrics",
       "type": "systemic",
       "category": "rdg-goal",
       "problems": "GDP as a success indicator misleads decision-makers by ignoring ecological and social dimensions.",
@@ -597,6 +1010,20 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:28"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 28: Métricas Integradas Interior-Exterior",
+          "description": "Reemplazar categóricamente el PIB como indicador principal del éxito nacional con paneles integrales que midan la vulnerabilidad estructural, la integridad ecológica y la madurez del desarrollo humano.",
+          "problems": "El PIB como indicador de éxito engaña a los tomadores de decisiones al ignorar las dimensiones ecológicas y sociales.",
+          "solutions": "Marco WISE e Indicadores de Progreso Genuino (GPI); medidas de integridad ecológica; paneles complejos de bienestar."
+        },
+        "hu": {
+          "name": "RDG 28: Integrált belső-külső mérőszámok",
+          "description": "A GDP kategorikus felváltása az országos siker elsődleges mutatójaként átfogó műszerfalakkal, amelyek a strukturális sebezhetőséget, az ökológiai integritást és az emberi fejlődési érettséget mérik.",
+          "problems": "A GDP mint sikerjelző félrevezeti a döntéshozókat azáltal, hogy figyelmen kívül hagyja az ökológiai és társadalmi dimenziókat.",
+          "solutions": "WISE keretrendszer és Valódi Fejlődés Mutatók (GPI); ökológiai integritás mérőszámok; összetett jóléti műszerfalak."
+        }
       }
     },
     {
@@ -607,6 +1034,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-29-civilisational-scale-transition-strategy",
       "type": "systemic",
       "category": "rdg-goal",
       "problems": "Rapid shutdown of unsustainable industries can cause massive social disruption. The transition has proceeded without coordination.",
@@ -618,6 +1046,20 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:29"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 29: Estrategia de Transición a Escala Civilizatoria",
+          "description": "Salir de la era fósil e hiperextractiva requiere un descenso macroeconómico y cultural coordinado, gradual y consciente.",
+          "problems": "El cierre rápido de industrias insostenibles puede causar una interrupción social masiva. La transición ha avanzado sin coordinación.",
+          "solutions": "Perspectiva Geels multinivel; programas de transición justa; rehabilitación de zonas industriales degradadas."
+        },
+        "hu": {
+          "name": "RDG 29: Civilizációs léptékű átmeneti stratégia",
+          "description": "A fosszilis, hiper-extraktív korszakból való kilépés koordinált, fokozatos és tudatos makrogazdasági és kulturális ereszkedést igényel.",
+          "problems": "A fenntarthatatlan iparágak gyors leállítása tömeges társadalmi feszültséget okozhat. Az átmenet eddig koordináció nélkül zajlott.",
+          "solutions": "Geels többszintű perspektíva; igazságos átmenet (just transition) programok; barnaövezet-rehabilitáció."
+        }
       }
     },
     {
@@ -628,6 +1070,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "rdg-30-planetary-stewardship-identity",
       "type": "systemic",
       "category": "rdg-goal",
       "problems": "Human civilisation is based on the myth of separation and dominance, which generates all other problems.",
@@ -639,6 +1082,20 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:30"
+      },
+      "translations": {
+        "es": {
+          "name": "RDG 30: Identidad de Guardianía Planetaria",
+          "description": "La estrella del norte definitiva del marco RDG: el cambio de la humanidad de la dominancia y la separación hacia la interconexión y la simbiosis.",
+          "problems": "La civilización humana se basa en el mito de la separación y la dominancia, lo que genera todos los demás problemas.",
+          "solutions": "Educación en identidad de guardianía planetaria; integración de la ecología del sistema terrestre en las narrativas culturales."
+        },
+        "hu": {
+          "name": "RDG 30: Bolygó-gondnoksági identitás",
+          "description": "Az RDG keretrendszer végső célja: az emberiség elmozdulása a dominanciától és a különállóságtól az összekapcsoltság és a szimbiózis felé.",
+          "problems": "Az emberi civilizáció a különállóság és a dominancia mítoszán alapul, ami minden más problémát generál.",
+          "solutions": "Oktatás a bolygó-gondnoksági identitásról; a Föld-rendszer ökológiájának beépítése a kulturális narratívákba."
+        }
       }
     },
     {
@@ -649,6 +1106,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "topic-permaculture",
       "type": "environmental",
       "category": "topic",
       "problems": "Industrial agriculture and urban lifestyles have disconnected from natural processes, leading to unsustainable resource consumption.",
@@ -660,6 +1118,20 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:9|sub:1|topic:1|icon:🌱"
+      },
+      "translations": {
+        "es": {
+          "name": "Permacultura",
+          "description": "Diseño e implementación de sistemas de agricultura y estilos de vida sostenibles.",
+          "problems": "La agricultura industrial y el estilo de vida urbano se han alejado de los procesos naturales, lo que lleva a un consumo de recursos insostenible.",
+          "solutions": "Aprendizaje y aplicación de los principios de diseño de permacultura; jardines comunitarios; sistemas agroforestales; bioconstrucción."
+        },
+        "hu": {
+          "name": "Permakultúra",
+          "description": "Fenntartható mezőgazdasági és életmód-rendszerek tervezése és megvalósítása.",
+          "problems": "Az ipari mezőgazdaság és a városi életmód eltávolodott a természeti folyamatoktól, ami fenntarthatatlan erőforrás-fogyasztáshoz vezet.",
+          "solutions": "Permakultúra-tervezési elvek elsajátítása és alkalmazása; közösségi kertek; agroerdészeti rendszerek; természetes építészet."
+        }
       }
     },
     {
@@ -670,6 +1142,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "topic-eco-architecture",
       "type": "economic",
       "category": "topic",
       "problems": "The construction industry is one of the largest carbon emitters and resource consumers, contributing significantly to climate change.",
@@ -681,6 +1154,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:16|sub:1|topic:1|icon:🏠"
+      },
+      "translations": {
+        "es": {
+          "name": "Eco-Arquitectura",
+          "description": "Diseño e implementación de entornos construidos energéticamente eficientes y respetuosos con el ecosistema.",
+          "problems": "La industria de la construcción es uno de los mayores sectores de emisiones de CO2 y consumo de recursos, lo que contribuye al cambio climático.",
+          "solutions": "Materiales de construcción naturales; diseño de casas pasivas; techos y paredes verdes; diseño integrado de energía solar; principios bioclimáticos."
+        },
+        "hu": {
+          "name": "Öko-építészet",
+          "description": "Energiahatékony, ökoszisztéma-barát épített környezet tervezése és kivitelezése.",
+          "problems": "Az épületipar az egyik legnagyobb szén-dioxid kibocsátó és erőforrás-felhasználó szektor, amely hozzájárul a klímaváltozáshoz.",
+          "solutions": "Természetes építőanyagok (vályog, fa, kő); passzívház tervezés; zöldtetők és zöldfalak; napenergia-integrált tervezés; bioklimatikus elvek."
+        }
       }
     },
     {
@@ -691,6 +1178,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "topic-community-building",
       "type": "political",
       "category": "topic",
       "problems": "In atomized, individualistic societies, people suffer from loneliness and lack of community, weakening collective action capacity.",
@@ -702,6 +1190,20 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:20|sub:1|topic:1|icon:🤝"
+      },
+      "translations": {
+        "es": {
+          "name": "Construcción de Comunidad",
+          "description": "Profundización de la cultura de la comunicación y la conexión humana a nivel local y global.",
+          "problems": "En una sociedad atomizada e individualista, las personas sufren de soledad y falta de comunidad, lo que debilita la capacidad de acción colectiva.",
+          "solutions": "Creación de espacios comunitarios; toma de decisiones sociocrática; intercambio de herramientas y recursos comunes; programas intergeneracionales."
+        },
+        "hu": {
+          "name": "Közösségépítés",
+          "description": "A kommunikációs kultúra mélyítése és az emberi kapcsolódás helyi és globális szinten.",
+          "problems": "Az atomizált, individualista társadalomban az emberek magány és közösséghiány által szenvednek, ami gyengíti a kollektív cselekvési képességet.",
+          "solutions": "Közösségi terek létrehozása; szociokratikus döntéshozatal; közös eszközök és erőforrások megosztása; generációközi programok."
+        }
       }
     },
     {
@@ -712,6 +1214,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "topic-local-economy",
       "type": "economic",
       "category": "topic",
       "problems": "In the globalized economy, most local resources and purchasing power flow to multinational corporations, weakening local self-determination.",
@@ -723,6 +1226,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:14|sub:1|topic:1|icon:💰"
+      },
+      "translations": {
+        "es": {
+          "name": "Economía Local",
+          "description": "Fortalecimiento de la actividad económica local y la circulación de dinero, aumentando la autosuficiencia de la comunidad.",
+          "problems": "En una economía globalizada, gran parte de los recursos locales y el poder adquisitivo fluyen hacia las empresas multinacionales, debilitando la autodeterminación local.",
+          "solutions": "Monedas locales y programas de intercambio; cooperativas comunitarias; preferencia por productos y servicios locales; fondos comunitarios."
+        },
+        "hu": {
+          "name": "Helyi gazdaság",
+          "description": "A helyi gazdasági aktivitás és pénzforgalom erősítése, a közösségi önellátás fokozása.",
+          "problems": "A globalizált gazdaságban a helyi erőforrások és a vásárlóerő nagy része a multinacionális vállalatok felé áramlik, gyengítve a helyi önrendelkezést.",
+          "solutions": "Helyi valuták és csereprogramok; közösségi szövetkezetek; helyi termékek és szolgáltatások előnyben részesítése; közösségi alapok."
+        }
       }
     },
     {
@@ -733,6 +1250,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "topic-education",
       "type": "social",
       "category": "topic",
       "problems": "Traditional education overly focuses on memorization and testing, neglecting holistic development, nature connection, and systems thinking.",
@@ -744,6 +1262,20 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:3|sub:1|topic:1|icon:📚"
+      },
+      "translations": {
+        "es": {
+          "name": "Educación",
+          "description": "Apoyo al aprendizaje permanente que desarrolla el pensamiento crítico y la creatividad.",
+          "problems": "La educación tradicional se enfoca demasiado en la memorización y las pruebas, descuidando el desarrollo holístico, la conexión con la naturaleza y el pensamiento sistémico.",
+          "solutions": "Pedagogías alternativas (Waldorf, Montessori, escuelas democráticas); aprendizaje basado en proyectos; educación basada en la naturaleza; sistemas de mentoría."
+        },
+        "hu": {
+          "name": "Oktatás",
+          "description": "Az élethosszig tartó tanulás támogatása, amely fejleszti a kritikai gondolkodást és a kreativitást.",
+          "problems": "A hagyományos oktatás túlzottan fókuszál a memorizálásra és a tesztelésre, elhanyagolva a holisztikus fejlődést, a természetkapcsolatot és a rendszerszemléletet.",
+          "solutions": "Alternatív pedagógiák (Waldorf, Montessori, demokratikus iskolák); projektalapon tanulás; természet-alapú oktatás; mentori rendszerek."
+        }
       }
     },
     {
@@ -754,6 +1286,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "topic-health",
       "type": "social",
       "category": "topic",
       "problems": "Modern medicine often focuses on treating symptoms rather than nurturing the roots of health: nature connection, diet, movement, and relationships.",
@@ -765,6 +1298,20 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:1|sub:1|topic:1|icon:❤️"
+      },
+      "translations": {
+        "es": {
+          "name": "Salud",
+          "description": "Un enfoque integrado de la salud holística: bienestar físico, mental, espiritual y comunitario.",
+          "problems": "La medicina moderna a menudo se concentra en el tratamiento de los síntomas en lugar de cuidar las raíces de la salud: conexión con la naturaleza, dieta, ejercicio, conexión.",
+          "solutions": "Medicina integrativa; prevención y medicina del estilo de vida; medicina natural y métodos tradicionales basados en la evidencia; programas de salud comunitaria."
+        },
+        "hu": {
+          "name": "Egészség",
+          "description": "Integrált megközelítés a holisztikus egészséghez — fizikai, mentális, szakrális és közösségi jólét.",
+          "problems": "A modern orvostudomány sokszor a tünetek kezelésére koncentrál ahelyett, hogy az egészség gyökereit gondozná: természetkapcsolatot, étrend, mozgás, kapcsolódás.",
+          "solutions": "Integratív medicina; megelőzés és életmódorvostan; természetgyógyászat és bizonyítékalapú tradicionális módszerek; közösségi egészségprogramok."
+        }
       }
     },
     {
@@ -775,6 +1322,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "topic-spirituality",
       "type": "systemic",
       "category": "topic",
       "problems": "Materialist culture alienates from life's deeper meaning and connection with each other and nature, leading to inner emptiness and value crises.",
@@ -786,6 +1334,20 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:30|sub:1|topic:1|icon:✨"
+      },
+      "translations": {
+        "es": {
+          "name": "Espiritualidad",
+          "description": "Búsqueda de un significado profundo en la vida y la experiencia de interconexión.",
+          "problems": "La cultura materialista aliena del significado profundo de la vida y de la interconexión mutua y con la naturaleza, lo que conduce al vacío interno y a una crisis de valores.",
+          "solutions": "Meditación y contemplación; tiempo en la naturaleza; rituales y ceremonias comunitarias; diálogo interespiritual; trabajo de desarrollo psicológico."
+        },
+        "hu": {
+          "name": "Spiritualitás",
+          "description": "Az élet mély értelmének keresése és az összekapcsoltság tapasztalata.",
+          "problems": "A materialista kultúra elidegenít az élet mélyebb értelmétől és az egymással, illetve a természettel való összekapcsoltságtól, belső ürességhez és értékválsághoz vezetve.",
+          "solutions": "Meditáció és kontempláció; természetben töltött idő; rituálék és közösségi szertartások; interspirituális párbeszéd; pszichológiai fejlődési munkák."
+        }
       }
     },
     {
@@ -796,6 +1358,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "topic-renewable-energy",
       "type": "economic",
       "category": "topic",
       "problems": "Dependence on fossil fuels increases energy costs, weakens local self-determination, and contributes to climate change.",
@@ -807,6 +1370,20 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:18|sub:1|topic:1|icon:⚡"
+      },
+      "translations": {
+        "es": {
+          "name": "Energía Renovable",
+          "description": "Acelerar la transición a la energía solar, eólica, hidráulica y otras fuentes de energía renovable.",
+          "problems": "La dependencia de los combustibles fósiles encarece la energía, debilita la autodeterminación local y contribuye al cambio climático.",
+          "solutions": "Proyectos comunitarios de plantas solares; cooperativas de energía eólica; renovaciones de eficiencia energética; almacenamiento de energía y redes inteligentes; comunidades energéticas locales."
+        },
+        "hu": {
+          "name": "Megújuló energia",
+          "description": "A nap-, szél-, víz- és egyéb megújuló energiaforrásokra való átállás felgyorsítása.",
+          "problems": "A fosszilis tüzelőanyagoktól való függés drágítja az energiát, gyengíti a helyi önrendelkezést és hozzájárul a klímaváltozáshoz.",
+          "solutions": "Közösségi naperőmű projektek; szélenergia-szövetkezetek; energiahatékonysági felújítások; energiatárolás és smart gridek; helyi energiaközösségek."
+        }
       }
     },
     {
@@ -817,6 +1394,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "clean-water-access",
       "type": "environmental",
       "category": "social-cause",
       "primary_rdg_id": "RDG10",
@@ -828,6 +1406,16 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:10|sub:1|xrdg:13"
+      },
+      "translations": {
+        "es": {
+          "name": "Acceso al Agua Potable",
+          "description": "Garantizar el acceso universal al agua potable segura — condición previa para la salud, la dignidad y la seguridad humana."
+        },
+        "hu": {
+          "name": "Tiszta ivóvízhez való hozzáférés",
+          "description": "A biztonságos ivóvízhez való egyetemes hozzáférés biztosítása — az egészség, a méltóság és az emberi biztonság alapfeltétele."
+        }
       }
     },
     {
@@ -838,6 +1426,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "basic-sanitation",
       "type": "economic",
       "category": "social-cause",
       "primary_rdg_id": "RDG13",
@@ -849,6 +1438,16 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:13|sub:1|xrdg:9"
+      },
+      "translations": {
+        "es": {
+          "name": "Saneamiento Básico",
+          "description": "Garantizar instalaciones sanitarias adecuadas para todas las personas — esencial para prevenir enfermedades y proteger la dignidad humana."
+        },
+        "hu": {
+          "name": "Alapvető higiénia",
+          "description": "Megfelelő higiéniai létesítmények biztosítása mindenki számára — elengedhetetlen a betegségek megelőzéséhez és az emberi méltóság védelméhez."
+        }
       }
     },
     {
@@ -859,6 +1458,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "mental-health",
       "type": "social",
       "category": "social-cause",
       "primary_rdg_id": "RDG02",
@@ -871,6 +1471,16 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:2|sub:1|xrdg:1,3"
+      },
+      "translations": {
+        "es": {
+          "name": "Salud Mental",
+          "description": "Desestigmatizar el sufrimiento psicológico y hacer que el apoyo profesional a la salud mental sea ampliamente accesible."
+        },
+        "hu": {
+          "name": "Mentális egészség",
+          "description": "A pszichológiai szenvedés destigmatizálása és a professzionális mentális egészségügyi támogatás széles körű hozzáférhetővé tétele."
+        }
       }
     },
     {
@@ -881,6 +1491,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "childrens-rights",
       "type": "social",
       "category": "social-cause",
       "primary_rdg_id": "RDG01",
@@ -893,6 +1504,16 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:1|sub:1|xrdg:2,26"
+      },
+      "translations": {
+        "es": {
+          "name": "Derechos de la Infancia",
+          "description": "Garantizar un entorno no violento, seguro y de apoyo para cada niño que permita el despliegue de todo su potencial."
+        },
+        "hu": {
+          "name": "Gyermekjogok",
+          "description": "Erőszakmentes, biztonságos és gondoskodó környezet garantálása minden gyermek számára, amely lehetővé teszi teljes potenciáljuk kibontakozását."
+        }
       }
     },
     {
@@ -903,6 +1524,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "dignity-in-old-age",
       "type": "systemic",
       "category": "social-cause",
       "primary_rdg_id": "RDG26",
@@ -914,6 +1536,16 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:26|sub:1|xrdg:21"
+      },
+      "translations": {
+        "es": {
+          "name": "Dignidad en la Vejez",
+          "description": "Respetar las necesidades físicas y emocionales de las personas mayores y apoyar su participación activa en la sociedad."
+        },
+        "hu": {
+          "name": "Időskori méltóság",
+          "description": "Az idősebb emberek fizikai és érzelmi szükségleteinek tiszteletben tartása és aktív társadalmi részvételük támogatása."
+        }
       }
     },
     {
@@ -924,6 +1556,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "intergenerational-solidarity",
       "type": "systemic",
       "category": "social-cause",
       "primary_rdg_id": "RDG26",
@@ -935,6 +1568,16 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:26|sub:1|xrdg:1"
+      },
+      "translations": {
+        "es": {
+          "name": "Solidaridad Intergeneracional",
+          "description": "Construir vínculos significativos y apoyo mutuo entre generaciones jóvenes y mayores para una sociedad cohesionada y orientada al futuro."
+        },
+        "hu": {
+          "name": "Nemzedékközi szolidaritás",
+          "description": "Érdemi kapcsolatok és kölcsönös támogatás kiépítése a fiatalabb és idősebb generációk között egy összetartó, jövőorientált társadalomért."
+        }
       }
     },
     {
@@ -945,6 +1588,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "safe-housing",
       "type": "economic",
       "category": "social-cause",
       "primary_rdg_id": "RDG13",
@@ -956,6 +1600,16 @@
       ],
       "extensions": {
         "websites": "domain:3|rdg:13|sub:1|xrdg:16"
+      },
+      "translations": {
+        "es": {
+          "name": "Vivienda Segura",
+          "description": "Garantizar hogares saludables y asequibles para todos — fundamento de la estabilidad y la dignidad humana."
+        },
+        "hu": {
+          "name": "Biztonságos lakhatás",
+          "description": "Egészséges és megfizethető otthon biztosítása mindenki számára — a stabilitás és az emberi méltóság alapköve."
+        }
       }
     },
     {
@@ -966,6 +1620,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "animal-welfare",
       "type": "environmental",
       "category": "social-cause",
       "primary_rdg_id": "RDG08",
@@ -978,6 +1633,16 @@
       ],
       "extensions": {
         "websites": "domain:2|rdg:8|sub:1|xrdg:9,6"
+      },
+      "translations": {
+        "es": {
+          "name": "Bienestar Animal",
+          "description": "Respetar la vida y la dignidad de todos los seres sintientes y eliminar el sufrimiento innecesario en las relaciones humano-animal."
+        },
+        "hu": {
+          "name": "Állatjólét",
+          "description": "Minden érző lény életének és méltóságának tiszteletben tartása, a felesleges szenvedés megszüntetése az ember-állat kapcsolatokban."
+        }
       }
     },
     {
@@ -988,6 +1653,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "cultural-heritage",
       "type": "social",
       "category": "social-cause",
       "primary_rdg_id": "RDG06",
@@ -999,6 +1665,16 @@
       ],
       "extensions": {
         "websites": "domain:1|rdg:6|sub:1|xrdg:30"
+      },
+      "translations": {
+        "es": {
+          "name": "Patrimonio Cultural",
+          "description": "Proteger los diversos idiomas, tradiciones de sabiduría y expresiones culturales del mundo como legado compartido e irreemplazable de la humanidad."
+        },
+        "hu": {
+          "name": "Kulturális örökség",
+          "description": "A világ sokszínű nyelveinek, bölcsességi hagyományainak és kulturális kifejezéseinek védelme mint az emberiség pótolhatatlan közös öröksége."
+        }
       }
     },
     {
@@ -1009,6 +1685,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "human-diversity",
       "type": "political",
       "category": "social-cause",
       "primary_rdg_id": "RDG21",
@@ -1020,6 +1697,16 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:21|sub:1|xrdg:22"
+      },
+      "translations": {
+        "es": {
+          "name": "Diversidad Humana",
+          "description": "Celebrar la pluralidad de identidades, orígenes y formas de vida humanas como fuente de resiliencia y creatividad colectiva."
+        },
+        "hu": {
+          "name": "Emberi sokszínűség",
+          "description": "Az emberi identitások, hátterek és életformák sokféleségének ünneplése mint a kollektív rugalmasság és kreativitás forrása."
+        }
       }
     },
     {
@@ -1030,6 +1717,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "disaster-preparedness",
       "type": "systemic",
       "category": "social-cause",
       "primary_rdg_id": "RDG27",
@@ -1042,6 +1730,16 @@
       ],
       "extensions": {
         "websites": "domain:5|rdg:27|sub:1|xrdg:7,25"
+      },
+      "translations": {
+        "es": {
+          "name": "Preparación ante Desastres",
+          "description": "Construir la capacidad de las comunidades para anticipar, responder y recuperarse de crisis naturales y causadas por el ser humano."
+        },
+        "hu": {
+          "name": "Katasztrófafelkészültség",
+          "description": "A közösségek kapacitásának kiépítése a természeti és emberi okozású válságok anticipálására, kezelésére és az azokból való felépülésre."
+        }
       }
     },
     {
@@ -1052,6 +1750,7 @@
       "created_at": "2026-05-29T00:40:28+02:00",
       "updated_at": "2026-05-29T00:40:28+02:00",
       "source": "changemappers:docs/data/en/causes.json",
+      "source_record_id": "community-resilience",
       "type": "political",
       "category": "social-cause",
       "primary_rdg_id": "RDG20",
@@ -1064,6 +1763,16 @@
       ],
       "extensions": {
         "websites": "domain:4|rdg:20|sub:1|xrdg:22,13"
+      },
+      "translations": {
+        "es": {
+          "name": "Resiliencia Comunitaria",
+          "description": "Fortalecer el tejido social y la capacidad adaptativa de las comunidades locales para sostener el bienestar colectivo ante las disrupciones."
+        },
+        "hu": {
+          "name": "Közösségi reziliencia",
+          "description": "A helyi közösségek szöveti erejének és alkalmazkodóképességének erősítése a kollektív jóllét fenntartásához zavaró körülmények között is."
+        }
       }
     }
   ]

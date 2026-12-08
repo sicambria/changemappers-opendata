@@ -1,0 +1,252 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/event
+name: changemappers-entities-event
+title: Event entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Event:
+    is_a: Entity
+    description: An occurrence in time, including gatherings, trainings, actions, and milestones in change processes.
+    class_uri: cm:Event
+    exact_mappings:
+      - sdo:Event
+    annotations:
+      category: activity
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - website
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the event
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440018
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: climate-march-2024
+        required: true
+      name:
+        description: Name of the event
+        pattern: ^[\s\S]{1,300}$
+        examples:
+          - value: Global Climate March 2024
+        required: true
+      description:
+        description: Description of the event
+        pattern: ^[\s\S]{0,3000}$
+      website:
+        description: Event website
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of event
+        range: EventTypeEnum
+        examples:
+          - value: protest
+        required: true
+      status:
+        description: Status of the event
+        range: EventStatusEnum
+        examples:
+          - value: completed
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+      start_time:
+        description: Start time (HH:MM format)
+        range: string
+        pattern: ^([0-1]?[0-9]|2[0-3]):[0-5][0-9]$
+      end_time:
+        description: End time (HH:MM format)
+        range: string
+        pattern: ^([0-1]?[0-9]|2[0-3]):[0-5][0-9]$
+      timezone:
+        description: Timezone
+        range: string
+      location:
+        description: Free-text place description; use location_id for a reference
+        range: string
+      virtual:
+        description: Whether the event is virtual
+        range: boolean
+        examples:
+          - value: 'False'
+      virtual_platform:
+        description: Virtual platform if online
+        range: string
+      virtual_url:
+        description: URL for virtual event
+        range: uri
+      organizers:
+        description: Organizing organizations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      co_organizers:
+        description: Co-organizing organizations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      sponsors:
+        description: Sponsors
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      attendees_count:
+        description: Number of attendees
+        range: integer
+        minimum_value: 0
+      participants:
+        description: Registered participants
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      speakers:
+        description: Speakers/presenters
+        multivalued: true
+        inlined_as_list: true
+        range: EventSpeaker
+        inlined: true
+      agenda:
+        description: Event agenda
+        multivalued: true
+        inlined_as_list: true
+        range: EventAgenda
+        inlined: true
+      initiative:
+        description: Related initiative
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      project:
+        description: Related project
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      outcomes:
+        description: Event outcomes
+        multivalued: true
+        range: string
+      media:
+        description: Media from the event
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      resources:
+        description: Event resources
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      registration_url:
+        description: Registration URL
+        range: uri
+      location_id:
+        description: Event location
+        range: string
+      organizer_id:
+        description: Actor or organization organizing
+        range: string
+      participant_ids:
+        description: Expected or actual participants
+        multivalued: true
+        range: string
+      initiative_id:
+        description: Related initiative
+        range: string
+      project_id:
+        description: Related project
+        range: string
+      expected_attendance:
+        description: Expected number of attendees
+        range: integer
+      actual_attendance:
+        description: Actual attendance count
+        range: integer
+      media_ids:
+        description: Associated media
+        multivalued: true
+        range: string
+  EventSpeaker:
+    attributes:
+      actor_id:
+        description: Actor id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        required: true
+      role:
+        description: Role
+        range: string
+      topic:
+        description: Topic
+        range: string
+  EventAgenda:
+    attributes:
+      time:
+        description: Time
+        range: string
+      title:
+        description: Title
+        range: string
+        slot_uri: dct:title
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      speaker:
+        description: Speaker
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+enums:
+  EventTypeEnum:
+    permissible_values:
+      gathering: {}
+      training: {}
+      action: {}
+      milestone: {}
+      ceremony: {}
+      conference: {}
+      workshop: {}
+      protest: {}
+  EventStatusEnum:
+    permissible_values:
+      planned: {}
+      confirmed: {}
+      ongoing: {}
+      completed: {}
+      cancelled: {}
+      postponed: {}

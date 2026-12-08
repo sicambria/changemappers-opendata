@@ -1,0 +1,210 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/actor
+name: changemappers-entities-actor
+title: Actor entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Actor:
+    is_a: Entity
+    description: A person, group, or entity that initiates, participates in, or influences change processes within
+      the ChangeMappers ecosystem.
+    class_uri: cm:Actor
+    close_mappings:
+      - prov:Agent
+      - foaf:Agent
+    annotations:
+      category: agent
+    slots:
+      - id
+      - slug
+      - name
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - description
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the actor
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440000
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: jane-doe
+        required: true
+      name:
+        description: Full name of the actor
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Jane Doe
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      description:
+        description: Detailed description of the actor
+      source:
+        description: Source of the actor information
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of actor
+        range: ActorTypeEnum
+        examples:
+          - value: individual
+        required: true
+      bio:
+        description: Biographical description
+        range: string
+        pattern: ^[\s\S]{0,2000}$
+        examples:
+          - value: Community organizer and environmental activist with 15 years of experience.
+      contact:
+        description: Contact information
+        range: ActorContact
+        inlined: true
+      affiliations:
+        description: Organizations the actor is affiliated with
+        multivalued: true
+        inlined_as_list: true
+        range: ActorAffiliation
+        inlined: true
+      locations:
+        description: Geographic locations associated with the actor
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      expertise:
+        description: Areas of expertise
+        multivalued: true
+        range: ActorExpertiseEnum
+      initiatives:
+        description: Initiatives the actor is involved in
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects:
+        description: Projects the actor is involved in
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      aliases:
+        description: Alternative names or identifiers
+        multivalued: true
+        range: string
+      contact_info:
+        description: Contact details for the actor
+        range: Any
+      location_id:
+        description: Reference to primary location
+        range: string
+      sector_ids:
+        description: Sectors the actor operates in
+        multivalued: true
+        range: string
+      skill_ids:
+        description: Skills associated with this actor
+        multivalued: true
+        range: string
+      external_urls:
+        description: External references and profiles
+        multivalued: true
+        range: string
+  ActorContactSocialMedia:
+    attributes:
+      twitter:
+        description: Twitter
+        range: string
+        pattern: ^@?[a-zA-Z0-9_]+$
+      linkedin:
+        description: Linkedin
+        range: string
+      facebook:
+        description: Facebook
+        range: string
+      instagram:
+        description: Instagram
+        range: string
+        pattern: ^@?[a-zA-Z0-9_.]+$
+  ActorContact:
+    attributes:
+      email:
+        description: Email address
+        range: string
+        pattern: ^[^@\s]+@[^@\s]+\.[^@\s]+$
+      phone:
+        description: Phone number
+        range: string
+        pattern: ^\+?[0-9\-\s]+$
+      website:
+        description: Website URL
+        range: uri
+        slot_uri: sdo:url
+      social_media:
+        description: Social media
+        range: ActorContactSocialMedia
+        inlined: true
+  ActorAffiliation:
+    attributes:
+      organization_id:
+        description: Organization id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        required: true
+      role:
+        description: Role
+        range: string
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+enums:
+  ActorTypeEnum:
+    permissible_values:
+      person: {}
+      group: {}
+      organization: {}
+      community: {}
+      network: {}
+  ActorExpertiseEnum:
+    permissible_values:
+      community_organizing: {}
+      policy_advocacy: {}
+      research: {}
+      education: {}
+      technology: {}
+      finance: {}
+      communications: {}
+      legal: {}
+      health: {}
+      environment: {}
+      social_justice: {}
+      economics: {}
+      governance: {}
+      arts: {}
+      science: {}

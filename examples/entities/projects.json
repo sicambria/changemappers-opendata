@@ -5,230 +5,463 @@
     "version": "1.0.0",
     "created_at": "2026-04-08T12:00:00Z",
     "record_count": 7,
-    "schema": "https://changemappers.org/schemas/entities/project.schema.json"
+    "schema": "https://w3id.org/changemappers/schemas/entities/project.schema.json"
   },
   "records": [
     {
-      "id": "p1r2o3j4-e5c6-7890-abcd-ef1234567890",
+      "id": "ca63cef2-6f8d-576f-97b3-8ba1ed91e4e6",
       "slug": "amazon-water-monitoring-network",
       "name": "Amazon Water Monitoring Network",
       "description": "Establishing community-based water quality monitoring networks along critical Amazon tributaries, training local Indigenous communities in water testing and data collection, and creating real-time pollution alert systems.",
       "status": "active",
-      "type": "implementation",
+      "type": "demonstration",
       "lead_organization": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
-      "partner_organizations": ["b1c2d3e4-f5a6-7890-abcd-ef1234567890"],
-      "actors": ["a1b2c3d4-e5f6-7890-abcd-ef1234567890"],
-      "initiative": "i1n2i3t4-i5t6-7890-abcd-ef1234567890",
-      "causes": ["c1a2u3s4-e5f6-7890-abcd-ef1234567890"],
-      "locations": ["l1o2c3a4-t5i6-7890-abcd-ef1234567890"],
+      "partner_organizations": [
+        "b1c2d3e4-f5a6-7890-abcd-ef1234567890"
+      ],
+      "initiative": "327da4eb-ad4b-5c28-9d4e-aef7a5a1ca0e",
+      "locations": [
+        "65a98e58-ad20-5f9b-9a87-1aa9ed495815"
+      ],
       "timeline": {
         "start_date": "2023-01-15",
-        "end_date": "2025-12-31",
+        "end_date": "2025-12-31"
+      },
+      "outcomes": [
+        "47836306-02f9-56a9-9e61-dba1b14e5e1b"
+      ],
+      "impacts": [
+        "10f63f92-2fa1-51c4-b3ab-563bd1e5eab8"
+      ],
+      "budget": {
+        "currency": "USD",
+        "allocated": 450000
+      },
+      "tags": [
+        "water-monitoring",
+        "indigenous-led",
+        "amazon",
+        "community-science"
+      ],
+      "created_at": "2026-01-20T08:00:00Z",
+      "updated_at": "2026-04-01T14:00:00Z",
+      "extensions": {
+        "actors": [
+          "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+        ],
+        "causes": [
+          "495aac55-682d-51e1-b255-9367a2df6b9d"
+        ],
+        "indicators": [
+          "594b1581-d649-52b1-a702-bb1ce8a1f440"
+        ],
+        "original_type": "implementation",
         "milestones": [
-          {"date": "2023-06-01", "description": "Equipment procurement complete", "status": "achieved"},
-          {"date": "2024-03-15", "description": "50 community monitors trained", "status": "achieved"},
-          {"date": "2025-06-01", "description": "Real-time alert system operational", "status": "planned"}
+          {
+            "date": "2023-06-01",
+            "description": "Equipment procurement complete",
+            "status": "achieved"
+          },
+          {
+            "date": "2024-03-15",
+            "description": "50 community monitors trained",
+            "status": "achieved"
+          },
+          {
+            "date": "2025-06-01",
+            "description": "Real-time alert system operational",
+            "status": "planned"
+          }
         ]
       },
-      "outcomes": ["o1u2t3c4-o5m6-7890-abcd-ef1234567890"],
-      "impacts": ["im1p2a3c4-t5i6-7890-abcd-ef1234567890"],
-      "indicators": ["in1d2i3c4-a5t6-7890-abcd-ef1234567890"],
-      "budget": {
-        "total": 450000,
-        "currency": "USD"
-      },
-      "tags": ["water-monitoring", "indigenous-led", "amazon", "community-science"],
-      "created_at": "2026-01-20T08:00:00Z",
-      "updated_at": "2026-04-01T14:00:00Z"
+      "start_date": "2023-01-15"
     },
     {
-      "id": "p2r3o4j5-e6c7-8901-bcde-f12345678901",
+      "id": "843ccdf1-630c-5813-a975-a876054597d5",
       "slug": "water-retention-landscape-training",
       "name": "Water Retention Landscape Training Program",
       "description": "Comprehensive training program teaching smallholder farmers to design and implement water retention landscapes including swales, check dams, and recharge ponds for climate resilience.",
       "status": "active",
-      "type": "education",
+      "type": "capacity_building",
       "lead_organization": "b3c4d5e6-f7a8-9012-cdef-123456789012",
-      "actors": ["a2b3c4d5-e6f7-8901-bcde-f12345678901"],
-      "initiative": "i2n3i4t5-i6t7-8901-bcde-f12345678901",
-      "causes": ["c2a3u4s5-e6f7-8901-bcde-f12345678901", "c3a4u5s6-e7f8-8901-bcde-f12345678901"],
-      "locations": ["l2o3c4a5-t6i7-8901-bcde-f12345678901"],
+      "initiative": "d7c3c714-5da3-50fb-bc97-5071f705b1f2",
+      "locations": [
+        "5f93dd2c-57da-50f9-9108-f878b5746eac"
+      ],
       "timeline": {
         "start_date": "2022-03-01",
-        "end_date": "2027-02-28",
+        "end_date": "2027-02-28"
+      },
+      "outcomes": [
+        "eaa3d4e3-6400-506a-a7d3-c6525b3e4cef"
+      ],
+      "impacts": [
+        "c8aa03c1-e518-5eb6-b882-946567dc3569"
+      ],
+      "budget": {
+        "currency": "USD",
+        "allocated": 320000
+      },
+      "tags": [
+        "water-retention",
+        "farmer-training",
+        "climate-adaptation",
+        "east-africa"
+      ],
+      "created_at": "2026-01-22T09:30:00Z",
+      "updated_at": "2026-03-28T11:00:00Z",
+      "extensions": {
+        "actors": [
+          "a2b3c4d5-e6f7-8901-bcde-f12345678901"
+        ],
+        "causes": [
+          "57d571ed-ff5a-5ef8-8ddf-49a71217d8e5",
+          "83da17b1-a883-5930-8865-a0f35135cd66"
+        ],
+        "indicators": [
+          "773aa0ef-7fb4-590f-8cf8-5ed082938779"
+        ],
+        "original_type": "education",
         "milestones": [
-          {"date": "2022-12-01", "description": "Curriculum developed", "status": "achieved"},
-          {"date": "2024-06-15", "description": "1000 farmers trained", "status": "achieved"},
-          {"date": "2026-12-01", "description": "5000 farmers trained", "status": "planned"}
+          {
+            "date": "2022-12-01",
+            "description": "Curriculum developed",
+            "status": "achieved"
+          },
+          {
+            "date": "2024-06-15",
+            "description": "1000 farmers trained",
+            "status": "achieved"
+          },
+          {
+            "date": "2026-12-01",
+            "description": "5000 farmers trained",
+            "status": "planned"
+          }
         ]
       },
-      "outcomes": ["o2u3t4c5-o6m7-8901-bcde-f12345678901"],
-      "impacts": ["im2p3a4c5-t6i7-8901-bcde-f12345678901"],
-      "indicators": ["in2d3i4c5-a6t7-8901-bcde-f12345678901"],
-      "budget": {
-        "total": 320000,
-        "currency": "USD"
-      },
-      "tags": ["water-retention", "farmer-training", "climate-adaptation", "east-africa"],
-      "created_at": "2026-01-22T09:30:00Z",
-      "updated_at": "2026-03-28T11:00:00Z"
+      "start_date": "2022-03-01"
     },
     {
-      "id": "p3r4o5j6-e7c8-9012-cdef-123456789012",
+      "id": "c4a0a898-21af-5914-959e-8cd5b6b4f46e",
       "slug": "cascadia-food-hub-network",
       "name": "Cascadia Food Hub Network",
       "description": "Establishing a network of community food hubs connecting local producers with consumers, supporting food sovereignty, and building resilient regional food systems.",
       "status": "active",
-      "type": "implementation",
+      "type": "demonstration",
       "lead_organization": "b6c7d8e9-f0a1-2345-0123-456789012345",
-      "actors": ["a3b4c5d6-e7f8-9012-cdef-123456789012"],
-      "initiative": "i3n4i5t6-i7t8-9012-cdef-123456789012",
-      "causes": ["c4a5u6s7-e8f9-9012-cdef-123456789012"],
-      "locations": ["l3o4c5a6-t7i8-9012-cdef-123456789012"],
+      "initiative": "9555d4bd-f365-5cdb-bc8f-aa273fbc15b7",
+      "locations": [
+        "1e9966ef-ba25-59ae-a382-ab7a4485bd08"
+      ],
       "timeline": {
         "start_date": "2021-01-15",
-        "end_date": "2026-12-31",
+        "end_date": "2026-12-31"
+      },
+      "outcomes": [
+        "118cf7e1-fb54-5f33-853b-87e39c87c17f"
+      ],
+      "impacts": [
+        "d14d7190-b799-559e-bd18-981490b0dea5"
+      ],
+      "budget": {
+        "currency": "USD",
+        "allocated": 280000
+      },
+      "tags": [
+        "food-sovereignty",
+        "community-hubs",
+        "local-food",
+        "cascadia"
+      ],
+      "created_at": "2026-01-25T10:00:00Z",
+      "updated_at": "2026-04-05T15:30:00Z",
+      "extensions": {
+        "actors": [
+          "a3b4c5d6-e7f8-9012-cdef-123456789012"
+        ],
+        "causes": [
+          "0109e1e8-2524-51ed-93d0-2c933be8716c"
+        ],
+        "indicators": [
+          "7354a425-b20b-5fec-8524-01ccb016842d"
+        ],
+        "original_type": "implementation",
         "milestones": [
-          {"date": "2022-06-01", "description": "First food hub launched", "status": "achieved"},
-          {"date": "2024-03-15", "description": "Network of 5 hubs operational", "status": "achieved"},
-          {"date": "2026-06-01", "description": "Regional distribution system complete", "status": "planned"}
+          {
+            "date": "2022-06-01",
+            "description": "First food hub launched",
+            "status": "achieved"
+          },
+          {
+            "date": "2024-03-15",
+            "description": "Network of 5 hubs operational",
+            "status": "achieved"
+          },
+          {
+            "date": "2026-06-01",
+            "description": "Regional distribution system complete",
+            "status": "planned"
+          }
         ]
       },
-      "outcomes": ["o3u4t5c6-o7m8-9012-cdef-123456789012"],
-      "impacts": ["im3p4a5c6-t7i8-9012-cdef-123456789012"],
-      "indicators": ["in3d4i5c6-a7t8-9012-cdef-123456789012"],
-      "budget": {
-        "total": 280000,
-        "currency": "USD"
-      },
-      "tags": ["food-sovereignty", "community-hubs", "local-food", "cascadia"],
-      "created_at": "2026-01-25T10:00:00Z",
-      "updated_at": "2026-04-05T15:30:00Z"
+      "start_date": "2021-01-15"
     },
     {
-      "id": "p4r5o6j7-e8c9-0123-def0-123456789012",
+      "id": "42143c2c-9fb6-5e61-8ed5-e6fb078022d3",
       "slug": "social-ecological-systems-atlas",
       "name": "Social-Ecological Systems Atlas",
       "description": "Creating an open-access digital atlas documenting successful social-ecological system transformations, with case studies, methodologies, and practical implementation guides.",
       "status": "active",
       "type": "research",
       "lead_organization": "b4c5d6e7-f8a9-0123-def0-123456789012",
-      "actors": ["a4b5c6d7-e8f9-0123-def0-123456789012"],
-      "initiative": "i4n5i6t7-i8t9-0123-def0-123456789012",
-      "causes": ["c5a6u7s8-e9f0-0123-def0-123456789012"],
-      "locations": ["l4o5c6a7-t8i9-0123-def0-123456789012"],
+      "initiative": "4c0cf0f8-5adc-5a6c-a8b1-7e6515a04481",
+      "locations": [
+        "4bef6743-5dbc-5591-8b54-44e94c1fdb08"
+      ],
       "timeline": {
         "start_date": "2022-09-01",
-        "end_date": "2026-08-31",
+        "end_date": "2026-08-31"
+      },
+      "outcomes": [
+        "e6c84269-a8d0-53be-a83f-72d7af35cc42"
+      ],
+      "impacts": [
+        "f6f485d0-f875-521e-85a5-0d8726a8b36e"
+      ],
+      "budget": {
+        "currency": "USD",
+        "allocated": 580000
+      },
+      "tags": [
+        "research",
+        "open-access",
+        "case-studies",
+        "systems-transformation"
+      ],
+      "created_at": "2026-01-28T11:30:00Z",
+      "updated_at": "2026-04-02T09:00:00Z",
+      "extensions": {
+        "actors": [
+          "a4b5c6d7-e8f9-0123-def0-123456789012"
+        ],
+        "causes": [
+          "183edf4b-e2d9-55b8-97d0-6806ac4edfaa"
+        ],
+        "indicators": [
+          "65d607d3-c18d-5f1b-8a93-39bfbe9cd582"
+        ],
         "milestones": [
-          {"date": "2023-06-30", "description": "Methodology framework complete", "status": "achieved"},
-          {"date": "2024-12-15", "description": "50 case studies documented", "status": "achieved"},
-          {"date": "2026-06-01", "description": "Atlas platform launched", "status": "planned"}
+          {
+            "date": "2023-06-30",
+            "description": "Methodology framework complete",
+            "status": "achieved"
+          },
+          {
+            "date": "2024-12-15",
+            "description": "50 case studies documented",
+            "status": "achieved"
+          },
+          {
+            "date": "2026-06-01",
+            "description": "Atlas platform launched",
+            "status": "planned"
+          }
         ]
       },
-      "outcomes": ["o4u5t6c7-o8m9-0123-def0-123456789012"],
-      "impacts": ["im4p5a6c7-t8i9-0123-def0-123456789012"],
-      "indicators": ["in4d5i6c7-a8t9-0123-def0-123456789012"],
-      "budget": {
-        "total": 580000,
-        "currency": "USD"
-      },
-      "tags": ["research", "open-access", "case-studies", "systems-transformation"],
-      "created_at": "2026-01-28T11:30:00Z",
-      "updated_at": "2026-04-02T09:00:00Z"
+      "start_date": "2022-09-01"
     },
     {
-      "id": "p5r6o7j8-e9c0-1234-ef01-234567890123",
+      "id": "fb2bda63-5cea-5cb5-b1ef-86d6a84c52de",
       "slug": "restorative-justice-training",
       "name": "Restorative Justice Training Program",
       "description": "Training program equipping community facilitators with restorative justice skills for conflict resolution, community healing circles, and trauma-informed dialogue facilitation.",
       "status": "active",
-      "type": "education",
+      "type": "capacity_building",
       "lead_organization": "b5c6d7e8-f9a0-1234-ef01-234567890123",
-      "actors": ["a5b6c7d8-e9f0-1234-ef01-234567890123"],
-      "initiative": "i5n6i7t8-i9t0-1234-ef01-234567890123",
-      "causes": ["c6a7u8s9-e0f1-1234-ef01-234567890123"],
-      "locations": ["l5o6c7a8-t9i0-1234-ef01-234567890123"],
+      "initiative": "2177cd27-e55a-5b9e-8888-07e0ab41b9ff",
+      "locations": [
+        "dcf23d04-3fc8-5d59-90db-92a3ebb4b358"
+      ],
       "timeline": {
         "start_date": "2021-04-01",
-        "end_date": "2026-03-31",
+        "end_date": "2026-03-31"
+      },
+      "outcomes": [
+        "ad6c82e7-a43b-5050-992d-36830e036bb2"
+      ],
+      "impacts": [
+        "837ec237-d081-53d7-827f-a03d332296e6"
+      ],
+      "budget": {
+        "currency": "EUR",
+        "allocated": 220000
+      },
+      "tags": [
+        "restorative-justice",
+        "training",
+        "trauma-informed",
+        "community-healing"
+      ],
+      "created_at": "2026-02-01T14:00:00Z",
+      "updated_at": "2026-03-30T10:00:00Z",
+      "extensions": {
+        "actors": [
+          "a5b6c7d8-e9f0-1234-ef01-234567890123"
+        ],
+        "causes": [
+          "f8ea29b7-a0e8-54a7-a004-610f11f35e93"
+        ],
+        "indicators": [
+          "33c92f8d-de69-5418-b86b-705d39409f48"
+        ],
+        "original_type": "education",
         "milestones": [
-          {"date": "2022-09-15", "description": "Training curriculum developed", "status": "achieved"},
-          {"date": "2024-06-01", "description": "100 facilitators trained", "status": "achieved"},
-          {"date": "2026-03-01", "description": "Training of trainers program complete", "status": "planned"}
+          {
+            "date": "2022-09-15",
+            "description": "Training curriculum developed",
+            "status": "achieved"
+          },
+          {
+            "date": "2024-06-01",
+            "description": "100 facilitators trained",
+            "status": "achieved"
+          },
+          {
+            "date": "2026-03-01",
+            "description": "Training of trainers program complete",
+            "status": "planned"
+          }
         ]
       },
-      "outcomes": ["o5u6t7c8-o9m0-1234-ef01-234567890123"],
-      "impacts": ["im5p6a7c8-t9i0-1234-ef01-234567890123"],
-      "indicators": ["in5d6i7c8-a9t0-1234-ef01-234567890123"],
-      "budget": {
-        "total": 220000,
-        "currency": "EUR"
-      },
-      "tags": ["restorative-justice", "training", "trauma-informed", "community-healing"],
-      "created_at": "2026-02-01T14:00:00Z",
-      "updated_at": "2026-03-30T10:00:00Z"
+      "start_date": "2021-04-01"
     },
     {
-      "id": "p6r7o8j9-e0c1-2345-f012-345678901234",
+      "id": "d7ca63ee-7d05-5bda-b2b4-b830a2df6100",
       "slug": "fossil-fuel-divestment-campaign",
       "name": "Fossil Fuel Divestment Campaign",
       "description": "Coordinating campaigns targeting institutions to divest from fossil fuel investments, with educational resources, organizing support, and tracking of divestment commitments.",
       "status": "active",
-      "type": "campaign",
-      "actors": ["a6b7c8d9-e0f1-2345-f012-345678901234"],
-      "initiative": "i6n7i8t9-i0t1-2345-f012-345678901234",
-      "causes": ["c7a8u9s0-e1f2-2345-f012-345678901234"],
-      "locations": ["l6o7c8a9-t0i1-2345-f012-345678901234"],
+      "type": "advocacy",
+      "initiative": "0a3d41ea-a943-5b5c-9af3-dc4479f9d220",
+      "locations": [
+        "d19ceecf-9a3a-5638-a23e-c10ddc6b3983"
+      ],
       "timeline": {
-        "start_date": "2020-01-01",
+        "start_date": "2020-01-01"
+      },
+      "outcomes": [
+        "cab3c43d-ffb7-5716-9ca7-c2e94fe1b514"
+      ],
+      "impacts": [
+        "d6611352-85a8-5653-bd15-aacd69c77134"
+      ],
+      "budget": {
+        "currency": "USD",
+        "allocated": 150000
+      },
+      "tags": [
+        "divestment",
+        "climate-campaign",
+        "youth-led",
+        "fossil-fuel-free"
+      ],
+      "created_at": "2026-02-05T08:30:00Z",
+      "updated_at": "2026-04-03T12:00:00Z",
+      "extensions": {
+        "actors": [
+          "a6b7c8d9-e0f1-2345-f012-345678901234"
+        ],
+        "causes": [
+          "4f521485-76f1-5a60-8aa8-12b567bb56c1"
+        ],
+        "indicators": [
+          "e5f7d055-51b5-55c5-858e-75ee08261209"
+        ],
+        "original_type": "campaign",
         "milestones": [
-          {"date": "2021-09-20", "description": "First 10 institutions divested", "status": "achieved"},
-          {"date": "2023-06-15", "description": "100 institutions divested", "status": "achieved"},
-          {"date": "2026-12-01", "description": "500 institutions divested", "status": "planned"}
+          {
+            "date": "2021-09-20",
+            "description": "First 10 institutions divested",
+            "status": "achieved"
+          },
+          {
+            "date": "2023-06-15",
+            "description": "100 institutions divested",
+            "status": "achieved"
+          },
+          {
+            "date": "2026-12-01",
+            "description": "500 institutions divested",
+            "status": "planned"
+          }
         ]
       },
-      "outcomes": ["o6u7t8c9-o0m1-2345-f012-345678901234"],
-      "impacts": ["im6p7a8c9-t0i1-2345-f012-345678901234"],
-      "indicators": ["in6d7i8c9-a0t1-2345-f012-345678901234"],
-      "budget": {
-        "total": 150000,
-        "currency": "USD"
-      },
-      "tags": ["divestment", "climate-campaign", "youth-led", "fossil-fuel-free"],
-      "created_at": "2026-02-05T08:30:00Z",
-      "updated_at": "2026-04-03T12:00:00Z"
+      "start_date": "2020-01-01"
     },
     {
-      "id": "p7r8o9j0-e1c2-3456-0123-456789012345",
+      "id": "5c4c552b-8c90-52b1-83f1-9dc3d78aae29",
       "slug": "oral-history-oral-traditions-archive",
       "name": "Oral History and Traditions Archive",
       "description": "Preserving and documenting Indigenous oral histories, traditional ecological knowledge, and ancestral wisdom through audio-visual recordings and community-controlled archives.",
       "status": "active",
-      "type": "implementation",
-      "actors": ["a7b8c9d0-e1f2-3456-0123-456789012345"],
-      "initiative": "i7n8i9t0-i1t2-3456-0123-456789012345",
-      "causes": ["c8a9u0s1-e2f3-3456-0123-456789012345"],
-      "locations": ["l7o8c9a0-t1i2-3456-0123-456789012345"],
+      "type": "demonstration",
+      "initiative": "16f8a6a2-d2a5-5571-9de0-e9fb144e2e69",
+      "locations": [
+        "5dccb715-5553-5f9e-886c-d10253c0ccca"
+      ],
       "timeline": {
         "start_date": "2023-01-15",
-        "end_date": "2028-12-31",
+        "end_date": "2028-12-31"
+      },
+      "outcomes": [
+        "3475ec32-0b70-5bdb-8848-5173f0db81ce"
+      ],
+      "impacts": [
+        "bbda4c83-afd9-59df-946b-df0d7a8ef72f"
+      ],
+      "budget": {
+        "currency": "USD",
+        "allocated": 180000
+      },
+      "tags": [
+        "oral-history",
+        "indigenous-knowledge",
+        "archiving",
+        "intergenerational"
+      ],
+      "created_at": "2026-02-10T16:00:00Z",
+      "updated_at": "2026-04-04T13:00:00Z",
+      "extensions": {
+        "actors": [
+          "a7b8c9d0-e1f2-3456-0123-456789012345"
+        ],
+        "causes": [
+          "8ba1e314-68c2-5dc5-a6d4-50c3eea18796"
+        ],
+        "indicators": [
+          "f685449a-5ade-5370-9dad-ee3330a5eba6"
+        ],
+        "original_type": "implementation",
         "milestones": [
-          {"date": "2024-06-01", "description": "Recording protocol established", "status": "achieved"},
-          {"date": "2025-12-15", "description": "100 elders documented", "status": "achieved"},
-          {"date": "2028-06-01", "description": "Community archive platform launched", "status": "planned"}
+          {
+            "date": "2024-06-01",
+            "description": "Recording protocol established",
+            "status": "achieved"
+          },
+          {
+            "date": "2025-12-15",
+            "description": "100 elders documented",
+            "status": "achieved"
+          },
+          {
+            "date": "2028-06-01",
+            "description": "Community archive platform launched",
+            "status": "planned"
+          }
         ]
       },
-      "outcomes": ["o7u8t9c0-o1m2-3456-0123-456789012345"],
-      "impacts": ["im7p8a9c0-t1i2-3456-0123-456789012345"],
-      "indicators": ["in7d8i9c0-a1t2-3456-0123-456789012345"],
-      "budget": {
-        "total": 180000,
-        "currency": "USD"
-      },
-      "tags": ["oral-history", "indigenous-knowledge", "archiving", "intergenerational"],
-      "created_at": "2026-02-10T16:00:00Z",
-      "updated_at": "2026-04-04T13:00:00Z"
+      "start_date": "2023-01-15"
     }
   ]
 }

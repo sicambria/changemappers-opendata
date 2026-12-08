@@ -1,0 +1,252 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/methodology
+name: changemappers-entities-methodology
+title: Methodology entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Methodology:
+    is_a: Entity
+    description: A systematic method for conducting activities, research, or processes within change initiatives.
+    class_uri: cm:Methodology
+    close_mappings:
+      - sdo:HowTo
+    annotations:
+      category: knowledge
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the methodology
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440013
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: participatory-action-research
+        required: true
+      name:
+        description: Name of the methodology
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Participatory Action Research
+        required: true
+      description:
+        description: Description of the methodology
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: A collaborative research approach that involves participants as co-researchers in generating
+              knowledge for social change.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of methodology
+        range: MethodologyTypeEnum
+        examples:
+          - value: research
+        required: true
+      framework:
+        description: Underlying framework
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      tradition:
+        description: Associated tradition
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      author:
+        description: Original author(s)
+        range: string
+      version:
+        description: Version number
+        range: string
+        pattern: ^\d+\.\d+(\.\d+)?$
+      principles:
+        description: Core principles
+        multivalued: true
+        range: string
+      phases:
+        description: Methodology phases
+        multivalued: true
+        inlined_as_list: true
+        range: MethodologyPhase
+        inlined: true
+      methods:
+        description: Specific methods included
+        multivalued: true
+        inlined_as_list: true
+        range: MethodologyMethod
+        inlined: true
+      tools:
+        description: Tools used in this methodology
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      skills_required:
+        description: Skills required
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      prerequisites:
+        description: Prerequisites for applying this methodology
+        multivalued: true
+        range: string
+      strengths:
+        description: Strengths of the methodology
+        multivalued: true
+        range: string
+      limitations:
+        description: Limitations of the methodology
+        multivalued: true
+        range: string
+      best_for:
+        description: Best suited for
+        multivalued: true
+        range: string
+      not_recommended_for:
+        description: Not recommended for
+        multivalued: true
+        range: string
+      related_methodologies:
+        description: Related methodologies
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      patterns:
+        description: Patterns used in this methodology
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects_using:
+        description: Projects using this methodology
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains where applicable
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      key_references:
+        description: Key references
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      resources:
+        description: Learning resources
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      steps:
+        description: Methodology steps or phases
+        multivalued: true
+        range: string
+        required: true
+      tools_required:
+        description: Tools required for this methodology
+        multivalued: true
+        range: string
+      framework_id:
+        description: Parent framework
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      time_required:
+        description: Typical time required
+        range: string
+      participants:
+        description: Typical participant profile
+        range: string
+      outputs:
+        description: Expected outputs
+        multivalued: true
+        range: string
+      quality_criteria:
+        description: Criteria for quality execution
+        multivalued: true
+        range: string
+  MethodologyPhase:
+    attributes:
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      order:
+        description: Order
+        range: integer
+        minimum_value: 1
+        required: true
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      activities:
+        description: Activities
+        multivalued: true
+        range: string
+      outputs:
+        description: Outputs
+        multivalued: true
+        range: string
+      duration:
+        description: Duration
+        range: string
+  MethodologyMethod:
+    attributes:
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      when_to_use:
+        description: When to use
+        range: string
+enums:
+  MethodologyTypeEnum:
+    permissible_values:
+      research: {}
+      engagement: {}
+      planning: {}
+      evaluation: {}
+      implementation: {}
+      facilitation: {}

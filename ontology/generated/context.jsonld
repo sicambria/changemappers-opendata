@@ -1,0 +1,2577 @@
+{
+  "@context": {
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "bibo": "http://purl.org/ontology/bibo/",
+    "cm": "https://w3id.org/changemappers/ontology/",
+    "dcat": "http://www.w3.org/ns/dcat#",
+    "dct": "http://purl.org/dc/terms/",
+    "esco": "http://data.europa.eu/esco/model#",
+    "foaf": "http://xmlns.com/foaf/0.1/",
+    "linkml": "https://w3id.org/linkml/",
+    "org": "http://www.w3.org/ns/org#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "sdo": "http://schema.org/",
+    "skos": "http://www.w3.org/2004/02/skos/core#",
+    "sosa": "http://www.w3.org/ns/sosa/",
+    "@vocab": "https://w3id.org/changemappers/ontology/",
+    "affiliations": {
+      "@type": "@id",
+      "@id": "affiliations"
+    },
+    "aliases": {
+      "@id": "aliases"
+    },
+    "bio": {
+      "@id": "bio"
+    },
+    "contact": {
+      "@type": "@id",
+      "@id": "contact"
+    },
+    "contact_info": {
+      "@type": "@id",
+      "@id": "contact_info"
+    },
+    "expertise": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "expertise"
+    },
+    "external_urls": {
+      "@id": "external_urls"
+    },
+    "initiatives": {
+      "@id": "initiatives"
+    },
+    "location_id": {
+      "@id": "location_id"
+    },
+    "locations": {
+      "@id": "locations"
+    },
+    "projects": {
+      "@id": "projects"
+    },
+    "sector_ids": {
+      "@id": "sector_ids"
+    },
+    "skill_ids": {
+      "@id": "skill_ids"
+    },
+    "type": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "type"
+    },
+    "id": "@id",
+    "end_date": {
+      "@type": "xsd:date",
+      "@id": "end_date"
+    },
+    "organization_id": {
+      "@id": "organization_id"
+    },
+    "role": {
+      "@id": "role"
+    },
+    "start_date": {
+      "@type": "xsd:date",
+      "@id": "start_date"
+    },
+    "email": {
+      "@id": "email"
+    },
+    "phone": {
+      "@id": "phone"
+    },
+    "social_media": {
+      "@type": "@id",
+      "@id": "social_media"
+    },
+    "website": {
+      "@type": "@id",
+      "@id": "sdo:url"
+    },
+    "facebook": {
+      "@id": "facebook"
+    },
+    "instagram": {
+      "@id": "instagram"
+    },
+    "linkedin": {
+      "@id": "linkedin"
+    },
+    "twitter": {
+      "@id": "twitter"
+    },
+    "approach": {
+      "@id": "approach"
+    },
+    "primary_focus": {
+      "@type": "xsd:boolean",
+      "@id": "primary_focus"
+    },
+    "scope": {
+      "@id": "scope"
+    },
+    "target_population": {
+      "@id": "target_population"
+    },
+    "actors": {
+      "@id": "actors"
+    },
+    "category": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "category"
+    },
+    "cross_rdg_ids": {
+      "@id": "cm:cross_rdg_ids",
+      "@type": "@vocab",
+      "@context": {
+        "@vocab": "https://w3id.org/changemappers/ontology/rdg/"
+      }
+    },
+    "domain_ids": {
+      "@id": "cm:domain_ids",
+      "@type": "@vocab",
+      "@context": {
+        "@vocab": "https://w3id.org/changemappers/ontology/rdg/"
+      }
+    },
+    "domains": {
+      "@id": "domains"
+    },
+    "effects": {
+      "@id": "effects"
+    },
+    "indicators": {
+      "@id": "indicators"
+    },
+    "initiative_ids": {
+      "@id": "initiative_ids"
+    },
+    "location_ids": {
+      "@id": "location_ids"
+    },
+    "organizations": {
+      "@id": "organizations"
+    },
+    "parent_cause": {
+      "@id": "parent_cause"
+    },
+    "population_affected": {
+      "@id": "population_affected"
+    },
+    "primary_rdg_id": {
+      "@id": "cm:primary_rdg_id",
+      "@type": "@vocab",
+      "@context": {
+        "@vocab": "https://w3id.org/changemappers/ontology/rdg/"
+      }
+    },
+    "problems": {
+      "@id": "problems"
+    },
+    "related_causes": {
+      "@id": "related_causes"
+    },
+    "root_causes": {
+      "@id": "root_causes"
+    },
+    "severity": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "severity"
+    },
+    "solutions": {
+      "@id": "solutions"
+    },
+    "sub_causes": {
+      "@id": "sub_causes"
+    },
+    "urgency": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "urgency"
+    },
+    "abstract": {
+      "@id": "abstract"
+    },
+    "access": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "access"
+    },
+    "access_date": {
+      "@type": "xsd:date",
+      "@id": "access_date"
+    },
+    "apa": {
+      "@id": "apa"
+    },
+    "archive_url": {
+      "@type": "@id",
+      "@id": "archive_url"
+    },
+    "authors": {
+      "@type": "@id",
+      "@id": "authors"
+    },
+    "bibtex": {
+      "@id": "bibtex"
+    },
+    "chicago": {
+      "@id": "chicago"
+    },
+    "citation_count": {
+      "@type": "xsd:integer",
+      "@id": "citation_count"
+    },
+    "citation_key": {
+      "@id": "citation_key"
+    },
+    "context": {
+      "@id": "context"
+    },
+    "dataset_ids": {
+      "@id": "dataset_ids"
+    },
+    "date": {
+      "@type": "xsd:date",
+      "@id": "date"
+    },
+    "doi": {
+      "@id": "doi"
+    },
+    "entities_citing": {
+      "@type": "@id",
+      "@id": "entities_citing"
+    },
+    "isbn": {
+      "@id": "isbn"
+    },
+    "issn": {
+      "@id": "issn"
+    },
+    "issue": {
+      "@id": "issue"
+    },
+    "journal": {
+      "@id": "journal"
+    },
+    "keywords": {
+      "@id": "keywords"
+    },
+    "language": {
+      "@id": "language"
+    },
+    "mla": {
+      "@id": "mla"
+    },
+    "page_quoted": {
+      "@id": "page_quoted"
+    },
+    "pages": {
+      "@type": "xsd:integer",
+      "@id": "pages"
+    },
+    "pdf_url": {
+      "@type": "@id",
+      "@id": "pdf_url"
+    },
+    "peer_reviewed": {
+      "@type": "xsd:boolean",
+      "@id": "peer_reviewed"
+    },
+    "publication": {
+      "@id": "publication"
+    },
+    "publication_date": {
+      "@type": "xsd:date",
+      "@id": "publication_date"
+    },
+    "publisher": {
+      "@id": "publisher"
+    },
+    "quality": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "quality"
+    },
+    "quote": {
+      "@id": "quote"
+    },
+    "related_citations": {
+      "@id": "related_citations"
+    },
+    "relevance": {
+      "@id": "relevance"
+    },
+    "story_ids": {
+      "@id": "story_ids"
+    },
+    "volume": {
+      "@id": "volume"
+    },
+    "year": {
+      "@type": "xsd:integer",
+      "@id": "year"
+    },
+    "name": {
+      "@id": "sdo:name"
+    },
+    "orcid": {
+      "@id": "orcid"
+    },
+    "entity_id": {
+      "@id": "entity_id"
+    },
+    "entity_type": {
+      "@id": "entity_type"
+    },
+    "collaboration_type": {
+      "@id": "collaboration_type"
+    },
+    "governance": {
+      "@id": "governance"
+    },
+    "shared_goals": {
+      "@id": "shared_goals"
+    },
+    "confidence": {
+      "@type": "xsd:float",
+      "@id": "confidence"
+    },
+    "contradiction_type": {
+      "@id": "contradiction_type"
+    },
+    "historical_context": {
+      "@id": "historical_context"
+    },
+    "intensity": {
+      "@type": "xsd:float",
+      "@id": "intensity"
+    },
+    "open_conflict": {
+      "@type": "xsd:boolean",
+      "@id": "open_conflict"
+    },
+    "potential_resolution": {
+      "@id": "potential_resolution"
+    },
+    "created_at": {
+      "@type": "xsd:dateTime",
+      "@id": "dct:created"
+    },
+    "access_level": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "access_level"
+    },
+    "api_url": {
+      "@type": "@id",
+      "@id": "api_url"
+    },
+    "citations": {
+      "@id": "citations"
+    },
+    "download_url": {
+      "@type": "@id",
+      "@id": "download_url"
+    },
+    "entity_types": {
+      "@id": "entity_types"
+    },
+    "file_size": {
+      "@type": "@id",
+      "@id": "file_size"
+    },
+    "format": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "format"
+    },
+    "geographic_coverage": {
+      "@id": "geographic_coverage"
+    },
+    "last_updated": {
+      "@type": "xsd:dateTime",
+      "@id": "last_updated"
+    },
+    "license": {
+      "@id": "license"
+    },
+    "owner_id": {
+      "@id": "owner_id"
+    },
+    "projects_using": {
+      "@id": "projects_using"
+    },
+    "quality_notes": {
+      "@id": "quality_notes"
+    },
+    "record_count": {
+      "@type": "xsd:integer",
+      "@id": "record_count"
+    },
+    "related_datasets": {
+      "@id": "related_datasets"
+    },
+    "schema": {
+      "@type": "@id",
+      "@id": "schema"
+    },
+    "schema_url": {
+      "@id": "schema_url"
+    },
+    "temporal_coverage": {
+      "@id": "temporal_coverage"
+    },
+    "time_period": {
+      "@id": "time_period"
+    },
+    "update_frequency": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "update_frequency"
+    },
+    "variables": {
+      "@type": "@id",
+      "@id": "variables"
+    },
+    "version": {
+      "@id": "version"
+    },
+    "unit": {
+      "@id": "unit"
+    },
+    "value": {
+      "@type": "xsd:float",
+      "@id": "value"
+    },
+    "accuracy": {
+      "@id": "accuracy"
+    },
+    "completeness": {
+      "@type": "xsd:float",
+      "@id": "completeness"
+    },
+    "last_verified": {
+      "@type": "xsd:date",
+      "@id": "last_verified"
+    },
+    "limitations": {
+      "@id": "limitations"
+    },
+    "collection_method": {
+      "@id": "collection_method"
+    },
+    "organization": {
+      "@id": "organization"
+    },
+    "url": {
+      "@type": "@id",
+      "@id": "sdo:url"
+    },
+    "frequency": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "frequency"
+    },
+    "description": {
+      "@id": "sdo:description"
+    },
+    "required": {
+      "@type": "xsd:boolean",
+      "@id": "required"
+    },
+    "attribution": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "attribution"
+    },
+    "derivation_date": {
+      "@type": "xsd:date",
+      "@id": "derivation_date"
+    },
+    "derivation_type": {
+      "@id": "derivation_type"
+    },
+    "modifications": {
+      "@id": "modifications"
+    },
+    "conditions": {
+      "@id": "conditions"
+    },
+    "enablement_type": {
+      "@id": "enablement_type"
+    },
+    "mechanism": {
+      "@id": "mechanism"
+    },
+    "necessity_level": {
+      "@id": "necessity_level"
+    },
+    "actual_attendance": {
+      "@type": "xsd:integer",
+      "@id": "actual_attendance"
+    },
+    "agenda": {
+      "@type": "@id",
+      "@id": "agenda"
+    },
+    "attendees_count": {
+      "@type": "xsd:integer",
+      "@id": "attendees_count"
+    },
+    "co_organizers": {
+      "@id": "co_organizers"
+    },
+    "end_time": {
+      "@type": "xsd:dateTime",
+      "@id": "end_time"
+    },
+    "expected_attendance": {
+      "@type": "xsd:integer",
+      "@id": "expected_attendance"
+    },
+    "initiative": {
+      "@id": "initiative"
+    },
+    "initiative_id": {
+      "@id": "initiative_id"
+    },
+    "location": {
+      "@id": "location"
+    },
+    "media": {
+      "@id": "media"
+    },
+    "media_ids": {
+      "@id": "media_ids"
+    },
+    "organizer_id": {
+      "@id": "organizer_id"
+    },
+    "organizers": {
+      "@id": "organizers"
+    },
+    "outcomes": {
+      "@id": "outcomes"
+    },
+    "participant_ids": {
+      "@id": "participant_ids"
+    },
+    "participants": {
+      "@type": "@id",
+      "@id": "participants"
+    },
+    "project": {
+      "@id": "project"
+    },
+    "project_id": {
+      "@id": "project_id"
+    },
+    "registration_url": {
+      "@type": "@id",
+      "@id": "registration_url"
+    },
+    "resources": {
+      "@id": "resources"
+    },
+    "speakers": {
+      "@type": "@id",
+      "@id": "speakers"
+    },
+    "sponsors": {
+      "@id": "sponsors"
+    },
+    "start_time": {
+      "@type": "xsd:dateTime",
+      "@id": "start_time"
+    },
+    "status": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "status"
+    },
+    "timezone": {
+      "@id": "timezone"
+    },
+    "virtual": {
+      "@type": "xsd:boolean",
+      "@id": "virtual"
+    },
+    "virtual_platform": {
+      "@id": "virtual_platform"
+    },
+    "virtual_url": {
+      "@type": "@id",
+      "@id": "virtual_url"
+    },
+    "speaker": {
+      "@id": "speaker"
+    },
+    "time": {
+      "@id": "time"
+    },
+    "title": {
+      "@id": "dct:title"
+    },
+    "actor_id": {
+      "@id": "actor_id"
+    },
+    "topic": {
+      "@id": "topic"
+    },
+    "extensions": {
+      "@type": "@id",
+      "@id": "extensions"
+    },
+    "causal_relationship": {
+      "@type": "xsd:boolean",
+      "@id": "causal_relationship"
+    },
+    "learning_from": {
+      "@type": "xsd:boolean",
+      "@id": "learning_from"
+    },
+    "sequence_type": {
+      "@id": "sequence_type"
+    },
+    "temporal_gap": {
+      "@id": "temporal_gap"
+    },
+    "assumptions": {
+      "@id": "assumptions"
+    },
+    "author": {
+      "@id": "author"
+    },
+    "components": {
+      "@id": "components"
+    },
+    "elements": {
+      "@id": "elements"
+    },
+    "key_references": {
+      "@id": "key_references"
+    },
+    "metamodel": {
+      "@id": "metamodel"
+    },
+    "metamodel_id": {
+      "@id": "metamodel_id"
+    },
+    "methodologies": {
+      "@id": "methodologies"
+    },
+    "methodology_ids": {
+      "@id": "methodology_ids"
+    },
+    "pattern_ids": {
+      "@id": "pattern_ids"
+    },
+    "prerequisites": {
+      "@id": "prerequisites"
+    },
+    "principles": {
+      "@id": "principles"
+    },
+    "related_frameworks": {
+      "@id": "related_frameworks"
+    },
+    "steps": {
+      "@type": "@id",
+      "@id": "steps"
+    },
+    "strengths": {
+      "@id": "strengths"
+    },
+    "tools": {
+      "@id": "tools"
+    },
+    "use_cases": {
+      "@id": "use_cases"
+    },
+    "order": {
+      "@type": "xsd:integer",
+      "@id": "order"
+    },
+    "sub_components": {
+      "@id": "sub_components"
+    },
+    "outputs": {
+      "@id": "outputs"
+    },
+    "amount": {
+      "@type": "xsd:float",
+      "@id": "amount"
+    },
+    "currency": {
+      "@id": "currency"
+    },
+    "duration": {
+      "@id": "duration"
+    },
+    "funding_type": {
+      "@id": "funding_type"
+    },
+    "renewal_status": {
+      "@id": "renewal_status"
+    },
+    "restrictions": {
+      "@id": "restrictions"
+    },
+    "affected_population": {
+      "@id": "affected_population"
+    },
+    "attribution_confidence": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "attribution_confidence"
+    },
+    "attribution_notes": {
+      "@id": "attribution_notes"
+    },
+    "beneficiaries": {
+      "@id": "beneficiaries"
+    },
+    "evidence": {
+      "@type": "@id",
+      "@id": "evidence"
+    },
+    "evidence_strength": {
+      "@type": "xsd:float",
+      "@id": "evidence_strength"
+    },
+    "evidence_summary": {
+      "@id": "evidence_summary"
+    },
+    "level": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "level"
+    },
+    "magnitude": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "magnitude"
+    },
+    "metric_ids": {
+      "@id": "metric_ids"
+    },
+    "outcome_ids": {
+      "@id": "outcome_ids"
+    },
+    "quantification": {
+      "@type": "@id",
+      "@id": "quantification"
+    },
+    "reach": {
+      "@type": "@id",
+      "@id": "reach"
+    },
+    "sdg_targets": {
+      "@id": "sdg_targets"
+    },
+    "stories": {
+      "@id": "stories"
+    },
+    "sustainability": {
+      "@id": "sustainability"
+    },
+    "unintended_consequences": {
+      "@id": "unintended_consequences"
+    },
+    "verification_date": {
+      "@type": "xsd:date",
+      "@id": "verification_date"
+    },
+    "verified_by": {
+      "@id": "verified_by"
+    },
+    "count": {
+      "@type": "xsd:integer",
+      "@id": "count"
+    },
+    "group": {
+      "@id": "group"
+    },
+    "source": {
+      "@id": "dct:source"
+    },
+    "baseline": {
+      "@type": "xsd:float",
+      "@id": "baseline"
+    },
+    "percentage_change": {
+      "@type": "xsd:float",
+      "@id": "percentage_change"
+    },
+    "geographic_scope": {
+      "@id": "geographic_scope"
+    },
+    "people_affected": {
+      "@type": "xsd:integer",
+      "@id": "people_affected"
+    },
+    "sectors_affected": {
+      "@id": "sectors_affected"
+    },
+    "adaptation_level": {
+      "@id": "adaptation_level"
+    },
+    "customizations": {
+      "@id": "customizations"
+    },
+    "fidelity": {
+      "@type": "xsd:float",
+      "@id": "fidelity"
+    },
+    "implementation_date": {
+      "@type": "xsd:date",
+      "@id": "implementation_date"
+    },
+    "baseline_value": {
+      "@type": "xsd:float",
+      "@id": "baseline_value"
+    },
+    "child_indicators": {
+      "@id": "child_indicators"
+    },
+    "current_value": {
+      "@type": "xsd:float",
+      "@id": "current_value"
+    },
+    "data_source": {
+      "@id": "data_source"
+    },
+    "disaggregation": {
+      "@id": "disaggregation"
+    },
+    "impact_ids": {
+      "@id": "impact_ids"
+    },
+    "initiatives_using": {
+      "@id": "initiatives_using"
+    },
+    "international_standard": {
+      "@id": "international_standard"
+    },
+    "measurement_method": {
+      "@id": "measurement_method"
+    },
+    "parent_indicator": {
+      "@id": "parent_indicator"
+    },
+    "related_impacts": {
+      "@id": "related_impacts"
+    },
+    "related_indicators": {
+      "@id": "related_indicators"
+    },
+    "related_outcomes": {
+      "@id": "related_outcomes"
+    },
+    "sdg_indicator": {
+      "@id": "sdg_indicator"
+    },
+    "target": {
+      "@type": "@id",
+      "@id": "target"
+    },
+    "target_value": {
+      "@type": "xsd:float",
+      "@id": "target_value"
+    },
+    "thresholds": {
+      "@type": "@id",
+      "@id": "thresholds"
+    },
+    "validity": {
+      "@type": "@id",
+      "@id": "validity"
+    },
+    "weight": {
+      "@type": "xsd:float",
+      "@id": "weight"
+    },
+    "green": {
+      "@type": "xsd:float",
+      "@id": "green"
+    },
+    "red": {
+      "@type": "xsd:float",
+      "@id": "red"
+    },
+    "yellow": {
+      "@type": "xsd:float",
+      "@id": "yellow"
+    },
+    "reliability": {
+      "@type": "xsd:float",
+      "@id": "reliability"
+    },
+    "validity_type": {
+      "@id": "validity_type"
+    },
+    "motivation": {
+      "@id": "motivation"
+    },
+    "actor_ids": {
+      "@id": "actor_ids"
+    },
+    "budget": {
+      "@type": "@id",
+      "@id": "budget"
+    },
+    "cause_ids": {
+      "@id": "cause_ids"
+    },
+    "causes": {
+      "@id": "causes"
+    },
+    "function_ids": {
+      "@id": "cm:function_ids",
+      "@type": "@vocab",
+      "@context": {
+        "@vocab": "https://w3id.org/changemappers/ontology/functions/"
+      }
+    },
+    "impacts": {
+      "@id": "impacts"
+    },
+    "lead_actor_id": {
+      "@id": "lead_actor_id"
+    },
+    "lead_organization_id": {
+      "@id": "lead_organization_id"
+    },
+    "lead_organizations": {
+      "@id": "lead_organizations"
+    },
+    "partner_organizations": {
+      "@id": "partner_organizations"
+    },
+    "project_ids": {
+      "@id": "project_ids"
+    },
+    "scale_id": {
+      "@id": "cm:scale_id",
+      "@type": "@vocab",
+      "@context": {
+        "@vocab": "https://w3id.org/changemappers/ontology/scales/"
+      }
+    },
+    "timeline": {
+      "@type": "@id",
+      "@id": "timeline"
+    },
+    "sources": {
+      "@id": "sources"
+    },
+    "total": {
+      "@type": "xsd:float",
+      "@id": "total"
+    },
+    "milestones": {
+      "@type": "@id",
+      "@id": "milestones"
+    },
+    "is_current": {
+      "@type": "xsd:boolean",
+      "@id": "is_current"
+    },
+    "address": {
+      "@type": "@id",
+      "@id": "address"
+    },
+    "coordinates": {
+      "@type": "@id",
+      "@id": "coordinates"
+    },
+    "date_established": {
+      "@type": "xsd:date",
+      "@id": "date_established"
+    },
+    "location_type": {
+      "@id": "location_type"
+    },
+    "primary_location": {
+      "@type": "xsd:boolean",
+      "@id": "primary_location"
+    },
+    "area": {
+      "@type": "@id",
+      "@id": "area"
+    },
+    "boundaries": {
+      "@type": "@id",
+      "@id": "boundaries"
+    },
+    "child_locations": {
+      "@id": "child_locations"
+    },
+    "climate": {
+      "@id": "climate"
+    },
+    "climate_zone": {
+      "@id": "climate_zone"
+    },
+    "country": {
+      "@id": "country"
+    },
+    "country_name": {
+      "@id": "country_name"
+    },
+    "events": {
+      "@type": "@id",
+      "@id": "events"
+    },
+    "geometry": {
+      "@type": "@id",
+      "@id": "geometry"
+    },
+    "indigenous_nations": {
+      "@id": "indigenous_nations"
+    },
+    "indigenous_peoples": {
+      "@id": "indigenous_peoples"
+    },
+    "indigenous_territory": {
+      "@type": "xsd:boolean",
+      "@id": "indigenous_territory"
+    },
+    "industries": {
+      "@id": "industries"
+    },
+    "languages_spoken": {
+      "@id": "languages_spoken"
+    },
+    "parent_location": {
+      "@id": "parent_location"
+    },
+    "parent_location_id": {
+      "@id": "parent_location_id"
+    },
+    "population": {
+      "@type": "xsd:integer",
+      "@id": "population"
+    },
+    "region": {
+      "@id": "region"
+    },
+    "related_locations": {
+      "@id": "related_locations"
+    },
+    "latitude": {
+      "@type": "xsd:float",
+      "@id": "latitude"
+    },
+    "longitude": {
+      "@type": "xsd:float",
+      "@id": "longitude"
+    },
+    "measurement_frequency": {
+      "@id": "measurement_frequency"
+    },
+    "alt_text": {
+      "@id": "alt_text"
+    },
+    "bitrate": {
+      "@type": "xsd:integer",
+      "@id": "bitrate"
+    },
+    "caption": {
+      "@id": "caption"
+    },
+    "captions": {
+      "@type": "@id",
+      "@id": "captions"
+    },
+    "copyright_holder": {
+      "@id": "copyright_holder"
+    },
+    "creator": {
+      "@id": "creator"
+    },
+    "creator_id": {
+      "@id": "creator_id"
+    },
+    "credit": {
+      "@id": "credit"
+    },
+    "date_captured": {
+      "@type": "xsd:dateTime",
+      "@id": "date_captured"
+    },
+    "date_created": {
+      "@type": "xsd:date",
+      "@id": "date_created"
+    },
+    "dimensions": {
+      "@type": "@id",
+      "@id": "dimensions"
+    },
+    "embed_url": {
+      "@type": "@id",
+      "@id": "embed_url"
+    },
+    "event": {
+      "@id": "event"
+    },
+    "event_id": {
+      "@id": "event_id"
+    },
+    "featured": {
+      "@type": "xsd:boolean",
+      "@id": "featured"
+    },
+    "fps": {
+      "@type": "xsd:float",
+      "@id": "fps"
+    },
+    "mime_type": {
+      "@id": "mime_type"
+    },
+    "narrative": {
+      "@id": "narrative"
+    },
+    "people_featured": {
+      "@id": "people_featured"
+    },
+    "people_shown": {
+      "@id": "people_shown"
+    },
+    "resolution": {
+      "@id": "resolution"
+    },
+    "rights": {
+      "@id": "rights"
+    },
+    "size": {
+      "@type": "@id",
+      "@id": "size"
+    },
+    "story": {
+      "@id": "story"
+    },
+    "thumbnail_url": {
+      "@type": "@id",
+      "@id": "thumbnail_url"
+    },
+    "transcript": {
+      "@id": "transcript"
+    },
+    "visibility": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "visibility"
+    },
+    "height": {
+      "@type": "xsd:integer",
+      "@id": "height"
+    },
+    "width": {
+      "@type": "xsd:integer",
+      "@id": "width"
+    },
+    "bytes": {
+      "@type": "xsd:integer",
+      "@id": "bytes"
+    },
+    "human_readable": {
+      "@id": "human_readable"
+    },
+    "metadata": {
+      "@type": "@id",
+      "@id": "metadata"
+    },
+    "applications": {
+      "@id": "applications"
+    },
+    "constraints": {
+      "@type": "@id",
+      "@id": "constraints"
+    },
+    "core_concepts": {
+      "@type": "@id",
+      "@id": "core_concepts"
+    },
+    "framework_ids": {
+      "@id": "framework_ids"
+    },
+    "frameworks": {
+      "@id": "frameworks"
+    },
+    "origin": {
+      "@id": "origin"
+    },
+    "related_metamodel_ids": {
+      "@id": "related_metamodel_ids"
+    },
+    "related_metamodels": {
+      "@id": "related_metamodels"
+    },
+    "relationships": {
+      "@type": "@id",
+      "@id": "relationships"
+    },
+    "rule": {
+      "@id": "rule"
+    },
+    "definition": {
+      "@id": "definition"
+    },
+    "examples": {
+      "@id": "examples"
+    },
+    "from": {
+      "@id": "from"
+    },
+    "to": {
+      "@id": "to"
+    },
+    "possible_values": {
+      "@id": "possible_values"
+    },
+    "best_for": {
+      "@id": "best_for"
+    },
+    "framework": {
+      "@id": "framework"
+    },
+    "framework_id": {
+      "@id": "framework_id"
+    },
+    "methods": {
+      "@id": "methods"
+    },
+    "not_recommended_for": {
+      "@id": "not_recommended_for"
+    },
+    "patterns": {
+      "@id": "patterns"
+    },
+    "phases": {
+      "@type": "@id",
+      "@id": "phases"
+    },
+    "quality_criteria": {
+      "@id": "quality_criteria"
+    },
+    "related_methodologies": {
+      "@id": "related_methodologies"
+    },
+    "skills_required": {
+      "@id": "skills_required"
+    },
+    "time_required": {
+      "@id": "time_required"
+    },
+    "tools_required": {
+      "@id": "tools_required"
+    },
+    "tradition": {
+      "@id": "tradition"
+    },
+    "when_to_use": {
+      "@id": "when_to_use"
+    },
+    "activities": {
+      "@id": "activities"
+    },
+    "benchmark": {
+      "@type": "@id",
+      "@id": "benchmark"
+    },
+    "calculation_method": {
+      "@id": "calculation_method"
+    },
+    "change_percentage": {
+      "@type": "xsd:float",
+      "@id": "change_percentage"
+    },
+    "comparison_period": {
+      "@id": "comparison_period"
+    },
+    "confidence_interval": {
+      "@type": "@id",
+      "@id": "confidence_interval"
+    },
+    "data_sources": {
+      "@id": "data_sources"
+    },
+    "formula": {
+      "@id": "formula"
+    },
+    "impact": {
+      "@id": "impact"
+    },
+    "indicator": {
+      "@id": "indicator"
+    },
+    "indicator_id": {
+      "@id": "indicator_id"
+    },
+    "measurements": {
+      "@type": "@id",
+      "@id": "measurements"
+    },
+    "outcome": {
+      "@id": "outcome"
+    },
+    "period": {
+      "@id": "period"
+    },
+    "related_metrics": {
+      "@id": "related_metrics"
+    },
+    "trend": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "trend"
+    },
+    "value_type": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "value_type"
+    },
+    "visualization": {
+      "@type": "@id",
+      "@id": "visualization"
+    },
+    "percentile": {
+      "@type": "xsd:integer",
+      "@id": "percentile"
+    },
+    "confidence_level": {
+      "@type": "xsd:float",
+      "@id": "confidence_level"
+    },
+    "lower": {
+      "@type": "xsd:float",
+      "@id": "lower"
+    },
+    "upper": {
+      "@type": "xsd:float",
+      "@id": "upper"
+    },
+    "notes": {
+      "@id": "notes"
+    },
+    "percentage_progress": {
+      "@type": "xsd:float",
+      "@id": "percentage_progress"
+    },
+    "color": {
+      "@id": "color"
+    },
+    "antagonist": {
+      "@id": "antagonist"
+    },
+    "audience": {
+      "@id": "audience"
+    },
+    "call_to_action": {
+      "@id": "call_to_action"
+    },
+    "challenges": {
+      "@id": "challenges"
+    },
+    "characters": {
+      "@type": "@id",
+      "@id": "characters"
+    },
+    "conflict": {
+      "@id": "conflict"
+    },
+    "content": {
+      "@id": "content"
+    },
+    "key_messages": {
+      "@id": "key_messages"
+    },
+    "lessons": {
+      "@id": "lessons"
+    },
+    "perspective": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "perspective"
+    },
+    "protagonist": {
+      "@id": "protagonist"
+    },
+    "published_at": {
+      "@type": "xsd:dateTime",
+      "@id": "published_at"
+    },
+    "purpose": {
+      "@id": "purpose"
+    },
+    "related_narratives": {
+      "@id": "related_narratives"
+    },
+    "summary": {
+      "@id": "summary"
+    },
+    "themes": {
+      "@id": "themes"
+    },
+    "tone": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "tone"
+    },
+    "translations": {
+      "@type": "@id",
+      "@id": "translations"
+    },
+    "verified": {
+      "@type": "xsd:boolean",
+      "@id": "verified"
+    },
+    "participants_count": {
+      "@type": "xsd:float",
+      "@id": "participants_count"
+    },
+    "recurrence_pattern": {
+      "@id": "recurrence_pattern"
+    },
+    "recurring": {
+      "@type": "xsd:boolean",
+      "@id": "recurring"
+    },
+    "budget_range": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "budget_range"
+    },
+    "child_organizations": {
+      "@id": "child_organizations"
+    },
+    "contact_email": {
+      "@id": "contact_email"
+    },
+    "founded_date": {
+      "@type": "xsd:date",
+      "@id": "founded_date"
+    },
+    "founding_date": {
+      "@type": "xsd:date",
+      "@id": "founding_date"
+    },
+    "funding_sources": {
+      "@type": "@id",
+      "@id": "funding_sources"
+    },
+    "member_count": {
+      "@type": "xsd:integer",
+      "@id": "member_count"
+    },
+    "members": {
+      "@id": "members"
+    },
+    "parent_organization": {
+      "@id": "parent_organization"
+    },
+    "partners": {
+      "@id": "partners"
+    },
+    "sectors": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "sectors"
+    },
+    "city": {
+      "@id": "city"
+    },
+    "postal_code": {
+      "@id": "postal_code"
+    },
+    "state": {
+      "@id": "state"
+    },
+    "street": {
+      "@id": "street"
+    },
+    "percentage": {
+      "@type": "xsd:float",
+      "@id": "percentage"
+    },
+    "achieved_date": {
+      "@type": "xsd:date",
+      "@id": "achieved_date"
+    },
+    "activity": {
+      "@id": "activity"
+    },
+    "actual_value": {
+      "@type": "xsd:float",
+      "@id": "actual_value"
+    },
+    "barriers": {
+      "@id": "barriers"
+    },
+    "beneficiary_ids": {
+      "@id": "beneficiary_ids"
+    },
+    "contributing_factors": {
+      "@id": "contributing_factors"
+    },
+    "date_achieved": {
+      "@type": "xsd:date",
+      "@id": "date_achieved"
+    },
+    "indicator_ids": {
+      "@id": "indicator_ids"
+    },
+    "target_date": {
+      "@type": "xsd:date",
+      "@id": "target_date"
+    },
+    "theory_of_change_link": {
+      "@id": "theory_of_change_link"
+    },
+    "autonomy_level": {
+      "@id": "autonomy_level"
+    },
+    "contribution": {
+      "@id": "contribution"
+    },
+    "join_date": {
+      "@type": "xsd:date",
+      "@id": "join_date"
+    },
+    "difficulty": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "difficulty"
+    },
+    "example_ids": {
+      "@id": "example_ids"
+    },
+    "problem_statement": {
+      "@id": "problem_statement"
+    },
+    "related_methods": {
+      "@id": "related_methods"
+    },
+    "related_patterns": {
+      "@id": "related_patterns"
+    },
+    "related_tools": {
+      "@id": "related_tools"
+    },
+    "risks": {
+      "@id": "risks"
+    },
+    "solution": {
+      "@id": "solution"
+    },
+    "solution_statement": {
+      "@id": "solution_statement"
+    },
+    "resources_needed": {
+      "@id": "resources_needed"
+    },
+    "materials": {
+      "@id": "materials"
+    },
+    "methodology": {
+      "@id": "methodology"
+    },
+    "methodology_id": {
+      "@id": "methodology_id"
+    },
+    "related_practices": {
+      "@id": "related_practices"
+    },
+    "resources_required": {
+      "@id": "resources_required"
+    },
+    "space_requirements": {
+      "@id": "space_requirements"
+    },
+    "tips": {
+      "@id": "tips"
+    },
+    "tradition_id": {
+      "@id": "tradition_id"
+    },
+    "variations": {
+      "@type": "@id",
+      "@id": "variations"
+    },
+    "max": {
+      "@type": "xsd:integer",
+      "@id": "max"
+    },
+    "min": {
+      "@type": "xsd:integer",
+      "@id": "min"
+    },
+    "typical": {
+      "@id": "typical"
+    },
+    "roles": {
+      "@id": "roles"
+    },
+    "influence_level": {
+      "@type": "xsd:float",
+      "@id": "influence_level"
+    },
+    "measurement_unit": {
+      "@id": "measurement_unit"
+    },
+    "outcome_type": {
+      "@id": "outcome_type"
+    },
+    "quantity": {
+      "@type": "xsd:float",
+      "@id": "quantity"
+    },
+    "timeframe": {
+      "@id": "timeframe"
+    },
+    "verification_status": {
+      "@id": "verification_status"
+    },
+    "alumni_network": {
+      "@type": "xsd:boolean",
+      "@id": "alumni_network"
+    },
+    "application_process": {
+      "@type": "@id",
+      "@id": "application_process"
+    },
+    "cohort_based": {
+      "@type": "xsd:boolean",
+      "@id": "cohort_based"
+    },
+    "cost": {
+      "@id": "cost"
+    },
+    "curriculum": {
+      "@type": "@id",
+      "@id": "curriculum"
+    },
+    "eligibility": {
+      "@type": "@id",
+      "@id": "eligibility"
+    },
+    "funders": {
+      "@id": "funders"
+    },
+    "lead_organization": {
+      "@id": "lead_organization"
+    },
+    "prerequisite_skills": {
+      "@id": "prerequisite_skills"
+    },
+    "staff": {
+      "@type": "@id",
+      "@id": "staff"
+    },
+    "target_audience": {
+      "@id": "target_audience"
+    },
+    "deadline": {
+      "@type": "xsd:date",
+      "@id": "deadline"
+    },
+    "requirements": {
+      "@id": "requirements"
+    },
+    "selection_criteria": {
+      "@id": "selection_criteria"
+    },
+    "per_participant": {
+      "@type": "xsd:float",
+      "@id": "per_participant"
+    },
+    "topics": {
+      "@id": "topics"
+    },
+    "age_range": {
+      "@type": "@id",
+      "@id": "age_range"
+    },
+    "other_criteria": {
+      "@id": "other_criteria"
+    },
+    "cohort": {
+      "@id": "cohort"
+    },
+    "cohorts": {
+      "@type": "@id",
+      "@id": "cohorts"
+    },
+    "budget_currency": {
+      "@id": "budget_currency"
+    },
+    "deliverables": {
+      "@type": "@id",
+      "@id": "deliverables"
+    },
+    "phase_id": {
+      "@id": "phase_id"
+    },
+    "team": {
+      "@type": "@id",
+      "@id": "team"
+    },
+    "allocated": {
+      "@type": "xsd:float",
+      "@id": "allocated"
+    },
+    "spent": {
+      "@type": "xsd:float",
+      "@id": "spent"
+    },
+    "due_date": {
+      "@type": "xsd:date",
+      "@id": "due_date"
+    },
+    "discoverable": {
+      "@type": "xsd:boolean",
+      "@id": "discoverable"
+    },
+    "relationship_nature": {
+      "@id": "relationship_nature"
+    },
+    "strength": {
+      "@type": "xsd:float",
+      "@id": "strength"
+    },
+    "relationship_type": {
+      "@id": "relationship_type"
+    },
+    "availability_status": {
+      "@id": "availability_status"
+    },
+    "consequence_if_missing": {
+      "@id": "consequence_if_missing"
+    },
+    "quantity_needed": {
+      "@id": "quantity_needed"
+    },
+    "requirement_type": {
+      "@id": "requirement_type"
+    },
+    "access_requirements": {
+      "@id": "access_requirements"
+    },
+    "availability": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "availability"
+    },
+    "downloads_count": {
+      "@type": "xsd:integer",
+      "@id": "downloads_count"
+    },
+    "languages_available": {
+      "@id": "languages_available"
+    },
+    "rating": {
+      "@type": "xsd:float",
+      "@id": "rating"
+    },
+    "related_resources": {
+      "@id": "related_resources"
+    },
+    "reviews_count": {
+      "@type": "xsd:integer",
+      "@id": "reviews_count"
+    },
+    "actors_with_skill": {
+      "@type": "@id",
+      "@id": "actors_with_skill"
+    },
+    "assessment_criteria": {
+      "@id": "assessment_criteria"
+    },
+    "learned_from": {
+      "@id": "learned_from"
+    },
+    "learning_resources": {
+      "@id": "learning_resources"
+    },
+    "level_definitions": {
+      "@type": "@id",
+      "@id": "level_definitions"
+    },
+    "level_options": {
+      "@id": "level_options"
+    },
+    "program_ids": {
+      "@id": "program_ids"
+    },
+    "related_skill_ids": {
+      "@id": "related_skill_ids"
+    },
+    "related_skills": {
+      "@id": "related_skills"
+    },
+    "sub_category": {
+      "@id": "sub_category"
+    },
+    "tool_ids": {
+      "@id": "tool_ids"
+    },
+    "advanced": {
+      "@id": "advanced"
+    },
+    "beginner": {
+      "@id": "beginner"
+    },
+    "expert": {
+      "@id": "expert"
+    },
+    "intermediate": {
+      "@id": "intermediate"
+    },
+    "slug": {
+      "@id": "slug"
+    },
+    "source_id": {
+      "@id": "source_id"
+    },
+    "source_record_id": {
+      "@id": "source_record_id"
+    },
+    "source_reference": {
+      "@type": "@id",
+      "@id": "source_reference"
+    },
+    "source_type": {
+      "@id": "cm:source_type",
+      "@type": "@vocab",
+      "@context": {
+        "@vocab": "https://w3id.org/changemappers/ontology/"
+      }
+    },
+    "author_id": {
+      "@id": "author_id"
+    },
+    "citation_ids": {
+      "@id": "citation_ids"
+    },
+    "date_occurred": {
+      "@type": "xsd:date",
+      "@id": "date_occurred"
+    },
+    "date_range": {
+      "@type": "@id",
+      "@id": "date_range"
+    },
+    "key_actors": {
+      "@id": "key_actors"
+    },
+    "key_lessons": {
+      "@id": "key_lessons"
+    },
+    "lessons_learned": {
+      "@id": "lessons_learned"
+    },
+    "patterns_used": {
+      "@id": "patterns_used"
+    },
+    "result": {
+      "@id": "sdo:result"
+    },
+    "successes": {
+      "@id": "successes"
+    },
+    "public_visibility": {
+      "@type": "xsd:boolean",
+      "@id": "public_visibility"
+    },
+    "support_date": {
+      "@type": "xsd:date",
+      "@id": "support_date"
+    },
+    "support_level": {
+      "@id": "support_level"
+    },
+    "support_type": {
+      "@id": "support_type"
+    },
+    "tags": {
+      "@id": "sdo:keywords"
+    },
+    "target_id": {
+      "@id": "target_id"
+    },
+    "target_type": {
+      "@id": "cm:target_type",
+      "@type": "@vocab",
+      "@context": {
+        "@vocab": "https://w3id.org/changemappers/ontology/"
+      }
+    },
+    "event_ids": {
+      "@id": "event_ids"
+    },
+    "milestone_ids": {
+      "@id": "milestone_ids"
+    },
+    "phase_ids": {
+      "@id": "phase_ids"
+    },
+    "related_entity": {
+      "@type": "@id",
+      "@id": "related_entity"
+    },
+    "significance": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "significance"
+    },
+    "alternatives": {
+      "@id": "alternatives"
+    },
+    "documentation_url": {
+      "@type": "@id",
+      "@id": "documentation_url"
+    },
+    "features": {
+      "@id": "features"
+    },
+    "integration_capabilities": {
+      "@id": "integration_capabilities"
+    },
+    "maintainer": {
+      "@id": "maintainer"
+    },
+    "platforms": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "platforms"
+    },
+    "repository_url": {
+      "@type": "@id",
+      "@id": "repository_url"
+    },
+    "contemporary_relevance": {
+      "@id": "contemporary_relevance"
+    },
+    "core_principles": {
+      "@id": "core_principles"
+    },
+    "critiques": {
+      "@id": "critiques"
+    },
+    "influenced_by": {
+      "@id": "influenced_by"
+    },
+    "influenced_traditions": {
+      "@id": "influenced_traditions"
+    },
+    "key_concepts": {
+      "@id": "key_concepts"
+    },
+    "key_texts": {
+      "@id": "key_texts"
+    },
+    "knowledge_system": {
+      "@id": "knowledge_system"
+    },
+    "modern_applications": {
+      "@id": "modern_applications"
+    },
+    "origins": {
+      "@type": "@id",
+      "@id": "origins"
+    },
+    "people": {
+      "@id": "people"
+    },
+    "practices": {
+      "@id": "practices"
+    },
+    "related_tradition_ids": {
+      "@id": "related_tradition_ids"
+    },
+    "related_traditions": {
+      "@id": "related_traditions"
+    },
+    "values": {
+      "@id": "values"
+    },
+    "founder": {
+      "@id": "founder"
+    },
+    "geographic_origin": {
+      "@id": "geographic_origin"
+    },
+    "assets_transferred": {
+      "@id": "assets_transferred"
+    },
+    "continuity_level": {
+      "@id": "continuity_level"
+    },
+    "driver": {
+      "@id": "driver"
+    },
+    "transformation_date": {
+      "@type": "xsd:date",
+      "@id": "transformation_date"
+    },
+    "transformation_type": {
+      "@id": "transformation_type"
+    },
+    "drivers": {
+      "@type": "@id",
+      "@id": "drivers"
+    },
+    "enablers": {
+      "@id": "enablers"
+    },
+    "from_state": {
+      "@type": "@id",
+      "@id": "from_state"
+    },
+    "references": {
+      "@id": "references"
+    },
+    "related_transitions": {
+      "@id": "related_transitions"
+    },
+    "scale": {
+      "@context": {
+        "text": "skos:notation",
+        "description": "skos:prefLabel",
+        "meaning": "@id"
+      },
+      "@id": "scale"
+    },
+    "stakeholder_ids": {
+      "@id": "stakeholder_ids"
+    },
+    "timeline_id": {
+      "@id": "timeline_id"
+    },
+    "to_state": {
+      "@type": "@id",
+      "@id": "to_state"
+    },
+    "updated_at": {
+      "@type": "xsd:dateTime",
+      "@id": "dct:modified"
+    },
+    "adoption_date": {
+      "@type": "xsd:date",
+      "@id": "adoption_date"
+    },
+    "effectiveness": {
+      "@type": "xsd:float",
+      "@id": "effectiveness"
+    },
+    "training_required": {
+      "@type": "xsd:boolean",
+      "@id": "training_required"
+    },
+    "usage_frequency": {
+      "@id": "usage_frequency"
+    },
+    "valid_from": {
+      "@type": "xsd:dateTime",
+      "@id": "valid_from"
+    },
+    "valid_to": {
+      "@type": "xsd:dateTime",
+      "@id": "valid_to"
+    },
+    "Actor": {
+      "@id": "Actor"
+    },
+    "ActorAffiliation": {
+      "@id": "ActorAffiliation"
+    },
+    "ActorContact": {
+      "@id": "ActorContact"
+    },
+    "ActorContactSocialMedia": {
+      "@id": "ActorContactSocialMedia"
+    },
+    "Addresses": {
+      "@id": "Addresses"
+    },
+    "Any": {
+      "@id": "linkml:Any"
+    },
+    "Cause": {
+      "@id": "Cause"
+    },
+    "Citation": {
+      "@id": "Citation"
+    },
+    "CitationAuthor": {
+      "@id": "CitationAuthor"
+    },
+    "CitationEntitiesCiting": {
+      "@id": "CitationEntitiesCiting"
+    },
+    "CollaboratesWith": {
+      "@id": "CollaboratesWith"
+    },
+    "Contradicts": {
+      "@id": "Contradicts"
+    },
+    "Dataset": {
+      "@id": "Dataset",
+      "@context": {
+        "source": {
+          "@id": "dct:source",
+          "@type": "@id"
+        }
+      }
+    },
+    "DatasetFileSize": {
+      "@id": "DatasetFileSize"
+    },
+    "DatasetQuality": {
+      "@id": "DatasetQuality"
+    },
+    "DatasetSource": {
+      "@id": "DatasetSource"
+    },
+    "DatasetTimePeriod": {
+      "@id": "DatasetTimePeriod"
+    },
+    "DatasetVariable": {
+      "@id": "DatasetVariable"
+    },
+    "DerivesFrom": {
+      "@id": "DerivesFrom"
+    },
+    "Enables": {
+      "@id": "Enables"
+    },
+    "Entity": {
+      "@id": "Entity"
+    },
+    "Event": {
+      "@id": "Event"
+    },
+    "EventAgenda": {
+      "@id": "EventAgenda"
+    },
+    "EventSpeaker": {
+      "@id": "EventSpeaker"
+    },
+    "Follows": {
+      "@id": "Follows"
+    },
+    "Framework": {
+      "@id": "Framework"
+    },
+    "FrameworkComponent": {
+      "@id": "FrameworkComponent"
+    },
+    "FrameworkStep": {
+      "@id": "FrameworkStep"
+    },
+    "Funds": {
+      "@id": "Funds"
+    },
+    "Impact": {
+      "@id": "Impact"
+    },
+    "ImpactBeneficiary": {
+      "@id": "ImpactBeneficiary"
+    },
+    "ImpactEvidence": {
+      "@id": "ImpactEvidence"
+    },
+    "ImpactQuantification": {
+      "@id": "ImpactQuantification"
+    },
+    "ImpactReach": {
+      "@id": "ImpactReach"
+    },
+    "Implements": {
+      "@id": "Implements"
+    },
+    "Indicator": {
+      "@id": "Indicator"
+    },
+    "IndicatorBaseline": {
+      "@id": "IndicatorBaseline"
+    },
+    "IndicatorTarget": {
+      "@id": "IndicatorTarget"
+    },
+    "IndicatorThresholds": {
+      "@id": "IndicatorThresholds"
+    },
+    "IndicatorValidity": {
+      "@id": "IndicatorValidity"
+    },
+    "Initiates": {
+      "@id": "Initiates"
+    },
+    "Initiative": {
+      "@id": "Initiative"
+    },
+    "InitiativeBudget": {
+      "@id": "InitiativeBudget"
+    },
+    "InitiativeBudgetSource": {
+      "@id": "InitiativeBudgetSource"
+    },
+    "InitiativeTimeline": {
+      "@id": "InitiativeTimeline"
+    },
+    "InitiativeTimelineMilestone": {
+      "@id": "InitiativeTimelineMilestone"
+    },
+    "LocatedIn": {
+      "@id": "LocatedIn"
+    },
+    "Location": {
+      "@id": "Location"
+    },
+    "LocationArea": {
+      "@id": "LocationArea"
+    },
+    "LocationCoordinates": {
+      "@id": "LocationCoordinates"
+    },
+    "Measures": {
+      "@id": "Measures"
+    },
+    "Media": {
+      "@id": "Media"
+    },
+    "MediaCaption": {
+      "@id": "MediaCaption"
+    },
+    "MediaCoordinates": {
+      "@id": "MediaCoordinates"
+    },
+    "MediaDimensions": {
+      "@id": "MediaDimensions"
+    },
+    "MediaSize": {
+      "@id": "MediaSize"
+    },
+    "Metamodel": {
+      "@id": "Metamodel"
+    },
+    "MetamodelConstraint": {
+      "@id": "MetamodelConstraint"
+    },
+    "MetamodelCoreConcept": {
+      "@id": "MetamodelCoreConcept"
+    },
+    "MetamodelRelationship": {
+      "@id": "MetamodelRelationship"
+    },
+    "MetamodelVariable": {
+      "@id": "MetamodelVariable"
+    },
+    "Methodology": {
+      "@id": "Methodology"
+    },
+    "MethodologyMethod": {
+      "@id": "MethodologyMethod"
+    },
+    "MethodologyPhase": {
+      "@id": "MethodologyPhase"
+    },
+    "Metric": {
+      "@id": "Metric"
+    },
+    "MetricBenchmark": {
+      "@id": "MetricBenchmark"
+    },
+    "MetricConfidenceInterval": {
+      "@id": "MetricConfidenceInterval"
+    },
+    "MetricMeasurement": {
+      "@id": "MetricMeasurement"
+    },
+    "MetricTarget": {
+      "@id": "MetricTarget"
+    },
+    "MetricVisualization": {
+      "@id": "MetricVisualization"
+    },
+    "Narrative": {
+      "@id": "Narrative",
+      "@context": {
+        "translations": {
+          "@id": "translations"
+        }
+      }
+    },
+    "NarrativeCharacter": {
+      "@id": "NarrativeCharacter"
+    },
+    "NarrativeTimePeriod": {
+      "@id": "NarrativeTimePeriod"
+    },
+    "OccursAt": {
+      "@id": "OccursAt"
+    },
+    "Organization": {
+      "@id": "Organization"
+    },
+    "OrganizationContact": {
+      "@id": "OrganizationContact"
+    },
+    "OrganizationContactAddress": {
+      "@id": "OrganizationContactAddress"
+    },
+    "OrganizationFundingSource": {
+      "@id": "OrganizationFundingSource"
+    },
+    "Outcome": {
+      "@id": "Outcome"
+    },
+    "OutcomeEvidence": {
+      "@id": "OutcomeEvidence"
+    },
+    "PartOf": {
+      "@id": "PartOf"
+    },
+    "Pattern": {
+      "@id": "Pattern"
+    },
+    "PatternEvidence": {
+      "@id": "PatternEvidence"
+    },
+    "PatternStep": {
+      "@id": "PatternStep"
+    },
+    "Practice": {
+      "@id": "Practice"
+    },
+    "PracticeDuration": {
+      "@id": "PracticeDuration"
+    },
+    "PracticeParticipants": {
+      "@id": "PracticeParticipants"
+    },
+    "PracticeStep": {
+      "@id": "PracticeStep"
+    },
+    "PracticeVariation": {
+      "@id": "PracticeVariation"
+    },
+    "Precedes": {
+      "@id": "Precedes"
+    },
+    "Produces": {
+      "@id": "Produces"
+    },
+    "Program": {
+      "@id": "Program"
+    },
+    "ProgramApplicationProcess": {
+      "@id": "ProgramApplicationProcess"
+    },
+    "ProgramBudget": {
+      "@id": "ProgramBudget"
+    },
+    "ProgramCurriculum": {
+      "@id": "ProgramCurriculum"
+    },
+    "ProgramEligibility": {
+      "@id": "ProgramEligibility"
+    },
+    "ProgramEligibilityAgeRange": {
+      "@id": "ProgramEligibilityAgeRange"
+    },
+    "ProgramParticipant": {
+      "@id": "ProgramParticipant"
+    },
+    "ProgramStaff": {
+      "@id": "ProgramStaff"
+    },
+    "ProgramTimeline": {
+      "@id": "ProgramTimeline"
+    },
+    "ProgramTimelineCohort": {
+      "@id": "ProgramTimelineCohort"
+    },
+    "Project": {
+      "@id": "Project"
+    },
+    "ProjectBudget": {
+      "@id": "ProjectBudget"
+    },
+    "ProjectDeliverable": {
+      "@id": "ProjectDeliverable"
+    },
+    "ProjectTeam": {
+      "@id": "ProjectTeam"
+    },
+    "ProjectTimeline": {
+      "@id": "ProjectTimeline"
+    },
+    "ProjectTimelinePhase": {
+      "@id": "ProjectTimelinePhase"
+    },
+    "RelatesTo": {
+      "@id": "RelatesTo"
+    },
+    "Relationship": {
+      "@id": "Relationship"
+    },
+    "Requires": {
+      "@id": "Requires"
+    },
+    "Resource": {
+      "@id": "Resource"
+    },
+    "ResourceCost": {
+      "@id": "ResourceCost"
+    },
+    "Skill": {
+      "@id": "Skill"
+    },
+    "SkillActorsWithSkill": {
+      "@id": "SkillActorsWithSkill"
+    },
+    "SkillLevelDefinitions": {
+      "@id": "SkillLevelDefinitions"
+    },
+    "Story": {
+      "@id": "Story"
+    },
+    "StoryDateRange": {
+      "@id": "StoryDateRange"
+    },
+    "Supports": {
+      "@id": "Supports"
+    },
+    "Timeline": {
+      "@id": "Timeline"
+    },
+    "TimelineEvent": {
+      "@id": "TimelineEvent"
+    },
+    "TimelinePhase": {
+      "@id": "TimelinePhase"
+    },
+    "TimelineRelatedEntity": {
+      "@id": "TimelineRelatedEntity"
+    },
+    "Tool": {
+      "@id": "Tool"
+    },
+    "Tradition": {
+      "@id": "Tradition"
+    },
+    "TraditionOrigins": {
+      "@id": "TraditionOrigins"
+    },
+    "TransformsTo": {
+      "@id": "TransformsTo"
+    },
+    "Transition": {
+      "@id": "Transition"
+    },
+    "TransitionDriver": {
+      "@id": "TransitionDriver"
+    },
+    "TransitionPhase": {
+      "@id": "TransitionPhase"
+    },
+    "Uses": {
+      "@id": "Uses"
+    },
+    "@base": "https://w3id.org/changemappers/id/"
+  },
+  "comments": {
+    "description": "Generated by scripts/generate_artifacts.py from ontology/schema/. Do not edit by hand."
+  }
+}

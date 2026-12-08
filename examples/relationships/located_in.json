@@ -3,92 +3,100 @@
   "description": "Entity is geographically situated in a Location",
   "records": [
     {
-      "source_id": "i1n2i3t4-i5a6-7890-abcd-ef1234567890",
-      "target_id": "l1o2c3a4-t5i6-7890-abcd-ef1234567890",
-      "properties": {
-        "location_type": "city",
-        "country": "USA",
-        "region": "Alabama"
-      },
+      "source_id": "327da4eb-ad4b-5c28-9d4e-aef7a5a1ca0e",
+      "target_id": "65a98e58-ad20-5f9b-9a87-1aa9ed495815",
       "confidence": 0.98,
-      "source_reference": "Montgomery Bus Boycott located in Montgomery, Alabama, USA"
+      "source_reference": "Montgomery Bus Boycott located in Montgomery, Alabama, USA",
+      "location_type": "city",
+      "id": "d26d223f-d304-5b71-a619-476ea9744f40",
+      "relationship_type": "located_in",
+      "source_type": "Initiative",
+      "target_type": "Location",
+      "notes": "country: USA; region: Alabama"
     },
     {
-      "source_id": "i2n3i4t5-i6a7-8901-cdef-234567890abc",
-      "target_id": "l2o3c4a5-t6i7-8901-cdef-234567890abc",
-      "properties": {
-        "location_type": "national",
-        "country": "Kenya",
-        "region": "Nationwide"
-      },
+      "source_id": "d7c3c714-5da3-50fb-bc97-5071f705b1f2",
+      "target_id": "5f93dd2c-57da-50f9-9108-f878b5746eac",
       "confidence": 0.97,
-      "source_reference": "Green Belt Movement located across Kenya, East Africa"
+      "source_reference": "Green Belt Movement located across Kenya, East Africa",
+      "location_type": "national",
+      "id": "5daf9976-657a-535c-a03a-957e0ade9242",
+      "relationship_type": "located_in",
+      "source_type": "Initiative",
+      "target_type": "Location",
+      "notes": "country: Kenya; region: Nationwide"
     },
     {
-      "source_id": "i3n4i5t6-i7a8-9012-defa-345678901bcd",
-      "target_id": "l3o4c5a6-t7i8-9012-defa-345678901bcd",
-      "properties": {
-        "location_type": "region",
-        "country": "USA",
-        "region": "California"
-      },
+      "source_id": "9555d4bd-f365-5cdb-bc8f-aa273fbc15b7",
+      "target_id": "1e9966ef-ba25-59ae-a382-ab7a4485bd08",
       "confidence": 0.96,
-      "source_reference": "Delano Grape Strike located in Delano, California, USA"
+      "source_reference": "Delano Grape Strike located in Delano, California, USA",
+      "location_type": "region",
+      "id": "e082d972-333e-5f4b-8574-1b2b18b7675f",
+      "relationship_type": "located_in",
+      "source_type": "Initiative",
+      "target_type": "Location",
+      "notes": "country: USA; region: California"
     },
     {
-      "source_id": "i4n5i6t7-i8a9-0123-efab-456789012cde",
-      "target_id": "l4o5c6a7-t8i9-0123-efab-456789012cde",
-      "properties": {
-        "location_type": "city",
-        "country": "Liberia",
-        "region": "Montserrado"
-      },
+      "source_id": "4c0cf0f8-5adc-5a6c-a8b1-7e6515a04481",
+      "target_id": "4bef6743-5dbc-5591-8b54-44e94c1fdb08",
       "confidence": 0.95,
-      "source_reference": "Women of Liberia Mass Action located in Monrovia, Liberia"
+      "source_reference": "Women of Liberia Mass Action located in Monrovia, Liberia",
+      "location_type": "city",
+      "id": "2642568a-bf0c-5d68-86cd-fa8375cc3826",
+      "relationship_type": "located_in",
+      "source_type": "Initiative",
+      "target_type": "Location",
+      "notes": "country: Liberia; region: Montserrado"
     },
     {
-      "source_id": "i5n6i7t8-i9a0-1234-fabc-567890123def",
-      "target_id": "l5o6c7a8-t9i0-1234-fabc-567890123def",
-      "properties": {
-        "location_type": "city",
-        "country": "Poland",
-        "region": "Pomeranian"
-      },
+      "source_id": "2177cd27-e55a-5b9e-8888-07e0ab41b9ff",
+      "target_id": "dcf23d04-3fc8-5d59-90db-92a3ebb4b358",
       "confidence": 0.97,
-      "source_reference": "Solidarity originated in Gdańsk Shipyard, Poland"
+      "source_reference": "Solidarity originated in Gdańsk Shipyard, Poland",
+      "location_type": "city",
+      "id": "70dc21aa-c745-5185-b792-fcace6b24e1a",
+      "relationship_type": "located_in",
+      "source_type": "Initiative",
+      "target_type": "Location",
+      "notes": "country: Poland; region: Pomeranian"
     },
     {
-      "source_id": "i6n7i8t9-i0a1-2345-abcd-ef1234567890",
-      "target_id": "l6o7c8a9-t0i1-2345-abcd-ef1234567890",
-      "properties": {
-        "location_type": "city",
-        "country": "Scotland",
-        "region": "Glasgow"
-      },
+      "source_id": "0a3d41ea-a943-5b5c-9af3-dc4479f9d220",
+      "target_id": "d19ceecf-9a3a-5638-a23e-c10ddc6b3983",
       "confidence": 0.96,
-      "source_reference": "Glasgow Rent Strikes located in Glasgow, Scotland"
+      "source_reference": "Glasgow Rent Strikes located in Glasgow, Scotland",
+      "location_type": "city",
+      "id": "06f19f9e-a31b-5ec5-a4ec-a8a806a4755c",
+      "relationship_type": "located_in",
+      "source_type": "Initiative",
+      "target_type": "Location",
+      "notes": "country: Scotland; region: Glasgow"
     },
     {
-      "source_id": "i7n8i9t0-i1a2-3456-bcde-f12345678901",
-      "target_id": "l7o8c9a0-t1i2-3456-bcde-f12345678901",
-      "properties": {
-        "location_type": "region",
-        "country": "Mexico",
-        "region": "Chiapas"
-      },
+      "source_id": "16f8a6a2-d2a5-5571-9de0-e9fb144e2e69",
+      "target_id": "5dccb715-5553-5f9e-886c-d10253c0ccca",
       "confidence": 0.95,
-      "source_reference": "Zapatista Autonomous Municipalities located in Chiapas, Mexico"
+      "source_reference": "Zapatista Autonomous Municipalities located in Chiapas, Mexico",
+      "location_type": "region",
+      "id": "e0d6e00c-cf4c-54d5-bf5e-e3869deb0590",
+      "relationship_type": "located_in",
+      "source_type": "Initiative",
+      "target_type": "Location",
+      "notes": "country: Mexico; region: Chiapas"
     },
     {
-      "source_id": "i8n9i0t1-i2a3-4567-cdef-123456789012",
-      "target_id": "l8o9c0a1-t2i3-4567-cdef-123456789012",
-      "properties": {
-        "location_type": "route",
-        "country": "India",
-        "region": "Gujarat to Dandi"
-      },
+      "source_id": "20f56541-cda0-56ae-b6c8-5a781309120e",
+      "target_id": "2048532b-9933-5d40-bfb8-83e8951f2d1f",
       "confidence": 0.98,
-      "source_reference": "Salt March route from Sabarmati Ashram to Dandi, Gujarat, India"
+      "source_reference": "Salt March route from Sabarmati Ashram to Dandi, Gujarat, India",
+      "location_type": "route",
+      "id": "30be7f60-a878-52ba-bc7a-8bd2b862ed49",
+      "relationship_type": "located_in",
+      "source_type": "Initiative",
+      "target_type": "Location",
+      "notes": "country: India; region: Gujarat to Dandi"
     }
   ]
 }

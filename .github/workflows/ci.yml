@@ -24,16 +24,26 @@ jobs:
       - name: Upstream mirror matches its manifest; derived taxonomy is current
         run: python scripts/sync_upstream.py --check
 
-      - name: Generated entities are current
+      - name: Generated schemas, context, SHACL, OWL and docs match the LinkML ontology
+        run: python scripts/generate_artifacts.py --check
+
+      - name: Ontology lint
+        run: linkml-lint ontology/schema/changemappers.yaml
+
+      - name: Generated entities, relationships, RDF, catalog and datapackage are current
         run: python scripts/build_entities.py --check
 
-      - name: Schemas, integrity, taxonomy references, ontology/schema alignment
+      - name: Data and examples validate (schemas, integrity, references)
         run: python scripts/validate.py
 
-      - name: Relationship schemas are current
-        run: |
-          python scripts/generate_relationship_schemas.py --fix
-          git diff --exit-code -- schemas/relationships
+      - name: RDF export conforms to the SHACL shapes
+        run: python scripts/check_shacl.py
+
+      - name: Competency questions are answerable
+        run: python scripts/check_competency.py --check
+
+      - name: Data package is valid (hashes, sizes, metadata)
+        run: frictionless validate datapackage.json
 
       - name: API smoke test
         run: |

@@ -1,0 +1,37 @@
+{
+  "relationship_type": "relates_to",
+  "description": "Pattern relates to pattern: the same practice appears, by exact name, in two source datasets.",
+  "generated_by": "scripts/build_entities.py",
+  "records": [
+    {
+      "id": "3f01f9d1-a993-5b87-a7bd-d6a04457c8e2",
+      "relationship_type": "relates_to",
+      "source_id": "32e3f1b1-428d-5726-bd67-5302a7e11454",
+      "source_type": "Pattern",
+      "target_id": "ab9eea37-896e-5597-9b41-ec97c27977b4",
+      "target_type": "Pattern",
+      "relationship_nature": "analogous",
+      "source": "opendata:scripts/build_entities.py (exact name match)"
+    },
+    {
+      "id": "95eed17f-c1ce-51f7-88b8-b68b78324991",
+      "relationship_type": "relates_to",
+      "source_id": "0f598bd4-61f1-5513-a1d4-cf0216847873",
+      "source_type": "Pattern",
+      "target_id": "64f79992-aecc-5181-9f5d-810c4216a73a",
+      "target_type": "Pattern",
+      "relationship_nature": "analogous",
+      "source": "opendata:scripts/build_entities.py (exact name match)"
+    },
+    {
+      "id": "dadebb89-6656-52f1-a9d5-34bedd1554e4",
+      "relationship_type": "relates_to",
+      "source_id": "2c519897-e158-595d-934a-57e6a252ddb4",
+      "source_type": "Pattern",
+      "target_id": "3b87bf0a-7402-5197-b211-45df7d9e9eb9",
+      "target_type": "Pattern",
+      "relationship_nature": "analogous",
+      "source": "opendata:scripts/build_entities.py (exact name match)"
+    }
+  ]
+}

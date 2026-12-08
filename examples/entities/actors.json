@@ -5,14 +5,14 @@
     "version": "1.0.0",
     "created_at": "2026-04-08T12:00:00Z",
     "record_count": 7,
-    "schema": "https://changemappers.org/schemas/entities/actor.schema.json"
+    "schema": "https://w3id.org/changemappers/schemas/entities/actor.schema.json"
   },
   "records": [
     {
       "id": "a1b2c3d4-e5f6-7890-abcd-ef1234567890",
       "slug": "maria-santos",
       "name": "Maria Santos",
-      "type": "individual",
+      "type": "person",
       "bio": "Community organizer and environmental activist with 15 years of experience in watershed protection and Indigenous rights advocacy. Founder of the River Guardians Network in South America.",
       "contact": {
         "email": "maria.santos@example.org",
@@ -29,11 +29,27 @@
           "start_date": "2015-03-01"
         }
       ],
-      "locations": ["l1o2c3a4-t5i6-7890-abcd-ef1234567890"],
-      "expertise": ["community_organizing", "environment", "policy_advocacy", "social_justice"],
-      "initiatives": ["i1n2i3t4-i5t6-7890-abcd-ef1234567890"],
-      "projects": ["p1r2o3j4-e5c6-7890-abcd-ef1234567890"],
-      "tags": ["watershed", "indigenous-rights", "climate-justice", "latin-america"],
+      "locations": [
+        "65a98e58-ad20-5f9b-9a87-1aa9ed495815"
+      ],
+      "expertise": [
+        "community_organizing",
+        "environment",
+        "policy_advocacy",
+        "social_justice"
+      ],
+      "initiatives": [
+        "327da4eb-ad4b-5c28-9d4e-aef7a5a1ca0e"
+      ],
+      "projects": [
+        "ca63cef2-6f8d-576f-97b3-8ba1ed91e4e6"
+      ],
+      "tags": [
+        "watershed",
+        "indigenous-rights",
+        "climate-justice",
+        "latin-america"
+      ],
       "created_at": "2026-01-15T08:30:00Z",
       "updated_at": "2026-04-01T14:22:00Z"
     },
@@ -41,7 +57,7 @@
       "id": "a2b3c4d5-e6f7-8901-bcde-f12345678901",
       "slug": "james-odhiambo",
       "name": "James Odhiambo",
-      "type": "individual",
+      "type": "person",
       "bio": "Permaculture designer and regenerative agriculture trainer working with smallholder farmers across East Africa. Specializes in water retention landscapes and indigenous seed sovereignty.",
       "contact": {
         "email": "james.odhiambo@example.org",
@@ -56,11 +72,26 @@
           "start_date": "2018-06-15"
         }
       ],
-      "locations": ["l2o3c4a5-t6i7-8901-bcde-f12345678901"],
-      "expertise": ["environment", "education", "community_organizing"],
-      "initiatives": ["i2n3i4t5-i6t7-8901-bcde-f12345678901"],
-      "projects": ["p2r3o4j5-e6c7-8901-bcde-f12345678901"],
-      "tags": ["permaculture", "regenerative-agriculture", "seed-sovereignty", "east-africa"],
+      "locations": [
+        "5f93dd2c-57da-50f9-9108-f878b5746eac"
+      ],
+      "expertise": [
+        "environment",
+        "education",
+        "community_organizing"
+      ],
+      "initiatives": [
+        "d7c3c714-5da3-50fb-bc97-5071f705b1f2"
+      ],
+      "projects": [
+        "843ccdf1-630c-5813-a975-a876054597d5"
+      ],
+      "tags": [
+        "permaculture",
+        "regenerative-agriculture",
+        "seed-sovereignty",
+        "east-africa"
+      ],
       "created_at": "2026-01-20T09:15:00Z",
       "updated_at": "2026-03-28T11:45:00Z"
     },
@@ -68,17 +99,32 @@
       "id": "a3b4c5d6-e7f8-9012-cdef-123456789012",
       "slug": "transition-town-collective",
       "name": "Transition Town Collective",
-      "type": "collective",
+      "type": "group",
       "bio": "A grassroots collective of citizens working to build community resilience through local food systems, renewable energy, and mutual aid networks. Operating in the Pacific Northwest bioregion.",
       "contact": {
         "email": "collective@transitiontown.example.org",
         "website": "https://transitiontownpnw.example.org"
       },
-      "locations": ["l3o4c5a6-t7i8-9012-cdef-123456789012"],
-      "expertise": ["community_organizing", "environment", "economics"],
-      "initiatives": ["i3n4i5t6-i7t8-9012-cdef-123456789012"],
-      "projects": ["p3r4o5j6-e7c8-9012-cdef-123456789012"],
-      "tags": ["transition-towns", "resilience", "bioregional", "mutual-aid"],
+      "locations": [
+        "1e9966ef-ba25-59ae-a382-ab7a4485bd08"
+      ],
+      "expertise": [
+        "community_organizing",
+        "environment",
+        "economics"
+      ],
+      "initiatives": [
+        "9555d4bd-f365-5cdb-bc8f-aa273fbc15b7"
+      ],
+      "projects": [
+        "c4a0a898-21af-5914-959e-8cd5b6b4f46e"
+      ],
+      "tags": [
+        "transition-towns",
+        "resilience",
+        "bioregional",
+        "mutual-aid"
+      ],
       "created_at": "2026-02-01T10:00:00Z",
       "updated_at": "2026-04-05T16:30:00Z"
     },
@@ -86,7 +132,7 @@
       "id": "a4b5c6d7-e8f9-0123-def0-123456789012",
       "slug": "dr-chen-wei",
       "name": "Dr. Chen Wei",
-      "type": "individual",
+      "type": "person",
       "bio": "Systems scientist and complexity researcher focusing on social-ecological systems transformation. Author of 'Seeds of Tomorrow: Systems Thinking for Regenerative Futures'.",
       "contact": {
         "email": "chen.wei@research.example.edu",
@@ -99,11 +145,27 @@
           "start_date": "2012-09-01"
         }
       ],
-      "locations": ["l4o5c6a7-t8i9-0123-def0-123456789012"],
-      "expertise": ["research", "science", "governance", "education"],
-      "initiatives": ["i4n5i6t7-i8t9-0123-def0-123456789012"],
-      "projects": ["p4r5o6j7-e8c9-0123-def0-123456789012"],
-      "tags": ["systems-thinking", "complexity-science", "social-ecological", "research"],
+      "locations": [
+        "4bef6743-5dbc-5591-8b54-44e94c1fdb08"
+      ],
+      "expertise": [
+        "research",
+        "science",
+        "governance",
+        "education"
+      ],
+      "initiatives": [
+        "4c0cf0f8-5adc-5a6c-a8b1-7e6515a04481"
+      ],
+      "projects": [
+        "42143c2c-9fb6-5e61-8ed5-e6fb078022d3"
+      ],
+      "tags": [
+        "systems-thinking",
+        "complexity-science",
+        "social-ecological",
+        "research"
+      ],
       "created_at": "2026-02-10T11:30:00Z",
       "updated_at": "2026-04-02T09:20:00Z"
     },
@@ -111,7 +173,7 @@
       "id": "a5b6c7d8-e9f0-1234-ef01-234567890123",
       "slug": "sofia-petrova",
       "name": "Sofia Petrova",
-      "type": "individual",
+      "type": "person",
       "bio": "Community health worker and trauma-informed facilitator specializing in collective healing practices. Coordinates grief circles and restorative justice processes in post-conflict communities.",
       "contact": {
         "email": "sofia.petrova@example.org",
@@ -126,11 +188,26 @@
           "start_date": "2019-01-15"
         }
       ],
-      "locations": ["l5o6c7a8-t9i0-1234-ef01-234567890123"],
-      "expertise": ["health", "social_justice", "community_organizing"],
-      "initiatives": ["i5n6i7t8-i9t0-1234-ef01-234567890123"],
-      "projects": ["p5r6o7j8-e9c0-1234-ef01-234567890123"],
-      "tags": ["trauma-informed", "restorative-justice", "collective-healing", "community-health"],
+      "locations": [
+        "dcf23d04-3fc8-5d59-90db-92a3ebb4b358"
+      ],
+      "expertise": [
+        "health",
+        "social_justice",
+        "community_organizing"
+      ],
+      "initiatives": [
+        "2177cd27-e55a-5b9e-8888-07e0ab41b9ff"
+      ],
+      "projects": [
+        "fb2bda63-5cea-5cb5-b1ef-86d6a84c52de"
+      ],
+      "tags": [
+        "trauma-informed",
+        "restorative-justice",
+        "collective-healing",
+        "community-health"
+      ],
       "created_at": "2026-02-15T14:00:00Z",
       "updated_at": "2026-03-30T10:15:00Z"
     },
@@ -148,11 +225,26 @@
           "instagram": "@youthclimatenetwork"
         }
       },
-      "locations": ["l6o7c8a9-t0i1-2345-f012-345678901234"],
-      "expertise": ["policy_advocacy", "community_organizing", "communications"],
-      "initiatives": ["i6n7i8t9-i0t1-2345-f012-345678901234"],
-      "projects": ["p6r7o8j9-e0c1-2345-f012-345678901234"],
-      "tags": ["youth-led", "climate-justice", "divestment", "intergenerational"],
+      "locations": [
+        "d19ceecf-9a3a-5638-a23e-c10ddc6b3983"
+      ],
+      "expertise": [
+        "policy_advocacy",
+        "community_organizing",
+        "communications"
+      ],
+      "initiatives": [
+        "0a3d41ea-a943-5b5c-9af3-dc4479f9d220"
+      ],
+      "projects": [
+        "d7ca63ee-7d05-5bda-b2b4-b830a2df6100"
+      ],
+      "tags": [
+        "youth-led",
+        "climate-justice",
+        "divestment",
+        "intergenerational"
+      ],
       "created_at": "2026-02-20T08:45:00Z",
       "updated_at": "2026-04-03T12:00:00Z"
     },
@@ -160,16 +252,31 @@
       "id": "a7b8c9d0-e1f2-3456-0123-456789012345",
       "slug": "elder-wisdom-council",
       "name": "Elder Wisdom Council",
-      "type": "collective",
+      "type": "group",
       "bio": "A collective of Indigenous elders and traditional knowledge keepers providing guidance on ecological stewardship, ancestral practices, and intergenerational wisdom transmission.",
       "contact": {
         "email": "elders@wisdomcouncil.example.org"
       },
-      "locations": ["l7o8c9a0-t1i2-3456-0123-456789012345"],
-      "expertise": ["environment", "education", "social_justice"],
-      "initiatives": ["i7n8i9t0-i1t2-3456-0123-456789012345"],
-      "projects": ["p7r8o9j0-e1c2-3456-0123-456789012345"],
-      "tags": ["indigenous-wisdom", "traditional-knowledge", "elder-led", "intergenerational"],
+      "locations": [
+        "5dccb715-5553-5f9e-886c-d10253c0ccca"
+      ],
+      "expertise": [
+        "environment",
+        "education",
+        "social_justice"
+      ],
+      "initiatives": [
+        "16f8a6a2-d2a5-5571-9de0-e9fb144e2e69"
+      ],
+      "projects": [
+        "5c4c552b-8c90-52b1-83f1-9dc3d78aae29"
+      ],
+      "tags": [
+        "indigenous-wisdom",
+        "traditional-knowledge",
+        "elder-led",
+        "intergenerational"
+      ],
       "created_at": "2026-02-25T16:00:00Z",
       "updated_at": "2026-04-04T13:30:00Z"
     }

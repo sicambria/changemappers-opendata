@@ -1,0 +1,220 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/timeline
+name: changemappers-entities-timeline
+title: Timeline entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Timeline:
+    is_a: Entity
+    description: A sequence of events and milestones tracking the progression of an initiative, project, or change
+      process.
+    class_uri: cm:Timeline
+    annotations:
+      category: structure
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the timeline
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440019
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: climate-action-movement-history
+        required: true
+      name:
+        description: Name of the timeline
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Climate Action Movement History
+        required: true
+      description:
+        description: Description of the timeline
+        pattern: ^[\s\S]{0,2000}$
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of timeline
+        range: TimelineTypeEnum
+        examples:
+          - value: movement
+        required: true
+      start_date:
+        description: Timeline start date
+        range: date
+        required: true
+      end_date:
+        description: Timeline end date
+        range: date
+      events:
+        description: Events in the timeline
+        multivalued: true
+        inlined_as_list: true
+        range: TimelineEvent
+        inlined: true
+      phases:
+        description: Timeline phases
+        multivalued: true
+        inlined_as_list: true
+        range: TimelinePhase
+        inlined: true
+      related_entity:
+        description: Related entity (project, initiative, etc.)
+        range: TimelineRelatedEntity
+        inlined: true
+      sources:
+        description: Sources
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      event_ids:
+        description: Events included in timeline
+        multivalued: true
+        range: string
+      phase_ids:
+        description: Phases included in timeline
+        multivalued: true
+        range: string
+      milestone_ids:
+        description: Key milestones
+        multivalued: true
+        range: string
+      initiative_id:
+        description: Related initiative
+        range: string
+      project_id:
+        description: Related project
+        range: string
+      owner_id:
+        description: Actor or organization that owns this timeline
+        range: string
+  TimelineEvent:
+    attributes:
+      id:
+        description: Id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        slot_uri: sdo:identifier
+      date:
+        description: Date
+        range: date
+        required: true
+      end_date:
+        description: End date
+        range: date
+      title:
+        description: Title
+        range: string
+        required: true
+        slot_uri: dct:title
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      type:
+        description: Type
+        range: string
+      significance:
+        description: Significance
+        range: TimelineEventSignificanceEnum
+      actors:
+        description: Actors
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      locations:
+        description: Locations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      media:
+        description: Media
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      sources:
+        description: Sources
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+  TimelinePhase:
+    attributes:
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      start_date:
+        description: Start date
+        range: date
+        required: true
+      end_date:
+        description: End date
+        range: date
+      color:
+        description: Color
+        range: string
+        pattern: ^#[0-9a-fA-F]{6}$
+  TimelineRelatedEntity:
+    attributes:
+      type:
+        description: Type
+        range: string
+      id:
+        description: Id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        slot_uri: sdo:identifier
+enums:
+  TimelineTypeEnum:
+    permissible_values:
+      project: {}
+      initiative: {}
+      movement: {}
+      organization: {}
+      historical: {}
+  TimelineEventSignificanceEnum:
+    permissible_values:
+      low: {}
+      medium: {}
+      high: {}
+      critical: {}

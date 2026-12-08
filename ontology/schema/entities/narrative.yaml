@@ -1,0 +1,293 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/narrative
+name: changemappers-entities-narrative
+title: Narrative entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Narrative:
+    is_a: Entity
+    description: A structured story framework used to communicate change processes, including key elements like
+      protagonists, conflict, and resolution.
+    class_uri: cm:Narrative
+    close_mappings:
+      - sdo:CreativeWork
+    annotations:
+      category: knowledge
+    slots:
+      - id
+      - slug
+      - title
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - name
+      - description
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the narrative
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440032
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: grassroots-power-story
+        required: true
+      title:
+        description: Title of the narrative
+        pattern: ^[\s\S]{1,300}$
+        examples:
+          - value: The Power of Grassroots Organizing
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      name:
+        description: Name of the narrative
+        required: true
+      description:
+        description: Description of the narrative
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of narrative
+        range: NarrativeTypeEnum
+        examples:
+          - value: change_story
+        required: true
+      summary:
+        description: Brief summary
+        range: string
+        pattern: ^[\s\S]{0,500}$
+      content:
+        description: Full narrative content
+        range: string
+        pattern: ^[\s\S]{0,50000}$
+      format:
+        description: Format of the narrative
+        range: NarrativeFormatEnum
+        examples:
+          - value: text
+      perspective:
+        description: Narrative perspective
+        range: NarrativePerspectiveEnum
+        examples:
+          - value: collective
+      tone:
+        description: Tone of the narrative
+        range: NarrativeToneEnum
+      themes:
+        description: Main themes
+        multivalued: true
+        range: string
+      key_messages:
+        description: Key messages
+        multivalued: true
+        range: string
+      characters:
+        description: Key characters/actors
+        multivalued: true
+        inlined_as_list: true
+        range: NarrativeCharacter
+        inlined: true
+      organizations:
+        description: Organizations featured
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      initiative:
+        description: Related initiative
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      project:
+        description: Related project
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      time_period:
+        description: Time period covered
+        range: NarrativeTimePeriod
+        inlined: true
+      locations:
+        description: Geographic settings
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      outcomes:
+        description: Outcomes described
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      impacts:
+        description: Impacts described
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      lessons:
+        description: Lessons learned
+        multivalued: true
+        range: string
+      challenges:
+        description: Challenges described
+        multivalued: true
+        range: string
+      call_to_action:
+        description: Call to action if applicable
+        range: string
+      media:
+        description: Associated media
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      citations:
+        description: References and citations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_narratives:
+        description: Related narratives
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      audience:
+        description: Target audience
+        multivalued: true
+        range: string
+      purpose:
+        description: Purpose of the narrative
+        range: NarrativePurposeEnum
+      language:
+        description: ISO 639-1 language code
+        range: string
+        pattern: ^[a-z]{2}$
+        examples:
+          - value: en
+      translations:
+        description: Available translations
+        multivalued: true
+        range: string
+        pattern: ^[a-z]{2}$
+      visibility:
+        description: Visibility level
+        range: NarrativeVisibilityEnum
+        examples:
+          - value: public
+      author:
+        description: Author of the narrative
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      verified:
+        description: Whether the narrative has been verified
+        range: boolean
+      published_at:
+        description: Publication timestamp
+        range: datetime
+      protagonist:
+        description: Who is the protagonist
+        range: string
+      antagonist:
+        description: Who or what is the antagonist
+        range: string
+      conflict:
+        description: Central conflict or challenge
+        range: string
+      resolution:
+        description: Resolution or goal
+        range: string
+      story_ids:
+        description: Stories using this narrative
+        multivalued: true
+        range: string
+      initiative_id:
+        description: Related initiative
+        range: string
+      media_ids:
+        description: Media using this narrative
+        multivalued: true
+        range: string
+  NarrativeCharacter:
+    attributes:
+      actor_id:
+        description: Actor id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        required: true
+      role:
+        description: Role
+        range: string
+  NarrativeTimePeriod:
+    attributes:
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+enums:
+  NarrativeTypeEnum:
+    permissible_values:
+      movement: {}
+      organizational: {}
+      campaign: {}
+      personal: {}
+      historical: {}
+      visionary: {}
+  NarrativeFormatEnum:
+    permissible_values:
+      text: {}
+      video: {}
+      audio: {}
+      interactive: {}
+      multimedia: {}
+  NarrativePerspectiveEnum:
+    permissible_values:
+      first_person: {}
+      third_person: {}
+      collective: {}
+      organizational: {}
+  NarrativeToneEnum:
+    permissible_values:
+      inspirational: {}
+      informative: {}
+      analytical: {}
+      critical: {}
+      celebratory: {}
+      cautionary: {}
+  NarrativePurposeEnum:
+    permissible_values:
+      awareness: {}
+      mobilization: {}
+      education: {}
+      advocacy: {}
+      documentation: {}
+      inspiration: {}
+      reflection: {}
+  NarrativeVisibilityEnum:
+    permissible_values:
+      public: {}
+      private: {}
+      restricted: {}

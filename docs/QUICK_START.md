@@ -81,78 +81,44 @@ for link in json.load(open("data/relationships/uses.json"))["records"]:
 
 The upstream datasets are mirrored per locale in `data/upstream/changemappers/{en,es,hu}/`; RDG labels in all three languages are in `ontology/taxonomies/rdg.skos.jsonld`.
 
-## Understanding the Schema
+### 5. Query the knowledge graph with SPARQL
 
-### Required Fields
+```python
+from rdflib import Graph
+g = Graph().parse("data/rdf/changemappers.nt")
+q = """
+PREFIX cm: <https://w3id.org/changemappers/ontology/>
+PREFIX sdo: <http://schema.org/>
+SELECT ?name (COUNT(?story) AS ?stories) WHERE {
+  ?story cm:uses ?tactic . ?tactic sdo:name ?name . FILTER(lang(?name) = "")
+} GROUP BY ?name ORDER BY DESC(?stories) LIMIT 5
+"""
+for row in g.query(q):
+    print(row.name, row.stories)
+```
 
-Every entity has these required fields:
-- `id` - UUID identifier
-- `slug` - URL-friendly name
-- `name` or `title` - Display name
-- `created_at` - Creation timestamp
+More queries: [COMPETENCY_QUESTIONS.md](COMPETENCY_QUESTIONS.md).
 
-### Optional Fields
+## Understanding the Records
 
-Most entities have:
-- `description` - Full description
-- `tags` - Freeform categorization
-- `metadata` - Additional custom data
+Every record has `id` (UUID), `slug`, a `name` or `title`, `created_at`, `updated_at` and `source`. Most have a `description`; many have `translations` and `extensions`. The [data dictionary](DATA_DICTIONARY.md) explains these fields, and the [class reference](ontology/README.md) lists every field of every type.
 
-### Reference Fields
-
-Entities reference each other using UUID arrays:
-- `locations` - Array of location UUIDs
-- `initiatives` - Array of initiative UUIDs
-- `organizations` - Array of organization UUIDs
+Relationships live in `data/relationships/`, one file per type, and link records by `source_id` and `target_id`.
 
 ## Taxonomy Quick Reference
 
-### Domains (Areas of Work)
-
-| Domain | Code |
-|--------|------|
-| Environment | ENV |
-| Health | HEA |
-| Education | EDU |
-| Social Justice | SOC |
-| Economic Development | ECO |
-| Governance | GOV |
-
-### Scales (Scope)
-
-| Scale | Level |
-|-------|-------|
-| Global | 8 |
-| International | 7 |
-| National | 6 |
-| Regional | 5 |
-| Municipal | 4 |
-| Community | 3 |
-| Neighborhood | 2 |
-| Household | 1 |
-
-### Functions (Roles)
-
-| Category | Examples |
-|----------|----------|
-| Governance | Decision Making, Oversight |
-| Operations | Implementation, Management |
-| Engagement | Organizing, Outreach |
-| Learning | Research, Evaluation |
-| Communication | Messaging, Media |
-| Mobilization | Advocacy, Campaigning |
-| Support | Technical, Administrative |
-| Financing | Fundraising, Grantmaking |
+| Scheme | Values | Reference |
+|---|---|---|
+| RDG domains | `D1`–`D5` | [domains.md](taxonomies/domains.md) |
+| RDG goals | `RDG01`–`RDG30` | [domains.md](taxonomies/domains.md) |
+| Scales | `scale-1` (Individual) to `scale-5` (Global) | [scales.md](taxonomies/scales.md) |
+| Organizational functions | 9, for example `education-training`, `policy-advocacy` | [functions.md](taxonomies/functions.md) |
 
 ## Data Quality
 
 ### Validation
 
-All data is validated against JSON schemas:
-- Field types are enforced
-- Enum values are standardized
-- Required fields are checked
-- Patterns are validated
+CI validates every record against the JSON Schemas generated from the ontology, checks that relationships point at existing records of allowed types, validates the RDF export against SHACL shapes, and runs the competency questions.
 
 ### Contributing Data
 

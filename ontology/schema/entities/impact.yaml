@@ -1,0 +1,314 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/impact
+name: changemappers-entities-impact
+title: Impact entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Impact:
+    is_a: Entity
+    description: A measurable, significant effect resulting from change initiatives, typically longer-term and broader
+      than outcomes.
+    class_uri: cm:Impact
+    annotations:
+      category: result
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the impact
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440029
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: reduced-carbon-emissions-region
+        required: true
+      name:
+        description: Name of the impact
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Reduced Carbon Emissions in the Region
+        required: true
+      description:
+        description: Description of the impact
+        pattern: ^[\s\S]{0,5000}$
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of impact
+        range: ImpactTypeEnum
+        examples:
+          - value: environmental
+        required: true
+      level:
+        description: Level of impact
+        range: ImpactLevelEnum
+        examples:
+          - value: community
+      magnitude:
+        description: Magnitude of impact
+        range: ImpactMagnitudeEnum
+        examples:
+          - value: significant
+      duration:
+        description: Duration of impact
+        range: ImpactDurationEnum
+      reach:
+        description: Reach of the impact
+        range: ImpactReach
+        inlined: true
+      attribution:
+        description: Attribution confidence
+        range: ImpactAttributionEnum
+        examples:
+          - value: partially_attributable
+      attribution_notes:
+        description: Notes on attribution
+        range: string
+      quantification:
+        description: Quantified impact data
+        range: ImpactQuantification
+        inlined: true
+      evidence_strength:
+        description: Strength of evidence
+        range: ImpactEvidenceStrengthEnum
+      evidence:
+        description: Supporting evidence
+        multivalued: true
+        inlined_as_list: true
+        range: ImpactEvidence
+        inlined: true
+      initiative:
+        description: Related initiative
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      project:
+        description: Related project
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      outcomes:
+        description: Outcomes contributing to this impact
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      indicators:
+        description: Indicators measuring this impact
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      beneficiaries:
+        description: Beneficiary groups
+        multivalued: true
+        inlined_as_list: true
+        range: ImpactBeneficiary
+        inlined: true
+      locations:
+        description: Geographic areas affected
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains affected
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      sdg_targets:
+        description: SDG targets addressed
+        multivalued: true
+        range: string
+        pattern: ^\d+\.\d+$
+      unintended_consequences:
+        description: Unintended consequences
+        multivalued: true
+        range: string
+      sustainability:
+        description: Sustainability of the impact
+        range: string
+      stories:
+        description: Stories documenting this impact
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      media:
+        description: Media documenting this impact
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      verified_by:
+        description: Actor who verified this impact
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      verification_date:
+        description: Date of verification
+        range: date
+      outcome_ids:
+        description: Outcomes contributing to this impact
+        multivalued: true
+        range: string
+      initiative_id:
+        description: Primary initiative
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      location_ids:
+        description: Geographic areas affected
+        multivalued: true
+        range: string
+      affected_population:
+        description: Population affected by this impact
+        range: string
+      evidence_summary:
+        description: Summary of evidence for this impact
+        range: string
+      metric_ids:
+        description: Metrics measuring this impact
+        multivalued: true
+        range: string
+      attribution_confidence:
+        description: Confidence in attribution
+        range: ImpactAttributionConfidenceEnum
+  ImpactReach:
+    attributes:
+      people_affected:
+        description: People affected
+        range: integer
+        minimum_value: 0
+      geographic_scope:
+        description: Geographic scope
+        range: string
+      sectors_affected:
+        description: Sectors affected
+        multivalued: true
+        range: string
+  ImpactQuantification:
+    attributes:
+      value:
+        description: Value
+        range: float
+      unit:
+        description: Unit
+        range: string
+      baseline:
+        description: Baseline
+        range: float
+      percentage_change:
+        description: Percentage change
+        range: float
+  ImpactEvidence:
+    attributes:
+      type:
+        description: Type
+        range: string
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      source:
+        description: Source
+        range: string
+        slot_uri: dct:source
+      url:
+        description: Url
+        range: uri
+        slot_uri: sdo:url
+      date:
+        description: Date
+        range: date
+  ImpactBeneficiary:
+    attributes:
+      group:
+        description: Group
+        range: string
+      count:
+        description: Count
+        range: integer
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+enums:
+  ImpactTypeEnum:
+    permissible_values:
+      environmental: {}
+      social: {}
+      economic: {}
+      political: {}
+      cultural: {}
+      systemic: {}
+  ImpactLevelEnum:
+    permissible_values:
+      individual: {}
+      household: {}
+      community: {}
+      organizational: {}
+      sectoral: {}
+      societal: {}
+      systemic: {}
+  ImpactMagnitudeEnum:
+    permissible_values:
+      transformative: {}
+      significant: {}
+      moderate: {}
+      incremental: {}
+  ImpactDurationEnum:
+    permissible_values:
+      temporary: {}
+      short_term: {}
+      medium_term: {}
+      long_term: {}
+      permanent: {}
+  ImpactAttributionEnum:
+    permissible_values:
+      fully_attributable: {}
+      partially_attributable: {}
+      contributory: {}
+      uncertain: {}
+  ImpactEvidenceStrengthEnum:
+    permissible_values:
+      anecdotal: {}
+      preliminary: {}
+      moderate: {}
+      strong: {}
+      conclusive: {}
+  ImpactAttributionConfidenceEnum:
+    permissible_values:
+      high: {}
+      medium: {}
+      low: {}

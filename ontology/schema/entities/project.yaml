@@ -1,0 +1,301 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/project
+name: changemappers-entities-project
+title: Project entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Project:
+    is_a: Entity
+    description: A specific, time-bound implementation effort with defined objectives, deliverables, and resources
+      within a change initiative.
+    class_uri: cm:Project
+    exact_mappings:
+      - sdo:Project
+    annotations:
+      category: activity
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the project
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440003
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: urban-gardens-2024
+        required: true
+      name:
+        description: Name of the project
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Urban Gardens Initiative 2024
+        required: true
+      description:
+        description: Detailed description of the project
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: Establishing 50 community gardens across urban neighborhoods to improve food security and community
+              cohesion.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      status:
+        description: Current status of the project
+        range: ProjectStatusEnum
+        examples:
+          - value: active
+        required: true
+      type:
+        description: Type of project
+        range: ProjectTypeEnum
+        examples:
+          - value: demonstration
+        required: true
+      initiative:
+        description: Parent initiative if part of one
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      lead_organization:
+        description: Organization leading the project
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      partner_organizations:
+        description: Partner organizations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      team:
+        description: Project team members
+        multivalued: true
+        inlined_as_list: true
+        range: ProjectTeam
+        inlined: true
+      locations:
+        description: Geographic locations of the project
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains the project addresses
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      timeline:
+        description: Project timeline
+        range: ProjectTimeline
+        inlined: true
+      deliverables:
+        description: Project deliverables
+        multivalued: true
+        inlined_as_list: true
+        range: ProjectDeliverable
+        inlined: true
+      outcomes:
+        description: Expected or achieved outcomes
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      impacts:
+        description: Measured impacts
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      budget:
+        description: Project budget
+        range: ProjectBudget
+        inlined: true
+      resources:
+        description: Resources used
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      methods:
+        description: Methodologies applied
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      tools:
+        description: Tools used
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      patterns:
+        description: Patterns applied
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      start_date:
+        description: Project start date
+        range: date
+        required: true
+      end_date:
+        description: Project end date or expected completion
+        range: date
+      initiative_id:
+        description: Parent initiative
+        range: string
+      lead_actor_id:
+        description: Primary actor responsible
+        range: string
+      lead_organization_id:
+        description: Primary organization responsible
+        range: string
+      actor_ids:
+        description: Actors involved in project
+        multivalued: true
+        range: string
+      location_ids:
+        description: Project locations
+        multivalued: true
+        range: string
+      budget_currency:
+        description: Currency code (ISO 4217)
+        range: string
+      outcome_ids:
+        description: Expected outcomes
+        multivalued: true
+        range: string
+      metric_ids:
+        description: Metrics tracked
+        multivalued: true
+        range: string
+      phase_id:
+        description: Current phase
+        range: string
+  ProjectTeam:
+    attributes:
+      actor_id:
+        description: Actor id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        required: true
+      role:
+        description: Role
+        range: string
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+  ProjectTimelinePhase:
+    attributes:
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      start_date:
+        description: Start date
+        range: date
+        required: true
+      end_date:
+        description: End date
+        range: date
+      status:
+        description: Status
+        range: ProjectTimelinePhaseStatusEnum
+  ProjectTimeline:
+    attributes:
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+      phases:
+        description: Phases
+        multivalued: true
+        inlined_as_list: true
+        range: ProjectTimelinePhase
+        inlined: true
+  ProjectDeliverable:
+    attributes:
+      description:
+        description: Description
+        range: string
+        required: true
+        slot_uri: sdo:description
+      due_date:
+        description: Due date
+        range: date
+      status:
+        description: Status
+        range: ProjectDeliverableStatusEnum
+  ProjectBudget:
+    attributes:
+      allocated:
+        description: Allocated
+        range: float
+        minimum_value: 0
+      spent:
+        description: Spent
+        range: float
+        minimum_value: 0
+      currency:
+        description: Currency
+        range: string
+        pattern: ^[A-Z]{3}$
+enums:
+  ProjectStatusEnum:
+    permissible_values:
+      planning: {}
+      active: {}
+      on_hold: {}
+      completed: {}
+      cancelled: {}
+  ProjectTypeEnum:
+    permissible_values:
+      research: {}
+      advocacy: {}
+      capacity_building: {}
+      direct_action: {}
+      pilot: {}
+      demonstration: {}
+      infrastructure: {}
+  ProjectTimelinePhaseStatusEnum:
+    permissible_values:
+      planned: {}
+      in_progress: {}
+      completed: {}
+  ProjectDeliverableStatusEnum:
+    permissible_values:
+      pending: {}
+      in_progress: {}
+      completed: {}
+      delayed: {}

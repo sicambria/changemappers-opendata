@@ -1,0 +1,266 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/initiative
+name: changemappers-entities-initiative
+title: Initiative entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Initiative:
+    is_a: Entity
+    description: An organized, sustained effort directed toward achieving change goals, typically involving multiple
+      actors, projects, and resources.
+    class_uri: cm:Initiative
+    close_mappings:
+      - sdo:Project
+    annotations:
+      category: activity
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the initiative
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440002
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: climate-justice-coalition
+        required: true
+      name:
+        description: Name of the initiative
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Climate Justice Coalition
+        required: true
+      description:
+        description: Description of the initiative's goals and approach
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: A multi-stakeholder coalition working to advance climate justice policies at the municipal level.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      status:
+        description: Current status of the initiative
+        range: InitiativeStatusEnum
+        examples:
+          - value: active
+      type:
+        description: Type of initiative
+        range: InitiativeTypeEnum
+        examples:
+          - value: coalition
+      lead_organizations:
+        description: Organizations leading the initiative
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      partner_organizations:
+        description: Partner organizations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      actors:
+        description: Key actors involved
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects:
+        description: Projects under this initiative
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      causes:
+        description: Causes the initiative addresses
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains the initiative operates in
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      locations:
+        description: Geographic scope
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      timeline:
+        description: Timeline information
+        range: InitiativeTimeline
+        inlined: true
+      outcomes:
+        description: Expected or achieved outcomes
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      impacts:
+        description: Measured impacts
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      resources:
+        description: Resources available
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      budget:
+        description: Budget information
+        range: InitiativeBudget
+        inlined: true
+      start_date:
+        description: When the initiative began
+        range: date
+      end_date:
+        description: When the initiative ended or is planned to end
+        range: date
+      lead_actor_id:
+        description: Primary actor leading the initiative
+        range: string
+      lead_organization_id:
+        description: Primary organization leading the initiative
+        range: string
+      actor_ids:
+        description: Actors involved in the initiative
+        multivalued: true
+        range: string
+      project_ids:
+        description: Projects under this initiative
+        multivalued: true
+        range: string
+      cause_ids:
+        description: Causes being addressed
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      location_ids:
+        description: Geographic scope
+        multivalued: true
+        range: string
+      scale_id:
+        description: Scale of impact (scales taxonomy)
+        range: ScaleEnum
+      outcome_ids:
+        description: Expected or achieved outcomes
+        multivalued: true
+        range: string
+      category:
+        description: Thematic category given by the source catalog
+        range: string
+      function_ids:
+        description: Organizational functions performed (functions taxonomy)
+        range: FunctionEnum
+        multivalued: true
+  InitiativeTimelineMilestone:
+    attributes:
+      date:
+        description: Date
+        range: date
+        required: true
+      description:
+        description: Description
+        range: string
+        required: true
+        slot_uri: sdo:description
+      status:
+        description: Status
+        range: InitiativeTimelineMilestoneStatusEnum
+  InitiativeTimeline:
+    attributes:
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+      milestones:
+        description: Milestones
+        multivalued: true
+        inlined_as_list: true
+        range: InitiativeTimelineMilestone
+        inlined: true
+  InitiativeBudgetSource:
+    attributes:
+      name:
+        description: Name
+        range: string
+        slot_uri: sdo:name
+      amount:
+        description: Amount
+        range: float
+        minimum_value: 0
+      type:
+        description: Type
+        range: string
+  InitiativeBudget:
+    attributes:
+      total:
+        description: Total
+        range: float
+        minimum_value: 0
+      currency:
+        description: Currency
+        range: string
+        pattern: ^[A-Z]{3}$
+      sources:
+        description: Sources
+        multivalued: true
+        inlined_as_list: true
+        range: InitiativeBudgetSource
+        inlined: true
+enums:
+  InitiativeStatusEnum:
+    permissible_values:
+      planning: {}
+      active: {}
+      paused: {}
+      completed: {}
+      archived: {}
+  InitiativeTypeEnum:
+    permissible_values:
+      campaign: {}
+      movement: {}
+      program: {}
+      coalition: {}
+      collaborative: {}
+  InitiativeTimelineMilestoneStatusEnum:
+    permissible_values:
+      planned: {}
+      achieved: {}
+      missed: {}

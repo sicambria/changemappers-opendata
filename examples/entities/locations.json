@@ -5,126 +5,253 @@
     "version": "1.0.0",
     "created_at": "2026-04-08T12:00:00Z",
     "record_count": 8,
-    "schema": "https://changemappers.org/schemas/entities/location.schema.json"
+    "schema": "https://w3id.org/changemappers/schemas/entities/location.schema.json"
   },
   "records": [
     {
-      "id": "l1o2c3a4-t5i6-7890-abcd-ef1234567890",
+      "id": "65a98e58-ad20-5f9b-9a87-1aa9ed495815",
       "slug": "amazon-basin",
       "name": "Amazon Basin",
       "description": "The world's largest tropical rainforest, spanning 9 countries in South America. Critical for global climate regulation, biodiversity, and Indigenous territories.",
       "type": "bioregion",
-      "country": "Brazil",
+      "country": "BR",
       "region": "South America",
-      "coordinates": {"latitude": -3.4653, "longitude": -62.2159},
-      "characteristics": ["tropical-forest", "biodiversity-hotspot", "indigenous-territories", "watershed"],
-      "related_locations": ["l2o3c4a5-t6i7-8901-bcde-f12345678901"],
-      "tags": ["amazon", "rainforest", "indigenous", "biodiversity"],
+      "coordinates": {
+        "latitude": -3.4653,
+        "longitude": -62.2159
+      },
+      "related_locations": [
+        "5f93dd2c-57da-50f9-9108-f878b5746eac"
+      ],
+      "tags": [
+        "amazon",
+        "rainforest",
+        "indigenous",
+        "biodiversity"
+      ],
       "created_at": "2026-01-10T08:00:00Z",
-      "updated_at": "2026-04-01T14:00:00Z"
+      "updated_at": "2026-04-01T14:00:00Z",
+      "extensions": {
+        "characteristics": [
+          "tropical-forest",
+          "biodiversity-hotspot",
+          "indigenous-territories",
+          "watershed"
+        ]
+      }
     },
     {
-      "id": "l2o3c4a5-t6i7-8901-bcde-f12345678901",
+      "id": "5f93dd2c-57da-50f9-9108-f878b5746eac",
       "slug": "east-african-highlands",
       "name": "East African Highlands",
       "description": "Highland region spanning Kenya, Uganda, Tanzania, and neighboring countries. Important for smallholder agriculture, water towers, and ecological diversity.",
       "type": "bioregion",
-      "country": "Uganda",
+      "country": "UG",
       "region": "East Africa",
-      "coordinates": {"latitude": 1.3733, "longitude": 32.2903},
-      "characteristics": ["highlands", "agricultural", "water-towers", "biodiversity"],
+      "coordinates": {
+        "latitude": 1.3733,
+        "longitude": 32.2903
+      },
       "related_locations": [],
-      "tags": ["east-africa", "highlands", "agriculture", "water-towers"],
+      "tags": [
+        "east-africa",
+        "highlands",
+        "agriculture",
+        "water-towers"
+      ],
       "created_at": "2026-01-12T09:00:00Z",
-      "updated_at": "2026-04-02T10:30:00Z"
+      "updated_at": "2026-04-02T10:30:00Z",
+      "extensions": {
+        "characteristics": [
+          "highlands",
+          "agricultural",
+          "water-towers",
+          "biodiversity"
+        ]
+      }
     },
     {
-      "id": "l3o4c5a6-t7i8-9012-cdef-123456789012",
+      "id": "1e9966ef-ba25-59ae-a382-ab7a4485bd08",
       "slug": "cascadia-bioregion",
       "name": "Cascadia Bioregion",
       "description": "Bioregion encompassing the Pacific Northwest of North America, from Alaska to Northern California. Known for temperate rainforests, salmon watersheds, and Indigenous cultures.",
       "type": "bioregion",
-      "country": "USA",
+      "country": "US",
       "region": "Pacific Northwest",
-      "coordinates": {"latitude": 47.6062, "longitude": -122.3321},
-      "characteristics": ["temperate-rainforest", "salmon-watersheds", "indigenous-cultures", "coastal"],
+      "coordinates": {
+        "latitude": 47.6062,
+        "longitude": -122.3321
+      },
       "related_locations": [],
-      "tags": ["cascadia", "pacific-northwest", "temperate-rainforest", "indigenous"],
+      "tags": [
+        "cascadia",
+        "pacific-northwest",
+        "temperate-rainforest",
+        "indigenous"
+      ],
       "created_at": "2026-01-15T10:00:00Z",
-      "updated_at": "2026-04-03T11:00:00Z"
+      "updated_at": "2026-04-03T11:00:00Z",
+      "extensions": {
+        "characteristics": [
+          "temperate-rainforest",
+          "salmon-watersheds",
+          "indigenous-cultures",
+          "coastal"
+        ]
+      }
     },
     {
-      "id": "l4o5c6a7-t8i9-0123-def0-123456789012",
+      "id": "4bef6743-5dbc-5591-8b54-44e94c1fdb08",
       "slug": "vancouver-metro",
       "name": "Vancouver Metropolitan Area",
       "description": "Major urban center on the Pacific coast of Canada, within the Cascadia bioregion. Hub for sustainability innovation, Indigenous communities, and ecological restoration.",
       "type": "city",
-      "country": "Canada",
+      "country": "CA",
       "region": "British Columbia",
-      "coordinates": {"latitude": 49.2827, "longitude": -123.1207},
-      "characteristics": ["urban", "coastal", "sustainability-hub", "indigenous-communities"],
-      "related_locations": ["l3o4c5a6-t7i8-9012-cdef-123456789012"],
-      "tags": ["vancouver", "urban", "sustainability", "canada"],
+      "coordinates": {
+        "latitude": 49.2827,
+        "longitude": -123.1207
+      },
+      "related_locations": [
+        "1e9966ef-ba25-59ae-a382-ab7a4485bd08"
+      ],
+      "tags": [
+        "vancouver",
+        "urban",
+        "sustainability",
+        "canada"
+      ],
       "created_at": "2026-01-18T11:00:00Z",
-      "updated_at": "2026-04-04T12:00:00Z"
+      "updated_at": "2026-04-04T12:00:00Z",
+      "extensions": {
+        "characteristics": [
+          "urban",
+          "coastal",
+          "sustainability-hub",
+          "indigenous-communities"
+        ]
+      }
     },
     {
-      "id": "l5o6c7a8-t9i0-1234-ef01-234567890123",
+      "id": "dcf23d04-3fc8-5d59-90db-92a3ebb4b358",
       "slug": "berlin-metro",
       "name": "Berlin Metropolitan Area",
       "description": "Capital city of Germany, known for community initiatives, environmental policy innovation, and multicultural communities. Hub for European social movements.",
       "type": "city",
-      "country": "Germany",
+      "country": "DE",
       "region": "Berlin",
-      "coordinates": {"latitude": 52.5200, "longitude": 13.4050},
-      "characteristics": ["urban", "policy-hub", "community-initiatives", "multicultural"],
+      "coordinates": {
+        "latitude": 52.52,
+        "longitude": 13.405
+      },
       "related_locations": [],
-      "tags": ["berlin", "urban", "germany", "policy-hub"],
+      "tags": [
+        "berlin",
+        "urban",
+        "germany",
+        "policy-hub"
+      ],
       "created_at": "2026-01-20T12:00:00Z",
-      "updated_at": "2026-04-05T13:00:00Z"
+      "updated_at": "2026-04-05T13:00:00Z",
+      "extensions": {
+        "characteristics": [
+          "urban",
+          "policy-hub",
+          "community-initiatives",
+          "multicultural"
+        ]
+      }
     },
     {
-      "id": "l6o7c8a9-t0i1-2345-f012-345678901234",
+      "id": "d19ceecf-9a3a-5638-a23e-c10ddc6b3983",
       "slug": "global-network",
       "name": "Global Network",
       "description": "Transnational coordination spanning multiple continents. Represents distributed, networked initiatives rather than a specific geographic location.",
-      "type": "network",
-      "country": "Global",
+      "type": "region",
       "region": "Global",
-      "characteristics": ["distributed", "networked", "transnational", "multi-continental"],
-      "related_locations": ["l1o2c3a4-t5i6-7890-abcd-ef1234567890", "l2o3c4a5-t6i7-8901-bcde-f12345678901", "l3o4c5a6-t7i8-9012-cdef-123456789012"],
-      "tags": ["global", "network", "transnational", "distributed"],
+      "related_locations": [
+        "65a98e58-ad20-5f9b-9a87-1aa9ed495815",
+        "5f93dd2c-57da-50f9-9108-f878b5746eac",
+        "1e9966ef-ba25-59ae-a382-ab7a4485bd08"
+      ],
+      "tags": [
+        "global",
+        "network",
+        "transnational",
+        "distributed"
+      ],
       "created_at": "2026-01-22T13:00:00Z",
-      "updated_at": "2026-04-06T14:00:00Z"
+      "updated_at": "2026-04-06T14:00:00Z",
+      "extensions": {
+        "characteristics": [
+          "distributed",
+          "networked",
+          "transnational",
+          "multi-continental"
+        ],
+        "original_type": "network",
+        "original_country": "Global"
+      }
     },
     {
-      "id": "l7o8c9a0-t1i2-3456-0123-456789012345",
+      "id": "5dccb715-5553-5f9e-886c-d10253c0ccca",
       "slug": "indigenous-territories-americas",
       "name": "Indigenous Territories of the Americas",
       "description": "Traditional and contemporary territories of Indigenous peoples across North, Central, and South America. Sites of cultural preservation and ecological stewardship.",
-      "type": "indigenous_territory",
-      "country": "Multiple",
+      "type": "indigenous_land",
       "region": "Americas",
-      "characteristics": ["indigenous", "cultural-preservation", "ecological-stewardship", "traditional-knowledge"],
-      "related_locations": ["l1o2c3a4-t5i6-7890-abcd-ef1234567890"],
-      "tags": ["indigenous-territories", "americas", "traditional-knowledge", "stewardship"],
+      "related_locations": [
+        "65a98e58-ad20-5f9b-9a87-1aa9ed495815"
+      ],
+      "tags": [
+        "indigenous-territories",
+        "americas",
+        "traditional-knowledge",
+        "stewardship"
+      ],
       "created_at": "2026-01-25T14:00:00Z",
-      "updated_at": "2026-04-07T10:00:00Z"
+      "updated_at": "2026-04-07T10:00:00Z",
+      "extensions": {
+        "characteristics": [
+          "indigenous",
+          "cultural-preservation",
+          "ecological-stewardship",
+          "traditional-knowledge"
+        ],
+        "original_country": "Multiple"
+      }
     },
     {
-      "id": "l8o9c0a1-t2i3-4567-0123-567890123456",
+      "id": "2048532b-9933-5d40-bfb8-83e8951f2d1f",
       "slug": "chiapas-highlands",
       "name": "Chiapas Highlands",
       "description": "Indigenous Maya highlands region of southern Mexico. Known for autonomous governance, traditional agriculture, and forest conservation.",
       "type": "bioregion",
-      "country": "Mexico",
+      "country": "MX",
       "region": "Chiapas",
-      "coordinates": {"latitude": 16.7569, "longitude": -92.6525},
-      "characteristics": ["maya-territory", "highlands", "autonomous-governance", "traditional-agriculture"],
-      "related_locations": ["l7o8c9a0-t1i2-3456-0123-456789012345"],
-      "tags": ["chiapas", "maya", "autonomous", "indigenous"],
+      "coordinates": {
+        "latitude": 16.7569,
+        "longitude": -92.6525
+      },
+      "related_locations": [
+        "5dccb715-5553-5f9e-886c-d10253c0ccca"
+      ],
+      "tags": [
+        "chiapas",
+        "maya",
+        "autonomous",
+        "indigenous"
+      ],
       "created_at": "2026-01-28T15:00:00Z",
-      "updated_at": "2026-04-08T11:00:00Z"
+      "updated_at": "2026-04-08T11:00:00Z",
+      "extensions": {
+        "characteristics": [
+          "maya-territory",
+          "highlands",
+          "autonomous-governance",
+          "traditional-agriculture"
+        ]
+      }
     }
   ]
 }

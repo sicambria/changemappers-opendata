@@ -1,0 +1,278 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/practice
+name: changemappers-entities-practice
+title: Practice entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Practice:
+    is_a: Entity
+    description: An applied technique or activity used in change work, representing how methodologies are implemented
+      on the ground.
+    class_uri: cm:Practice
+    close_mappings:
+      - sdo:HowTo
+    annotations:
+      category: activity
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the practice
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440014
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: community-circle-dialogue
+        required: true
+      name:
+        description: Name of the practice
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Community Circle Dialogue
+        required: true
+      description:
+        description: Description of the practice
+        pattern: ^[\s\S]{0,3000}$
+        examples:
+          - value: A structured dialogue practice where community members sit in a circle to share perspectives
+              and build consensus.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      category:
+        description: Category of the practice
+        range: PracticeCategoryEnum
+        examples:
+          - value: facilitation
+        required: true
+      tradition:
+        description: Associated tradition
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      methodology:
+        description: Associated methodology
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      purpose:
+        description: Purpose of the practice
+        range: string
+        pattern: ^[\s\S]{0,500}$
+      when_to_use:
+        description: When to use this practice
+        range: string
+        pattern: ^[\s\S]{0,500}$
+      participants:
+        description: Participant requirements
+        range: PracticeParticipants
+        inlined: true
+      duration:
+        description: Typical duration
+        range: PracticeDuration
+        inlined: true
+      materials:
+        description: Materials needed
+        multivalued: true
+        range: string
+      space_requirements:
+        description: Space requirements
+        range: string
+      steps:
+        description: Implementation steps
+        multivalued: true
+        inlined_as_list: true
+        range: PracticeStep
+        inlined: true
+      variations:
+        description: Variations of the practice
+        multivalued: true
+        inlined_as_list: true
+        range: PracticeVariation
+        inlined: true
+      skills_required:
+        description: Skills required to facilitate
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      tools:
+        description: Tools that support this practice
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      outcomes:
+        description: Expected outcomes
+        multivalued: true
+        range: string
+      challenges:
+        description: Common challenges
+        multivalued: true
+        range: string
+      tips:
+        description: Tips for facilitators
+        multivalued: true
+        range: string
+      related_practices:
+        description: Related practices
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_patterns:
+        description: Related patterns
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains where applicable
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects_using:
+        description: Projects using this practice
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      type:
+        description: Classification of the practice
+        range: PracticeTypeEnum
+        required: true
+      methodology_id:
+        description: Parent methodology
+        range: string
+      tradition_id:
+        description: Related tradition
+        range: string
+      frequency:
+        description: How often this practice occurs
+        range: PracticeFrequencyEnum
+      time_required:
+        description: Typical time required
+        range: string
+      resources_required:
+        description: Resources needed
+        multivalued: true
+        range: string
+      skill_ids:
+        description: Skills required
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+  PracticeParticipants:
+    attributes:
+      min:
+        description: Min
+        range: integer
+      max:
+        description: Max
+        range: integer
+      roles:
+        description: Roles
+        multivalued: true
+        range: string
+  PracticeDuration:
+    attributes:
+      min:
+        description: Min
+        range: string
+      max:
+        description: Max
+        range: string
+      typical:
+        description: Typical
+        range: string
+  PracticeStep:
+    attributes:
+      order:
+        description: Order
+        range: integer
+        minimum_value: 1
+        required: true
+      description:
+        description: Description
+        range: string
+        required: true
+        slot_uri: sdo:description
+      duration:
+        description: Duration
+        range: string
+      tips:
+        description: Tips
+        range: string
+  PracticeVariation:
+    attributes:
+      name:
+        description: Name
+        range: string
+        slot_uri: sdo:name
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+enums:
+  PracticeCategoryEnum:
+    permissible_values:
+      facilitation: {}
+      communication: {}
+      decision_making: {}
+      reflection: {}
+      learning: {}
+      engagement: {}
+      assessment: {}
+      planning: {}
+      documentation: {}
+      celebration: {}
+      conflict_resolution: {}
+  PracticeTypeEnum:
+    permissible_values:
+      organizing: {}
+      facilitation: {}
+      communication: {}
+      governance: {}
+      stewardship: {}
+      economic: {}
+      educational: {}
+      wellbeing: {}
+  PracticeFrequencyEnum:
+    permissible_values:
+      daily: {}
+      weekly: {}
+      monthly: {}
+      quarterly: {}
+      annually: {}
+      as_needed: {}

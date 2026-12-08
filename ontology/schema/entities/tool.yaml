@@ -1,0 +1,206 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/tool
+name: changemappers-entities-tool
+title: Tool entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Tool:
+    is_a: Entity
+    description: An instrument, platform, resource, or method used to accomplish specific tasks in change processes.
+    class_uri: cm:Tool
+    close_mappings:
+      - sdo:SoftwareApplication
+    annotations:
+      category: resource
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - website
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - url
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the tool
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440008
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: kobo-toolbox
+        required: true
+      name:
+        description: Name of the tool
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: KoboToolbox
+        required: true
+      description:
+        description: Description of the tool
+        pattern: ^[\s\S]{0,2000}$
+        examples:
+          - value: Free and open source suite of tools for field data collection.
+        required: true
+      website:
+        description: Website URL
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      url:
+        description: URL to access or learn about the tool
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of tool
+        range: ToolTypeEnum
+        examples:
+          - value: platform
+        required: true
+      category:
+        description: Category of the tool
+        range: ToolCategoryEnum
+        examples:
+          - value: data_collection
+      documentation_url:
+        description: Documentation URL
+        range: uri
+      repository_url:
+        description: Source code repository URL
+        range: uri
+      license:
+        description: License type
+        range: string
+        examples:
+          - value: AGPL-3.0
+      cost:
+        description: Cost information
+        range: ToolCostEnum
+      platforms:
+        description: Supported platforms
+        multivalued: true
+        range: ToolPlatformEnum
+      features:
+        description: Key features
+        multivalued: true
+        range: string
+      limitations:
+        description: Known limitations
+        multivalued: true
+        range: string
+      integration_capabilities:
+        description: Integration capabilities
+        multivalued: true
+        range: string
+      use_cases:
+        description: Common use cases
+        multivalued: true
+        range: string
+      related_tools:
+        description: Related tools
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_patterns:
+        description: Patterns that use this tool
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_methods:
+        description: Methodologies that use this tool
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects_using:
+        description: Projects using this tool
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      skills_required:
+        description: Skills required to use this tool
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains where applicable
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      maintainer:
+        description: Organization maintaining the tool
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      skill_ids:
+        description: Skills required or related
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      alternatives:
+        description: Alternative tools
+        multivalued: true
+        range: string
+enums:
+  ToolTypeEnum:
+    permissible_values:
+      software: {}
+      platform: {}
+      methodology: {}
+      framework: {}
+      template: {}
+      hardware: {}
+      resource: {}
+  ToolCategoryEnum:
+    permissible_values:
+      communication: {}
+      data_management: {}
+      organizing: {}
+      analysis: {}
+      visualization: {}
+      collaboration: {}
+      documentation: {}
+      knowledge_research: {}
+      privacy_security: {}
+  ToolCostEnum:
+    permissible_values:
+      free: {}
+      freemium: {}
+      paid: {}
+      open_source: {}
+  ToolPlatformEnum:
+    permissible_values:
+      web: {}
+      windows: {}
+      macos: {}
+      linux: {}
+      ios: {}
+      android: {}

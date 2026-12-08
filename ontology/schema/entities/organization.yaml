@@ -1,0 +1,258 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/organization
+name: changemappers-entities-organization
+title: Organization entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Organization:
+    is_a: Entity
+    description: A formal organized entity with defined structure, mission, and capacity to act within change processes.
+    class_uri: cm:Organization
+    exact_mappings:
+      - org:Organization
+    close_mappings:
+      - sdo:Organization
+    annotations:
+      category: agent
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - website
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the organization
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440001
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: green-planet-initiative
+        required: true
+      name:
+        description: Official name of the organization
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Green Planet Initiative
+        required: true
+      description:
+        description: Description of the organization's mission and activities
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: A nonprofit organization dedicated to environmental conservation and sustainable development.
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      website:
+        description: Official website URL
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of organization
+        range: OrganizationTypeEnum
+        examples:
+          - value: ngo
+        required: true
+      founded_date:
+        description: Date the organization was founded
+        range: date
+      contact:
+        description: Contact information
+        range: OrganizationContact
+        inlined: true
+      locations:
+        description: Geographic locations where the organization operates
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      sectors:
+        description: Sectors the organization operates in
+        multivalued: true
+        range: OrganizationSectorEnum
+      initiatives:
+        description: Initiatives the organization leads or participates in
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects:
+        description: Projects the organization is involved in
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      members:
+        description: Actor members of the organization
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      parent_organization:
+        description: Parent organization ID if this is a subsidiary
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      child_organizations:
+        description: Child/subsidiary organizations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      partners:
+        description: Partner organizations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      funding_sources:
+        description: Sources of funding
+        multivalued: true
+        inlined_as_list: true
+        range: OrganizationFundingSource
+        inlined: true
+      founding_date:
+        description: Date organization was founded
+        range: date
+      location_id:
+        description: Primary location/headquarters
+        range: string
+      sector_ids:
+        description: Sectors the organization operates in
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      member_count:
+        description: Number of members or employees
+        range: integer
+      budget_range:
+        description: Annual budget range
+        range: OrganizationBudgetRangeEnum
+      contact_email:
+        description: Primary contact email
+        range: string
+      actor_ids:
+        description: Key actors associated with organization
+        multivalued: true
+        range: string
+      initiative_ids:
+        description: Initiatives led by organization
+        multivalued: true
+        range: string
+      function_ids:
+        description: Organizational functions performed (functions taxonomy)
+        range: FunctionEnum
+        multivalued: true
+  OrganizationContactAddress:
+    attributes:
+      street:
+        description: Street
+        range: string
+      city:
+        description: City
+        range: string
+      state:
+        description: State
+        range: string
+      postal_code:
+        description: Postal code
+        range: string
+      country:
+        description: Country
+        range: string
+  OrganizationContact:
+    attributes:
+      email:
+        description: Email
+        range: string
+        pattern: ^[^@\s]+@[^@\s]+\.[^@\s]+$
+      phone:
+        description: Phone
+        range: string
+        pattern: ^\+?[0-9\-\s]+$
+      website:
+        description: Website
+        range: uri
+        slot_uri: sdo:url
+      address:
+        description: Address
+        range: OrganizationContactAddress
+        inlined: true
+  OrganizationFundingSource:
+    attributes:
+      source:
+        description: Source
+        range: string
+        slot_uri: dct:source
+      type:
+        description: Type
+        range: OrganizationFundingSourceTypeEnum
+      percentage:
+        description: Percentage
+        range: float
+        minimum_value: 0
+        maximum_value: 100
+enums:
+  OrganizationTypeEnum:
+    permissible_values:
+      nonprofit: {}
+      for_profit: {}
+      cooperative: {}
+      foundation: {}
+      government: {}
+      educational: {}
+      network: {}
+      community_org: {}
+  OrganizationSectorEnum:
+    permissible_values:
+      environment: {}
+      education: {}
+      health: {}
+      social_justice: {}
+      economic_development: {}
+      governance: {}
+      arts_culture: {}
+      technology: {}
+      agriculture: {}
+      energy: {}
+      housing: {}
+      transportation: {}
+  OrganizationFundingSourceTypeEnum:
+    permissible_values:
+      grant: {}
+      donation: {}
+      investment: {}
+      government: {}
+      earned_income: {}
+  OrganizationBudgetRangeEnum:
+    permissible_values:
+      under_100k: {}
+      100k_500k: {}
+      500k_1m: {}
+      1m_10m: {}
+      over_10m: {}

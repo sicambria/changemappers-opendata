@@ -5,98 +5,177 @@
     "version": "1.0.0",
     "created_at": "2026-04-08T12:00:00Z",
     "record_count": 6,
-    "schema": "https://changemappers.org/schemas/entities/impact.schema.json"
+    "schema": "https://w3id.org/changemappers/schemas/entities/impact.schema.json"
   },
   "records": [
     {
-      "id": "im1p2a3c4-t5i6-7890-abcd-ef1234567890",
+      "id": "10f63f92-2fa1-51c4-b3ab-563bd1e5eab8",
       "slug": "improved-water-quality-amazon",
       "name": "Improved Water Quality in Amazon Tributaries",
       "description": "Documented improvement in water quality metrics in monitored Amazon tributaries through community monitoring and pollution alert systems.",
       "type": "environmental",
-      "initiative": "i1n2i3t4-i5t6-7890-abcd-ef1234567890",
-      "project": "p1r2o3j4-e5c6-7890-abcd-ef1234567890",
-      "outcome": "o1u2t3c4-o5m6-7890-abcd-ef1234567890",
-      "metrics": ["im1m2e3t4-r5i6-7890-abcd-ef1234567890"],
-      "evidence": "Water quality testing data from 50 monitoring stations showing 15% reduction in contaminants over 2 years.",
-      "tags": ["water-quality", "amazon", "monitoring", "environmental"],
+      "initiative": "327da4eb-ad4b-5c28-9d4e-aef7a5a1ca0e",
+      "project": "ca63cef2-6f8d-576f-97b3-8ba1ed91e4e6",
+      "evidence": [
+        {
+          "description": "Water quality testing data from 50 monitoring stations showing 15% reduction in contaminants over 2 years."
+        }
+      ],
+      "tags": [
+        "water-quality",
+        "amazon",
+        "monitoring",
+        "environmental"
+      ],
       "created_at": "2026-01-10T08:00:00Z",
-      "updated_at": "2026-04-01T14:00:00Z"
+      "updated_at": "2026-04-01T14:00:00Z",
+      "extensions": {
+        "outcome": "47836306-02f9-56a9-9e61-dba1b14e5e1b",
+        "metrics": [
+          "57789965-b031-5ce9-b9b9-91f262b1b3c9"
+        ]
+      }
     },
     {
-      "id": "im2p3a4c5-t6i7-8901-bcde-f12345678901",
+      "id": "c8aa03c1-e518-5eb6-b882-946567dc3569",
       "slug": "increased-farm-resilience-east-africa",
       "name": "Increased Farm Resilience in East Africa",
       "description": "Measurable increase in farm resilience through water retention landscape implementation, including improved soil moisture and crop yields.",
       "type": "environmental",
-      "initiative": "i2n3i4t5-i6t7-8901-bcde-f12345678901",
-      "project": "p2r3o4j5-e6c7-8901-bcde-f12345678901",
-      "outcome": "o2u3t4c5-o6m7-8901-bcde-f12345678901",
-      "metrics": ["im2m3e4t5-r6i7-8901-bcde-f12345678901"],
-      "evidence": "Soil moisture readings showing 40% improvement; farmer surveys reporting increased yields during drought periods.",
-      "tags": ["farm-resilience", "east-africa", "water-retention", "agriculture"],
+      "initiative": "d7c3c714-5da3-50fb-bc97-5071f705b1f2",
+      "project": "843ccdf1-630c-5813-a975-a876054597d5",
+      "evidence": [
+        {
+          "description": "Soil moisture readings showing 40% improvement; farmer surveys reporting increased yields during drought periods."
+        }
+      ],
+      "tags": [
+        "farm-resilience",
+        "east-africa",
+        "water-retention",
+        "agriculture"
+      ],
       "created_at": "2026-01-12T09:00:00Z",
-      "updated_at": "2026-04-02T10:30:00Z"
+      "updated_at": "2026-04-02T10:30:00Z",
+      "extensions": {
+        "outcome": "eaa3d4e3-6400-506a-a7d3-c6525b3e4cef",
+        "metrics": [
+          "df6f929d-dfe8-53b1-bd78-06d7c47e1531"
+        ]
+      }
     },
     {
-      "id": "im3p4a5c6-t7i8-9012-cdef-123456789012",
+      "id": "d14d7190-b799-559e-bd18-981490b0dea5",
       "slug": "local-food-access-improved",
       "name": "Local Food Access Improved",
       "description": "Increased community access to locally-produced food through the regional food hub network, supporting food sovereignty and farmer livelihoods.",
       "type": "social",
-      "initiative": "i3n4i5t6-i7t8-9012-cdef-123456789012",
-      "project": "p3r4o5j6-e7c8-9012-cdef-123456789012",
-      "outcome": "o3u4t5c6-o7m8-9012-cdef-123456789012",
-      "metrics": ["im3m4e5t6-r7i8-9012-cdef-123456789012"],
-      "evidence": "Hub sales data showing 200% increase in local food transactions; community surveys reporting improved food security.",
-      "tags": ["food-access", "local-food", "food-sovereignty", "community"],
+      "initiative": "9555d4bd-f365-5cdb-bc8f-aa273fbc15b7",
+      "project": "c4a0a898-21af-5914-959e-8cd5b6b4f46e",
+      "evidence": [
+        {
+          "description": "Hub sales data showing 200% increase in local food transactions; community surveys reporting improved food security."
+        }
+      ],
+      "tags": [
+        "food-access",
+        "local-food",
+        "food-sovereignty",
+        "community"
+      ],
       "created_at": "2026-01-15T10:00:00Z",
-      "updated_at": "2026-04-03T11:00:00Z"
+      "updated_at": "2026-04-03T11:00:00Z",
+      "extensions": {
+        "outcome": "118cf7e1-fb54-5f33-853b-87e39c87c17f",
+        "metrics": [
+          "e47f7cab-ef67-582a-8725-37753a6e48eb"
+        ]
+      }
     },
     {
-      "id": "im4p5a6c7-t8i9-0123-def0-123456789012",
+      "id": "f6f485d0-f875-521e-85a5-0d8726a8b36e",
       "slug": "knowledge-sharing-facilitated",
       "name": "Global Knowledge Sharing Facilitated",
       "description": "Open-access atlas used by practitioners worldwide, facilitating knowledge transfer and replication of successful transformation strategies.",
-      "type": "knowledge",
-      "initiative": "i4n5i6t7-i8t9-0123-def0-123456789012",
-      "project": "p4r5o6j7-e8c9-0123-def0-123456789012",
-      "outcome": "o4u5t6c7-o8m9-0123-def0-123456789012",
-      "metrics": ["im4m5e6t7-r8i9-0123-def0-123456789012"],
-      "evidence": "Platform analytics showing 50,000+ users from 100+ countries; documented case of 10 communities implementing strategies from atlas.",
-      "tags": ["knowledge-sharing", "open-access", "global", "replication"],
+      "type": "cultural",
+      "initiative": "4c0cf0f8-5adc-5a6c-a8b1-7e6515a04481",
+      "project": "42143c2c-9fb6-5e61-8ed5-e6fb078022d3",
+      "evidence": [
+        {
+          "description": "Platform analytics showing 50,000+ users from 100+ countries; documented case of 10 communities implementing strategies from atlas."
+        }
+      ],
+      "tags": [
+        "knowledge-sharing",
+        "open-access",
+        "global",
+        "replication"
+      ],
       "created_at": "2026-01-18T11:00:00Z",
-      "updated_at": "2026-04-04T12:00:00Z"
+      "updated_at": "2026-04-04T12:00:00Z",
+      "extensions": {
+        "outcome": "e6c84269-a8d0-53be-a83f-72d7af35cc42",
+        "metrics": [
+          "44859a88-8751-5c99-88e3-e76bbf7de38b"
+        ],
+        "original_type": "knowledge"
+      }
     },
     {
-      "id": "im5p6a7c8-t9i0-1234-ef01-234567890123",
+      "id": "837ec237-d081-53d7-827f-a03d332296e6",
       "slug": "conflict-resolution-improved",
       "name": "Community Conflict Resolution Improved",
       "description": "Demonstrated improvement in community conflict resolution through restorative justice practices, reducing violence and strengthening social bonds.",
       "type": "social",
-      "initiative": "i5n6i7t8-i9t0-1234-ef01-234567890123",
-      "project": "p5r6o7j8-e9c0-1234-ef01-234567890123",
-      "outcome": "o5u6t7c8-o9m0-1234-ef01-234567890123",
-      "metrics": ["im5m6e7t8-r9i0-1234-ef01-234567890123"],
-      "evidence": "Community surveys showing 60% reduction in unresolved conflicts; facilitator reports documenting 500+ successful restorative processes.",
-      "tags": ["conflict-resolution", "restorative-justice", "community-healing", "social"],
+      "initiative": "2177cd27-e55a-5b9e-8888-07e0ab41b9ff",
+      "project": "fb2bda63-5cea-5cb5-b1ef-86d6a84c52de",
+      "evidence": [
+        {
+          "description": "Community surveys showing 60% reduction in unresolved conflicts; facilitator reports documenting 500+ successful restorative processes."
+        }
+      ],
+      "tags": [
+        "conflict-resolution",
+        "restorative-justice",
+        "community-healing",
+        "social"
+      ],
       "created_at": "2026-01-20T12:00:00Z",
-      "updated_at": "2026-04-05T13:00:00Z"
+      "updated_at": "2026-04-05T13:00:00Z",
+      "extensions": {
+        "outcome": "ad6c82e7-a43b-5050-992d-36830e036bb2",
+        "metrics": [
+          "73008aa7-c53c-5079-9a78-8e0d04ffc795"
+        ]
+      }
     },
     {
-      "id": "im6p7a8c9-t0i1-2345-f012-345678901234",
+      "id": "d6611352-85a8-5653-bd15-aacd69c77134",
       "slug": "capital-shift-fossil-fuels",
       "name": "Capital Shift from Fossil Fuels",
       "description": "Documented shift of investment capital away from fossil fuel companies toward regenerative alternatives through institutional divestment commitments.",
       "type": "economic",
-      "initiative": "i6n7i8t9-i0t1-2345-f012-345678901234",
-      "project": "p6r7o8j9-e0c1-2345-f012-345678901234",
-      "outcome": "o6u7t8c9-o0m1-2345-f012-345678901234",
-      "metrics": ["im6m7e8t9-r0i1-2345-f012-345678901234"],
-      "evidence": "Tracking of divestment commitments totaling $40+ billion; documented shifts in investment portfolios at 200+ institutions.",
-      "tags": ["divestment", "capital-shift", "fossil-fuel-free", "economic"],
+      "initiative": "0a3d41ea-a943-5b5c-9af3-dc4479f9d220",
+      "project": "d7ca63ee-7d05-5bda-b2b4-b830a2df6100",
+      "evidence": [
+        {
+          "description": "Tracking of divestment commitments totaling $40+ billion; documented shifts in investment portfolios at 200+ institutions."
+        }
+      ],
+      "tags": [
+        "divestment",
+        "capital-shift",
+        "fossil-fuel-free",
+        "economic"
+      ],
       "created_at": "2026-01-22T13:00:00Z",
-      "updated_at": "2026-04-06T14:00:00Z"
+      "updated_at": "2026-04-06T14:00:00Z",
+      "extensions": {
+        "outcome": "cab3c43d-ffb7-5716-9ca7-c2e94fe1b514",
+        "metrics": [
+          "83e97b66-b8e2-59d4-bf27-6b105874ccf5"
+        ]
+      }
     }
   ]
 }

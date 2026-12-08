@@ -922,6 +922,15 @@
       "source": "opendata:data/sources/systemic-change-stories.json"
     },
     {
+      "id": "2ef5aa73-ee56-5fc2-9344-e6cf5bddafc7",
+      "relationship_type": "uses",
+      "source_id": "e954b74c-b7c3-514d-bed8-b9232cee5d2b",
+      "source_type": "Story",
+      "target_id": "6453aac8-2f4b-588d-bbc2-463e6c2947da",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
       "id": "73519198-77dd-51a1-b1b7-82b30ceefd73",
       "relationship_type": "uses",
       "source_id": "8a80f76b-f9a9-5b04-b7c9-5087a0a93631",
@@ -1089,6 +1098,15 @@
       "source_id": "a8c7ebea-5fc1-5861-ab84-04ba342e9289",
       "source_type": "Story",
       "target_id": "1a8ccc76-c281-593b-85d8-67e943032eb6",
+      "target_type": "Pattern",
+      "source": "opendata:data/sources/systemic-change-stories.json"
+    },
+    {
+      "id": "caed9c0f-4726-516d-862e-a2f337b1ca32",
+      "relationship_type": "uses",
+      "source_id": "a8c7ebea-5fc1-5861-ab84-04ba342e9289",
+      "source_type": "Story",
+      "target_id": "6453aac8-2f4b-588d-bbc2-463e6c2947da",
       "target_type": "Pattern",
       "source": "opendata:data/sources/systemic-change-stories.json"
     },

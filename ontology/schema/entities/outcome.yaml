@@ -1,0 +1,232 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/outcome
+name: changemappers-entities-outcome
+title: Outcome entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Outcome:
+    is_a: Entity
+    description: A result or effect produced by an initiative, project, or change process.
+    class_uri: cm:Outcome
+    annotations:
+      category: result
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the outcome
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440028
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: increased-civic-participation
+        required: true
+      name:
+        description: Name of the outcome
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Increased Civic Participation
+        required: true
+      description:
+        description: Description of the outcome
+        pattern: ^[\s\S]{0,3000}$
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of outcome
+        range: OutcomeTypeEnum
+        examples:
+          - value: intended
+        required: true
+      status:
+        description: Status of the outcome
+        range: OutcomeStatusEnum
+        examples:
+          - value: achieved
+        required: true
+      category:
+        description: Category of outcome
+        range: OutcomeCategoryEnum
+        examples:
+          - value: behavioral
+      target_value:
+        description: Target value if quantifiable
+        range: float
+      actual_value:
+        description: Actual value achieved
+        range: float
+      unit:
+        description: Unit of measurement
+        range: string
+      baseline:
+        description: Baseline value
+        range: float
+      percentage_change:
+        description: Percentage change from baseline
+        range: float
+      target_date:
+        description: Target date for achievement
+        range: date
+      achieved_date:
+        description: Date achieved
+        range: date
+      initiative:
+        description: Related initiative
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      project:
+        description: Related project
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      activity:
+        description: Related activity
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      contributing_factors:
+        description: Factors contributing to the outcome
+        multivalued: true
+        range: string
+      barriers:
+        description: Barriers to achievement
+        multivalued: true
+        range: string
+      evidence:
+        description: Evidence of outcome
+        multivalued: true
+        inlined_as_list: true
+        range: OutcomeEvidence
+        inlined: true
+      indicators:
+        description: Indicators measuring this outcome
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      impacts:
+        description: Impacts resulting from this outcome
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_outcomes:
+        description: Related outcomes
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      beneficiaries:
+        description: Who benefits from this outcome
+        multivalued: true
+        range: string
+      locations:
+        description: Geographic areas affected
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains affected
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      theory_of_change_link:
+        description: Position in theory of change
+        range: string
+      initiative_id:
+        description: Related initiative
+        range: string
+      project_id:
+        description: Related project
+        range: string
+      impact_ids:
+        description: Associated impacts
+        multivalued: true
+        range: string
+      indicator_ids:
+        description: Indicators measuring this outcome
+        multivalued: true
+        range: string
+      beneficiary_ids:
+        description: Who benefits from this outcome
+        multivalued: true
+        range: string
+      date_achieved:
+        description: Date outcome was achieved
+        range: date
+  OutcomeEvidence:
+    attributes:
+      type:
+        description: Type
+        range: string
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      source:
+        description: Source
+        range: string
+        slot_uri: dct:source
+      date:
+        description: Date
+        range: date
+enums:
+  OutcomeTypeEnum:
+    permissible_values:
+      intended: {}
+      unintended: {}
+      short_term: {}
+      medium_term: {}
+      long_term: {}
+      direct: {}
+      indirect: {}
+  OutcomeStatusEnum:
+    permissible_values:
+      expected: {}
+      in_progress: {}
+      achieved: {}
+      partially_achieved: {}
+      not_achieved: {}
+  OutcomeCategoryEnum:
+    permissible_values:
+      behavioral: {}
+      attitudinal: {}
+      structural: {}
+      policy: {}
+      capacity: {}
+      knowledge: {}
+      relationship: {}
+      economic: {}
+      environmental: {}
+      social: {}

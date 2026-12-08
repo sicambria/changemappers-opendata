@@ -1,0 +1,244 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/metamodel
+name: changemappers-entities-metamodel
+title: Metamodel entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Metamodel:
+    is_a: Entity
+    description: A model that describes and structures other models, providing a framework for understanding change
+      processes at a meta level.
+    class_uri: cm:Metamodel
+    annotations:
+      category: knowledge
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the metamodel
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440011
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: social-ecological-systems
+        required: true
+      name:
+        description: Name of the metamodel
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Social-Ecological Systems Framework
+        required: true
+      description:
+        description: Description of the metamodel
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: A framework for analyzing the interactions between social and ecological systems.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of metamodel
+        range: MetamodelTypeEnum
+        examples:
+          - value: analytical
+        required: true
+      author:
+        description: Original author(s)
+        range: string
+      version:
+        description: Version number
+        range: string
+        pattern: ^\d+\.\d+(\.\d+)?$
+        examples:
+          - value: '2.1'
+      core_concepts:
+        description: Core concepts defined by the metamodel
+        multivalued: true
+        inlined_as_list: true
+        range: MetamodelCoreConcept
+        inlined: true
+      relationships:
+        description: Relationships between concepts
+        multivalued: true
+        inlined_as_list: true
+        range: MetamodelRelationship
+        inlined: true
+      constraints:
+        description: Constraints and rules
+        multivalued: true
+        inlined_as_list: true
+        range: MetamodelConstraint
+        inlined: true
+      variables:
+        description: Variables defined by the metamodel
+        multivalued: true
+        inlined_as_list: true
+        range: MetamodelVariable
+        inlined: true
+      related_metamodels:
+        description: Related metamodels
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      frameworks:
+        description: Frameworks implementing this metamodel
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      methodologies:
+        description: Methodologies based on this metamodel
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      applications:
+        description: Applications and use cases
+        multivalued: true
+        range: string
+      domains:
+        description: Domains where applicable
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      key_references:
+        description: Key references
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      components:
+        description: Key components of the metamodel
+        multivalued: true
+        range: string
+      principles:
+        description: Core principles
+        multivalued: true
+        range: string
+      framework_ids:
+        description: Frameworks derived from this metamodel
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      origin:
+        description: Origin or creator
+        range: string
+      limitations:
+        description: Known limitations
+        multivalued: true
+        range: string
+      related_metamodel_ids:
+        description: Related metamodels
+        multivalued: true
+        range: string
+  MetamodelCoreConcept:
+    attributes:
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      definition:
+        description: Definition
+        range: string
+        required: true
+      examples:
+        description: Examples
+        multivalued: true
+        range: string
+  MetamodelRelationship:
+    attributes:
+      from:
+        description: From
+        range: string
+        required: true
+      to:
+        description: To
+        range: string
+        required: true
+      type:
+        description: Type
+        range: string
+        required: true
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+  MetamodelConstraint:
+    attributes:
+      name:
+        description: Name
+        range: string
+        slot_uri: sdo:name
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      rule:
+        description: Rule
+        range: string
+  MetamodelVariable:
+    attributes:
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      type:
+        description: Type
+        range: string
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      unit:
+        description: Unit
+        range: string
+      possible_values:
+        description: Possible values
+        multivalued: true
+        range: string
+enums:
+  MetamodelTypeEnum:
+    permissible_values:
+      theoretical: {}
+      analytical: {}
+      process: {}
+      evaluative: {}
+      strategic: {}
+      systems: {}

@@ -20,20 +20,26 @@ Usage:
 """
 
 import argparse
+import hashlib
 import json
 import re
 import sys
 import uuid
 from pathlib import Path
 
+import rdf_export
+
 ROOT = Path(__file__).resolve().parent.parent
 UPSTREAM = ROOT / "data" / "upstream" / "changemappers"
 SOURCES = ROOT / "data" / "sources"
 ENTITIES = ROOT / "data" / "entities"
 RELATIONSHIPS = ROOT / "data" / "relationships"
-SCHEMA_BASE = "https://changemappers.org/schemas/entities/"
+SCHEMA_BASE = "https://w3id.org/changemappers/schemas/entities/"
+CONTEXT = "https://w3id.org/changemappers/ontology/context.jsonld"
 
 MANIFEST = json.loads((UPSTREAM / "MANIFEST.json").read_text(encoding="utf-8"))
+ONTOLOGY_VERSION = re.search(r"^version: (\S+)", (ROOT / "ontology" / "schema" / "changemappers.yaml")
+                             .read_text(encoding="utf-8"), re.M).group(1)
 TAXONOMY = json.loads((UPSTREAM / "rdg-taxonomy.json").read_text(encoding="utf-8"))
 RDG_DOMAIN = {g["id"]: g["domain_id"] for g in TAXONOMY["goals"]}
 DOMAIN_TO_CAUSE_TYPE = {"D1": "social", "D2": "environmental", "D3": "economic", "D4": "political", "D5": "systemic"}
@@ -103,7 +109,7 @@ def build_causes():
     out = []
     for r in rows:
         domain = r.get("domainId") or RDG_DOMAIN.get(r.get("primaryRdgId"))
-        rec = base("cause", r["slug"], r["slug"], r["title"], r["description"], src, ts)
+        rec = base("cause", r["slug"], r["slug"], r["title"], r["description"], src, ts, r["slug"])
         rec.update({
             "type": DOMAIN_TO_CAUSE_TYPE.get(domain, "systemic"),
             "category": r.get("taxonomyKind"),
@@ -134,9 +140,9 @@ def build_frameworks():
 def build_traditions():
     rows, src, ts = upstream("traditions.json")
     out = []
-    for r in rows:
+    for row, r in enumerate(rows, 1):
         slug = slugify(r["name"])
-        rec = base("tradition", slug, slug, r["name"], r.get("desc"), src, ts)
+        rec = base("tradition", slug, slug, r["name"], r.get("desc"), src, ts, row)
         rec.update({"type": snake(r["type"]), "origin": r.get("region")})
         rec.update(ext(r, ["details"]))
         out.append({k: v for k, v in rec.items() if v is not None})
@@ -209,7 +215,7 @@ def build_stories():
         rec = base("story", slug, slug, r["title"], r.get("problem"), src, ts, r["id"])
         rec["title"] = rec.pop("name")
         rec.update({"type": "case_study", "summary": rec.pop("description"), "content": r.get("story", ""),
-                    "location": r.get("location"), "outcomes": [r["result"]] if r.get("result") else []})
+                    "location": r.get("location"), "result": r.get("result")})
         rec.update(ext(r, ["country", "patternsUsed"]))
         out.append({k: v for k, v in rec.items() if v is not None})
     return out
@@ -230,9 +236,9 @@ def build_tools():
 def build_initiatives():
     data, src, ts = upstream("initiatives.json")
     out = []
-    for r in data["initiatives"]:
+    for row, r in enumerate(data["initiatives"], 1):
         slug = slugify(r["name"])
-        rec = base("initiative", slug, slug, r["name"], r.get("description"), src, ts)
+        rec = base("initiative", slug, slug, r["name"], r.get("description"), src, ts, row)
         rec.update({"category": snake(r["type"]), "tags": r.get("tags", [])})
         rec.update(ext(r, ["region", "city"]))
         out.append(rec)
@@ -242,10 +248,10 @@ def build_initiatives():
 def build_events():
     data, src, ts = upstream("initiatives.json")
     out = []
-    for r in data["events"]:
+    for row, r in enumerate(data["events"], 1):
         slug = slugify(r["name"])
         start, end = parse_event_dates(r["date"])
-        rec = base("event", slug, slug, r["name"], r.get("topic"), src, ts)
+        rec = base("event", slug, slug, r["name"], r.get("topic"), src, ts, row)
         rec.update({"type": "gathering", "location": r.get("location")})
         if start:
             rec["start_date"] = start
@@ -277,12 +283,53 @@ def dedupe_slugs(records: list) -> list:
     return records
 
 
+# (entity file, upstream file, extract rows, row id field or None for row number, {source field: record field}, locales)
+TRANSLATED = [
+    ("causes", "causes.json", lambda d: d, "slug", {"title": "name", "description": "description",
+                                                   "problems": "problems", "solutions": "solutions"}, ("es", "hu")),
+    ("frameworks", "metamodels.json", lambda d: d, "id", {"name": "name", "coreMechanism": "description"}, ("es", "hu")),
+    ("traditions", "traditions.json", lambda d: d, None, {"name": "name", "desc": "description"}, ("es", "hu")),
+    ("programs", "learning-programs.json", lambda d: d, "id", {"title": "name", "description": "description"}, ("es", "hu")),
+    ("skills", "regenerative-skills.json", lambda d: [r for q in d["skillsDatabase"].values() for h in q.values() for r in h],
+     "id", {"text": "name", "domain": "sub_category"}, ("es", "hu")),
+    ("patterns", "grassroots-change-patterns.json", lambda d: d, "id", {"name": "name", "definition": "description",
+                                                                        "mechanism": "solution_statement"}, ("es", "hu")),
+    ("patterns", "power-patterns.json", lambda d: d, "id", {"name": "name", "essence": "description",
+                                                            "tension": "problem_statement"}, ("es", "hu")),
+    # The Hungarian initiatives file is a different catalog, not a translation, so only Spanish is aligned.
+    ("initiatives", "initiatives.json", lambda d: d["initiatives"], None, {"name": "name", "description": "description"}, ("es",)),
+    ("events", "initiatives.json", lambda d: d["events"], None, {"name": "name", "topic": "description"}, ("es",)),
+    ("practices", "practice-cards.json", lambda d: d["cards"], "id", {"title": "name", "invitation": "description"}, ("es", "hu")),
+]
+
+
+def add_translations(name: str, records: list) -> None:
+    """Attach `translations` ({lang: {field: value}}) from the mirrored es/hu files, matched by source id or row."""
+    for entity_file, upstream_file, extract, id_field, fields, locales in TRANSLATED:
+        if entity_file != name:
+            continue
+        src = f"changemappers:{MANIFEST['files']['en/' + upstream_file]['upstream_path']}"
+        by_key = {r["source_record_id"]: r for r in records if r["source"] == src}
+        for lang in locales:
+            rows = extract(load(UPSTREAM / lang / upstream_file))
+            for row, r in enumerate(rows, 1):
+                rec = by_key.get(str(r[id_field] if id_field else row))
+                vals = {f: r[k] for k, f in fields.items() if r.get(k) not in (None, "", [])}
+                if rec is not None and vals:
+                    rec.setdefault("translations", {})[lang] = vals
+
+
+# Story references whose name is a variant of a catalog tactic's name (reviewed by hand).
+TACTIC_ALIASES = {"invisible-silent-theater": "invisible-theater"}
+
+
 def build_story_pattern_links(stories: list, patterns: list) -> list:
     """story --uses--> pattern, from the '#19 (Name)' references in systemic-change-stories.
 
-    A reference is linked only when the cited number and name agree (share a word), or when the name alone
-    identifies a tactic. References that fail both are skipped: the source cites a number whose tactic has
-    a different name, so the intended target is ambiguous.
+    A reference is linked when the cited number and name agree (share a word), or when the name alone, or
+    its alias in TACTIC_ALIASES, identifies a tactic. The remaining references cite tactics that are not in
+    the catalog (for example #140-#142), so they are skipped rather than guessed; see
+    docs/ONTOLOGY_REVIEW.md, section 3.7.
     """
     tactics = [p for p in patterns if p["type"] == "tactic"]
     by_num = {p["source_record_id"]: p for p in tactics}
@@ -293,12 +340,27 @@ def build_story_pattern_links(stories: list, patterns: list) -> list:
         for num, name in re.findall(r"#(\d+) \(([^)]*)\)", s.get("extensions", {}).get("patternsUsed", "")):
             p = by_num.get(num)
             if not (p and words(name) & words(p["name"])):
-                p = by_name.get(slugify(name))
+                p = by_name.get(TACTIC_ALIASES.get(slugify(name), slugify(name)))
             if p:
                 links.append({"id": uid(f"uses-{s['id']}-{p['id']}"), "relationship_type": "uses",
                               "source_id": s["id"], "source_type": "Story",
                               "target_id": p["id"], "target_type": "Pattern", "source": s["source"]})
     return list({l["id"]: l for l in links}.values())
+
+
+def build_pattern_matches(patterns: list) -> list:
+    """pattern --relates_to--> pattern where two source datasets describe the same practice under one name."""
+    by_name = {}
+    for p in patterns:
+        by_name.setdefault(p["name"].lower(), []).append(p)
+    links = []
+    for group in by_name.values():
+        for a, b in zip(group, group[1:]):
+            links.append({"id": uid(f"relates_to-{a['id']}-{b['id']}"), "relationship_type": "relates_to",
+                          "source_id": a["id"], "source_type": "Pattern", "target_id": b["id"], "target_type": "Pattern",
+                          "relationship_nature": "analogous",
+                          "source": "opendata:scripts/build_entities.py (exact name match)"})
+    return links
 
 
 BUILDERS = {
@@ -324,8 +386,10 @@ def outputs() -> dict:
     files, built = {}, {}
     for name, (entity, builder) in BUILDERS.items():
         records = builder()
+        add_translations(name, records)
         built[name] = records
         files[ENTITIES / f"{name}.json"] = render({
+            "@context": [CONTEXT, {"records": "@graph", "dataset_info": None}],
             "dataset_info": {
                 "entity_type": entity,
                 "schema": f"{SCHEMA_BASE}{entity}.schema.json",
@@ -344,8 +408,66 @@ def outputs() -> dict:
         "generated_by": "scripts/build_entities.py",
         "records": links,
     })
+    files[RELATIONSHIPS / "relates_to.json"] = render({
+        "relationship_type": "relates_to",
+        "description": "Pattern relates to pattern: the same practice appears, by exact name, in two source datasets.",
+        "generated_by": "scripts/build_entities.py",
+        "records": build_pattern_matches(built["patterns"]),
+    })
+    graph = rdf_export.Graph()
+    for path, text in files.items():
+        data = json.loads(text)
+        if "dataset_info" in data:
+            rdf_export.add_records(graph, data["records"], data["dataset_info"]["entity_type"].capitalize())
+        else:
+            cls = "".join(w.capitalize() for w in data["relationship_type"].split("_"))
+            rdf_export.add_relationships(graph, data["records"], cls)
+    files[ROOT / "data" / "rdf" / "changemappers.nt"] = rdf_export.ntriples(graph)
     files[ROOT / "catalog" / "datasets.jsonld"] = catalog(dict(files))
+    files[ROOT / "datapackage.json"] = datapackage(dict(files))
     return files
+
+
+def datapackage(files: dict) -> str:
+    """Frictionless Data Package (v2) listing the same datasets as the DCAT catalog."""
+    def resource(rel: str, raw: bytes, **extra) -> dict:
+        media = "application/n-triples" if rel.endswith(".nt") else "application/json"
+        name = re.sub(r"[^a-z0-9._-]+", "-", rel.lower().removeprefix("data/").rsplit(".", 1)[0])
+        return {"name": name, "path": rel, "format": rel.rsplit(".", 1)[1], "mediatype": media,
+                "encoding": "utf-8", "bytes": len(raw), "hash": "sha256:" + hashlib.sha256(raw).hexdigest(), **extra}
+    resources = []
+    for path, text in sorted(files.items()):
+        rel = str(path.relative_to(ROOT))
+        if rel.startswith("catalog/"):
+            continue
+        extra = {}
+        if path.suffix == ".json":
+            data = json.loads(text)
+            info = data.get("dataset_info")
+            stem = info["schema"].rsplit("/", 1)[1] if info else f"{data['relationship_type']}.schema.json"
+            folder = "entities" if info else "relationships"
+            extra = {"title": f"{info['entity_type'].capitalize()} entities" if info
+                     else f"'{data['relationship_type']}' relationships", "jsonSchema": f"schemas/{folder}/{stem}"}
+        else:
+            extra = {"title": "Knowledge graph (RDF)"}
+        resources.append(resource(rel, text.encode("utf-8"), **extra))
+    for rel, meta in sorted(MANIFEST["files"].items()):
+        path = f"data/upstream/changemappers/{rel}"
+        resources.append(resource(path, (ROOT / path).read_bytes(), title=f"{rel} (upstream mirror)"))
+    return render({
+        "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+        "name": "changemappers-opendata",
+        "title": "Changemappers Open Data",
+        "description": "Entities, relationships and an RDF knowledge graph for mapping systemic change, with the "
+                       "upstream Changemappers content they are built from. The DCAT catalog in "
+                       "catalog/datasets.jsonld describes the same datasets.",
+        "homepage": "https://github.com/sicambria/changemappers-opendata",
+        "version": ONTOLOGY_VERSION,
+        "licenses": [{"name": "CC-BY-SA-4.0", "path": "https://creativecommons.org/licenses/by-sa/4.0/",
+                      "title": "Creative Commons Attribution-ShareAlike 4.0"}],
+        "keywords": ["systemic change", "regeneration", "ontology", "linked data"],
+        "resources": resources,
+    })
 
 
 UPSTREAM_KIND = {
@@ -359,9 +481,19 @@ def catalog(files: dict) -> str:
     """DCAT catalog of every published dataset: derived entity/relationship files and the upstream mirror."""
     datasets = []
     for path, text in files.items():
+        rel = str(path.relative_to(ROOT))
+        if path.suffix == ".nt":
+            datasets.append({
+                "@id": rel, "@type": "dcat:Dataset", "dct:title": "Knowledge graph (RDF)",
+                "dct:description": "All entities and relationships as N-Triples, typed with the Changemappers ontology.",
+                "dct:conformsTo": {"@id": "https://w3id.org/changemappers/schema"},
+                "prov:wasGeneratedBy": "scripts/build_entities.py",
+                "dcat:distribution": {"@type": "dcat:Distribution", "dcat:downloadURL": {"@id": RAW_BASE + rel},
+                                      "dcat:mediaType": "application/n-triples"},
+            })
+            continue
         data = json.loads(text)
         info = data.get("dataset_info", {})
-        rel = str(path.relative_to(ROOT))
         title = f"{info['entity_type'].capitalize()} entities" if info else f"'{data['relationship_type']}' relationships"
         datasets.append({
             "@id": rel, "@type": "dcat:Dataset", "dct:title": title,

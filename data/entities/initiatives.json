@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "initiative",
-    "schema": "https://changemappers.org/schemas/entities/initiative.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/initiative.schema.json",
     "sources": [
       "changemappers:docs/data/en/initiatives.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 62,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -19,6 +26,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "1",
       "category": "permaculture",
       "tags": [
         "urban garden",
@@ -28,6 +36,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Círculo MAPER Budapest y Alrededores",
+          "description": "Permacultura urbana, diseño intensivo de huertos pequeños, integración de huertos comunitarios."
+        }
       }
     },
     {
@@ -38,6 +52,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "2",
       "category": "permaculture",
       "tags": [
         "water management",
@@ -46,6 +61,12 @@
       ],
       "extensions": {
         "region": "Baranya, Somogy, Tolna"
+      },
+      "translations": {
+        "es": {
+          "name": "Círculo MAPER Transdanubia del Sur",
+          "description": "Retención de agua en colinas, establecimiento de bosques de alimentos, sinergias de ecoaldeas."
+        }
       }
     },
     {
@@ -56,6 +77,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "3",
       "category": "permaculture",
       "tags": [
         "sand ridge",
@@ -65,6 +87,12 @@
       "extensions": {
         "region": "Bács-Kiskun, Csongrád-Csanád",
         "city": "Pusztaszer"
+      },
+      "translations": {
+        "es": {
+          "name": "Círculo MAPER Gran Llanura (Interfluvio Danubio-Tisza)",
+          "description": "Agricultura en arenas movedizas, asociaciones de plantas tolerantes a la sequía, rehabilitación del mundo rural."
+        }
       }
     },
     {
@@ -75,6 +103,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "4",
       "category": "permaculture",
       "tags": [
         "social integration",
@@ -83,6 +112,12 @@
       "extensions": {
         "region": "Borsod-Abaúj-Zemplén, Heves, Nógrád",
         "city": "Gömörszőlős"
+      },
+      "translations": {
+        "es": {
+          "name": "Círculo MAPER Norte de Hungría",
+          "description": "Permacultura de montaña, gestión de zonas en pendiente, inclusión social a través de los huertos."
+        }
       }
     },
     {
@@ -93,6 +128,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "5",
       "category": "permaculture",
       "tags": [
         "landrace",
@@ -101,6 +137,12 @@
       "extensions": {
         "region": "Vas, Zala, Győr-Moson-Sopron",
         "city": "Őrség"
+      },
+      "translations": {
+        "es": {
+          "name": "Círculo MAPER Transdanubia del Oeste",
+          "description": "Fusión de la agricultura campesina tradicional con la permacultura, relaciones transfronterizas."
+        }
       }
     },
     {
@@ -111,6 +153,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "6",
       "category": "csa",
       "tags": [
         "vegetables",
@@ -120,6 +163,12 @@
       "extensions": {
         "region": "Borsod-Abaúj-Zemplén",
         "city": "Aszaló"
+      },
+      "translations": {
+        "es": {
+          "name": "Csendüllő Jardín de Vida",
+          "description": "Servicio compacto: verduras + brotes + experiencia comunitaria. Entrega residuo cero."
+        }
       }
     },
     {
@@ -130,6 +179,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "7",
       "category": "csa",
       "tags": [
         "tomato",
@@ -138,6 +188,12 @@
       "extensions": {
         "region": "Jász-Nagykun-Szolnok",
         "city": "Jánoshida"
+      },
+      "translations": {
+        "es": {
+          "name": "Huerto Orgánico de Jászság",
+          "description": "Historia de éxito de un trabajador industrial convertido en agricultor. Especialidades de tomate, hierbas."
+        }
       }
     },
     {
@@ -148,6 +204,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "8",
       "category": "csa",
       "tags": [
         "bio-intensive",
@@ -157,6 +214,12 @@
       "extensions": {
         "region": "Fejér",
         "city": "Lovasberény"
+      },
+      "translations": {
+        "es": {
+          "name": "Yo Cultivo un Huerto",
+          "description": "Métodos bio-intensivos, plantas exóticas (litchi, okra), productos procesados de invierno."
+        }
       }
     },
     {
@@ -167,6 +230,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "9",
       "category": "csa",
       "tags": [
         "herbs",
@@ -175,6 +239,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Fót"
+      },
+      "translations": {
+        "es": {
+          "name": "Eco-Huerto Panorama",
+          "description": "Magnífica vista, rutas de hierbas en áreas protegidas, cultivo de okra."
+        }
       }
     },
     {
@@ -185,6 +255,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "10",
       "category": "csa",
       "tags": [
         "no-till",
@@ -194,6 +265,12 @@
       "extensions": {
         "region": "Baranya",
         "city": "Mozsgó"
+      },
+      "translations": {
+        "es": {
+          "name": "Huerto Sun-braid",
+          "description": "Suelo sin labranza (sin rotación), especialidades asiáticas (espinaca de agua), aceites esenciales."
+        }
       }
     },
     {
@@ -204,6 +281,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "11",
       "category": "csa",
       "tags": [
         "landrace",
@@ -213,6 +291,12 @@
       "extensions": {
         "region": "Nógrád",
         "city": "Terény"
+      },
+      "translations": {
+        "es": {
+          "name": "MagosVölgy",
+          "description": "Investigación de tomates, preservación de variedades locales, programas de voluntariado."
+        }
       }
     },
     {
@@ -223,6 +307,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "12",
       "category": "csa",
       "tags": [
         "animal husbandry",
@@ -232,6 +317,12 @@
       "extensions": {
         "region": "Hajdú-Bihar",
         "city": "Polgár"
+      },
+      "translations": {
+        "es": {
+          "name": "Táncoskert",
+          "description": "Ganadería regenerativa (ganado gris, mangalica), programa de 'Leasing de pollos'."
+        }
       }
     },
     {
@@ -242,6 +333,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "13",
       "category": "csa",
       "tags": [
         "asparagus",
@@ -250,6 +342,12 @@
       "extensions": {
         "region": "Csongrád-Csanád",
         "city": "Pusztaszer"
+      },
+      "translations": {
+        "es": {
+          "name": "Amapola Orgánica",
+          "description": "Agricultura de arena, cultivo de espárragos, comunidad de recogida en Szeged."
+        }
       }
     },
     {
@@ -260,6 +358,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "14",
       "category": "csa",
       "tags": [
         "education",
@@ -269,6 +368,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Zsámbék"
+      },
+      "translations": {
+        "es": {
+          "name": "Eco-Huerto Kisdomb",
+          "description": "Granja familiar de estilo Waldorf, fuerte enfoque educativo."
+        }
       }
     },
     {
@@ -279,6 +384,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "15",
       "category": "csa",
       "tags": [
         "social employment",
@@ -288,6 +394,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Kóspallag"
+      },
+      "translations": {
+        "es": {
+          "name": "Huerto Orgánico Pallagvölgyi",
+          "description": "Cooperación municipal, empleo social, programa de huerto para jardín de infancia."
+        }
       }
     },
     {
@@ -298,6 +410,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "16",
       "category": "basket_community",
       "tags": [
         "food",
@@ -306,6 +419,12 @@
       "extensions": {
         "region": "Vas",
         "city": "Szombathely"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta Verde de Vas",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -316,6 +435,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "17",
       "category": "basket_community",
       "tags": [
         "food",
@@ -324,6 +444,12 @@
       "extensions": {
         "region": "Zala",
         "city": "Zalaegerszeg"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Göcsej",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -334,6 +460,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "18",
       "category": "basket_community",
       "tags": [
         "food",
@@ -342,6 +469,12 @@
       "extensions": {
         "region": "Veszprém",
         "city": "Pápa"
+      },
+      "translations": {
+        "es": {
+          "name": "Despensa de Pápa",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -352,6 +485,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "19",
       "category": "basket_community",
       "tags": [
         "food",
@@ -360,6 +494,12 @@
       "extensions": {
         "region": "Fejér",
         "city": "Csákvár"
+      },
+      "translations": {
+        "es": {
+          "name": "Despensa de Vértes",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -370,6 +510,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "20",
       "category": "basket_community",
       "tags": [
         "food",
@@ -378,6 +519,12 @@
       "extensions": {
         "region": "Komárom-Esztergom",
         "city": "Tata"
+      },
+      "translations": {
+        "es": {
+          "name": "Comunidad de compras Forrás",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -388,6 +535,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "21",
       "category": "basket_community",
       "tags": [
         "food",
@@ -396,6 +544,12 @@
       "extensions": {
         "region": "Komárom-Esztergom",
         "city": "Szomód"
+      },
+      "translations": {
+        "es": {
+          "name": "Bolsa de Gerecse",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -406,6 +560,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "22",
       "category": "basket_community",
       "tags": [
         "food",
@@ -414,6 +569,12 @@
       "extensions": {
         "region": "Baranya",
         "city": "Pécs"
+      },
+      "translations": {
+        "es": {
+          "name": "Comunidad de Cesta de Pécs",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -424,6 +585,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "23",
       "category": "basket_community",
       "tags": [
         "food",
@@ -432,6 +594,12 @@
       "extensions": {
         "region": "Baranya",
         "city": "Mohács"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Mohács",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -442,6 +610,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "24",
       "category": "basket_community",
       "tags": [
         "food",
@@ -450,6 +619,12 @@
       "extensions": {
         "region": "Somogy",
         "city": "Kaposvár"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Somogy",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -460,6 +635,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "25",
       "category": "basket_community",
       "tags": [
         "food",
@@ -468,6 +644,12 @@
       "extensions": {
         "region": "Tolna",
         "city": "Szekszárd"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Szekszárd",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -478,6 +660,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "26",
       "category": "basket_community",
       "tags": [
         "food",
@@ -486,6 +669,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Gödöllő"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Dombvidék",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -496,6 +685,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "27",
       "category": "basket_community",
       "tags": [
         "food",
@@ -504,6 +694,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Comunidad Szatyor (Bolsa)",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -514,6 +710,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "28",
       "category": "basket_community",
       "tags": [
         "food",
@@ -522,6 +719,12 @@
       "extensions": {
         "region": "Komárom-Esztergom",
         "city": "Esztergom"
+      },
+      "translations": {
+        "es": {
+          "name": "Pequeña Cesta",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -532,6 +735,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "29",
       "category": "basket_community",
       "tags": [
         "food",
@@ -540,6 +744,12 @@
       "extensions": {
         "region": "Jász-Nagykun-Szolnok",
         "city": "Szolnok"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Szolnok",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -550,6 +760,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "30",
       "category": "basket_community",
       "tags": [
         "food",
@@ -558,6 +769,12 @@
       "extensions": {
         "region": "Bács-Kiskun",
         "city": "Kecskemét"
+      },
+      "translations": {
+        "es": {
+          "name": "Bolsa de Kecskemét",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -568,6 +785,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "31",
       "category": "basket_community",
       "tags": [
         "food",
@@ -576,6 +794,12 @@
       "extensions": {
         "region": "Borsod-Abaúj-Zemplén",
         "city": "Miskolc"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta Verde de Miskolc",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -586,6 +810,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "32",
       "category": "basket_community",
       "tags": [
         "food",
@@ -594,6 +819,12 @@
       "extensions": {
         "region": "Hajdú-Bihar",
         "city": "Debrecen"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Debrecen",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -604,6 +835,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "33",
       "category": "basket_community",
       "tags": [
         "food",
@@ -612,6 +844,12 @@
       "extensions": {
         "region": "Szabolcs-Szatmár-Bereg",
         "city": "Nyíregyháza"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Nyíregyháza",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -622,6 +860,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "34",
       "category": "basket_community",
       "tags": [
         "food",
@@ -630,6 +869,12 @@
       "extensions": {
         "region": "Békés",
         "city": "Békéscsaba"
+      },
+      "translations": {
+        "es": {
+          "name": "Cesta de Körös",
+          "description": "Comunidad de compras local (SFSC)."
+        }
       }
     },
     {
@@ -640,6 +885,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "35",
       "category": "ecovillage",
       "tags": [
         "wool",
@@ -649,6 +895,12 @@
       "extensions": {
         "region": "Borsod-Abaúj-Zemplén",
         "city": "Gömörszőlős"
+      },
+      "translations": {
+        "es": {
+          "name": "Gömörszőlős",
+          "description": "Asentamiento modelo del programa 'Aldea Sostenible', sede de la Fundación Instituto para el Desarrollo Sostenible."
+        }
       }
     },
     {
@@ -659,6 +911,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "36",
       "category": "ecovillage",
       "tags": [
         "seeds",
@@ -668,6 +921,12 @@
       "extensions": {
         "region": "Tolna",
         "city": "Nagyszékely"
+      },
+      "translations": {
+        "es": {
+          "name": "Nagyszékely",
+          "description": "Conservación de semillas locales, fruticultura comunitaria, integración de familias recién llegadas ('gyüttment')."
+        }
       }
     },
     {
@@ -678,6 +937,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "37",
       "category": "ecovillage",
       "tags": [
         "energy",
@@ -687,6 +947,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Galgahévíz"
+      },
+      "translations": {
+        "es": {
+          "name": "Galgahévíz",
+          "description": "Ecoaldea orientada a la tecnología, independencia energética, utilización de biogás."
+        }
       }
     },
     {
@@ -697,6 +963,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "38",
       "category": "social_justice",
       "tags": [
         "lgbtqi",
@@ -706,6 +973,12 @@
       "extensions": {
         "region": "National",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Sociedad Háttér",
+          "description": "Derechos LGBTQI, asesoría jurídica, servicio de línea de ayuda, defensa de políticas."
+        }
       }
     },
     {
@@ -716,6 +989,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "39",
       "category": "social_justice",
       "tags": [
         "autism",
@@ -725,6 +999,12 @@
       "extensions": {
         "region": "National",
         "city": "National network"
+      },
+      "translations": {
+        "es": {
+          "name": "Federación Nacional de Autistas (AOSZ)",
+          "description": "Defensa de las personas que viven con autismo, apoyo familiar, formación en sensibilidad."
+        }
       }
     },
     {
@@ -735,6 +1015,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "40",
       "category": "social_justice",
       "tags": [
         "disability",
@@ -743,6 +1024,12 @@
       "extensions": {
         "region": "National",
         "city": "County organizations"
+      },
+      "translations": {
+        "es": {
+          "name": "ÉFOÉSZ",
+          "description": "Apoyo a personas con discapacidad intelectual, ayuda a la autodefensa."
+        }
       }
     },
     {
@@ -753,6 +1040,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "41",
       "category": "social_justice",
       "tags": [
         "women",
@@ -762,6 +1050,12 @@
       "extensions": {
         "region": "National",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Lobby de Mujeres Húngaras",
+          "description": "Derechos de las mujeres, igualdad de género, no violencia."
+        }
       }
     },
     {
@@ -772,6 +1066,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "42",
       "category": "social_justice",
       "tags": [
         "deep poverty",
@@ -781,6 +1076,12 @@
       "extensions": {
         "region": "Hajdú-Bihar",
         "city": "Berettyóújfalu, Told"
+      },
+      "translations": {
+        "es": {
+          "name": "Fundación Igazgyöngy",
+          "description": "Lucha contra la pobreza extrema, educación artística, desarrollo comunitario."
+        }
       }
     },
     {
@@ -791,6 +1092,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "43",
       "category": "social_justice",
       "tags": [
         "roma",
@@ -800,6 +1102,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Bag, Dány"
+      },
+      "translations": {
+        "es": {
+          "name": "Asociación de Beneficio Público BAGázs",
+          "description": "Integración gitana, rehabilitación de barrios marginales, programa de mentoría."
+        }
       }
     },
     {
@@ -810,6 +1118,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "44",
       "category": "social_justice",
       "tags": [
         "refugee",
@@ -819,6 +1128,12 @@
       "extensions": {
         "region": "National",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Asociación Menedék",
+          "description": "Integración social de migrantes y refugiados, asistencia jurídica."
+        }
       }
     },
     {
@@ -829,6 +1144,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "45",
       "category": "social_justice",
       "tags": [
         "child protection",
@@ -837,6 +1153,12 @@
       "extensions": {
         "region": "National",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Fundación Blue Line para la Crisis Infantil",
+          "description": "Protección infantil, línea de ayuda 116-111, prevención."
+        }
       }
     },
     {
@@ -847,6 +1169,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "46",
       "category": "social_justice",
       "tags": [
         "roma",
@@ -856,6 +1179,12 @@
       "extensions": {
         "region": "National",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Asociación Llama Gitana",
+          "description": "Preservación de la cultura gitana, defensa de sus intereses."
+        }
       }
     },
     {
@@ -866,6 +1195,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "47",
       "category": "animal_protection",
       "tags": [
         "shelter",
@@ -875,6 +1205,12 @@
       "extensions": {
         "region": "Baranya",
         "city": "Pécs"
+      },
+      "translations": {
+        "es": {
+          "name": "Asociación Misina de Protección de la Naturaleza y los Animales",
+          "description": "Operación de un refugio y centro de formación."
+        }
       }
     },
     {
@@ -885,6 +1221,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "48",
       "category": "animal_protection",
       "tags": [
         "shelter",
@@ -893,6 +1230,12 @@
       "extensions": {
         "region": "Baranya",
         "city": "Siklós"
+      },
+      "translations": {
+        "es": {
+          "name": "Asociación de Protección Animal Tenkesalja",
+          "description": "Operación de un refugio de área pequeña."
+        }
       }
     },
     {
@@ -903,6 +1246,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "49",
       "category": "animal_protection",
       "tags": [
         "shelter",
@@ -911,6 +1255,12 @@
       "extensions": {
         "region": "Bács-Kiskun",
         "city": "Kecskemét"
+      },
+      "translations": {
+        "es": {
+          "name": "Mentsvár para Animales",
+          "description": "Refugio de animales y educación preventiva."
+        }
       }
     },
     {
@@ -921,6 +1271,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "50",
       "category": "animal_protection",
       "tags": [
         "shelter",
@@ -929,6 +1280,12 @@
       "extensions": {
         "region": "Csongrád-Csanád",
         "city": "Szeged"
+      },
+      "translations": {
+        "es": {
+          "name": "Fundación de Protección Animal Tappancs",
+          "description": "La red regional de refugios más occidental centrada en Szeged."
+        }
       }
     },
     {
@@ -939,6 +1296,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "51",
       "category": "animal_protection",
       "tags": [
         "animal rescue",
@@ -947,6 +1305,12 @@
       "extensions": {
         "region": "Szabolcs-Szatmár-Bereg",
         "city": "Nyíregyháza"
+      },
+      "translations": {
+        "es": {
+          "name": "Rescate Animal PCAS",
+          "description": "Rescate animal y campaña educativa contra el problema de los animales callejeros."
+        }
       }
     },
     {
@@ -957,6 +1321,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "52",
       "category": "animal_protection",
       "tags": [
         "legislation",
@@ -965,6 +1330,12 @@
       "extensions": {
         "region": "Csongrád-Csanád",
         "city": "Szeged"
+      },
+      "translations": {
+        "es": {
+          "name": "Fundación Nacional de Protección Animal (Szeged)",
+          "description": "Organización para la legislación y apoyo a la protección animal."
+        }
       }
     },
     {
@@ -975,6 +1346,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "53",
       "category": "animal_protection",
       "tags": [
         "shelter"
@@ -982,6 +1354,12 @@
       "extensions": {
         "region": "Fejér",
         "city": "Székesfehérvár"
+      },
+      "translations": {
+        "es": {
+          "name": "Hogar de Animales HEROSZ Székesfehérvár",
+          "description": "Base local de la organización más antigua del país, orfandad y recepción."
+        }
       }
     },
     {
@@ -992,6 +1370,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "54",
       "category": "education",
       "tags": [
         "waldorf",
@@ -1002,6 +1381,12 @@
       "extensions": {
         "region": "National",
         "city": "Budapest, Solymár, Pilisszentlászló, Győr etc."
+      },
+      "translations": {
+        "es": {
+          "name": "Red de Instituciones Waldorf",
+          "description": "Educación basada en la pedagogía de Rudolf Steiner, poniendo la construcción de comunidad en el centro. La red organiza días de puertas abiertas regulares (San Miguel, Adviento)."
+        }
       }
     },
     {
@@ -1012,6 +1397,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "55",
       "category": "education",
       "tags": [
         "alternative school",
@@ -1020,6 +1406,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Escuela Secundaria Alternativa de Economía (AKG)",
+          "description": "Centro y taller pedagógico alternativo."
+        }
       }
     },
     {
@@ -1030,6 +1422,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "56",
       "category": "education",
       "tags": [
         "alternative school",
@@ -1038,6 +1431,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Escuela Rogers Centrada en la Persona",
+          "description": "Escuela alternativa que aplica la pedagogía centrada en la persona."
+        }
       }
     },
     {
@@ -1048,6 +1447,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "57",
       "category": "education",
       "tags": [
         "human ecology",
@@ -1057,6 +1457,12 @@
       "extensions": {
         "region": "National",
         "city": "National"
+      },
+      "translations": {
+        "es": {
+          "name": "Programa de Pequeñas Comunidades - Ecología Humana",
+          "description": "Curso de ecología humana para la transmisión de la ecología profunda y la teoría de sistemas."
+        }
       }
     },
     {
@@ -1067,6 +1473,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "58",
       "category": "spirituality",
       "tags": [
         "integral psychology",
@@ -1076,6 +1483,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Academia Integral",
+          "description": "Escuela de formación con visión integral siguiendo a Ken Wilber. (Fundador: Bence Gánti)"
+        }
       }
     },
     {
@@ -1086,6 +1499,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "59",
       "category": "spirituality",
       "tags": [
         "buddhism",
@@ -1095,6 +1509,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Colegio e Iglesia Budista Puerta del Dharma",
+          "description": "Centro del budismo en Europa Central. Eventos y educación."
+        }
       }
     },
     {
@@ -1105,6 +1525,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "60",
       "category": "spirituality",
       "tags": [
         "tibet",
@@ -1114,6 +1535,12 @@
       "extensions": {
         "region": "Pest",
         "city": "Budapest"
+      },
+      "translations": {
+        "es": {
+          "name": "Centro Shambhala Tíbet",
+          "description": "Centro cultural y de meditación (Cine Tíbet, yoga)."
+        }
       }
     },
     {
@@ -1124,6 +1551,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "61",
       "category": "spirituality",
       "tags": [
         "nonviolent communication",
@@ -1133,6 +1561,12 @@
       "extensions": {
         "region": "National",
         "city": "National"
+      },
+      "translations": {
+        "es": {
+          "name": "Comunicación No Violenta (CNV)",
+          "description": "Comunidad y formaciones organizadas basadas en el método de Marshall Rosenberg."
+        }
       }
     },
     {
@@ -1143,6 +1577,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "62",
       "category": "energy_communities",
       "tags": [
         "energy",
@@ -1153,6 +1588,12 @@
       "extensions": {
         "region": "National",
         "city": "National"
+      },
+      "translations": {
+        "es": {
+          "name": "Comunidad de Energía Service Nonprofit Kft. (KESZ)",
+          "description": "Red mentorizada por MTVSZ, promoviendo el intercambio de energía (SSE) a nivel de condominios y municipios."
+        }
       }
     }
   ]

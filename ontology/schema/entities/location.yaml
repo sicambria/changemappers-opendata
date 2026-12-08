@@ -1,0 +1,230 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/location
+name: changemappers-entities-location
+title: Location entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Location:
+    is_a: Entity
+    description: A geographic place where change initiatives, actors, or events are situated.
+    class_uri: cm:Location
+    exact_mappings:
+      - sdo:Place
+    close_mappings:
+      - dct:Location
+    annotations:
+      category: geography
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the location
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440017
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: buenos-aires-argentina
+        required: true
+      name:
+        description: Name of the location
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Buenos Aires
+        required: true
+      description:
+        description: Description of the location
+        pattern: ^[\s\S]{0,2000}$
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of location
+        range: LocationTypeEnum
+        examples:
+          - value: city
+        required: true
+      coordinates:
+        description: Geographic coordinates
+        range: LocationCoordinates
+        inlined: true
+      geometry:
+        description: GeoJSON geometry for boundaries
+        range: Any
+      country:
+        description: ISO 3166-1 alpha-2 country code
+        range: string
+        pattern: ^[A-Z]{2}$
+        examples:
+          - value: AR
+      country_name:
+        description: Full country name
+        range: string
+        examples:
+          - value: Argentina
+      region:
+        description: Region/state/province
+        range: string
+      parent_location:
+        description: Parent location (e.g., country for a city)
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      child_locations:
+        description: Child locations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      population:
+        description: Population if applicable
+        range: integer
+        minimum_value: 0
+      area:
+        description: Area information
+        range: LocationArea
+        inlined: true
+      timezone:
+        description: Timezone
+        range: string
+        examples:
+          - value: America/Argentina/Buenos_Aires
+      languages_spoken:
+        description: Languages spoken
+        multivalued: true
+        range: string
+        pattern: ^[a-z]{2}$
+      indigenous_peoples:
+        description: Indigenous peoples/territories
+        multivalued: true
+        range: string
+      climate:
+        description: Climate classification
+        range: string
+      industries:
+        description: Major industries
+        multivalued: true
+        range: string
+      actors:
+        description: Actors based in this location
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      organizations:
+        description: Organizations based in this location
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects:
+        description: Projects in this location
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      initiatives:
+        description: Initiatives in this location
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      events:
+        description: Events in this location
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_locations:
+        description: Related locations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      parent_location_id:
+        description: Parent location in hierarchy
+        range: string
+      indigenous_territory:
+        description: Whether this is Indigenous territory
+        range: boolean
+      indigenous_nations:
+        description: Indigenous nations associated with this location
+        multivalued: true
+        range: string
+      boundaries:
+        description: Geographic boundaries
+        range: Any
+      climate_zone:
+        description: Climate zone classification
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      initiative_ids:
+        description: Initiatives in this location
+        multivalued: true
+        range: string
+  LocationCoordinates:
+    attributes:
+      latitude:
+        description: Latitude
+        range: float
+        minimum_value: -90
+        maximum_value: 90
+      longitude:
+        description: Longitude
+        range: float
+        minimum_value: -180
+        maximum_value: 180
+  LocationArea:
+    attributes:
+      value:
+        description: Value
+        range: float
+      unit:
+        description: Unit
+        range: LocationAreaUnitEnum
+enums:
+  LocationTypeEnum:
+    permissible_values:
+      city: {}
+      region: {}
+      watershed: {}
+      bioregion: {}
+      nation: {}
+      neighborhood: {}
+      site: {}
+      territory: {}
+      indigenous_land: {}
+  LocationAreaUnitEnum:
+    permissible_values:
+      km2: {}
+      mi2: {}
+      ha: {}
+      acres: {}

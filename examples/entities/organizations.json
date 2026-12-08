@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "created_at": "2026-04-08T12:00:00Z",
     "record_count": 8,
-    "schema": "https://changemappers.org/schemas/entities/organization.schema.json"
+    "schema": "https://w3id.org/changemappers/schemas/entities/organization.schema.json"
   },
   "records": [
     {
@@ -23,18 +23,51 @@
           "country": "United Kingdom"
         }
       },
-      "locations": ["l1o2c3a4-t5i6-7890-abcd-ef1234567890", "l2o3c4a5-t6i7-8901-bcde-f12345678901"],
-      "sectors": ["environment", "agriculture", "education"],
-      "initiatives": ["i1n2i3t4-i5t6-7890-abcd-ef1234567890"],
-      "projects": ["p1r2o3j4-e5c6-7890-abcd-ef1234567890", "p2r3o4j5-e6c7-8901-bcde-f12345678901"],
-      "members": ["a1b2c3d4-e5f6-7890-abcd-ef1234567890"],
-      "partners": ["b2c3d4e5-f6a7-8901-bcde-f12345678901"],
-      "funding_sources": [
-        {"source": "Foundation Grants", "type": "grant", "percentage": 45},
-        {"source": "Individual Donations", "type": "donation", "percentage": 30},
-        {"source": "Training Programs", "type": "earned_income", "percentage": 25}
+      "locations": [
+        "65a98e58-ad20-5f9b-9a87-1aa9ed495815",
+        "5f93dd2c-57da-50f9-9108-f878b5746eac"
       ],
-      "tags": ["regenerative-agriculture", "global-network", "seed-sovereignty", "knowledge-exchange"],
+      "sectors": [
+        "environment",
+        "agriculture",
+        "education"
+      ],
+      "initiatives": [
+        "327da4eb-ad4b-5c28-9d4e-aef7a5a1ca0e"
+      ],
+      "projects": [
+        "ca63cef2-6f8d-576f-97b3-8ba1ed91e4e6",
+        "843ccdf1-630c-5813-a975-a876054597d5"
+      ],
+      "members": [
+        "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+      ],
+      "partners": [
+        "b2c3d4e5-f6a7-8901-bcde-f12345678901"
+      ],
+      "funding_sources": [
+        {
+          "source": "Foundation Grants",
+          "type": "grant",
+          "percentage": 45
+        },
+        {
+          "source": "Individual Donations",
+          "type": "donation",
+          "percentage": 30
+        },
+        {
+          "source": "Training Programs",
+          "type": "earned_income",
+          "percentage": 25
+        }
+      ],
+      "tags": [
+        "regenerative-agriculture",
+        "global-network",
+        "seed-sovereignty",
+        "knowledge-exchange"
+      ],
       "created_at": "2026-01-10T08:00:00Z",
       "updated_at": "2026-04-02T10:30:00Z"
     },
@@ -42,7 +75,7 @@
       "id": "b2c3d4e5-f6a7-8901-bcde-f12345678901",
       "slug": "river-guardians-collective",
       "name": "River Guardians Collective",
-      "type": "grassroots",
+      "type": "community_org",
       "description": "A grassroots organization defending watershed rights and supporting Indigenous water protectors across South America. Combines direct action, legal advocacy, and community-based water monitoring.",
       "founded_date": "2015-03-20",
       "contact": {
@@ -53,16 +86,40 @@
           "country": "Brazil"
         }
       },
-      "locations": ["l1o2c3a4-t5i6-7890-abcd-ef1234567890"],
-      "sectors": ["environment", "social_justice"],
-      "initiatives": ["i1n2i3t4-i5t6-7890-abcd-ef1234567890"],
-      "projects": ["p1r2o3j4-e5c6-7890-abcd-ef1234567890"],
-      "members": ["a1b2c3d4-e5f6-7890-abcd-ef1234567890"],
-      "funding_sources": [
-        {"source": "Grassroots Donations", "type": "donation", "percentage": 60},
-        {"source": "Foundation Grants", "type": "grant", "percentage": 40}
+      "locations": [
+        "65a98e58-ad20-5f9b-9a87-1aa9ed495815"
       ],
-      "tags": ["watershed-protection", "indigenous-rights", "direct-action", "latin-america"],
+      "sectors": [
+        "environment",
+        "social_justice"
+      ],
+      "initiatives": [
+        "327da4eb-ad4b-5c28-9d4e-aef7a5a1ca0e"
+      ],
+      "projects": [
+        "ca63cef2-6f8d-576f-97b3-8ba1ed91e4e6"
+      ],
+      "members": [
+        "a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+      ],
+      "funding_sources": [
+        {
+          "source": "Grassroots Donations",
+          "type": "donation",
+          "percentage": 60
+        },
+        {
+          "source": "Foundation Grants",
+          "type": "grant",
+          "percentage": 40
+        }
+      ],
+      "tags": [
+        "watershed-protection",
+        "indigenous-rights",
+        "direct-action",
+        "latin-america"
+      ],
       "created_at": "2026-01-12T09:30:00Z",
       "updated_at": "2026-04-01T14:45:00Z"
     },
@@ -70,7 +127,7 @@
       "id": "b3c4d5e6-f7a8-9012-cdef-123456789012",
       "slug": "permaculture-institute-east-africa",
       "name": "Permaculture Institute East Africa",
-      "type": "ngo",
+      "type": "nonprofit",
       "description": "Training organization providing permaculture design education to smallholder farmers, with a focus on water retention landscapes, indigenous seed systems, and climate adaptation strategies.",
       "founded_date": "2012-08-10",
       "contact": {
@@ -81,17 +138,46 @@
           "country": "Uganda"
         }
       },
-      "locations": ["l2o3c4a5-t6i7-8901-bcde-f12345678901"],
-      "sectors": ["agriculture", "education", "environment"],
-      "initiatives": ["i2n3i4t5-i6t7-8901-bcde-f12345678901"],
-      "projects": ["p2r3o4j5-e6c7-8901-bcde-f12345678901"],
-      "members": ["a2b3c4d5-e6f7-8901-bcde-f12345678901"],
-      "funding_sources": [
-        {"source": "International Grants", "type": "grant", "percentage": 50},
-        {"source": "Course Fees", "type": "earned_income", "percentage": 35},
-        {"source": "Local Donations", "type": "donation", "percentage": 15}
+      "locations": [
+        "5f93dd2c-57da-50f9-9108-f878b5746eac"
       ],
-      "tags": ["permaculture", "training", "water-retention", "east-africa"],
+      "sectors": [
+        "agriculture",
+        "education",
+        "environment"
+      ],
+      "initiatives": [
+        "d7c3c714-5da3-50fb-bc97-5071f705b1f2"
+      ],
+      "projects": [
+        "843ccdf1-630c-5813-a975-a876054597d5"
+      ],
+      "members": [
+        "a2b3c4d5-e6f7-8901-bcde-f12345678901"
+      ],
+      "funding_sources": [
+        {
+          "source": "International Grants",
+          "type": "grant",
+          "percentage": 50
+        },
+        {
+          "source": "Course Fees",
+          "type": "earned_income",
+          "percentage": 35
+        },
+        {
+          "source": "Local Donations",
+          "type": "donation",
+          "percentage": 15
+        }
+      ],
+      "tags": [
+        "permaculture",
+        "training",
+        "water-retention",
+        "east-africa"
+      ],
       "created_at": "2026-01-15T10:00:00Z",
       "updated_at": "2026-03-28T11:20:00Z"
     },
@@ -99,7 +185,7 @@
       "id": "b4c5d6e7-f8a9-0123-def0-123456789012",
       "slug": "systems-transformation-institute",
       "name": "Systems Transformation Institute",
-      "type": "research_institute",
+      "type": "educational",
       "description": "Academic research institute focused on social-ecological systems transformation, complexity science, and regenerative development. Produces open-access research and educational resources.",
       "founded_date": "2008-09-01",
       "contact": {
@@ -110,25 +196,57 @@
           "country": "Canada"
         }
       },
-      "locations": ["l4o5c6a7-t8i9-0123-def0-123456789012"],
-      "sectors": ["education", "environment", "governance"],
-      "initiatives": ["i4n5i6t7-i8t9-0123-def0-123456789012"],
-      "projects": ["p4r5o6j7-e8c9-0123-def0-123456789012"],
-      "members": ["a4b5c6d7-e8f9-0123-def0-123456789012"],
-      "funding_sources": [
-        {"source": "University Funding", "type": "government", "percentage": 55},
-        {"source": "Research Grants", "type": "grant", "percentage": 40},
-        {"source": "Consulting", "type": "earned_income", "percentage": 5}
+      "locations": [
+        "4bef6743-5dbc-5591-8b54-44e94c1fdb08"
       ],
-      "tags": ["systems-science", "research", "complexity", "regenerative-development"],
+      "sectors": [
+        "education",
+        "environment",
+        "governance"
+      ],
+      "initiatives": [
+        "4c0cf0f8-5adc-5a6c-a8b1-7e6515a04481"
+      ],
+      "projects": [
+        "42143c2c-9fb6-5e61-8ed5-e6fb078022d3"
+      ],
+      "members": [
+        "a4b5c6d7-e8f9-0123-def0-123456789012"
+      ],
+      "funding_sources": [
+        {
+          "source": "University Funding",
+          "type": "government",
+          "percentage": 55
+        },
+        {
+          "source": "Research Grants",
+          "type": "grant",
+          "percentage": 40
+        },
+        {
+          "source": "Consulting",
+          "type": "earned_income",
+          "percentage": 5
+        }
+      ],
+      "tags": [
+        "systems-science",
+        "research",
+        "complexity",
+        "regenerative-development"
+      ],
       "created_at": "2026-01-20T11:30:00Z",
-      "updated_at": "2026-04-02T09:00:00Z"
+      "updated_at": "2026-04-02T09:00:00Z",
+      "extensions": {
+        "original_type": "research_institute"
+      }
     },
     {
       "id": "b5c6d7e8-f9a0-1234-ef01-234567890123",
       "slug": "collective-healing-initiative",
       "name": "Collective Healing Initiative",
-      "type": "ngo",
+      "type": "nonprofit",
       "description": "Organization supporting trauma-informed community healing, restorative justice, and grief literacy programs in post-conflict and crisis-affected communities worldwide.",
       "founded_date": "2016-04-10",
       "contact": {
@@ -139,17 +257,45 @@
           "country": "Germany"
         }
       },
-      "locations": ["l5o6c7a8-t9i0-1234-ef01-234567890123"],
-      "sectors": ["health", "social_justice"],
-      "initiatives": ["i5n6i7t8-i9t0-1234-ef01-234567890123"],
-      "projects": ["p5r6o7j8-e9c0-1234-ef01-234567890123"],
-      "members": ["a5b6c7d8-e9f0-1234-ef01-234567890123"],
-      "funding_sources": [
-        {"source": "Foundation Grants", "type": "grant", "percentage": 65},
-        {"source": "Individual Donations", "type": "donation", "percentage": 25},
-        {"source": "Training Fees", "type": "earned_income", "percentage": 10}
+      "locations": [
+        "dcf23d04-3fc8-5d59-90db-92a3ebb4b358"
       ],
-      "tags": ["trauma-informed", "restorative-justice", "grief-literacy", "community-healing"],
+      "sectors": [
+        "health",
+        "social_justice"
+      ],
+      "initiatives": [
+        "2177cd27-e55a-5b9e-8888-07e0ab41b9ff"
+      ],
+      "projects": [
+        "fb2bda63-5cea-5cb5-b1ef-86d6a84c52de"
+      ],
+      "members": [
+        "a5b6c7d8-e9f0-1234-ef01-234567890123"
+      ],
+      "funding_sources": [
+        {
+          "source": "Foundation Grants",
+          "type": "grant",
+          "percentage": 65
+        },
+        {
+          "source": "Individual Donations",
+          "type": "donation",
+          "percentage": 25
+        },
+        {
+          "source": "Training Fees",
+          "type": "earned_income",
+          "percentage": 10
+        }
+      ],
+      "tags": [
+        "trauma-informed",
+        "restorative-justice",
+        "grief-literacy",
+        "community-healing"
+      ],
       "created_at": "2026-01-25T14:00:00Z",
       "updated_at": "2026-03-30T10:00:00Z"
     },
@@ -157,7 +303,7 @@
       "id": "b6c7d8e9-f0a1-2345-0123-456789012345",
       "slug": "bioregional-learning-center",
       "name": "Bioregional Learning Center",
-      "type": "community_organization",
+      "type": "community_org",
       "description": "Place-based learning center supporting bioregional regeneration through community education, ecological restoration, and local economy development in the Pacific Northwest.",
       "founded_date": "2018-06-01",
       "contact": {
@@ -169,16 +315,43 @@
           "country": "USA"
         }
       },
-      "locations": ["l3o4c5a6-t7i8-9012-cdef-123456789012"],
-      "sectors": ["environment", "education", "economic_development"],
-      "initiatives": ["i3n4i5t6-i7t8-9012-cdef-123456789012"],
-      "projects": ["p3r4o5j6-e7c8-9012-cdef-123456789012"],
-      "funding_sources": [
-        {"source": "Local Donations", "type": "donation", "percentage": 40},
-        {"source": "Workshop Fees", "type": "earned_income", "percentage": 35},
-        {"source": "Grants", "type": "grant", "percentage": 25}
+      "locations": [
+        "1e9966ef-ba25-59ae-a382-ab7a4485bd08"
       ],
-      "tags": ["bioregional", "place-based", "community-education", "pacific-northwest"],
+      "sectors": [
+        "environment",
+        "education",
+        "economic_development"
+      ],
+      "initiatives": [
+        "9555d4bd-f365-5cdb-bc8f-aa273fbc15b7"
+      ],
+      "projects": [
+        "c4a0a898-21af-5914-959e-8cd5b6b4f46e"
+      ],
+      "funding_sources": [
+        {
+          "source": "Local Donations",
+          "type": "donation",
+          "percentage": 40
+        },
+        {
+          "source": "Workshop Fees",
+          "type": "earned_income",
+          "percentage": 35
+        },
+        {
+          "source": "Grants",
+          "type": "grant",
+          "percentage": 25
+        }
+      ],
+      "tags": [
+        "bioregional",
+        "place-based",
+        "community-education",
+        "pacific-northwest"
+      ],
       "created_at": "2026-02-01T08:30:00Z",
       "updated_at": "2026-04-05T15:45:00Z"
     },
@@ -193,16 +366,44 @@
         "email": "seeds@sovereigntyalliance.example.org",
         "website": "https://seedsovereignty.example.org"
       },
-      "locations": ["l1o2c3a4-t5i6-7890-abcd-ef1234567890", "l2o3c4a5-t6i7-8901-bcde-f12345678901"],
-      "sectors": ["agriculture", "environment"],
-      "initiatives": ["i1n2i3t4-i5t6-7890-abcd-ef1234567890", "i2n3i4t5-i6t7-8901-bcde-f12345678901"],
-      "projects": ["p1r2o3j4-e5c6-7890-abcd-ef1234567890"],
-      "funding_sources": [
-        {"source": "Member Contributions", "type": "donation", "percentage": 50},
-        {"source": "Seed Sales", "type": "earned_income", "percentage": 30},
-        {"source": "Grants", "type": "grant", "percentage": 20}
+      "locations": [
+        "65a98e58-ad20-5f9b-9a87-1aa9ed495815",
+        "5f93dd2c-57da-50f9-9108-f878b5746eac"
       ],
-      "tags": ["seed-sovereignty", "biodiversity", "farmer-led", "cooperative"],
+      "sectors": [
+        "agriculture",
+        "environment"
+      ],
+      "initiatives": [
+        "327da4eb-ad4b-5c28-9d4e-aef7a5a1ca0e",
+        "d7c3c714-5da3-50fb-bc97-5071f705b1f2"
+      ],
+      "projects": [
+        "ca63cef2-6f8d-576f-97b3-8ba1ed91e4e6"
+      ],
+      "funding_sources": [
+        {
+          "source": "Member Contributions",
+          "type": "donation",
+          "percentage": 50
+        },
+        {
+          "source": "Seed Sales",
+          "type": "earned_income",
+          "percentage": 30
+        },
+        {
+          "source": "Grants",
+          "type": "grant",
+          "percentage": 20
+        }
+      ],
+      "tags": [
+        "seed-sovereignty",
+        "biodiversity",
+        "farmer-led",
+        "cooperative"
+      ],
       "created_at": "2026-02-05T09:00:00Z",
       "updated_at": "2026-04-03T11:30:00Z"
     },
@@ -217,15 +418,40 @@
         "email": "connect@intergenerationalaction.example.org",
         "website": "https://intergenerationalaction.example.org"
       },
-      "locations": ["l6o7c8a9-t0i1-2345-f012-345678901234", "l7o8c9a0-t1i2-3456-0123-456789012345"],
-      "sectors": ["environment", "social_justice", "education"],
-      "initiatives": ["i6n7i8t9-i0t1-2345-f012-345678901234", "i7n8i9t0-i1t2-3456-0123-456789012345"],
-      "partners": ["b1c2d3e4-f5a6-7890-abcd-ef1234567890"],
-      "funding_sources": [
-        {"source": "Foundation Grants", "type": "grant", "percentage": 70},
-        {"source": "Crowdfunding", "type": "donation", "percentage": 30}
+      "locations": [
+        "d19ceecf-9a3a-5638-a23e-c10ddc6b3983",
+        "5dccb715-5553-5f9e-886c-d10253c0ccca"
       ],
-      "tags": ["intergenerational", "climate-action", "youth-elder", "wisdom-bridging"],
+      "sectors": [
+        "environment",
+        "social_justice",
+        "education"
+      ],
+      "initiatives": [
+        "0a3d41ea-a943-5b5c-9af3-dc4479f9d220",
+        "16f8a6a2-d2a5-5571-9de0-e9fb144e2e69"
+      ],
+      "partners": [
+        "b1c2d3e4-f5a6-7890-abcd-ef1234567890"
+      ],
+      "funding_sources": [
+        {
+          "source": "Foundation Grants",
+          "type": "grant",
+          "percentage": 70
+        },
+        {
+          "source": "Crowdfunding",
+          "type": "donation",
+          "percentage": 30
+        }
+      ],
+      "tags": [
+        "intergenerational",
+        "climate-action",
+        "youth-elder",
+        "wisdom-bridging"
+      ],
       "created_at": "2026-02-10T10:30:00Z",
       "updated_at": "2026-04-04T12:15:00Z"
     }

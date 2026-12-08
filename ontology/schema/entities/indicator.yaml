@@ -1,0 +1,263 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/indicator
+name: changemappers-entities-indicator
+title: Indicator entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Indicator:
+    is_a: Entity
+    description: A measurement criterion used to assess progress toward outcomes and impacts.
+    class_uri: cm:Indicator
+    annotations:
+      category: measurement
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the indicator
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440030
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: community-engagement-score
+        required: true
+      name:
+        description: Name of the indicator
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Community Engagement Score
+        required: true
+      description:
+        description: Description of what the indicator measures
+        pattern: ^[\s\S]{0,2000}$
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of indicator
+        range: IndicatorTypeEnum
+        examples:
+          - value: quantitative
+        required: true
+      category:
+        description: Category of indicator
+        range: IndicatorCategoryEnum
+        examples:
+          - value: outcome
+      unit:
+        description: Unit of measurement
+        range: string
+        examples:
+          - value: percentage
+      measurement_method:
+        description: How the indicator is measured
+        range: string
+      data_source:
+        description: Source of data
+        range: string
+      frequency:
+        description: Measurement frequency
+        range: IndicatorFrequencyEnum
+        examples:
+          - value: quarterly
+      baseline:
+        description: Baseline information
+        range: IndicatorBaseline
+        inlined: true
+      target:
+        description: Target information
+        range: IndicatorTarget
+        inlined: true
+      thresholds:
+        description: Performance thresholds
+        range: IndicatorThresholds
+        inlined: true
+      validity:
+        description: Validity information
+        range: IndicatorValidity
+        inlined: true
+      disaggregation:
+        description: Disaggregation categories
+        multivalued: true
+        range: string
+      related_outcomes:
+        description: Outcomes this indicator measures
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_impacts:
+        description: Impacts this indicator measures
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_indicators:
+        description: Related indicators
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      parent_indicator:
+        description: Parent indicator if composite
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      child_indicators:
+        description: Child indicators if composite
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      initiatives_using:
+        description: Initiatives using this indicator
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects_using:
+        description: Projects using this indicator
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains this indicator applies to
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      sdg_indicator:
+        description: Related SDG indicator code
+        range: string
+      international_standard:
+        description: International standard reference
+        range: string
+      weight:
+        description: Weight if part of composite
+        range: float
+        minimum_value: 0
+        maximum_value: 1
+      order:
+        description: Display order
+        range: integer
+        minimum_value: 0
+      target_value:
+        description: Target value for the indicator
+        range: float
+      baseline_value:
+        description: Baseline value at start
+        range: float
+      current_value:
+        description: Most recent measured value
+        range: float
+      outcome_ids:
+        description: Outcomes this indicator measures
+        multivalued: true
+        range: string
+      impact_ids:
+        description: Impacts this indicator measures
+        multivalued: true
+        range: string
+      dataset_ids:
+        description: Datasets providing indicator data
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+  IndicatorBaseline:
+    attributes:
+      value:
+        description: Value
+        range: float
+      date:
+        description: Date
+        range: date
+      source:
+        description: Source
+        range: string
+        slot_uri: dct:source
+  IndicatorTarget:
+    attributes:
+      value:
+        description: Value
+        range: float
+      date:
+        description: Date
+        range: date
+  IndicatorThresholds:
+    attributes:
+      red:
+        description: Red
+        range: float
+      yellow:
+        description: Yellow
+        range: float
+      green:
+        description: Green
+        range: float
+  IndicatorValidity:
+    attributes:
+      reliability:
+        description: Reliability
+        range: string
+      validity_type:
+        description: Validity type
+        range: string
+      limitations:
+        description: Limitations
+        multivalued: true
+        range: string
+enums:
+  IndicatorTypeEnum:
+    permissible_values:
+      quantitative: {}
+      qualitative: {}
+      process: {}
+      outcome: {}
+      impact: {}
+  IndicatorCategoryEnum:
+    permissible_values:
+      output: {}
+      outcome: {}
+      impact: {}
+      process: {}
+      input: {}
+      contextual: {}
+  IndicatorFrequencyEnum:
+    permissible_values:
+      continuous: {}
+      daily: {}
+      weekly: {}
+      monthly: {}
+      quarterly: {}
+      annually: {}

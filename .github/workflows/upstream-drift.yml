@@ -1,0 +1,50 @@
+name: Upstream drift
+
+# Weekly check that data/upstream/changemappers/ still matches the Changemappers app repository.
+# The app repository is private: add a fine-grained token with read access to its contents as the
+# UPSTREAM_TOKEN secret. Without it, the job reports that it skipped and succeeds.
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check for the upstream token
+        id: token
+        env:
+          UPSTREAM_TOKEN: ${{ secrets.UPSTREAM_TOKEN }}
+        run: |
+          if [ -z "$UPSTREAM_TOKEN" ]; then
+            echo "::notice::UPSTREAM_TOKEN is not set, so the drift check was skipped."
+            echo "present=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "present=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.token.outputs.present == 'true'
+        with:
+          repository: sicambria/changemappers
+          token: ${{ secrets.UPSTREAM_TOKEN }}
+          path: upstream-changemappers
+
+      - uses: actions/setup-python@v5
+        if: steps.token.outputs.present == 'true'
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Compare the mirror with upstream
+        if: steps.token.outputs.present == 'true'
+        run: |
+          pip install -r requirements.txt
+          python scripts/sync_upstream.py --check --upstream upstream-changemappers

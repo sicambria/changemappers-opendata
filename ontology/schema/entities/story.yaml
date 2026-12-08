@@ -1,0 +1,226 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/story
+name: changemappers-entities-story
+title: Story entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Story:
+    is_a: Entity
+    description: A narrative account of change processes, experiences, or transformations that communicates meaning
+      and lessons.
+    class_uri: cm:Story
+    close_mappings:
+      - sdo:CreativeWork
+    annotations:
+      category: knowledge
+    slots:
+      - id
+      - slug
+      - title
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the story
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440006
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: how-we-transformed-our-neighborhood
+        required: true
+      title:
+        description: Title of the story
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: How We Transformed Our Neighborhood Through Collective Action
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of story
+        range: StoryTypeEnum
+        examples:
+          - value: case_study
+        required: true
+      summary:
+        description: Brief summary of the story
+        range: string
+        pattern: ^[\s\S]{0,500}$
+      content:
+        description: Full story content in markdown format
+        range: string
+        pattern: ^[\s\S]{0,50000}$
+        required: true
+      author:
+        description: Actor who authored the story
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      organization:
+        description: Organization associated with the story
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      project:
+        description: Project the story is about
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      initiative:
+        description: Initiative the story is about
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      location:
+        description: Free-text place description; use location_id for a reference
+        range: string
+      date_range:
+        description: Time period covered by the story
+        range: StoryDateRange
+        inlined: true
+      themes:
+        description: Themes covered
+        multivalued: true
+        range: string
+      key_lessons:
+        description: Key lessons learned
+        multivalued: true
+        range: string
+      challenges:
+        description: Challenges encountered
+        multivalued: true
+        range: string
+      successes:
+        description: Successes achieved
+        multivalued: true
+        range: string
+      patterns_used:
+        description: Patterns mentioned or used
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      media:
+        description: Associated media files
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      citations:
+        description: References and citations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      outcomes:
+        description: Outcomes documented
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      impacts:
+        description: Impacts documented
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      visibility:
+        description: Visibility level
+        range: StoryVisibilityEnum
+        examples:
+          - value: public
+      language:
+        description: ISO 639-1 language code
+        range: string
+        pattern: ^[a-z]{2}$
+        examples:
+          - value: en
+      published_at:
+        description: Publication timestamp
+        range: datetime
+      author_id:
+        description: ID of the storyteller/author
+        range: string
+      organization_id:
+        description: Organization associated with the story
+        range: string
+      initiative_ids:
+        description: Initiatives related to the story
+        multivalued: true
+        range: string
+      project_ids:
+        description: Projects related to the story
+        multivalued: true
+        range: string
+      location_id:
+        description: Geographic setting of the story
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      date_occurred:
+        description: When the events occurred
+        range: date
+      key_actors:
+        description: Key actors mentioned in the story
+        multivalued: true
+        range: string
+      lessons_learned:
+        description: Key lessons from the story
+        multivalued: true
+        range: string
+      media_ids:
+        description: Associated media assets
+        multivalued: true
+        range: string
+      citation_ids:
+        description: Related citations
+        multivalued: true
+        range: string
+      result:
+        range: string
+        slot_uri: sdo:result
+        description: Narrative of what the story's events led to (policy change, lasting impact, or limits reached).
+  StoryDateRange:
+    attributes:
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+enums:
+  StoryTypeEnum:
+    permissible_values:
+      personal: {}
+      community: {}
+      organizational: {}
+      movement: {}
+      case_study: {}
+  StoryVisibilityEnum:
+    permissible_values:
+      public: {}
+      private: {}
+      restricted: {}

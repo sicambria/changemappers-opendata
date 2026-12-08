@@ -1,0 +1,154 @@
+# Competency questions: what the Changemappers graph must be able to answer.
+# Each question is a SPARQL query over data/rdf/changemappers.nt plus the SKOS schemes in
+# ontology/taxonomies/. scripts/check_competency.py runs them in CI and writes
+# docs/COMPETENCY_QUESTIONS.md.
+#
+#   status: answered  the data answers it today; `min` / `max` bound the number of result rows
+#   status: gap       the ontology can express it but no data populates it yet; `needs` says what would.
+#                     The query must still run, and every term it uses must exist in the ontology.
+
+prefixes:
+  cm: https://w3id.org/changemappers/ontology/
+  rdg: https://w3id.org/changemappers/ontology/rdg/
+  scales: https://w3id.org/changemappers/ontology/scales/
+  sdo: http://schema.org/
+  dct: http://purl.org/dc/terms/
+  skos: http://www.w3.org/2004/02/skos/core#
+  xsd: http://www.w3.org/2001/XMLSchema#
+
+questions:
+  - id: CQ01
+    question: Which tactics did each systemic-change story use, and where did it take place?
+    status: answered
+    min: 100
+    sparql: |
+      SELECT ?story ?title ?location ?tactic ?tacticName WHERE {
+        ?story a cm:Story ; dct:title ?title ; cm:uses ?tactic .
+        ?tactic a cm:Pattern ; sdo:name ?tacticName .
+        OPTIONAL { ?story cm:location ?location }
+      }
+
+  - id: CQ02
+    question: Which tactics are used by the most stories?
+    status: answered
+    min: 10
+    sparql: |
+      SELECT ?tactic ?name (COUNT(DISTINCT ?story) AS ?stories) WHERE {
+        ?story a cm:Story ; cm:uses ?tactic .
+        ?tactic sdo:name ?name .
+        FILTER (lang(?name) = "")
+      } GROUP BY ?tactic ?name ORDER BY DESC(?stories)
+
+  - id: CQ03
+    question: Which causes belong to each RDG domain, through their primary goal?
+    status: answered
+    min: 50
+    sparql: |
+      SELECT ?domain ?domainLabel ?goal ?cause WHERE {
+        ?cause a cm:Cause ; cm:primary_rdg_id ?goal .
+        ?goal skos:broader ?domain .
+        ?domain skos:prefLabel ?domainLabel .
+      }
+
+  - id: CQ04
+    question: Which RDG goals have no cause in the catalog yet?
+    status: answered
+    min: 0
+    sparql: |
+      SELECT ?goal ?label WHERE {
+        ?goal skos:inScheme <https://w3id.org/changemappers/ontology/rdg> ; skos:broader ?domain ; skos:prefLabel ?label .
+        FILTER NOT EXISTS { ?cause cm:primary_rdg_id ?goal }
+      }
+
+  - id: CQ05
+    question: Which skills can be shown in Hungarian, and under which name?
+    status: answered
+    min: 100
+    sparql: |
+      SELECT ?skill ?en ?hu WHERE {
+        ?skill a cm:Skill ; sdo:name ?en , ?hu .
+        FILTER (lang(?en) = "" && lang(?hu) = "hu")
+      }
+
+  - id: CQ06
+    question: Which records still lack a Spanish name?
+    status: answered
+    min: 1
+    sparql: |
+      SELECT ?record ?class WHERE {
+        ?record a ?class ; sdo:name ?name .
+        FILTER NOT EXISTS { ?record sdo:name ?es . FILTER (lang(?es) = "es") }
+      }
+
+  - id: CQ07
+    question: Is there any record whose source dataset is unknown?
+    status: answered
+    max: 0
+    sparql: |
+      SELECT ?record WHERE {
+        ?record dct:created ?created .
+        FILTER NOT EXISTS { ?record dct:source ?source }
+      }
+
+  - id: CQ08
+    question: Which patterns in different source datasets describe the same practice?
+    status: answered
+    min: 3
+    sparql: |
+      SELECT ?a ?aSource ?b ?bSource WHERE {
+        ?a cm:relates_to ?b .
+        ?a a cm:Pattern ; dct:source ?aSource .
+        ?b a cm:Pattern ; dct:source ?bSource .
+      }
+
+  - id: CQ09
+    question: Which gatherings start on or after 1 January 2026?
+    status: answered
+    min: 1
+    sparql: |
+      SELECT ?event ?name ?start WHERE {
+        ?event a cm:Event ; sdo:name ?name ; cm:start_date ?start .
+        FILTER (lang(?name) = "" && ?start >= "2026-01-01"^^xsd:date)
+      } ORDER BY ?start
+
+  - id: CQ10
+    question: Which practices give step-by-step guidance, and in what order?
+    status: answered
+    min: 1
+    sparql: |
+      SELECT ?practice ?order ?stepName WHERE {
+        ?practice a cm:Practice ; cm:steps ?step .
+        ?step a cm:PracticeStep ; cm:order ?order .
+        OPTIONAL { ?step sdo:name ?stepName }
+      } ORDER BY ?practice ?order
+
+  - id: CQ11
+    question: Which tactics did initiatives addressing a given RDG goal (here RDG22) implement?
+    status: gap
+    needs: addresses (Initiative to Cause) and implements (Initiative to Pattern) relationships
+    sparql: |
+      SELECT ?initiative ?tactic WHERE {
+        ?initiative a cm:Initiative ; cm:addresses ?cause ; cm:implements ?tactic .
+        ?cause cm:primary_rdg_id rdg:RDG22 .
+      }
+
+  - id: CQ12
+    question: Which initiatives work at the community scale?
+    status: gap
+    needs: scale_id on initiative records
+    sparql: |
+      SELECT ?initiative WHERE { ?initiative a cm:Initiative ; cm:scale_id scales:scale-2 . }
+
+  - id: CQ13
+    question: Which organizations collaborate with each other?
+    status: gap
+    needs: Organization records and collaborates_with relationships
+    sparql: |
+      SELECT ?a ?b WHERE { ?a a cm:Organization ; cm:collaborates_with ?b . }
+
+  - id: CQ14
+    question: Which skills does each tactic require, so a learner can prepare for it?
+    status: gap
+    needs: requires relationships from Pattern to Skill
+    sparql: |
+      SELECT ?tactic ?skill WHERE { ?tactic a cm:Pattern ; cm:requires ?skill . ?skill a cm:Skill . }

@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "story",
-    "schema": "https://changemappers.org/schemas/entities/story.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/story.schema.json",
     "sources": [
       "opendata:data/sources/systemic-change-stories.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 47,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -23,9 +30,7 @@
       "summary": "Extreme racial segregation and abuse on public transit systems.",
       "content": "After Rosa Parks' arrest, the Black community of Montgomery organized a massive, 381-day boycott of the city buses. To survive the economic and logistical strain, organizers built a highly sophisticated parallel transit system using private cars, volunteer dispatchers, and church networks.",
       "location": "USA, Alabama (1955–1956)",
-      "outcomes": [
-        "The U.S. Supreme Court ruled bus segregation unconstitutional, crippling the local transit economy until it complied."
-      ],
+      "result": "The U.S. Supreme Court ruled bus segregation unconstitutional, crippling the local transit economy until it complied.",
       "extensions": {
         "country": "USA",
         "patternsUsed": "#19 (Hyper-Local Consumer Boycotts), #41 (The Ride-in), #109 (Neighborhood Carpools), #17 (Community Teach-ins)."
@@ -43,9 +48,7 @@
       "summary": "Deforestation by commercial loggers threatening the ecological survival and livelihoods of rural villages.",
       "content": "When government-backed loggers arrived to clear-cut the forests, local women, led by figures like Gaura Devi, physically hugged the trees to prevent them from being chopped down. They maintained night watches and tied sacred threads around the trunks to signify their willingness to die for the forest.",
       "location": "India, Uttarakhand (1973)",
-      "outcomes": [
-        "A 15-year ban on commercial felling in the region, fundamentally shifting Indian environmental policy."
-      ],
+      "result": "A 15-year ban on commercial felling in the region, fundamentally shifting Indian environmental policy.",
       "extensions": {
         "country": "India",
         "patternsUsed": "#43 (Physical Obstruction), #88 (Tree Sitting), #140 (Neighborhood Watch for Infrastructure)."
@@ -63,9 +66,7 @@
       "summary": "Severe exploitation, terrible pay, and dangerous working conditions for Filipino and Latino farmworkers.",
       "content": "Farmworkers walked out of the fields and organized picket lines. Realizing local strikes weren't enough, Cesar Chavez, Dolores Huerta, and Larry Itliong organized a nationwide consumer boycott of table grapes, supported by a 300-mile march and Chavez's highly publicized 25-day fast.",
       "location": "USA, California (1965–1970)",
-      "outcomes": [
-        "Growers finally signed unprecedented union contracts securing better pay and protections for over 10,000 workers."
-      ],
+      "result": "Growers finally signed unprecedented union contracts securing better pay and protections for over 10,000 workers.",
       "extensions": {
         "country": "USA",
         "patternsUsed": "#6 (Neighborhood Picketing), #20 (Producers' Boycotts), #55 (Public Hunger Strikes), #16 (Neighborhood Marches)."
@@ -83,9 +84,7 @@
       "summary": "Oppressive Soviet occupation and the deliberate erasure of Baltic culture and language.",
       "content": "Hundreds of thousands of citizens gathered in public squares and festivals to sing banned national hymns and folk songs. This culminated in the Baltic Way, a continuous human chain of two million people holding hands across the three countries.",
       "location": "Estonia, Latvia, Lithuania (1987–1991)",
-      "outcomes": [
-        "The peaceful restoration of independence for all three Baltic states."
-      ],
+      "result": "The peaceful restoration of independence for all three Baltic states.",
       "extensions": {
         "country": "Estonia",
         "patternsUsed": "#15 (Disruptive Choirs), #65 (Networked Campaign Alliances), #90 (Human Chain), #13 (Community Vigils)."
@@ -103,9 +102,7 @@
       "summary": "Profiteering landlords drastically raising rents on working-class families while men were away fighting in WWI.",
       "content": "Led by Mary Barbour, women organized block-by-block, collectively refusing to pay the rent increases. When bailiffs came to evict families, thousands of women and shipyard workers would swarm the tenements, physically blocking the doors and cramming the stairwells.",
       "location": "Scotland, Glasgow (1915)",
-      "outcomes": [
-        "The British government panicked and passed the Rent Restriction Act of 1915, freezing rents at pre-war levels."
-      ],
+      "result": "The British government panicked and passed the Rent Restriction Act of 1915, freezing rents at pre-war levels.",
       "extensions": {
         "country": "Scotland",
         "patternsUsed": "#21 (Neighborhood Rent Strikes), #146 (Disruption of Evictions), #45 (Overloading Facilities)."
@@ -123,9 +120,7 @@
       "summary": "A brutal, decades-long civil war driven by warlords and corrupt leadership.",
       "content": "Christian and Muslim women united, wearing white t-shirts, and staged daily sit-ins at the local fish market. They eventually blockaded the doors of the hall where peace talks were stalling, with leader Leymah Gbowee threatening to strip naked (a severe cultural taboo) if the men tried to leave without a treaty.",
       "location": "Liberia, Monrovia (2003)",
-      "outcomes": [
-        "The actions forced a peace agreement, ending the Second Liberian Civil War and leading to the election of Africa's first female head of state."
-      ],
+      "result": "The actions forced a peace agreement, ending the Second Liberian Civil War and leading to the election of Africa's first female head of state.",
       "extensions": {
         "country": "Liberia",
         "patternsUsed": "#39 (The Sit-in), #8 (Protest Disrobings), #7 (Wearable Symbols), #43 (Physical Obstruction)."
@@ -143,9 +138,7 @@
       "summary": "The privatization of the municipal water supply by a foreign corporation, leading to instant, crippling rate hikes (even charging for collected rainwater).",
       "content": "Citizens from all walks of life formed a coalition, refusing to pay their bills. They established massive street blockades, took over the central plaza, and held open-air assemblies to democratically manage the strike despite violent police crackdowns.",
       "location": "Bolivia, Cochabamba (1999–2000)",
-      "outcomes": [
-        "The corporate contract was canceled, water was returned to public utility, and the movement inspired global anti-privatization efforts."
-      ],
+      "result": "The corporate contract was canceled, water was returned to public utility, and the movement inspired global anti-privatization efforts.",
       "extensions": {
         "country": "Bolivia",
         "patternsUsed": "#28 (Refusal to Pay Local Fees), #57 (Targeted Blockades), #51 (Community Assemblies), #97 (Rainwater Catchment)."
@@ -163,9 +156,7 @@
       "summary": "The stationing of US nuclear cruise missiles on British soil.",
       "content": "Women established an autonomous, decentralized peace camp around the perimeter of the RAF military base. They repeatedly cut the fences, blockaded the gates with their bodies, and famously embraced the base by forming a human chain of 30,000 women entirely encircling the facility.",
       "location": "UK, Berkshire (1981–2000)",
-      "outcomes": [
-        "Though it took years, the missiles were eventually removed in 1991, and the land was restored to the public."
-      ],
+      "result": "Though it took years, the missiles were eventually removed in 1991, and the land was restored to the public.",
       "extensions": {
         "country": "UK",
         "patternsUsed": "#56 (Long-Term Autonomous Encampments), #43 (Physical Obstruction), #66 (Yarn Bombing / decorating the fences)."
@@ -183,9 +174,7 @@
       "summary": "Authoritarian Soviet-backed communist rule, severe economic mismanagement, and lack of workers' rights.",
       "content": "Starting with an illegal strike at the Lenin Shipyard, workers occupied the facility. Crucially, they didn't just strike; they built a nationwide, independent trade union that operated as a parallel society, printing its own underground newspapers and organizing massive mutual aid networks.",
       "location": "Poland, Gdańsk (1980)",
-      "outcomes": [
-        "Forced the government to negotiate, eventually leading to semi-free elections and the total collapse of communist rule in Poland."
-      ],
+      "result": "Forced the government to negotiate, eventually leading to semi-free elections and the total collapse of communist rule in Poland.",
       "extensions": {
         "country": "Poland",
         "patternsUsed": "#65 (Networked Campaign Alliances), #27 (General Strikes), #54 (Alternative Media/Samizdat), #60 (Scaled Alternative Economies)."
@@ -203,9 +192,7 @@
       "summary": "Corrupt local officials illegally selling village land to developers without compensating the residents.",
       "content": "Villagers rose up, physically driving the corrupt local police and Communist Party officials out of the town. They barricaded the roads, set up their own democratic village assemblies, and maintained a heavily documented, peaceful occupation of their own municipality.",
       "location": "China, Guangdong (2011)",
-      "outcomes": [
-        "In a rare concession, the provincial government recognized the villagers' elected committee and returned some of the stolen land."
-      ],
+      "result": "In a rare concession, the provincial government recognized the villagers' elected committee and returned some of the stolen land.",
       "extensions": {
         "country": "China",
         "patternsUsed": "#51 (Community Assemblies), #61 (Occupation of Power Centers), #58 (Independent Audits)."
@@ -223,9 +210,7 @@
       "summary": "Near-slave labor conditions for Indigenous stockmen and the theft of their ancestral lands by a British corporation.",
       "content": "Two hundred Gurindji stockmen, domestic workers, and their families walked off the cattle station. They didn't just strike; they hiked to their sacred site at Wattie Creek, set up a permanent camp, and demanded the legal return of their land, refusing to return to work for years.",
       "location": "Australia, Northern Territory (1966–1975)",
-      "outcomes": [
-        "Sparked the modern Indigenous land rights movement in Australia, culminating in the Aboriginal Land Rights Act of 1976 and the return of their land."
-      ],
+      "result": "Sparked the modern Indigenous land rights movement in Australia, culminating in the Aboriginal Land Rights Act of 1976 and the return of their land.",
       "extensions": {
         "country": "Australia",
         "patternsUsed": "#23 (Walkouts/Strikes), #56 (Autonomous Encampments), #63 (Symbolic & Material Reparations)."
@@ -243,9 +228,7 @@
       "summary": "The government attempting to seize 103 local farms to expand a military base.",
       "content": "103 peasant farming families took a solemn oath not to sell their land. They engaged in mass civil disobedience, driving 60 sheep to graze under the Eiffel Tower, legally returning their draft cards, squatting on purchased land, and illegally building a new sheep barn directly in the military zone.",
       "location": "France, Aveyron (1971–1981)",
-      "outcomes": [
-        "After a decade of creative, joyful resistance, newly elected President Mitterrand canceled the military expansion entirely."
-      ],
+      "result": "After a decade of creative, joyful resistance, newly elected President Mitterrand canceled the military expansion entirely.",
       "extensions": {
         "country": "France",
         "patternsUsed": "#44 (Guerrilla Land Occupation), #28 (Refusal to Pay Fees/Taxes), #14 (Guerrilla Theater)."
@@ -263,9 +246,7 @@
       "summary": "Neoliberal policies (NAFTA), extreme poverty, and the systemic disenfranchisement of Indigenous Maya communities.",
       "content": "Following a brief initial armed uprising, the Zapatistas transitioned primarily to civilian, prefigurative resistance. They openly refused to participate in the Mexican state, building their own autonomous schools, healthcare clinics, agricultural co-ops, and decentralized justice systems.",
       "location": "Mexico, Chiapas (1994–Present)",
-      "outcomes": [
-        "Successful creation and maintenance of a functioning, anti-capitalist, Indigenous-led dual-power society for over 30 years."
-      ],
+      "result": "Successful creation and maintenance of a functioning, anti-capitalist, Indigenous-led dual-power society for over 30 years.",
       "extensions": {
         "country": "Mexico",
         "patternsUsed": "#60 (Alternative Economies), #31 (Refusing Local Agencies), #51 (Community Assemblies), #62 (Restorative Justice)."
@@ -283,9 +264,7 @@
       "summary": "The construction of the Dakota Access Pipeline through sacred Sioux sites and under their primary water source.",
       "content": "Indigenous water protectors established the Oceti Sakowin camp, hosting thousands of allies. They utilized mass prayer circles, locked themselves to construction equipment, and set up independent media and mutual aid logistics (kitchens, medics) to sustain the camp through a freezing winter.",
       "location": "USA, North Dakota (2016)",
-      "outcomes": [
-        "Temporarily halted the pipeline, forced a massive national divestment campaign against the funding banks, and catalyzed a global Indigenous rights resurgence."
-      ],
+      "result": "Temporarily halted the pipeline, forced a massive national divestment campaign against the funding banks, and catalyzed a global Indigenous rights resurgence.",
       "extensions": {
         "country": "USA",
         "patternsUsed": "#56 (Autonomous Encampments), #42 (Pray-in), #29 (Community Divestment), #144 (Community Syllabi)."
@@ -303,9 +282,7 @@
       "summary": "Margaret Thatcher's implementation of a flat-rate Community Charge that heavily penalized the working class while cutting taxes for the rich.",
       "content": "Communities formed localized Anti-Poll Tax Unions. Up to 18 million people simply refused to pay the tax. They jammed the legal system with endless paperwork, physically defended neighbors from bailiff evictions, and organized massive, overwhelming marches.",
       "location": "UK, Nationwide (1989–1990)",
-      "outcomes": [
-        "The tax was abolished, and the political disaster directly led to Margaret Thatcher's resignation."
-      ],
+      "result": "The tax was abolished, and the political disaster directly led to Margaret Thatcher's resignation.",
       "extensions": {
         "country": "UK",
         "patternsUsed": "#28 (Refusal to Pay Local Fees), #146 (Disruption of Evictions), #33 (Malicious Compliance)."
@@ -323,9 +300,7 @@
       "summary": "The US Navy using the inhabited island as a live-fire bombing range, destroying the local ecology and causing severe health crises.",
       "content": "Following the accidental death of a local civilian, Puerto Rican activists infiltrated the military bombing range and set up human encampments directly in the target zones. They used small fishing boats to block naval ships and built a massive civil disobedience campaign spanning religious and political divides.",
       "location": "Puerto Rico, Vieques (1999–2003)",
-      "outcomes": [
-        "The US Navy officially closed the base and withdrew from the island in 2003."
-      ],
+      "result": "The US Navy officially closed the base and withdrew from the island in 2003.",
       "extensions": {
         "country": "Puerto Rico",
         "patternsUsed": "#44 (Guerrilla Land Occupation), #57 (Targeted Blockades), #43 (Physical Obstruction)."
@@ -343,9 +318,7 @@
       "summary": "The brutal, war-mongering dictatorship of Slobodan Milošević.",
       "content": "A student-led movement that relied heavily on subversive street humor, a recognizable clenched-fist logo, and rigorous, decentralized training in nonviolent tactics. They mocked the regime endlessly with street theater, eroding the dictator's aura of invincibility, and systematically turned local police forces away from enforcing orders.",
       "location": "Serbia (1998–2000)",
-      "outcomes": [
-        "Milošević was overthrown in a bloodless revolution and subsequently sent to The Hague for war crimes."
-      ],
+      "result": "Milošević was overthrown in a bloodless revolution and subsequently sent to The Hague for war crimes.",
       "extensions": {
         "country": "Serbia (1998–2000)",
         "patternsUsed": "#64 (Resistance Training), #11 (Washable Paint/Logos), #14 (Guerrilla Theater), #59 (Refusal of Enforcement Roles)."
@@ -363,9 +336,7 @@
       "summary": "The impossibility of prosecuting over a million perpetrators of the 1994 genocide through the standard, decimated legal system, and the need for national healing.",
       "content": "Rwanda adapted a traditional, community-based conflict resolution mechanism. Villagers gathered on the grass to elect local judges. Perpetrators confessed publicly to their neighbors, asked for forgiveness, and were often sentenced to community service (rebuilding homes they destroyed) rather than prison.",
       "location": "Rwanda (2001–2012)",
-      "outcomes": [
-        "Processed nearly 2 million cases, heavily alleviating the prison burden and facilitating deep, localized social reconciliation."
-      ],
+      "result": "Processed nearly 2 million cases, heavily alleviating the prison burden and facilitating deep, localized social reconciliation.",
       "extensions": {
         "country": "Rwanda (2001–2012)",
         "patternsUsed": "#62 (Restorative Community Justice Systems), #143 (Intergenerational Dialogues), #1 (Public Testimonies)."
@@ -383,9 +354,7 @@
       "summary": "The planned construction of the Seabrook Nuclear Power Plant.",
       "content": "Anti-nuclear activists pioneered modern decentralized, affinity-group organizing. They required all participants to undergo nonviolent direct action training, then successfully occupied the construction site with thousands of people, overwhelming local jails when arrested.",
       "location": "USA, New Hampshire (1976–1979)",
-      "outcomes": [
-        "While one reactor was eventually built, the immense delays, costs, and public outcry halted the second reactor and effectively killed the expansion of nuclear power in the US for decades."
-      ],
+      "result": "While one reactor was eventually built, the immense delays, costs, and public outcry halted the second reactor and effectively killed the expansion of nuclear power in the US for decades.",
       "extensions": {
         "country": "USA",
         "patternsUsed": "#44 (Guerrilla Land Occupation), #64 (Resistance Training), #45 (Overloading Facilities)."
@@ -403,9 +372,7 @@
       "summary": "The corrupt, martial-law dictatorship of Ferdinand Marcos.",
       "content": "Following a fraudulent election, military defectors were trapped in a military camp. Over two million unarmed civilians, led by nuns and priests, flooded the EDSA highway, creating a massive human barricade to protect the defectors. They offered food, flowers, and prayers to the advancing tanks.",
       "location": "Philippines, Manila (1986)",
-      "outcomes": [
-        "The military refused to fire on the civilians, Marcos fled the country, and democracy was restored."
-      ],
+      "result": "The military refused to fire on the civilians, Marcos fled the country, and democracy was restored.",
       "extensions": {
         "country": "Philippines",
         "patternsUsed": "#36 (Refusal to Disperse), #59 (Refusal of Enforcement Roles), #42 (Pray-in)."
@@ -423,9 +390,7 @@
       "summary": "The construction of massive mega-dams expected to displace hundreds of thousands of Indigenous (Adivasi) people and drown vast ecosystems without fair compensation.",
       "content": "A massive coalition of farmers, environmentalists, and indigenous groups launched hunger strikes, immense rallies, and the Jal Samarpan (a pledge to remain in their villages and drown in the rising dam waters rather than relocate).",
       "location": "India, Central states (1985–Present)",
-      "outcomes": [
-        "Forced the World Bank to withdraw its funding from the Sardar Sarovar Dam (a historic first), drastically shifting global protocols on infrastructure displacement."
-      ],
+      "result": "Forced the World Bank to withdraw its funding from the Sardar Sarovar Dam (a historic first), drastically shifting global protocols on infrastructure displacement.",
       "extensions": {
         "country": "India",
         "patternsUsed": "#43 (Physical Obstruction), #55 (Public Hunger Strikes), #58 (Independent Audits of environmental impact)."
@@ -443,9 +408,7 @@
       "summary": "Massive voter fraud in the parliamentary elections by the entrenched, corrupt leadership.",
       "content": "Following weeks of massive, peaceful street protests over the rigged elections, unarmed protestors carrying long-stemmed red roses breached the parliament building precisely as the fraudulent president was opening the session, nonviolently forcing him to flee the podium.",
       "location": "Georgia, Tbilisi (2003)",
-      "outcomes": [
-        "The president resigned bloodlessly, and new, democratic elections were held."
-      ],
+      "result": "The president resigned bloodlessly, and new, democratic elections were held.",
       "extensions": {
         "country": "Georgia",
         "patternsUsed": "#61 (Nonviolent Occupation of Power Centers), #7 (Wearable Symbols/Roses), #30 (Boycott of Local Elections)."
@@ -463,9 +426,7 @@
       "summary": "Massive wealth inequality, corporate greed, and the lack of accountability for the 2008 financial crash.",
       "content": "Activists took over Zuccotti Park in the financial district, setting up a highly visible autonomous encampment. They utilized daily General Assemblies, human microphones (crowds repeating speakers so everyone could hear without illegal PA systems), and established free kitchens and libraries.",
       "location": "USA, New York (2011)",
-      "outcomes": [
-        "Though physically evicted, it permanently injected the 99% vs. the 1% into the global political lexicon and spawned local direct action branches (like Occupy Sandy mutual aid and the Rolling Jubilee debt cancellation)."
-      ],
+      "result": "Though physically evicted, it permanently injected the 99% vs. the 1% into the global political lexicon and spawned local direct action branches (like Occupy Sandy mutual aid and the Rolling Jubilee debt cancellation).",
       "extensions": {
         "country": "USA",
         "patternsUsed": "#56 (Autonomous Encampments), #51 (Community Assemblies), #112 (Local Debt Jubilees), #126 (Pavement Debates)."
@@ -483,9 +444,7 @@
       "summary": "British colonial rule during WWII.",
       "content": "While national leaders like Gandhi were imprisoned, local grassroots organizers went further than mere protest. In places like Satara, they overthrew local British administrations entirely and established Prati Sarkar (parallel governments). They ran their own courts, distributed food, and organized volunteer defense militias.",
       "location": "India, Satara and Ballia districts (1942–1946)",
-      "outcomes": [
-        "Completely broke the illusion of British administrative control in these regions, contributing heavily to the post-war realization that India was ungovernable under colonial rule."
-      ],
+      "result": "Completely broke the illusion of British administrative control in these regions, contributing heavily to the post-war realization that India was ungovernable under colonial rule.",
       "extensions": {
         "country": "India",
         "patternsUsed": "#60 (Scaled Alternative Economies), #62 (Restorative Justice/Parallel Courts), #31 (Refusing Local Agencies)."
@@ -503,9 +462,7 @@
       "summary": "The formal institutionalization of apartheid laws, including pass laws restricting the movement of Black, Indian, and mixed-race populations.",
       "content": "Organized by the ANC and allied groups, thousands of volunteers deliberately and peacefully broke racially discriminatory laws. They entered European-only waiting rooms, rode restricted train carriages, and intentionally walked through cities after curfew without their passbooks to invite mass arrest.",
       "location": "South Africa, Nationwide (1952)",
-      "outcomes": [
-        "While apartheid was not immediately dismantled, the campaign overloaded local jails, caused ANC membership to skyrocket from 7,000 to 100,000, and turned a localized struggle into a massive, organized national movement."
-      ],
+      "result": "While apartheid was not immediately dismantled, the campaign overloaded local jails, caused ANC membership to skyrocket from 7,000 to 100,000, and turned a localized struggle into a massive, organized national movement.",
       "extensions": {
         "country": "South Africa",
         "patternsUsed": "#35 (Open Violation of Ordinances), #45 (Overloading Facilities), #41 (The Ride-in)."
@@ -523,9 +480,7 @@
       "summary": "The 30-year oppressive, corrupt dictatorship of Hosni Mubarak and widespread police brutality.",
       "content": "During the Arab Spring, millions occupied Tahrir Square. Protesters didn't just stand there; they built a functioning micro-city within the square, complete with volunteer security checkpoints, street sweeps, medical clinics, and makeshift stages for poetry and debate.",
       "location": "Egypt, Cairo (2011)",
-      "outcomes": [
-        "Mubarak was forced to resign after 18 days of continuous occupation."
-      ],
+      "result": "Mubarak was forced to resign after 18 days of continuous occupation.",
       "extensions": {
         "country": "Egypt",
         "patternsUsed": "#56 (Autonomous Encampments), #48 (Parallel Neighborhood Watches), #67 (Pop-up Poetry)."
@@ -543,9 +498,7 @@
       "summary": "The 30-year authoritarian regime of Omar al-Bashir and severe economic collapse.",
       "content": "Protesters initiated a massive sit-in outside the military headquarters. To sustain the resistance, neighborhood committees established widespread mutual aid, setting up road blockades to protect the camps and organizing massive neighborhood marches that converged on the capital.",
       "location": "Sudan, Khartoum (2018–2019)",
-      "outcomes": [
-        "The military overthrew al-Bashir to appease the crowds, eventually leading to a (fragile) transitional power-sharing agreement with civilians."
-      ],
+      "result": "The military overthrew al-Bashir to appease the crowds, eventually leading to a (fragile) transitional power-sharing agreement with civilians.",
       "extensions": {
         "country": "Sudan",
         "patternsUsed": "#39 (The Sit-in), #51 (Community Assemblies), #16 (Neighborhood Marches)."
@@ -563,9 +516,7 @@
       "summary": "Severe deforestation leading to soil erosion and water scarcity, heavily impacting rural women, combined with a corrupt, authoritarian government.",
       "content": "Led by Wangari Maathai, rural women began systematically planting trees. This ecological act morphed into a powerful network of civic defiance; women used tree-planting to reclaim public land grabbed by corrupt politicians, eventually holding massive protests to free political prisoners.",
       "location": "Kenya, Nationwide (1977–Present)",
-      "outcomes": [
-        "Planted over 50 million trees, severely weakened the dictatorial Moi regime, and won Maathai the Nobel Peace Prize."
-      ],
+      "result": "Planted over 50 million trees, severely weakened the dictatorial Moi regime, and won Maathai the Nobel Peace Prize.",
       "extensions": {
         "country": "Kenya",
         "patternsUsed": "#71 (Guerrilla Gardening), #43 (Physical Obstruction - protecting public parks), #53 (Local Skill-Shares)."
@@ -583,9 +534,7 @@
       "summary": "European corporate monopolies fixing prices to underpay local African cocoa farmers.",
       "content": "Indigenous farmers organized a massive, highly disciplined syndicate, entirely refusing to sell their cocoa beans to European buyers or buy imported European goods until a fair market price was negotiated.",
       "location": "Ghana (formerly Gold Coast) (1937–1938)",
-      "outcomes": [
-        "The British government was forced to intervene, breaking up the corporate buying pools and establishing fairer marketing boards for the farmers."
-      ],
+      "result": "The British government was forced to intervene, breaking up the corporate buying pools and establishing fairer marketing boards for the farmers.",
       "extensions": {
         "country": "Ghana (formerly Gold Coast) (1937–1938)",
         "patternsUsed": "#20 (Producers' Boycotts), #19 (Hyper-Local Consumer Boycotts), #114 (Neighborhood Bulk Buying / syndicates)."
@@ -603,9 +552,7 @@
       "summary": "The authoritarian, single-party rule of President Paul Biya.",
       "content": "The opposition called for a nationwide \"Ghost Town\" campaign. From Monday to Friday, all economic activity ceased. Citizens refused to go to work, markets closed, and taxis stopped running, turning bustling cities into entirely deserted zones to financially starve the government.",
       "location": "Cameroon, Nationwide (1991)",
-      "outcomes": [
-        "Forced the government to hold multiparty elections, heavily breaking the single-party monopoly, though Biya ultimately retained power through deeply flawed elections."
-      ],
+      "result": "Forced the government to hold multiparty elections, heavily breaking the single-party monopoly, though Biya ultimately retained power through deeply flawed elections.",
       "extensions": {
         "country": "Cameroon",
         "patternsUsed": "#27 (General Strikes), #107 (Community Mobility Slowdowns), #20 (Producers' Boycotts)."
@@ -623,9 +570,7 @@
       "summary": "The totalitarian grip and genocidal actions of the Nazi regime.",
       "content": "A small group of university students, including Sophie and Hans Scholl, secretly drafted, printed, and distributed thousands of leaflets denouncing Nazi atrocities and calling for passive resistance. They mailed them to random addresses and dropped them in university halls.",
       "location": "Germany, Munich (1942–1943)",
-      "outcomes": [
-        "While the core members were discovered and executed, their leaflets were smuggled out and dropped by the millions over Germany by Allied planes, serving as a powerful, enduring symbol of moral defiance against fascism."
-      ],
+      "result": "While the core members were discovered and executed, their leaflets were smuggled out and dropped by the millions over Germany by Allied planes, serving as a powerful, enduring symbol of moral defiance against fascism.",
       "extensions": {
         "country": "Germany",
         "patternsUsed": "#4 (Targeted Leafleting), #54 (Alternative Media / Samizdat)."
@@ -643,9 +588,7 @@
       "summary": "The brutal military junta responsible for the secret kidnapping, torture, and \"disappearance\" of up to 30,000 citizens.",
       "content": "Mothers of the disappeared began walking in silent circles around the central plaza, wearing white headscarves made from their children's cloth diapers. They defied strict bans on public gatherings by claiming they were just \"walking, not congregating.\"",
       "location": "Argentina, Buenos Aires (1977–2006)",
-      "outcomes": [
-        "Their relentless, highly visible sorrow shattered the junta's domestic and international legitimacy, eventually leading to the fall of the dictatorship."
-      ],
+      "result": "Their relentless, highly visible sorrow shattered the junta's domestic and international legitimacy, eventually leading to the fall of the dictatorship.",
       "extensions": {
         "country": "Argentina",
         "patternsUsed": "#13 (Community Vigils), #7 (Wearable Symbols), #12 (Invisible/Silent Theater)."
@@ -663,9 +606,7 @@
       "summary": "Severe economic crisis, massive youth unemployment, and harsh government austerity measures.",
       "content": "Millions of citizens occupied the Puerta del Sol plaza in Madrid and hundreds of other squares across Spain. They set up \"Acampadas\" (camps) run entirely by direct democracy assemblies, refusing to align with any traditional political party or union.",
       "location": "Spain, Madrid (2011)",
-      "outcomes": [
-        "Shifted the political landscape of Spain entirely, spawning new anti-austerity grassroots political parties (like Podemos) and highly effective local anti-eviction platforms (PAH)."
-      ],
+      "result": "Shifted the political landscape of Spain entirely, spawning new anti-austerity grassroots political parties (like Podemos) and highly effective local anti-eviction platforms (PAH).",
       "extensions": {
         "country": "Spain",
         "patternsUsed": "#56 (Autonomous Encampments), #51 (Community Assemblies), #146 (Disruption of Evictions)."
@@ -683,9 +624,7 @@
       "summary": "Rampant political violence and the destruction of the local river ecology by state-backed diamond mining operations.",
       "content": "Local villagers, unable to safely organize formal political protests under the Mugabe regime, used deep cultural metaphors. They organized massive, apolitical \"prayer meetings\" by the river, nominally praying for rain but actually functioning as highly organized environmental defense meetings and community solidarity networks.",
       "location": "Zimbabwe (early 2000s)",
-      "outcomes": [
-        "Managed to sustain community organizing and delay some mining expansions in a profoundly authoritarian context where direct protest meant death."
-      ],
+      "result": "Managed to sustain community organizing and delay some mining expansions in a profoundly authoritarian context where direct protest meant death.",
       "extensions": {
         "country": "Zimbabwe (early 2000s)",
         "patternsUsed": "#42 (The Pray-in), #141 (Strategic Cultural Deference)."
@@ -703,9 +642,7 @@
       "summary": "Slobodan Milošević's refusal to step down after losing the presidential election.",
       "content": "Following a nationwide general strike, hundreds of thousands of Serbians marched on Belgrade. The turning point occurred when Ljubisav Đokić, a local heavy equipment operator whose machinery had been confiscated by the state, drove his front-end loader directly into the state television building, breaching the regime's main propaganda outlet.",
       "location": "Serbia (2000)",
-      "outcomes": [
-        "The police surrendered or joined the protesters, and the regime collapsed entirely that afternoon."
-      ],
+      "result": "The police surrendered or joined the protesters, and the regime collapsed entirely that afternoon.",
       "extensions": {
         "country": "Serbia (2000)",
         "patternsUsed": "#61 (Occupation of Power Centers), #27 (General Strikes), #59 (Refusal of Enforcement Roles)."
@@ -723,9 +660,7 @@
       "summary": "The Norwegian government's plan to build a massive hydroelectric dam that would flood a traditional Sami village and disrupt crucial reindeer migration routes.",
       "content": "Sami activists traveled to the capital, set up traditional Lavvu (tents) on the lawn of the Norwegian Parliament, and initiated a high-profile hunger strike. Hundreds of allies simultaneously chained themselves to rocks at the construction site.",
       "location": "Norway, Oslo (1979–1981)",
-      "outcomes": [
-        "While the dam was eventually built, the massive public sympathy shifted Norwegian policy permanently, leading directly to the founding of the Sami Parliament and the recognition of Indigenous land rights."
-      ],
+      "result": "While the dam was eventually built, the massive public sympathy shifted Norwegian policy permanently, leading directly to the founding of the Sami Parliament and the recognition of Indigenous land rights.",
       "extensions": {
         "country": "Norway",
         "patternsUsed": "#55 (Public Hunger Strikes), #56 (Autonomous Encampments), #43 (Physical Obstruction)."
@@ -743,9 +678,7 @@
       "summary": "The Chinese government retracting its promise to allow free, democratic elections for Hong Kong's Chief Executive.",
       "content": "Students spearheaded a massive sit-in that expanded to occupy major intersections of the city for 79 days. When police deployed tear gas, protesters famously defended themselves en masse using umbrellas, which instantly became the visual symbol of the resistance.",
       "location": "Hong Kong (2014)",
-      "outcomes": [
-        "While the immediate political demands were not met, the movement awakened a generation of youth to profound political consciousness, laying the groundwork for the massive 2019 pro-democracy protests."
-      ],
+      "result": "While the immediate political demands were not met, the movement awakened a generation of youth to profound political consciousness, laying the groundwork for the massive 2019 pro-democracy protests.",
       "extensions": {
         "country": "Hong Kong (2014)",
         "patternsUsed": "#39 (The Sit-in), #7 (Wearable/Handheld Symbols - Umbrellas), #57 (Targeted Blockades)."
@@ -763,9 +696,7 @@
       "summary": "The oppressive Syrian state regime and the violent onslaught of ISIS.",
       "content": "During the Syrian Civil War, Kurdish, Arab, and Assyrian communities expelled state forces and established an autonomous, stateless democracy. They built local communes based on women's liberation, ecological sustainability, and radical decentralization, successfully governing themselves while simultaneously defeating ISIS.",
       "location": "Syria, Northern Region (2012–Present)",
-      "outcomes": [
-        "Established and defended a functioning, multi-ethnic, feminist democratic society of millions in the middle of a brutal warzone."
-      ],
+      "result": "Established and defended a functioning, multi-ethnic, feminist democratic society of millions in the middle of a brutal warzone.",
       "extensions": {
         "country": "Syria",
         "patternsUsed": "#51 (Community Assemblies/Communes), #60 (Alternative Economies), #142 (Constitutional Prefiguration)."
@@ -783,9 +714,7 @@
       "summary": "The British colonial monopoly and heavy taxation on salt, a vital necessity for the poor.",
       "content": "Mahatma Gandhi and 78 trained volunteers walked 240 miles to the sea. The march grew massively as it passed through villages. Upon reaching the coast, Gandhi simply bent down and picked up a lump of natural sea salt, openly breaking the law and sparking nationwide, mass civil disobedience.",
       "location": "India, Gujarat (1930)",
-      "outcomes": [
-        "Severely humiliated the British administration, triggered the mass arrest of 60,000 Indians (which they welcomed), and definitively shifted world opinion in favor of Indian independence."
-      ],
+      "result": "Severely humiliated the British administration, triggered the mass arrest of 60,000 Indians (which they welcomed), and definitively shifted world opinion in favor of Indian independence.",
       "extensions": {
         "country": "India",
         "patternsUsed": "#16 (Neighborhood/Long-distance Marches), #35 (Open Violation of Ordinances), #64 (Resistance Training)."
@@ -803,9 +732,7 @@
       "summary": "Rampant lynchings and racial violence against Black Americans, specifically the East St. Louis massacres.",
       "content": "Organized by the NAACP, nearly 10,000 Black men, women, and children marched down Fifth Avenue in total silence. They carried no banners of hatred, only simple signs asking for justice, while the only sound was the muffled beat of drums.",
       "location": "USA, New York City (1917)",
-      "outcomes": [
-        "One of the first mass public demonstrations by Black Americans, deeply shocking the white public with its discipline and establishing a foundational tactic for the civil rights movement."
-      ],
+      "result": "One of the first mass public demonstrations by Black Americans, deeply shocking the white public with its discipline and establishing a foundational tactic for the civil rights movement.",
       "extensions": {
         "country": "USA",
         "patternsUsed": "#16 (Neighborhood Marches), #12 (Invisible / Silent Theater)."
@@ -823,9 +750,7 @@
       "summary": "Initially used against Allende's economic policies, but famously reclaimed during the 2019 protests against massive wealth inequality and austerity.",
       "content": "Citizens, restricted by curfews or unable to safely take to the streets, simply opened their windows or stood on their balconies and banged pots and pans together simultaneously. The overwhelming, decentralized noise engulfed entire cities.",
       "location": "Chile, Nationwide (1971 / 2019)",
-      "outcomes": [
-        "Allowed citizens to register massive, undeniable dissent without exposing themselves to immediate police violence, building solidarity before taking over the streets."
-      ],
+      "result": "Allowed citizens to register massive, undeniable dissent without exposing themselves to immediate police violence, building solidarity before taking over the streets.",
       "extensions": {
         "country": "Chile",
         "patternsUsed": "#15 (Disruptive Choirs / Noise-making), #13 (Community Vigils)."
@@ -843,9 +768,7 @@
       "summary": "The militarization of police at anti-globalization and anti-war protests, and the aggressive posturing of riot squads.",
       "content": "Activists dressed in military fatigue clown suits. Instead of fighting police, they engaged in highly disciplined, absurd mimicry. If police stood at attention, the clowns stood at attention with feather dusters. If police marched forward, the clowns marched alongside them, making honking noises.",
       "location": "UK / Global (2003–Present)",
-      "outcomes": [
-        "Completely defused police aggression, made it impossible for media to portray protesters as violent rioters, and broke the tension of terrifying standoffs with humor."
-      ],
+      "result": "Completely defused police aggression, made it impossible for media to portray protesters as violent rioters, and broke the tension of terrifying standoffs with humor.",
       "extensions": {
         "country": "UK / Global (2003–Present)",
         "patternsUsed": "#14 (Guerrilla Theater), #11 (Washable Paint / Costumes), #141 (Strategic Deflection)."
@@ -863,9 +786,7 @@
       "summary": "The deeply unpopular privatization of a publicly funded highway to a foreign consortium, resulting in exorbitant toll fees.",
       "content": "Thousands of commuters initiated a massive, decentralized boycott of the electronic toll route. To avoid the automated cameras, truckers and commuters intentionally obscured their license plates with mud, snow, or reflective tape when using the highway.",
       "location": "Canada, Ontario (late 1990s)",
-      "outcomes": [
-        "Created a massive political headache and severely impacted the profitability of the route, contributing to the eventual electoral defeat of the premier who privatized it."
-      ],
+      "result": "Created a massive political headache and severely impacted the profitability of the route, contributing to the eventual electoral defeat of the premier who privatized it.",
       "extensions": {
         "country": "Canada",
         "patternsUsed": "#28 (Refusal to Pay Local Fees), #33 (Malicious Compliance / Obfuscation)."
@@ -883,9 +804,7 @@
       "summary": "The commissioning of a massive nuclear power plant on a populated coast, lacking adequate safety guarantees following the Fukushima disaster.",
       "content": "Local fishing communities organized an indefinite relay hunger strike. When police cordoned off the roads, thousands of fishermen and women simply walked into the ocean and stood in the sea water up to their necks for days in a massive \"Jal Satyagraha\" (water protest).",
       "location": "India, Tamil Nadu (2011–2012)",
-      "outcomes": [
-        "The visual of thousands of people willing to drown for their cause garnered global attention, delaying the plant's commissioning by a year and forcing the government into extensive safety reviews."
-      ],
+      "result": "The visual of thousands of people willing to drown for their cause garnered global attention, delaying the plant's commissioning by a year and forcing the government into extensive safety reviews.",
       "extensions": {
         "country": "India",
         "patternsUsed": "#43 (Physical Obstruction / Jal Satyagraha), #55 (Relay Hunger Strikes), #51 (Community Assemblies)."
@@ -903,9 +822,7 @@
       "summary": "Massive university fee increases that would structurally exclude the Black working-class from higher education.",
       "content": "University students successfully shut down campuses nationwide. They didn't just protest; they set up barricades, occupied administrative buildings, physically interrupted exams, and utilized highly networked social media to coordinate strikes across different cities in real-time.",
       "location": "South Africa, Nationwide (2015–2016)",
-      "outcomes": [
-        "The government capitulated, announcing a freeze on fee increases for 2016 and eventually committing to free higher education for poor and working-class students."
-      ],
+      "result": "The government capitulated, announcing a freeze on fee increases for 2016 and eventually committing to free higher education for poor and working-class students.",
       "extensions": {
         "country": "South Africa",
         "patternsUsed": "#45 (Overloading/Shutting Down Facilities), #61 (Occupation of Power Centers), #65 (Networked Campaign Alliances)."
@@ -923,9 +840,7 @@
       "summary": "Decades of broken government promises to return alienated ancestral land to landless Adivasi (Indigenous) families.",
       "content": "Frustrated by legal delays, thousands of Adivasis physically entered government-owned plantations and wildlife sanctuaries. They rapidly built hundreds of traditional bamboo and grass huts, physically occupying the land and declaring it their own.",
       "location": "India, Kerala (2001 / 2003)",
-      "outcomes": [
-        "Despite violent police evictions (the Muthanga incident), the occupations forced the government into landmark agreements to distribute actual land deeds to thousands of landless families."
-      ],
+      "result": "Despite violent police evictions (the Muthanga incident), the occupations forced the government into landmark agreements to distribute actual land deeds to thousands of landless families.",
       "extensions": {
         "country": "India",
         "patternsUsed": "#44 (Guerrilla Land Occupation), #56 (Autonomous Encampments), #63 (Material Reparations)."
@@ -943,9 +858,7 @@
       "summary": "British colonial confiscation of Māori land following the land wars.",
       "content": "Māori prophets Te Whiti and Tohu established Parihaka as an autonomous, pacifist community. It became a prosperous, peaceful settlement. When colonial surveyors arrived to seize the land, the residents didn't attack; they simply pulled out the survey pegs and plowed over the roads. When troops invaded, children greeted them singing songs and offering food.",
       "location": "New Zealand (Aotearoa), Taranaki (1860s–1881)",
-      "outcomes": [
-        "While the leaders were unjustly imprisoned and the town dismantled, their strict adherence to nonviolence shocked the colonial conscience and Parihaka remains a foundational global symbol of pacifist resistance."
-      ],
+      "result": "While the leaders were unjustly imprisoned and the town dismantled, their strict adherence to nonviolence shocked the colonial conscience and Parihaka remains a foundational global symbol of pacifist resistance.",
       "extensions": {
         "country": "New Zealand (Aotearoa)",
         "patternsUsed": "#33 (Malicious Compliance / Un-building), #43 (Physical Obstruction), #60 (Alternative Economies)."

@@ -32,7 +32,7 @@ All contributions must meet these standards:
 ### Step 1: Prepare Your Data
 
 1. **Identify the entity type** you're contributing
-2. **Review the schema** at `schemas/entities/[entity].schema.json`
+2. **Review the type** in the [class reference](ontology/README.md) (the JSON Schema is `schemas/entities/[entity].schema.json`)
 3. **Check existing data** to avoid duplicates
 4. **Gather required information** for all required fields
 
@@ -69,8 +69,7 @@ Each record should be a valid JSON file following the schema:
 
 ```bash
 pip install -r requirements.txt
-python scripts/validate.py              # data/
-python scripts/validate.py --examples   # data/ and examples/
+python scripts/validate.py   # data/ and examples/
 ```
 
 New records belong in a source dataset (`data/sources/`, or upstream in the Changemappers app), not directly in the generated `data/entities/` files. See [CONTRIBUTING.md](../CONTRIBUTING.md#where-to-make-a-change).

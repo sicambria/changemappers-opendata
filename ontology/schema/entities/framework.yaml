@@ -1,0 +1,232 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/framework
+name: changemappers-entities-framework
+title: Framework entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Framework:
+    is_a: Entity
+    description: A structured approach for understanding, planning, or implementing change, providing conceptual
+      scaffolding for action.
+    class_uri: cm:Framework
+    annotations:
+      category: knowledge
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the framework
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440012
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: theory-of-change
+        required: true
+      name:
+        description: Name of the framework
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Theory of Change
+        required: true
+      description:
+        description: Description of the framework
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: A comprehensive approach to planning and evaluating change initiatives.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of framework
+        range: FrameworkTypeEnum
+        examples:
+          - value: planning
+        required: true
+      author:
+        description: Original author(s)
+        range: string
+      version:
+        description: Version number
+        range: string
+        pattern: ^\d+\.\d+(\.\d+)?$
+      metamodel:
+        description: Underlying metamodel
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      components:
+        description: Framework components
+        multivalued: true
+        inlined_as_list: true
+        range: FrameworkComponent
+        inlined: true
+      steps:
+        description: Implementation steps
+        multivalued: true
+        inlined_as_list: true
+        range: FrameworkStep
+        inlined: true
+      principles:
+        description: Guiding principles
+        multivalued: true
+        range: string
+      assumptions:
+        description: Underlying assumptions
+        multivalued: true
+        range: string
+      strengths:
+        description: Framework strengths
+        multivalued: true
+        range: string
+      limitations:
+        description: Framework limitations
+        multivalued: true
+        range: string
+      related_frameworks:
+        description: Related frameworks
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      methodologies:
+        description: Methodologies based on this framework
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      tools:
+        description: Tools that support this framework
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects_using:
+        description: Projects using this framework
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains where applicable
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      key_references:
+        description: Key references
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      resources:
+        description: Learning resources
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      metamodel_id:
+        description: Parent metamodel
+        range: string
+      elements:
+        description: Key elements of the framework
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      methodology_ids:
+        description: Related methodologies
+        multivalued: true
+        range: string
+      pattern_ids:
+        description: Patterns within this framework
+        multivalued: true
+        range: string
+      use_cases:
+        description: Common use cases
+        multivalued: true
+        range: string
+      prerequisites:
+        description: Prerequisites for use
+        multivalued: true
+        range: string
+  FrameworkComponent:
+    attributes:
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      description:
+        description: Description
+        range: string
+        required: true
+        slot_uri: sdo:description
+      order:
+        description: Order
+        range: integer
+      sub_components:
+        description: Sub components
+        multivalued: true
+        range: string
+  FrameworkStep:
+    attributes:
+      order:
+        description: Order
+        range: integer
+        minimum_value: 1
+        required: true
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      outputs:
+        description: Outputs
+        multivalued: true
+        range: string
+      tools:
+        description: Tools
+        multivalued: true
+        range: string
+enums:
+  FrameworkTypeEnum:
+    permissible_values:
+      conceptual: {}
+      operational: {}
+      evaluative: {}
+      strategic: {}
+      diagnostic: {}
+      planning: {}

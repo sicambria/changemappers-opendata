@@ -1,0 +1,204 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/cause
+name: changemappers-entities-cause
+title: Cause entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Cause:
+    is_a: Entity
+    description: A problem, issue, or condition that change initiatives and projects aim to address or resolve.
+    class_uri: cm:Cause
+    annotations:
+      category: context
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the cause
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440004
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: climate-change
+        required: true
+      name:
+        description: Name of the cause
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Climate Change
+        required: true
+      description:
+        description: Detailed description of the cause
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: Addressing the global climate crisis through mitigation and adaptation strategies.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Primary type of cause
+        range: CauseTypeEnum
+        examples:
+          - value: environmental
+        required: true
+      category:
+        description: Broader category
+        range: string
+        examples:
+          - value: planetary_health
+      parent_cause:
+        description: Parent cause if this is a sub-cause
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      sub_causes:
+        description: Sub-causes or specific aspects
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_causes:
+        description: Related causes
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains affected by this cause
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      initiatives:
+        description: Initiatives addressing this cause
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects:
+        description: Projects addressing this cause
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      actors:
+        description: Key actors working on this cause
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      organizations:
+        description: Organizations working on this cause
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      indicators:
+        description: Indicators measuring this cause
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      urgency:
+        description: Urgency level
+        range: CauseUrgencyEnum
+        examples:
+          - value: critical
+      scope:
+        description: Geographic scope of the cause
+        range: CauseScopeEnum
+        examples:
+          - value: global
+      severity:
+        description: Severity level of the cause
+        range: CauseSeverityEnum
+      root_causes:
+        description: Underlying causes that contribute to this issue
+        multivalued: true
+        range: string
+      effects:
+        description: Effects or symptoms resulting from this cause
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      initiative_ids:
+        description: Initiatives addressing this cause
+        multivalued: true
+        range: string
+      location_ids:
+        description: Geographic areas affected
+        multivalued: true
+        range: string
+      population_affected:
+        description: Description of populations affected
+        range: string
+      problems:
+        description: Problems the cause responds to
+        range: string
+      solutions:
+        description: Solution directions for the cause
+        range: string
+      primary_rdg_id:
+        description: Primary Regenerative Developmental Goal
+        range: RdgGoalEnum
+      cross_rdg_ids:
+        description: Secondary Regenerative Developmental Goals
+        range: RdgGoalEnum
+        multivalued: true
+enums:
+  CauseTypeEnum:
+    permissible_values:
+      environmental: {}
+      social: {}
+      economic: {}
+      political: {}
+      cultural: {}
+      systemic: {}
+  CauseUrgencyEnum:
+    permissible_values:
+      immediate: {}
+      urgent: {}
+      moderate: {}
+      long_term: {}
+  CauseScopeEnum:
+    permissible_values:
+      local: {}
+      regional: {}
+      national: {}
+      international: {}
+      global: {}
+  CauseSeverityEnum:
+    permissible_values:
+      critical: {}
+      high: {}
+      medium: {}
+      low: {}

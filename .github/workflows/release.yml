@@ -26,8 +26,11 @@ jobs:
         run: |
           pip install -r requirements.txt
           python scripts/sync_upstream.py --check
+          python scripts/generate_artifacts.py --check
           python scripts/build_entities.py --check
           python scripts/validate.py
+          python scripts/check_shacl.py
+          python scripts/check_competency.py --check
 
   build:
     name: Build Release Artifacts
@@ -45,8 +48,8 @@ jobs:
       - name: Create data archive
         run: |
           mkdir -p dist
-          tar -czf dist/changemappers-opendata.tar.gz data ontology schemas catalog LICENSE README.md CHANGELOG.md
-          zip -qr dist/changemappers-opendata.zip data ontology schemas catalog LICENSE README.md CHANGELOG.md
+          tar -czf dist/changemappers-opendata.tar.gz data ontology schemas catalog datapackage.json docs LICENSE README.md CHANGELOG.md
+          zip -qr dist/changemappers-opendata.zip data ontology schemas catalog datapackage.json docs LICENSE README.md CHANGELOG.md
 
       - name: Generate release notes
         run: |

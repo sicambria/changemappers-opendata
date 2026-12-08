@@ -1,0 +1,207 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/tradition
+name: changemappers-entities-tradition
+title: Tradition entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Tradition:
+    is_a: Entity
+    description: Cultural or historical practices that inform and shape change approaches, particularly Indigenous
+      and community-based knowledge systems.
+    class_uri: cm:Tradition
+    annotations:
+      category: knowledge
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the tradition
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440009
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: popular-education
+        required: true
+      name:
+        description: Name of the tradition
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Popular Education
+        required: true
+      description:
+        description: Description of the tradition
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: An educational approach that emphasizes critical consciousness and collective learning for social
+              transformation.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of tradition
+        range: TraditionTypeEnum
+        examples:
+          - value: pedagogical
+        required: true
+      origins:
+        description: Origins and history
+        range: TraditionOrigins
+        inlined: true
+      core_principles:
+        description: Core principles of the tradition
+        multivalued: true
+        range: string
+      key_concepts:
+        description: Key concepts
+        multivalued: true
+        range: string
+      practices:
+        description: Associated practices
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      methods:
+        description: Associated methodologies
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      patterns:
+        description: Associated patterns
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      influenced_traditions:
+        description: Traditions influenced by this one
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      influenced_by:
+        description: Traditions that influenced this one
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_traditions:
+        description: Related traditions
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      key_texts:
+        description: Key texts and resources
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      organizations:
+        description: Organizations practicing this tradition
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      actors:
+        description: Key actors associated with this tradition
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects:
+        description: Projects applying this tradition
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains where applicable
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      contemporary_relevance:
+        description: Contemporary relevance and applications
+        range: string
+        pattern: ^[\s\S]{0,2000}$
+      critiques:
+        description: Critiques and limitations
+        multivalued: true
+        range: string
+      origin:
+        description: Geographic or cultural origin
+        range: string
+      people:
+        description: Indigenous nation or cultural group
+        range: string
+      values:
+        description: Core values embedded in this tradition
+        multivalued: true
+        range: string
+      knowledge_system:
+        description: Associated knowledge system
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      modern_applications:
+        description: Modern applications of this tradition
+        multivalued: true
+        range: string
+      related_tradition_ids:
+        description: Related traditions
+        multivalued: true
+        range: string
+  TraditionOrigins:
+    attributes:
+      founder:
+        description: Founder
+        range: string
+      time_period:
+        description: Time period
+        range: string
+      geographic_origin:
+        description: Geographic origin
+        range: string
+      historical_context:
+        description: Historical context
+        range: string
+enums:
+  TraditionTypeEnum:
+    permissible_values:
+      indigenous: {}
+      cultural: {}
+      spiritual: {}
+      ecological: {}
+      community: {}
+      historical: {}
+      ritual: {}
+      dialogue: {}
+      energy: {}
+      mentor: {}

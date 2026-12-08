@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "tool",
-    "schema": "https://changemappers.org/schemas/entities/tool.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/tool.schema.json",
     "sources": [
       "opendata:data/sources/open_source_tools.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 48,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"

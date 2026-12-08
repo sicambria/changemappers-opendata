@@ -1,8 +1,8 @@
 # Ontology and Repository Review
 
-**Date:** 2026-12-08 · **Release:** 1.2.0 · **Upstream:** changemappers @ `1f89afd`
+**Date:** 2026-12-08, updated 2026-12-09 · **Releases:** 1.2.0 and 2.0.0 · **Upstream:** changemappers @ `f50bd0a`
 
-This review compares the modelling approach and repository structure with current practice for open knowledge graphs. Section 2 lists what release 1.2.0 fixed, and section 3 lists what remains, in priority order. One decision belongs to the maintainers: whether to adopt LinkML as the single source of truth (section 4).
+This review compares the modelling approach and repository structure with current practice for open knowledge graphs. Section 2 lists what release 1.2.0 fixed. Section 3 lists the gaps the review found next, and section 4 records how release 2.0.0 addressed each of them. Section 5 lists what remains open.
 
 ## 1. Where the repository stood
 
@@ -26,7 +26,7 @@ This review compares the modelling approach and repository structure with curren
 - **One validator, which can fail.** `scripts/validate.py` covers JSON Schema with format checks, referential integrity, domain and range per relationship type, RDG id references, duplicate ids and slugs, and field-for-field alignment between the ontology and the schemas.
 - **Honest data boundary.** Invented records moved to `examples/`. The catalog is generated as **DCAT** with **PROV** derivation and **SPDX** checksums.
 
-## 3. Remaining gaps, in priority order
+## 3. Gaps found after 1.2.0, in priority order
 
 ### 3.1 Two hand-maintained model descriptions (high)
 The YAML ontology and the JSON Schemas are now aligned and CI-checked, but they are still maintained by hand in parallel. `api/graph/schema.json` and `api/endpoints/*.json` are further descriptions that no check covers. Current practice is a single schema language that generates every artifact. **LinkML** [1] is the established choice for this kind of data: one YAML model generates JSON Schema, a JSON-LD context, SHACL/ShEx shapes, OWL, Python and TypeScript classes, and documentation. Use SHACL for validating RDF data; OWL's open-world semantics suits reasoning rather than structural validation [1]. See section 4.
@@ -58,18 +58,26 @@ The app's own content catalog (`docs/data/*/causes.json`) still uses the older R
 - `geo/layers/*.geojson` have not been reviewed against the data and may reference the moved sample records.
 - The prose pages in `docs/entities/*.md` are hand-written and are not checked against the ontology.
 
-## 4. Decision for maintainers: adopt LinkML?
+## 4. What 2.0.0 changed
 
-**Recommended: yes, in one step, not partially.** Convert `ontology/entities/*.yml` and `ontology/relationships/*.yml` into a LinkML schema, generate `schemas/` and a JSON-LD context from it, and delete the hand-maintained JSON Schemas, `api/graph/schema.json` and `api/endpoints/*.json`. The alignment check in `scripts/validate.py` makes the conversion safe to verify, because both sides are currently identical.
+| Gap | Resolution |
+|---|---|
+| 3.1 Parallel model descriptions | The model is a LinkML schema in `ontology/schema/`. `scripts/generate_artifacts.py` generates the JSON Schemas, JSON-LD context, SHACL shapes, OWL and class reference; CI fails on any stale output, and `linkml-lint` runs clean. `api/graph/schema.json` and `api/endpoints/` were removed. |
+| 3.2 Semantic layer | Every data file carries an `@context`. Classes and slots map to schema.org, ORG, PROV-O, DCAT, SKOS, Dublin Core, ESCO and SOSA. Each class keeps its own `cm:` IRI with an exact or close match, because the local definitions are narrower or broader than the external terms. All IRIs use `https://w3id.org/changemappers/`, and the redirect is ready to register (`w3id/`). The build exports the graph as N-Triples, and CI validates it against the SHACL shapes. |
+| 3.3 Classifications as types | The 7 concept-like entity types were removed. RDG goals and domains, functions and scales are SKOS concept schemes, referenced by id in JSON and by concept IRI in RDF. Functions and scales stay opendata-only for now; `function_ids` (Initiative, Organization) and `scale_id` (Initiative) can refer to them. |
+| 3.4 Competency questions | 14 questions in `ontology/competency/questions.yaml`, run in CI as SPARQL ([list](COMPETENCY_QUESTIONS.md)). Ten are answered today. Four are marked as gaps, which makes the next relationships to populate explicit: `addresses` and `implements` for initiatives, `scale_id`, organizations with `collaborates_with`, and `requires` from tactics to skills. |
+| 3.5 Multilingual records | Records keep English in their fields and other locales under `translations`. In RDF these become language-tagged literals, and the SHACL shapes allow one value per language. Coverage: causes and patterns (es, hu), skills (134 with es and hu), initiatives and events (es). |
+| 3.7 Source data quality | "Invisible/Silent Theater" now resolves to Invisible Theater (2 more links). The other 5 story references cite tactics that are not in the catalog (#107, #140–#142 with other names) and stay unlinked. The three duplicate patterns are linked with `relates_to`. `examples/` validates in CI. The `geo/` layers referenced no published record and moved to `examples/geo/`. The hand-written `docs/entities/` pages were replaced by generated ones. |
+| Structure (old section 5) | `md/`, `research/` and `html/` moved into `docs/` and `visualizer/`. `datapackage.json` (Frictionless v2) accompanies the DCAT catalog. A weekly workflow checks for upstream drift. |
 
-The conversion touches every file in `ontology/` and `schemas/`, so it is a project decision rather than a fix. Done halfway, it would leave three sources of truth instead of two.
+## 5. What remains open
 
-## 5. Repository structure: assessment
-
-The `data/` / `ontology/` / `schemas/` / `catalog/` split matches common open-data repositories, and dual licensing (CC-BY-SA data, AGPL code) is appropriate. Release 1.2.0 adds the conventions that were missing: a clear line between mirrored, maintained and generated data; a generated catalog; deterministic builds that CI verifies; and a crosswalk for identifiers that changed. The remaining structural improvements:
-- `md/`, `html/` and `research/` are loose content outside any pipeline. Move them to `docs/` or publish them as datasets.
-- Package releases as a **Frictionless Data Package** (`datapackage.json`, v2 [8]) in addition to DCAT, which is the format most tabular consumers expect.
-- Add a scheduled workflow that runs `sync_upstream.py --check --upstream` against the app repository, so drift is detected without waiting for a manual sync.
+- **Register the w3id redirect.** Submitting `w3id/.htaccess` to perma-id/w3id.org needs a maintainer's GitHub account. Until it is merged, the IRIs are stable but do not resolve.
+- **Upstream drift check needs a token.** The app repository is private, so the weekly workflow needs an `UPSTREAM_TOKEN` secret with read access; without it the workflow skips.
+- **Upstream naming drift (3.6)** belongs in the app.
+- **Populate the gap competency questions.** They need real records for organizations, locations and initiatives' links to causes and tactics, ideally from upstream.
+- **Hungarian initiatives and events.** The Hungarian `initiatives.json` is a different catalog from the English one, so its records are not matched as translations. Matching them needs a shared key upstream.
+- **Decide the future of functions and scales**: move them upstream into the app's taxonomy, or keep them here.
 
 ## References
 

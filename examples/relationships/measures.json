@@ -3,70 +3,76 @@
   "description": "Indicator assesses or tracks an Impact",
   "records": [
     {
-      "source_id": "in1d2i3c4-a5t6-7890-abcd-ef1234567890",
-      "target_id": "o1u2t3c4-o5m6-7890-abcd-ef1234567890",
-      "properties": {
-        "measurement_type": "quantitative",
-        "frequency": "annual",
-        "reliability": "high"
-      },
+      "source_id": "594b1581-d649-52b1-a702-bb1ce8a1f440",
+      "target_id": "47836306-02f9-56a9-9e61-dba1b14e5e1b",
       "confidence": 0.89,
-      "source_reference": "Genuine Progress Indicators (GPI) measure social and environmental wellbeing beyond GDP"
+      "source_reference": "Genuine Progress Indicators (GPI) measure social and environmental wellbeing beyond GDP",
+      "reliability": 0.8,
+      "id": "6ae61a63-b59e-5538-8b40-a5f5e3469f35",
+      "relationship_type": "measures",
+      "source_type": "Indicator",
+      "target_type": "Outcome",
+      "notes": "measurement_type: quantitative; frequency: annual"
     },
     {
-      "source_id": "in2d3i4c5-a6t7-8901-cdef-234567890abc",
-      "target_id": "o2u3t4c5-o6m7-8901-cdef-234567890abc",
-      "properties": {
-        "measurement_type": "ecological",
-        "frequency": "continuous",
-        "reliability": "high"
-      },
+      "source_id": "773aa0ef-7fb4-590f-8cf8-5ed082938779",
+      "target_id": "eaa3d4e3-6400-506a-a7d3-c6525b3e4cef",
       "confidence": 0.92,
-      "source_reference": "Biodiversity indices measure ecosystem health and habitat restoration outcomes"
+      "source_reference": "Biodiversity indices measure ecosystem health and habitat restoration outcomes",
+      "reliability": 0.8,
+      "id": "b0e05a26-3c26-590a-81bf-9e4095b42816",
+      "relationship_type": "measures",
+      "source_type": "Indicator",
+      "target_type": "Outcome",
+      "notes": "measurement_type: ecological; frequency: continuous"
     },
     {
-      "source_id": "in3d4i5c6-a7t8-9012-defa-345678901bcd",
-      "target_id": "o3u4t5c6-o7m8-9012-defa-345678901bcd",
-      "properties": {
-        "measurement_type": "social",
-        "frequency": "annual",
-        "reliability": "medium"
-      },
+      "source_id": "7354a425-b20b-5fec-8524-01ccb016842d",
+      "target_id": "118cf7e1-fb54-5f33-853b-87e39c87c17f",
       "confidence": 0.86,
-      "source_reference": "Social cohesion indicators measure community resilience and inclusion outcomes"
+      "source_reference": "Social cohesion indicators measure community resilience and inclusion outcomes",
+      "reliability": 0.5,
+      "id": "fec3fb69-926c-5edc-a0ad-a514f6d40355",
+      "relationship_type": "measures",
+      "source_type": "Indicator",
+      "target_type": "Outcome",
+      "notes": "measurement_type: social; frequency: annual"
     },
     {
-      "source_id": "in4d5i6c7-a8t9-0123-efab-456789012cde",
-      "target_id": "o4u5t6c7-o8m9-0123-efab-456789012cde",
-      "properties": {
-        "measurement_type": "conflict",
-        "frequency": "annual",
-        "reliability": "medium"
-      },
+      "source_id": "65d607d3-c18d-5f1b-8a93-39bfbe9cd582",
+      "target_id": "e6c84269-a8d0-53be-a83f-72d7af35cc42",
       "confidence": 0.84,
-      "source_reference": "Peace indices measure conflict transformation and reconciliation outcomes"
+      "source_reference": "Peace indices measure conflict transformation and reconciliation outcomes",
+      "reliability": 0.5,
+      "id": "921dd683-d80a-55e2-8d7d-679015193069",
+      "relationship_type": "measures",
+      "source_type": "Indicator",
+      "target_type": "Outcome",
+      "notes": "measurement_type: conflict; frequency: annual"
     },
     {
-      "source_id": "in5d6i7c8-a9t0-1234-fabc-567890123def",
-      "target_id": "o5u6t7c8-o9m0-1234-fabc-567890123def",
-      "properties": {
-        "measurement_type": "economic",
-        "frequency": "quarterly",
-        "reliability": "high"
-      },
+      "source_id": "33c92f8d-de69-5418-b86b-705d39409f48",
+      "target_id": "ad6c82e7-a43b-5050-992d-36830e036bb2",
       "confidence": 0.91,
-      "source_reference": "Economic democracy indicators measure worker ownership and fair wage outcomes"
+      "source_reference": "Economic democracy indicators measure worker ownership and fair wage outcomes",
+      "reliability": 0.8,
+      "id": "6c217190-dc0f-5851-a812-eeeaf57b9135",
+      "relationship_type": "measures",
+      "source_type": "Indicator",
+      "target_type": "Outcome",
+      "notes": "measurement_type: economic; frequency: quarterly"
     },
     {
-      "source_id": "in6d7i8c9-a0t1-2345-abcd-ef1234567890",
-      "target_id": "o6u7t8c9-o0m1-2345-abcd-ef1234567890",
-      "properties": {
-        "measurement_type": "psychological",
-        "frequency": "annual",
-        "reliability": "medium"
-      },
+      "source_id": "e5f7d055-51b5-55c5-858e-75ee08261209",
+      "target_id": "cab3c43d-ffb7-5716-9ca7-c2e94fe1b514",
       "confidence": 0.83,
-      "source_reference": "Inner Development Goals framework measures personal growth and relational competencies"
+      "source_reference": "Inner Development Goals framework measures personal growth and relational competencies",
+      "reliability": 0.5,
+      "id": "a9a461f8-4534-599d-9010-424441535f97",
+      "relationship_type": "measures",
+      "source_type": "Indicator",
+      "target_type": "Outcome",
+      "notes": "measurement_type: psychological; frequency: annual"
     }
   ]
 }

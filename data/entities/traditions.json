@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "tradition",
-    "schema": "https://changemappers.org/schemas/entities/tradition.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/tradition.schema.json",
     "sources": [
       "changemappers:docs/data/en/traditions.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 35,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -19,6 +26,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "1",
       "type": "dialogue",
       "origin": "South Africa",
       "extensions": {
@@ -27,6 +35,16 @@
           "agenda": "1. Invocation of lineages. 2. Statement of the disruption. 3. Round-robin speaking without interruption. 4. Elder synthesis focusing on 'we' restoration. 5. Communal meal.",
           "questions": "\"How does this fracture affect the collective whole?\" \"What part of my ego is causing harm to our shared fabric?\"",
           "awareness": "Shifts attention aggressively from 'me/mine' to 'us/ours'. Demands the cognitive capacity to hold multiple opposing communal viewpoints simultaneously without immediate judgment."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Círculos de Indaba Ubuntu",
+          "description": "Diálogos comunitarios dirigidos por ancianos para la madurez relacional."
+        },
+        "hu": {
+          "name": "Ubuntu Indaba körök",
+          "description": "Vénektől vezetett közösségi párbeszédek a kapcsolati érettségért."
         }
       }
     },
@@ -38,6 +56,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "2",
       "type": "dialogue",
       "origin": "Tanzania",
       "extensions": {
@@ -46,6 +65,16 @@
           "agenda": "1. Resource audit sharing. 2. Identification of vulnerable members. 3. Debate on labor distribution. 4. Consensus on shared goals.",
           "questions": "\"Is our progress leaving anyone behind?\" \"How does my excess create someone else's deficit?\"",
           "awareness": "Expands temporal and spatial awareness—individuals must cognitively map their personal actions to the long-term survival of the entire village ecosystem."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Consejos de Aldea Ujamaa",
+          "description": "Toma de decisiones grupal para la responsabilidad colectiva."
+        },
+        "hu": {
+          "name": "Ujamaa falusi tanácsok",
+          "description": "Csoportos döntéshozatal a kollektív felelősségért."
         }
       }
     },
@@ -57,6 +86,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "3",
       "type": "dialogue",
       "origin": "Kenya",
       "extensions": {
@@ -65,6 +95,16 @@
           "agenda": "1. Call to action. 2. Pooling of diverse resources (money, labor, wisdom). 3. Collaborative execution. 4. Celebration of the collective achievement.",
           "questions": "\"What unique gift do I bring to the collective task?\" \"How is my success inextricably linked to yours?\"",
           "awareness": "Breaks down hyper-individualistic ambition by tying dopamine and reward systems strictly to collective, peer-supported milestones."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Grupos de Pares Harambee",
+          "description": "Círculos de jóvenes y ancianos que fomentan la interdependencia."
+        },
+        "hu": {
+          "name": "Harambee munkacsoportok",
+          "description": "Fiatal-idős körök az egymásrautaltság erősítésére."
         }
       }
     },
@@ -76,6 +116,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "4",
       "type": "ritual",
       "origin": "Iran",
       "extensions": {
@@ -84,6 +125,16 @@
           "agenda": "1. Setting rhythmic breathing. 2. Repetitive chanting of divine names. 3. Gradual acceleration guided by a Sheikh. 4. Entering the 'Hal' (spiritual state). 5. Silent integration.",
           "questions": "\"Who is the 'I' that remains when the societal self is exhausted?\" \"Can I dissolve into the rhythm of the whole?\"",
           "awareness": "Induces flow states that bypass linguistic, egoic processing. Attention is anchored entirely in the present somatic and auditory resonance of the group."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Dhikr de las Etapas del Nafs",
+          "description": "Cánticos grupales sufíes para la purificación del ego."
+        },
+        "hu": {
+          "name": "Nafs-szakaszok Dhikr",
+          "description": "Szúfi csoportos kántálás az egó megtisztításáért."
         }
       }
     },
@@ -95,6 +146,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "5",
       "type": "energy",
       "origin": "Turkey",
       "extensions": {
@@ -103,6 +155,16 @@
           "agenda": "1. Entering the circular space. 2. Dropping the black cloak (ego death). 3. Whirling (right hand up, left hand down). 4. Re-cloaking and communal prayer.",
           "questions": "\"How can I become an empty vessel for universal energy?\" \"Can I remain perfectly still internally while moving rapidly externally?\"",
           "awareness": "Creates a profound state of 'moving meditation.' Awareness expands spherically, requiring intense proprioception synced perfectly with the collective geometry of the group."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Semas Mevlevi de Giro",
+          "description": "Danza comunal para la autotranscendencia."
+        },
+        "hu": {
+          "name": "Mevlevi keringő Szemák",
+          "description": "Közösségi tánc az önmeghaladásért."
         }
       }
     },
@@ -114,6 +176,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "6",
       "type": "mentor",
       "origin": "Morocco",
       "extensions": {
@@ -122,6 +185,16 @@
           "agenda": "1. Daily communal labor. 2. Private consultation with the Sheikh. 3. Group recitation of litanies. 4. Dream analysis in community.",
           "questions": "\"What are the blind spots my mentor sees that I cannot?\" \"How does my rebellion serve my ego?\"",
           "awareness": "Elevates objective self-awareness by using the mentor as an unyielding mirror. Attention is trained to catch subtle internal resistances."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Retiros de Tariqa",
+          "description": "Órdenes sufíes guiadas por mentores para el ascenso espiritual."
+        },
+        "hu": {
+          "name": "Tariqa elvonulások",
+          "description": "Mentor-vezetett szúfi rendek a spirituális emelkedésért."
         }
       }
     },
@@ -133,6 +206,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "7",
       "type": "ritual",
       "origin": "Canada",
       "extensions": {
@@ -141,6 +215,16 @@
           "agenda": "1. Honoring the East (Mind/Spring). 2. Honoring the South (Body/Summer). 3. Honoring the West (Emotion/Autumn). 4. Honoring the North (Spirit/Winter).",
           "questions": "\"In which quadrant of my life is my energy stagnating?\" \"How do the cycles of nature reflect my internal maturation?\"",
           "awareness": "Teaches cyclical and systemic thinking. Forces the individual to view their development not as a linear upward climb, but as a balanced, multidimensional wheel requiring holistic integration."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Ceremonias de la Rueda de Medicina",
+          "description": "Círculos de las Primeras Naciones para etapas holísticas."
+        },
+        "hu": {
+          "name": "Gyógyító kerék szertartások",
+          "description": "Első Nemzetek (indián) körei a holisztikus szakaszokért."
         }
       }
     },
@@ -152,6 +236,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "8",
       "type": "mentor",
       "origin": "USA",
       "extensions": {
@@ -160,6 +245,16 @@
           "agenda": "1. Sharing of a specific animal myth (e.g., the Bear for Courage). 2. Elder's reflection on the virtue. 3. Youth's application to a current struggle. 4. Observational feedback.",
           "questions": "\"Am I embodying Wisdom, Love, Respect, Bravery, Honesty, Humility, and Truth simultaneously?\"",
           "awareness": "Develops character-based complexity. Attention is shifted from acquiring skills to embodying paradoxical virtues (e.g., holding bravery alongside profound humility)."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Enseñanzas de los Siete Abuelos",
+          "description": "Ciclos de mentoría con ancianos tribales."
+        },
+        "hu": {
+          "name": "A hét nagyapa tanítása",
+          "description": "Törzsi vének mentorálási ciklusai."
         }
       }
     },
@@ -171,6 +266,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "9",
       "type": "dialogue",
       "origin": "Australia",
       "extensions": {
@@ -179,6 +275,16 @@
           "agenda": "1. Deep listening (Dadirri). 2. Non-linear storytelling interweaving past, present, and myth. 3. Silence and absorption. 4. Collective sense-making.",
           "questions": "\"Where does my personal story intersect with the songlines of the land?\" \"Who am I in deep time?\"",
           "awareness": "Stretches temporal awareness massively. Individuals learn to perceive their life not as a contained timeline, but as an active, living continuation of ancestral 'Dreaming'."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Círculos de Yarning del Tiempo del Sueño",
+          "description": "Intercambio de historias para la sabiduría ancestral."
+        },
+        "hu": {
+          "name": "Dreamtime (Álomidő) mesélő körök",
+          "description": "Történetmegosztás az ősi bölcsességért."
         }
       }
     },
@@ -190,6 +296,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "10",
       "type": "ritual",
       "origin": "New Zealand",
       "extensions": {
@@ -198,6 +305,16 @@
           "agenda": "1. Chanting to separate earth and sky (invoking creation). 2. Aligning the group's breath and intent. 3. Calling upon specific elemental energies. 4. Closing the energetic space.",
           "questions": "\"How do my words shape the physical and spiritual reality of this room?\" \"Are my intentions aligned with the collective 'mauri' (life force)?\"",
           "awareness": "Enhances somatic and verbal vigilance. The practitioner becomes acutely aware of the performative power of language and its immediate effect on group coherence."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Rituales Grupales de Karakia",
+          "description": "Oraciones comunales para la conciencia en capas."
+        },
+        "hu": {
+          "name": "Karakia csoportos rituálék",
+          "description": "Közösségi imák a rétegzett tudatosságért."
         }
       }
     },
@@ -209,6 +326,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "11",
       "type": "dialogue",
       "origin": "Japan",
       "extensions": {
@@ -217,6 +335,16 @@
           "agenda": "1. Group seating. 2. Presentation of the paradox (Koan). 3. Collective silence. 4. Brief, spontaneous responses.",
           "questions": "\"How do we mutually unravel logic?\"",
           "awareness": "Shatters binary thinking via group resonance."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Práctica de la Sangha Kyosei",
+          "description": "Trabajo grupal de koan zen para el despertar mutuo."
+        },
+        "hu": {
+          "name": "Kyosei Sangha gyakorlat",
+          "description": "Zen csoportos koan-munka a kölcsönös ébredésért."
         }
       }
     },
@@ -228,6 +356,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "12",
       "type": "ritual",
       "origin": "China",
       "extensions": {
@@ -236,6 +365,16 @@
           "agenda": "1. Offering food/incense. 2. Reciting genealogy. 3. Discussing clan disputes. 4. Resolution via ancestral precedent.",
           "questions": "\"Am I acting as a good ancestor?\"",
           "awareness": "Extends identity temporally backward and forward through lineage."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Consejos de Ancestros Jingzu",
+          "description": "Rituales de familia-clan para etapas de armonía."
+        },
+        "hu": {
+          "name": "Jingzu őstanácsok",
+          "description": "Családi-nemzetségi rituálék a harmónia-szakaszokért."
         }
       }
     },
@@ -247,6 +386,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "13",
       "type": "energy",
       "origin": "India",
       "extensions": {
@@ -255,6 +395,16 @@
           "agenda": "1. Alternating sitting/walking meditation. 2. Dharma talks. 3. Teacher interviews. 4. Group dedication of merit.",
           "questions": "\"Is my suffering distinct from the group's suffering?\"",
           "awareness": "Cultivates profound meta-awareness and the realization of non-self (Anatta)."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Meditación Grupal Bhavana",
+          "description": "Retiros de la sangha budista para la progresión del conocimiento."
+        },
+        "hu": {
+          "name": "Bhavana csoportos meditáció",
+          "description": "Buddhista sangha elvonulások a belátás fejlődéséért."
         }
       }
     },
@@ -266,6 +416,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "14",
       "type": "energy",
       "origin": "Japan",
       "extensions": {
@@ -274,6 +425,16 @@
           "agenda": "1. Centering breath. 2. Receiving attacks (Uke). 3. Redirecting energy without harm (Nage). 4. Constant partner rotation.",
           "questions": "\"Can I neutralize conflict without inflicting violence?\"",
           "awareness": "Transforms physical conflict into a study of relational energy dynamics and center-holding."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Entrenamiento en Dojo de Aikido",
+          "description": "Prácticas de armonía grupal para la disolución del ego."
+        },
+        "hu": {
+          "name": "Aikidó dódzsó edzés",
+          "description": "Csoportos harmónia-gyakorlatok az egó feloldásáért."
         }
       }
     },
@@ -285,6 +446,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "15",
       "type": "ritual",
       "origin": "Peru",
       "extensions": {
@@ -293,6 +455,16 @@
           "agenda": "1. Drinking the brew. 2. Extinguishing lights. 3. Shaman singing specific Icaros to guide visions. 4. Group purging and processing.",
           "questions": "\"What traumas am I holding that belong to my lineage?\"",
           "awareness": "Forces radical confrontation with the unconscious while anchored by the shaman's auditory guidance."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Círculos de Ícaros de Ayahuasca",
+          "description": "Búsquedas de visión comunitarias dirigidas por chamanes."
+        },
+        "hu": {
+          "name": "Ayahuasca Icaros körök",
+          "description": "Sámán-vezetett közösségi látomáskeresések."
         }
       }
     },
@@ -304,6 +476,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "16",
       "type": "ritual",
       "origin": "Mexico",
       "extensions": {
@@ -312,6 +485,16 @@
           "agenda": "1. Crawling into the dark dome (womb). 2. Pouring water on stones (four doors/stages). 3. Chanting and crying out. 4. Emerging reborn.",
           "questions": "\"What parts of my identity must die in the heat?\"",
           "awareness": "Uses extreme physical sensation to bypass mental defenses, creating deep communal bonding through shared vulnerability."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Temazcales",
+          "description": "Ceremonias mesoamericanas de renacimiento grupal."
+        },
+        "hu": {
+          "name": "Temazcal izzasztókunyhók",
+          "description": "Mezoamerikai csoportos újjászületési szertartások."
         }
       }
     },
@@ -323,6 +506,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "17",
       "type": "dialogue",
       "origin": "USA",
       "extensions": {
@@ -331,6 +515,16 @@
           "agenda": "1. Lighting the central fire. 2. Passing the sacred pipe. 3. Deliberating tribal matters until total consensus is reached.",
           "questions": "\"Can I surrender my preference for the tribe's survival?\"",
           "awareness": "Requires immense patience and the dismantling of stubborn egoic positions to achieve true group alignment."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Círculos de Palabra en Kiva",
+          "description": "Consenso tribal para el crecimiento espiritual."
+        },
+        "hu": {
+          "name": "Kiva beszélgető körök",
+          "description": "Törzsi konszenzus a spirituális fejlődésért."
         }
       }
     },
@@ -342,6 +536,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "18",
       "type": "energy",
       "origin": "Peru",
       "extensions": {
@@ -350,6 +545,16 @@
           "agenda": "1. Calling the Apus (mountain spirits). 2. Aligning the three worlds (Ukhu, Kay, Hanan). 3. Group energy transmissions (Sami).",
           "questions": "\"How do I balance the heavy energy (Hucha) with the light?\"",
           "awareness": "Trains attention on subtle environmental and relational energetic flows."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Rituales de Mesa Pachakuti",
+          "description": "Tejido de energía grupal andina."
+        },
+        "hu": {
+          "name": "Pachakuti Mesa rituálék",
+          "description": "Andoki csoportos energia-szövés."
         }
       }
     },
@@ -361,6 +566,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "19",
       "type": "ritual",
       "origin": "DR Congo",
       "extensions": {
@@ -369,6 +575,16 @@
           "agenda": "1. Gathering the entire extended network. 2. Rhythmic drumming. 3. Trance and spirit communication. 4. Reintegrating the individual.",
           "questions": "\"How is this person's illness a symptom of our collective imbalance?\"",
           "awareness": "Shifts the locus of illness and healing from the individual body to the social body."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Círculos Jamaa",
+          "description": "Sanación comunal bantú para la madurez social."
+        },
+        "hu": {
+          "name": "Jamaa körök",
+          "description": "Bantu közösségi gyógyítás a társadalmi érettségért."
         }
       }
     },
@@ -380,6 +596,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "20",
       "type": "dialogue",
       "origin": "Ghana",
       "extensions": {
@@ -388,6 +605,16 @@
           "agenda": "1. Presenting a community dilemma. 2. Youth offer modern perspectives. 3. Elders offer historical precedent. 4. Synthesis.",
           "questions": "\"How do we honor the past while adapting to the future?\"",
           "awareness": "Develops dialectical thinking—the ability to hold and merge contradictory generational truths."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Chozas de Palabra (Palaver)",
+          "description": "Diálogos entre ancianos y jóvenes para capas de sabiduría."
+        },
+        "hu": {
+          "name": "Palaver kunyhók",
+          "description": "Vén-fiatal párbeszédek a bölcsesség-rétegekért."
         }
       }
     },
@@ -399,6 +626,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "21",
       "type": "ritual",
       "origin": "Burkina Faso",
       "extensions": {
@@ -407,6 +635,16 @@
           "agenda": "1. Grieving rituals to empty sorrow. 2. Recognition of individual purpose by the village. 3. Assignment of communal duties.",
           "questions": "\"What is the specific medicine I brought to this village?\"",
           "awareness": "Links personal self-actualization directly to utilitarian communal service."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Rituales de Aldea Sobonfu",
+          "description": "Círculos Dagara de guardianes de puertas."
+        },
+        "hu": {
+          "name": "Sobonfu falusi rituálék",
+          "description": "Dagara kapuőrző körök."
         }
       }
     },
@@ -418,6 +656,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "22",
       "type": "mentor",
       "origin": "Pakistan",
       "extensions": {
@@ -426,6 +665,16 @@
           "agenda": "1. Rhythmic breathing. 2. Loud, synchronized recitation of 'Hu'. 3. Swaying in unison. 4. Achieving 'Fana' (annihilation of self).",
           "questions": "\"Can I lose my physical boundaries into the group body?\"",
           "awareness": "Promotes highly elevated states of synchronized group coherence and ego-dissolution."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Cadenas de Zikr Halqa",
+          "description": "Círculos de mentores sufíes para la unión divina."
+        },
+        "hu": {
+          "name": "Zikr Halqa láncok",
+          "description": "Szúfi mentor-körök az isteni egyesülésért."
         }
       }
     },
@@ -437,6 +686,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "23",
       "type": "energy",
       "origin": "Uzbekistan",
       "extensions": {
@@ -445,6 +695,16 @@
           "agenda": "1. Closing eyes. 2. Silent, internal chanting. 3. Visualizing the mentor's heart connecting to one's own. 4. Group silence.",
           "questions": "\"Can we communicate solely through the resonance of the heart?\"",
           "awareness": "Cultivates extreme internal subtlety and sensitivity to non-verbal group energetic fields."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Dhikr Silencioso Naqshbandi",
+          "description": "Trascendencia grupal centrada en el corazón."
+        },
+        "hu": {
+          "name": "Naqshbandi néma Dhikr",
+          "description": "Csoportos szív-fókuszú önmeghaladás."
         }
       }
     },
@@ -456,6 +716,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "24",
       "type": "ritual",
       "origin": "Japan",
       "extensions": {
@@ -464,6 +725,16 @@
           "agenda": "1. Calling the Kami (spirit) into the shrine. 2. Intensely chaotic, physically demanding group carrying of the shrine. 3. Joyous celebration.",
           "questions": "\"Can I surrender my physical limits to the momentum of the crowd?\"",
           "awareness": "Induces 'collective effervescence'—a state where individual identity is subsumed by overwhelming group joy and effort."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Colectivos de Matsuri Sintoísta",
+          "description": "Ritos festivos para la evolución del espíritu comunal."
+        },
+        "hu": {
+          "name": "Sintó Matsuri kollektívák",
+          "description": "Fesztivál-szertartások a közösségi szellem fejlődéséért."
         }
       }
     },
@@ -475,6 +746,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "25",
       "type": "energy",
       "origin": "China",
       "extensions": {
@@ -483,6 +755,16 @@
           "agenda": "1. Slow, synchronized physical movements. 2. Guiding Qi through meridians. 3. Exchanging energy with the environment and the group. 4. Storing Qi.",
           "questions": "\"How does my internal balance affect the harmony of the room?\"",
           "awareness": "Trains precise, directed attention on subtle internal somatic sensations and their external projection."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Grupos de Qi Gong Taoísta",
+          "description": "Circulación de energía del clan para la alquimia interna."
+        },
+        "hu": {
+          "name": "Taoista Csikung csoportok",
+          "description": "Nemzetségi energia-keringetés a belső alkímiáért."
         }
       }
     },
@@ -494,6 +776,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "26",
       "type": "dialogue",
       "origin": "Nigeria",
       "extensions": {
@@ -502,6 +785,16 @@
           "agenda": "1. Meeting with earthly counterparts. 2. Discussing life obstacles. 3. Making offerings to the spiritual collective. 4. Aligning with destiny.",
           "questions": "\"Am I fulfilling the contract I made before birth?\"",
           "awareness": "Forces the individual to view their life trajectory not as a solitary choice, but as a destiny co-authored by a spiritual collective."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Sociedades Yoruba Egbe",
+          "description": "Grupos de pares ancestrales para el despliegue del destino."
+        },
+        "hu": {
+          "name": "Yoruba Egbe társaságok",
+          "description": "Ősi kortárs csoportok a sors kibontakozásáért."
         }
       }
     },
@@ -513,6 +806,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "27",
       "type": "ritual",
       "origin": "Bolivia",
       "extensions": {
@@ -521,6 +815,16 @@
           "agenda": "1. Intentionally placing elements on a paper mandala. 2. Blowing prayers (Phukuy) into the leaves. 3. Folding the bundle. 4. Burning it to feed the earth.",
           "questions": "\"What must I give back to maintain the balance (Ayni)?\"",
           "awareness": "Cultivates a profound mindset of reciprocity and ecological interconnection."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Ofrendas Despacho Inca",
+          "description": "Ritos de reciprocidad comunitaria andina."
+        },
+        "hu": {
+          "name": "Inka Despacho felajánlások",
+          "description": "Andoki közösségi viszonosság-szertartások."
         }
       }
     },
@@ -532,6 +836,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "28",
       "type": "energy",
       "origin": "Finland/Sweden",
       "extensions": {
@@ -540,6 +845,16 @@
           "agenda": "1. Rhythmic, monotonous drumming. 2. Joik singing to induce trance. 3. The shaman journeys to other realms for answers. 4. Group interpretation.",
           "questions": "\"What messages are the spirits of the land sending us?\"",
           "awareness": "Facilitates altered states of consciousness where the boundary between human perception and environmental reality blurs."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Tambores Sami Noaidi",
+          "description": "Viaje grupal chamánico."
+        },
+        "hu": {
+          "name": "Számi Noaidi dobok",
+          "description": "Sámáni csoportos utazás."
         }
       }
     },
@@ -551,6 +866,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "29",
       "type": "ritual",
       "origin": "Chile",
       "extensions": {
@@ -559,6 +875,16 @@
           "agenda": "1. Gathering at dawn. 2. The Machi (healer) climbs the Rehue. 3. Continuous dancing and praying by the community. 4. Asking for planetary balance.",
           "questions": "\"Are our actions making the earth sick?\"",
           "awareness": "Embeds psychological health directly within the context of ecological and terrestrial health."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Ceremonias Ngepin Mapuches",
+          "description": "Círculos de sanación indígenas para el parentesco con la tierra."
+        },
+        "hu": {
+          "name": "Mapuche Ngepin szertartások",
+          "description": "Őslakos gyógyító körök a föld-rokonságért."
         }
       }
     },
@@ -570,6 +896,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "30",
       "type": "energy",
       "origin": "Bolivia",
       "extensions": {
@@ -578,6 +905,16 @@
           "agenda": "1. Observing the dark constellations (Milky Way). 2. Chewing coca. 3. Discussing mythological astronomy. 4. Aligning agricultural cycles.",
           "questions": "\"How do the movements of the stars dictate our daily actions?\"",
           "awareness": "Expands the frame of reference to a cosmic scale, minimizing petty egoic concerns."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Grupos Wirinaka Aymaras",
+          "description": "Visiones comunales andinas de seres estelares."
+        },
+        "hu": {
+          "name": "Aymara Wirinaka csoportok",
+          "description": "Andoki csillaglény közösségi látomások."
         }
       }
     },
@@ -589,6 +926,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "31",
       "type": "mentor",
       "origin": "South Africa",
       "extensions": {
@@ -597,6 +935,16 @@
           "agenda": "1. Apprenticeship under a senior Sangoma. 2. Learning to throw the bones. 3. Intense communal dancing to awaken spirits. 4. Final graduation ceremony.",
           "questions": "\"Can I translate the voices of the ancestors for the living?\"",
           "awareness": "Transforms acute psychological distress into a structured, highly regarded communal healing capacity."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Iniciaciones Zulúes de Sangoma",
+          "description": "Entrenamiento grupal de adivinos para etapas del alma."
+        },
+        "hu": {
+          "name": "Zulu Sangoma beavatások",
+          "description": "Jövendőmondó csoportos képzés a lélek-szakaszokért."
         }
       }
     },
@@ -608,6 +956,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "32",
       "type": "dialogue",
       "origin": "Indonesia",
       "extensions": {
@@ -616,6 +965,16 @@
           "agenda": "1. Ritual offerings to the water goddess. 2. Democratic discussion of water allocation. 3. Planting schedules coordination. 4. Pest control strategies.",
           "questions": "\"How can we share this scarce resource perfectly?\"",
           "awareness": "Fuses spiritual devotion with highly complex, cooperative agricultural and ecological management."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Consejos Subak Balineses",
+          "description": "Colectivos de templos de arroz para el crecimiento equilibrado."
+        },
+        "hu": {
+          "name": "Balinéz Subak tanácsok",
+          "description": "Rizstemplom-kollektívák a kiegyensúlyozott növekedésért."
         }
       }
     },
@@ -627,6 +986,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "33",
       "type": "ritual",
       "origin": "Mongolia",
       "extensions": {
@@ -635,6 +995,16 @@
           "agenda": "1. Walking clockwise around the Ovoo three times. 2. Adding a stone or blue silk scarf (Khadag). 3. Offering milk or vodka. 4. Praying to the Eternal Blue Sky.",
           "questions": "\"How do I honor the spirits of the place I am passing through?\"",
           "awareness": "Instills constant situational awareness and reverence for the physical landscape and its invisible guardians."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Rituales de Ovoo Mongol",
+          "description": "Ofrendas grupales cielo-tierra."
+        },
+        "hu": {
+          "name": "Mongol Ovoo rituálék",
+          "description": "Ég-föld csoportos felajánlások."
         }
       }
     },
@@ -646,6 +1016,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "34",
       "type": "energy",
       "origin": "Bhutan",
       "extensions": {
@@ -654,6 +1025,16 @@
           "agenda": "1. Playing the thighbone trumpet and hand drum. 2. Visualizing offering one's own body to demons. 3. Cutting through fear. 4. Resting in emptiness.",
           "questions": "\"Can I invite my greatest terrors to a feast?\"",
           "awareness": "A radical psychological technology for confronting and dismantling the ego's fear of annihilation."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Ngakpa Chöd Tibetano",
+          "description": "Círculos de práctica de corte para el corte del ego."
+        },
+        "hu": {
+          "name": "Tibeti Ngakpa Chöd",
+          "description": "Leválasztási gyakorló-körök az egó elvágásáért."
         }
       }
     },
@@ -665,6 +1046,7 @@
       "created_at": "2026-12-04T00:15:45+01:00",
       "updated_at": "2026-12-04T00:15:45+01:00",
       "source": "changemappers:docs/data/en/traditions.json",
+      "source_record_id": "35",
       "type": "dialogue",
       "origin": "Greenland",
       "extensions": {
@@ -673,6 +1055,16 @@
           "agenda": "1. Warming the frame drum. 2. Singing ancestral songs. 3. Enacting myths through dance and facial expressions. 4. Passing the drum.",
           "questions": "\"How does this ancient story instruct my behavior tomorrow?\"",
           "awareness": "Uses rhythm and narrative to encode complex survival and social data deep into the collective memory."
+        }
+      },
+      "translations": {
+        "es": {
+          "name": "Narración Inuit Qilaut",
+          "description": "Círculos de canciones con tambor para la madurez mítica."
+        },
+        "hu": {
+          "name": "Inuit Qilaut történetmesélés",
+          "description": "Dobos énekkörök a mitikus érettségért."
         }
       }
     }

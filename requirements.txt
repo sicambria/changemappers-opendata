@@ -1,6 +1,12 @@
-# Data tooling (scripts/). The API has its own api/requirements.txt.
+# Data tooling (scripts/). The API has its own api/requirements.txt. Python 3.10-3.13.
 jsonschema>=4.19
 pyyaml>=6.0
 # Enable format checks (date-time, uri) in jsonschema
 rfc3339-validator>=0.1.4
 rfc3986-validator>=0.1.1
+# The ontology: generated artifacts are compared byte for byte, so pin the generator version
+linkml==1.12.1
+rdflib>=7.1,<8
+pyshacl>=0.30
+# Data Package check
+frictionless>=5.18

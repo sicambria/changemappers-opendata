@@ -1,0 +1,506 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "changemappers-opendata",
+  "title": "Changemappers Open Data",
+  "description": "Entities, relationships and an RDF knowledge graph for mapping systemic change, with the upstream Changemappers content they are built from. The DCAT catalog in catalog/datasets.jsonld describes the same datasets.",
+  "homepage": "https://github.com/sicambria/changemappers-opendata",
+  "version": "2.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-SA-4.0",
+      "path": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "title": "Creative Commons Attribution-ShareAlike 4.0"
+    }
+  ],
+  "keywords": [
+    "systemic change",
+    "regeneration",
+    "ontology",
+    "linked data"
+  ],
+  "resources": [
+    {
+      "name": "entities-causes",
+      "path": "data/entities/causes.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 102388,
+      "hash": "sha256:776064af9bf83e971f37126aa353de22015c0885ad91ec69d4d3b3910b5a5b14",
+      "title": "Cause entities",
+      "jsonSchema": "schemas/entities/cause.schema.json"
+    },
+    {
+      "name": "entities-events",
+      "path": "data/entities/events.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 17743,
+      "hash": "sha256:1e66c2b1f683e713509605547a38856d4fbf3d7dc99bd5ce9fc698646873671f",
+      "title": "Event entities",
+      "jsonSchema": "schemas/entities/event.schema.json"
+    },
+    {
+      "name": "entities-frameworks",
+      "path": "data/entities/frameworks.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 76762,
+      "hash": "sha256:b23a61dbf6db0a5d942085d81ccaf60450909c53ed6b402104106db818e166c2",
+      "title": "Framework entities",
+      "jsonSchema": "schemas/entities/framework.schema.json"
+    },
+    {
+      "name": "entities-initiatives",
+      "path": "data/entities/initiatives.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 52207,
+      "hash": "sha256:9e416cd53aec99fd7dc9fb4eada637441167e1f73cb2b735bdbd2266b1fe4dce",
+      "title": "Initiative entities",
+      "jsonSchema": "schemas/entities/initiative.schema.json"
+    },
+    {
+      "name": "entities-patterns",
+      "path": "data/entities/patterns.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 275671,
+      "hash": "sha256:383ac8cda89857f6004925bfa180714113b81b96d096d3646d170744d3d6e1af",
+      "title": "Pattern entities",
+      "jsonSchema": "schemas/entities/pattern.schema.json"
+    },
+    {
+      "name": "entities-practices",
+      "path": "data/entities/practices.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 10424,
+      "hash": "sha256:cfe0626996254c084cdb13ec579668f29be9cbfeb28534f6521a77795379660a",
+      "title": "Practice entities",
+      "jsonSchema": "schemas/entities/practice.schema.json"
+    },
+    {
+      "name": "entities-programs",
+      "path": "data/entities/programs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 93834,
+      "hash": "sha256:20ea4b69c0f1628fcd270222500ca72e22494ac7962579bcda33eaccf139fa02",
+      "title": "Program entities",
+      "jsonSchema": "schemas/entities/program.schema.json"
+    },
+    {
+      "name": "entities-skills",
+      "path": "data/entities/skills.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 299889,
+      "hash": "sha256:cfb44b06c22e015539b16287fa52a2391df97018e4da59bfddc8821f46d2e884",
+      "title": "Skill entities",
+      "jsonSchema": "schemas/entities/skill.schema.json"
+    },
+    {
+      "name": "entities-stories",
+      "path": "data/entities/stories.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 56805,
+      "hash": "sha256:24dada772da91fdecc906efd81392a0983d4920fce43d5adc4d325398b27588a",
+      "title": "Story entities",
+      "jsonSchema": "schemas/entities/story.schema.json"
+    },
+    {
+      "name": "entities-tools",
+      "path": "data/entities/tools.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 31690,
+      "hash": "sha256:c06af6fcb028de65c55f25ea8e92b1b239ca0c470783959ba64fbea1bf283b40",
+      "title": "Tool entities",
+      "jsonSchema": "schemas/entities/tool.schema.json"
+    },
+    {
+      "name": "entities-traditions",
+      "path": "data/entities/traditions.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 47655,
+      "hash": "sha256:d33365d6ea0c52613db5f2abf8d303a73419406f39818520fad0b94d8ef0148e",
+      "title": "Tradition entities",
+      "jsonSchema": "schemas/entities/tradition.schema.json"
+    },
+    {
+      "name": "rdf-changemappers",
+      "path": "data/rdf/changemappers.nt",
+      "format": "nt",
+      "mediatype": "application/n-triples",
+      "encoding": "utf-8",
+      "bytes": 2347036,
+      "hash": "sha256:c1e7a5a5ff4ff6fbb85c109e0349baed64def481cc9317cbf862e01bc8626892",
+      "title": "Knowledge graph (RDF)"
+    },
+    {
+      "name": "relationships-relates_to",
+      "path": "data/relationships/relates_to.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 1426,
+      "hash": "sha256:89ddd1c2591abb184a6b095684d49e3a6167710d86920eabe3291c5cd7c2e7e2",
+      "title": "'relates_to' relationships",
+      "jsonSchema": "schemas/relationships/relates_to.schema.json"
+    },
+    {
+      "name": "relationships-uses",
+      "path": "data/relationships/uses.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 49441,
+      "hash": "sha256:0a0b9e101952e747d8f6735c6e06771be5df696db460e3f3b35c77b37f793bdc",
+      "title": "'uses' relationships",
+      "jsonSchema": "schemas/relationships/uses.schema.json"
+    },
+    {
+      "name": "upstream-changemappers-en-causes",
+      "path": "data/upstream/changemappers/en/causes.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 35599,
+      "hash": "sha256:6d495c3bea35fa64ff7880611a0f7bb1f5757ee3dccaf4f1a37beaf9062e53d4",
+      "title": "en/causes.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-connection-guide",
+      "path": "data/upstream/changemappers/en/connection-guide.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 8783,
+      "hash": "sha256:c1f8d5bb0783ab1fc98c395dbf06f5614c9ec043f4aa70533ab0eaddff3431eb",
+      "title": "en/connection-guide.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-grassroots-change-patterns",
+      "path": "data/upstream/changemappers/en/grassroots-change-patterns.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 35622,
+      "hash": "sha256:0b81b93f367bd0d0a998fd39146a41952c924a58d325f96e1078e9246550922b",
+      "title": "en/grassroots-change-patterns.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-initiatives",
+      "path": "data/upstream/changemappers/en/initiatives.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 22831,
+      "hash": "sha256:6256b5dd1e3de12e3e78a80ec1870dbdc831a727d0efd241c7c6476905b319d3",
+      "title": "en/initiatives.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-learning-programs",
+      "path": "data/upstream/changemappers/en/learning-programs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 34587,
+      "hash": "sha256:767532c166cfa5ae2adcbf6c68bb849a3d6238cca063a7ea56b7fb36a0ccde68",
+      "title": "en/learning-programs.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-metamodels",
+      "path": "data/upstream/changemappers/en/metamodels.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 44244,
+      "hash": "sha256:cb0dd1604590c509ca978cf39283bbddd4a86566a064e77732544e054ccb66dc",
+      "title": "en/metamodels.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-power-patterns",
+      "path": "data/upstream/changemappers/en/power-patterns.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 19708,
+      "hash": "sha256:3867e7f8d4dfc3f638c184477f04b407fc58a3848917adf1f97092251591c885",
+      "title": "en/power-patterns.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-practice-cards",
+      "path": "data/upstream/changemappers/en/practice-cards.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 3197,
+      "hash": "sha256:8bfa78045e184c4b35cf60d87d8f87556089046a8153f7e1036ea77c61c84172",
+      "title": "en/practice-cards.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-pre-meeting-audit",
+      "path": "data/upstream/changemappers/en/pre-meeting-audit.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 4250,
+      "hash": "sha256:8dd3ec7877d0d51eca81806f8f1420f9a8a65d5cbb186f7d534e14b03306544c",
+      "title": "en/pre-meeting-audit.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-regenerative-skills",
+      "path": "data/upstream/changemappers/en/regenerative-skills.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 87429,
+      "hash": "sha256:b6cf073783c27c98bc2c069359e74ec2edd2d2c867f484cc79e99fab1793f03c",
+      "title": "en/regenerative-skills.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-en-traditions",
+      "path": "data/upstream/changemappers/en/traditions.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 22901,
+      "hash": "sha256:8fd940f926073985983edc1950c1f32733124c10d4cb678ece72854da21e435f",
+      "title": "en/traditions.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-causes",
+      "path": "data/upstream/changemappers/es/causes.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 38414,
+      "hash": "sha256:c9dd42f17f058d1208a352337e62699e24947dc56b0178865abf1379060f5c61",
+      "title": "es/causes.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-connection-guide",
+      "path": "data/upstream/changemappers/es/connection-guide.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 8907,
+      "hash": "sha256:aba3cb97fcb1004b8bb39563ed88557d8b8eb53f09fe7af2f1c6789940a0df2c",
+      "title": "es/connection-guide.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-grassroots-change-patterns",
+      "path": "data/upstream/changemappers/es/grassroots-change-patterns.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 38061,
+      "hash": "sha256:bf0fdfab85f0532580ed49a69e8e17412a1197422422b9ed3e3e61abc96c7b8e",
+      "title": "es/grassroots-change-patterns.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-initiatives",
+      "path": "data/upstream/changemappers/es/initiatives.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 24635,
+      "hash": "sha256:910e9d3b8e942a2c3f5c44321ae9c35e2d061d40d2d35a1ab378e1a9203c3c20",
+      "title": "es/initiatives.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-learning-programs",
+      "path": "data/upstream/changemappers/es/learning-programs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 37218,
+      "hash": "sha256:02334da788334c6a3faf777866a28183908cc34c2909a385a3b1898a25bff3e5",
+      "title": "es/learning-programs.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-metamodels",
+      "path": "data/upstream/changemappers/es/metamodels.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 49732,
+      "hash": "sha256:836eed3b6ee206f39fbfc8674ca834598092a8b2f0139cafe523c069ae26b0aa",
+      "title": "es/metamodels.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-power-patterns",
+      "path": "data/upstream/changemappers/es/power-patterns.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 20980,
+      "hash": "sha256:f93a472193307b63e7ff7b3d397787fb6f154a9bb19912f350113541aca01b95",
+      "title": "es/power-patterns.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-practice-cards",
+      "path": "data/upstream/changemappers/es/practice-cards.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 3321,
+      "hash": "sha256:0b6b779f75de0acfa578ef1291e65294e044f4c4b2ff885540debce51f7c8192",
+      "title": "es/practice-cards.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-pre-meeting-audit",
+      "path": "data/upstream/changemappers/es/pre-meeting-audit.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 4439,
+      "hash": "sha256:c787eb85f2a9dbb6b7d68d404ff6c1dd1fee87d13c843a3f8f62ff5ea627dccc",
+      "title": "es/pre-meeting-audit.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-regenerative-skills",
+      "path": "data/upstream/changemappers/es/regenerative-skills.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 34866,
+      "hash": "sha256:2cf6939b309f8df9575b4ade9fd3d2d6f818903075d9f03ee4f7251959e374b8",
+      "title": "es/regenerative-skills.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-es-traditions",
+      "path": "data/upstream/changemappers/es/traditions.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 25318,
+      "hash": "sha256:ebe783937537c774e7e7d73db58a1dba404b3ad4e978a1e7a17fcb8c109ffeaa",
+      "title": "es/traditions.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-causes",
+      "path": "data/upstream/changemappers/hu/causes.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 39020,
+      "hash": "sha256:b9a58950a54d56aad438267b22012dfbdba41b6d8d43274c0611ad9a477b9833",
+      "title": "hu/causes.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-connection-guide",
+      "path": "data/upstream/changemappers/hu/connection-guide.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 9268,
+      "hash": "sha256:894c9c86b8839709b9d0ac9c9e2ce5dffd964a279a15c5275beed8c98522e9a3",
+      "title": "hu/connection-guide.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-grassroots-change-patterns",
+      "path": "data/upstream/changemappers/hu/grassroots-change-patterns.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 38949,
+      "hash": "sha256:4a49c58702ac45dabce7c24c8a10ac5dd38777a65a418b40900ca55fd0650e36",
+      "title": "hu/grassroots-change-patterns.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-initiatives",
+      "path": "data/upstream/changemappers/hu/initiatives.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 27476,
+      "hash": "sha256:55291db1e274e2dfa1abe6d2397d7d2ba78593d11972716f2ada1b055c5a8175",
+      "title": "hu/initiatives.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-learning-programs",
+      "path": "data/upstream/changemappers/hu/learning-programs.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 38060,
+      "hash": "sha256:bdf4e5d45a68173886227a03fbb2563083e87843f666a6ea63501a40024d05f4",
+      "title": "hu/learning-programs.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-metamodels",
+      "path": "data/upstream/changemappers/hu/metamodels.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 50893,
+      "hash": "sha256:17f77a94e8f3567d2bbf02c26007ba320dfd201072054125795b16a586618ac7",
+      "title": "hu/metamodels.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-power-patterns",
+      "path": "data/upstream/changemappers/hu/power-patterns.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 21867,
+      "hash": "sha256:4357cb810177d1ed80db2b4daf4202a762488b85cc0b056693d3b8307d82e863",
+      "title": "hu/power-patterns.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-practice-cards",
+      "path": "data/upstream/changemappers/hu/practice-cards.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 3559,
+      "hash": "sha256:24f323f058ffe09c6fecea51a9ab2cdb3bc7cf6ff50425861506e02317974e04",
+      "title": "hu/practice-cards.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-pre-meeting-audit",
+      "path": "data/upstream/changemappers/hu/pre-meeting-audit.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 4787,
+      "hash": "sha256:99e1fe5eed0f197f6b21525df12c5cafdeefd9b3c45549b962988a49342f019d",
+      "title": "hu/pre-meeting-audit.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-regenerative-skills",
+      "path": "data/upstream/changemappers/hu/regenerative-skills.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 35607,
+      "hash": "sha256:a29260c521d8dbdb732475f3c336aaafd0860da66ea15098b50f77ae323c9423",
+      "title": "hu/regenerative-skills.json (upstream mirror)"
+    },
+    {
+      "name": "upstream-changemappers-hu-traditions",
+      "path": "data/upstream/changemappers/hu/traditions.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 25438,
+      "hash": "sha256:7b259e8173722f68532c84c59436cc6cc13f296373f291f245c30668e884bd98",
+      "title": "hu/traditions.json (upstream mirror)"
+    }
+  ]
+}

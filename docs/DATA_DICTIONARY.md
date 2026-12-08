@@ -1,213 +1,50 @@
-# ChangeMappers Data Dictionary
+# Changemappers Data Dictionary
 
-## Overview
-
-This data dictionary provides comprehensive documentation of all entities, fields, and relationships in the ChangeMappers Open Data ecosystem. It serves as the authoritative reference for data structure and semantics.
-
-## Version Information
+This page explains how to read the published records. The field-by-field definitions of every class, with types, cardinality, enums and vocabulary mappings, are generated from the ontology: see the [class reference](ontology/README.md). Those pages are always current, so this dictionary does not repeat them.
 
 | Item | Value |
-|------|-------|
-| Version | 1.2.0 |
-| Last Updated | 2026-12-08 |
-| Schema Standard | JSON Schema Draft-07 |
+|---|---|
+| Ontology version | 2.0.0 ([`ontology/schema/changemappers.yaml`](../ontology/schema/changemappers.yaml)) |
+| Schema language | LinkML; JSON Schema 2019-09, SHACL and OWL are generated |
+| Identifier base | `https://w3id.org/changemappers/` |
 
-## Entity Summary
+## Files
 
-| Entity | Description | Documentation |
-|--------|-------------|---------------|
-| Actor | Individual or entity in change processes | [actor.md](entities/actor.md) |
-| Organization | Structured entity (NGO, corporation, etc.) | [organization.md](entities/organization.md) |
-| Initiative | Coordinated change effort | [initiative.md](entities/initiative.md) |
-| Cause | Social/environmental/economic issue | [cause.md](entities/cause.md) |
-| Pattern | Reusable solution approach | [pattern.md](entities/pattern.md) |
-| Story | Narrative account of change | [story.md](entities/story.md) |
-| Skill | Capability or competency | [skill.md](entities/skill.md) |
-| Tool | Instrument or resource for change | [tool.md](entities/tool.md) |
-| Location | Geographic place or area | [location.md](entities/location.md) |
+| Path | Contents |
+|---|---|
+| `data/entities/<type>.json` | `{"@context": …, "dataset_info": {…}, "records": [ … ]}`, one file per populated entity type |
+| `data/relationships/<type>.json` | relationship records of one type |
+| `data/rdf/changemappers.nt` | every record and relationship as N-Triples |
+| `schemas/entities/<type>.schema.json` | JSON Schema for one record of that type |
+| `ontology/generated/context.jsonld` | JSON-LD context that turns any record into RDF |
+| `catalog/datasets.jsonld`, `datapackage.json` | DCAT catalog and Frictionless Data Package of all datasets |
 
-## Core Field Types
+## Fields every record has
 
-### Identifiers
+| Field | Meaning | RDF property |
+|---|---|---|
+| `id` | UUID; the record's IRI is `https://w3id.org/changemappers/id/<id>` | `schema:identifier` |
+| `slug` | readable identifier, unique within the type | `cm:slug` |
+| `name` or `title` | label in English | `schema:name`, `dct:title` |
+| `description` | English description | `schema:description` |
+| `created_at`, `updated_at` | ISO 8601 timestamps (see below for how the build sets them) | `dct:created`, `dct:modified` |
+| `source` | the dataset the record was built from | `dct:source` |
+| `source_record_id` | the record's key in that dataset, for tracing it back | `cm:source_record_id` |
+| `translations` | other languages: `{"es": {"name": …}, "hu": {…}}` | language-tagged literals on the same properties |
+| `extensions` | source fields the ontology does not model yet, verbatim | not exported to RDF |
 
-| Field | Type | Pattern | Description |
-|-------|------|---------|-------------|
-| `id` | UUID | RFC 4122 | Unique identifier |
-| `slug` | string | `^[a-z0-9]+(?:-[a-z0-9]+)*$` | URL-friendly identifier |
+Classification fields hold concept ids rather than free text: `primary_rdg_id` and `cross_rdg_ids` (RDG goals such as `RDG22`), `domain_ids` (`D1`–`D5`), `scale_id` and `function_ids`. In RDF these become concept IRIs in the SKOS schemes listed under [Taxonomies](#taxonomies).
 
-### Timestamps
+## Using the records as linked data
 
-| Field | Type | Format | Description |
-|-------|------|--------|-------------|
-| `created_at` | datetime | ISO 8601 | Creation timestamp |
-| `updated_at` | datetime | ISO 8601 | Last update timestamp |
-| `published_at` | datetime | ISO 8601 | Publication timestamp |
+Every entity file starts with an `@context`, so a JSON-LD processor reads it as RDF without extra configuration:
 
-### Text Fields
+```python
+from rdflib import Graph
+g = Graph().parse("data/entities/causes.json", format="json-ld")
+```
 
-| Field | Type | Constraints | Description |
-|-------|------|-------------|-------------|
-| `name` | string | 1-200 chars | Entity name |
-| `title` | string | 1-200 chars | Entity title |
-| `description` | string | max 5000 chars | Full description |
-| `summary` | string | max 500 chars | Brief summary |
-| `bio` | string | max 2000 chars | Biographical text |
-
-### Contact Fields
-
-| Field | Type | Format | Description |
-|-------|------|--------|-------------|
-| `email` | string | Email format | Email address |
-| `phone` | string | `^\+?[0-9\-\s]+$` | Phone number |
-| `website` | string | URI format | Website URL |
-
-### Geographic Fields
-
-| Field | Type | Range | Description |
-|-------|------|-------|-------------|
-| `latitude` | number | -90 to 90 | Geographic latitude |
-| `longitude` | number | -180 to 180 | Geographic longitude |
-| `country` | string | ISO 3166-1 alpha-2 | Country code |
-
-## Enumerations
-
-### Actor Types
-
-| Value | Description |
-|-------|-------------|
-| `individual` | Single person |
-| `collective` | Informal group |
-| `organization` | Formal organization (use Organization entity) |
-| `network` | Network or alliance |
-
-### Organization Types
-
-| Value | Description |
-|-------|-------------|
-| `ngo` | Non-governmental organization |
-| `nonprofit` | Nonprofit organization |
-| `corporation` | For-profit corporation |
-| `government` | Government body or agency |
-| `grassroots` | Grassroots community organization |
-| `network` | Network or coalition |
-| `foundation` | Philanthropic foundation |
-| `cooperative` | Cooperative enterprise |
-| `community_organization` | Local community organization |
-| `academic` | Academic institution |
-| `research_institute` | Research institute |
-
-### Initiative Status
-
-| Value | Description |
-|-------|-------------|
-| `planning` | Being planned |
-| `active` | Actively running |
-| `paused` | Temporarily paused |
-| `completed` | Completed |
-| `archived` | Archived |
-
-### Cause Types
-
-| Value | Description |
-|-------|-------------|
-| `environmental` | Environmental issues |
-| `social` | Social issues |
-| `economic` | Economic issues |
-| `political` | Political issues |
-| `cultural` | Cultural issues |
-| `health` | Health issues |
-| `educational` | Educational issues |
-| `technological` | Technology-related issues |
-
-### Urgency Levels
-
-| Value | Description |
-|-------|-------------|
-| `low` | Low urgency |
-| `medium` | Medium urgency |
-| `high` | High urgency |
-| `critical` | Critical urgency |
-
-### Geographic Scope
-
-| Value | Description |
-|-------|-------------|
-| `local` | Local/community level |
-| `regional` | Regional level |
-| `national` | National level |
-| `international` | International level |
-| `global` | Global level |
-
-### Pattern Categories
-
-| Value | Description |
-|-------|-------------|
-| `engagement` | Community and stakeholder engagement |
-| `governance` | Decision-making and governance |
-| `communication` | Communication and messaging |
-| `resource_mobilization` | Resource and funding mobilization |
-| `capacity_building` | Skills and capacity development |
-| `advocacy` | Advocacy and policy change |
-| `monitoring` | Monitoring and evaluation |
-| `collaboration` | Collaboration and partnership |
-| `decision_making` | Decision-making processes |
-| `implementation` | Implementation approaches |
-
-### Skill Categories
-
-| Value | Description |
-|-------|-------------|
-| `communication` | Communication skills |
-| `leadership` | Leadership skills |
-| `technical` | Technical skills |
-| `analytical` | Analytical skills |
-| `interpersonal` | Interpersonal skills |
-| `organizational` | Organizational skills |
-| `creative` | Creative skills |
-| `strategic` | Strategic skills |
-| `advocacy` | Advocacy skills |
-| `research` | Research skills |
-
-### Skill Levels
-
-| Value | Description |
-|-------|-------------|
-| `beginner` | Basic understanding and awareness |
-| `intermediate` | Can apply with guidance |
-| `advanced` | Can apply independently |
-| `expert` | Can teach and mentor others |
-
-### Difficulty Levels
-
-| Value | Description |
-|-------|-------------|
-| `beginner` | No prior experience needed |
-| `intermediate` | Some experience helpful |
-| `advanced` | Significant experience required |
-| `expert` | Expert-level skills needed |
-
-### Visibility Levels
-
-| Value | Description |
-|-------|-------------|
-| `public` | Visible to all |
-| `private` | Visible to author only |
-| `restricted` | Visible to specific groups |
-
-### Function Categories
-
-| Value | Description |
-|-------|-------------|
-| `governance` | Governance functions |
-| `operations` | Operations functions |
-| `engagement` | Engagement functions |
-| `learning` | Learning functions |
-| `communication` | Communication functions |
-| `mobilization` | Mobilization functions |
-| `support` | Support functions |
-| `coordination` | Coordination functions |
-| `monitoring` | Monitoring functions |
-| `financing` | Financing functions |
+The same graph, already merged, is in `data/rdf/changemappers.nt`. [Competency questions](COMPETENCY_QUESTIONS.md) shows example SPARQL queries over it.
 
 ## Values Set by the Build
 
@@ -234,82 +71,28 @@ This data dictionary provides comprehensive documentation of all entities, field
 | all | `id` | UUIDv5 | Over a stable key (type and slug or source id) |
 | all | `created_at`, `updated_at` | | Last upstream commit that touched the source file. For `data/sources/`, the dataset release date |
 
-## Relationship Types
+## Relationships
 
-### Entity-to-Entity Relationships
+A relationship record links two entities and says what kind of link it is:
 
-| Source | Target | Relationship | Description |
-|--------|--------|--------------|-------------|
-| Actor | Organization | `affiliated_with` | Actor affiliated with organization |
-| Actor | Initiative | `participates_in` | Actor participates in initiative |
-| Actor | Location | `located_in` | Actor located in place |
-| Organization | Initiative | `leads` | Organization leads initiative |
-| Organization | Organization | `parent_of` | Parent/child organization |
-| Organization | Organization | `partner_of` | Partnership relationship |
-| Initiative | Cause | `addresses` | Initiative addresses cause |
-| Initiative | Location | `operates_in` | Initiative operates in location |
-| Pattern | Tool | `supported_by` | Pattern supported by tool |
-| Skill | Actor | `possessed_by` | Skill possessed by actor |
+| Field | Meaning |
+|---|---|
+| `id` | UUID |
+| `relationship_type` | one of the 20 types, for example `uses` |
+| `source_id`, `source_type` | the entity the link starts from, and its class |
+| `target_id`, `target_type` | the entity it points to, and its class |
+| `confidence` | 0 to 1, optional |
+| `source_reference`, `notes` | where the link comes from, and remarks |
+| `valid_from`, `valid_to`, `is_current` | when the link holds |
 
-### Hierarchical Relationships
+Each type restricts which classes it may connect; the [class reference](ontology/README.md#relationship-types) lists them. In RDF a relationship is a node carrying these fields, plus a direct edge between the two entities (`<story> cm:uses <pattern>`) for simple queries.
 
-| Relationship | Description |
-|--------------|-------------|
-| `parent_cause` | Broader cause category |
-| `sub_causes` | Narrower cause aspects |
-| `parent_domain` | Broader domain |
-| `subdomains` | Narrower domains |
-| `parent_location` | Broader location |
-| `child_locations` | Narrower locations |
-| `parent_organization` | Parent organization |
-| `child_organizations` | Subsidiary organizations |
-| `parent_scale` | Broader scale |
-| `child_scales` | Narrower scales |
+## Taxonomies
 
-## Validation Patterns
-
-### Common Patterns
-
-| Field | Pattern | Example |
-|-------|---------|---------|
-| UUID | RFC 4122 | `550e8400-e29b-41d4-a716-446655440000` |
-| Slug | `^[a-z0-9]+(?:-[a-z0-9]+)*$` | `jane-doe` |
-| Email | Standard email | `user@example.com` |
-| Phone | `^\+?[0-9\-\s]+$` | `+1-555-123-4567` |
-| Country Code | ISO 3166-1 alpha-2 | `US`, `AR`, `FR` |
-| Language Code | ISO 639-1 | `en`, `es`, `fr` |
-| Currency | ISO 4217 | `USD`, `EUR`, `ARS` |
-
-### JSON Schema Location
-
-All schemas are located at: `schemas/entities/*.schema.json`
-
-## Taxonomy References
-
-- [Domain Taxonomy](taxonomies/domains.md)
-- [Scale Taxonomy](taxonomies/scales.md)
-- [Function Taxonomy](taxonomies/functions.md)
-
-## Additional Entity Documentation
-
-Additional entities not covered in detail:
-
-| Entity | Description | Schema |
-|--------|-------------|--------|
-| Project | Specific project activity | project.schema.json |
-| Event | Time-bound occurrence | event.schema.json |
-| Outcome | Expected or achieved result | outcome.schema.json |
-| Impact | Measured impact | impact.schema.json |
-| Indicator | Measurement indicator | indicator.schema.json |
-| Metric | Quantitative measurement | metric.schema.json |
-| Resource | Available resource | resource.schema.json |
-| Media | Media file | media.schema.json |
-| Citation | Reference/citation | citation.schema.json |
-| Framework | Conceptual framework | framework.schema.json |
-| Methodology | Methodological approach | methodology.schema.json |
+- [RDG domains and goals](taxonomies/domains.md) (SKOS: [`rdg.skos.jsonld`](../ontology/taxonomies/rdg.skos.jsonld))
+- [Scales](taxonomies/scales.md) (SKOS: [`scales.skos.jsonld`](../ontology/taxonomies/scales.skos.jsonld))
+- [Organizational functions](taxonomies/functions.md) (SKOS: [`functions.skos.jsonld`](../ontology/taxonomies/functions.skos.jsonld))
 
 ## Contact
 
-For questions about the data dictionary:
-- GitHub Issues: [changemappers-opendata/issues](https://github.com/changemappers/changemappers-opendata/issues)
-- Documentation: [docs/](.)
+Questions about the data are welcome as [GitHub issues](https://github.com/sicambria/changemappers-opendata/issues).

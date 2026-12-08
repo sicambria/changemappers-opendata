@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "framework",
-    "schema": "https://changemappers.org/schemas/entities/framework.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/framework.schema.json",
     "sources": [
       "changemappers:docs/data/en/metamodels.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 16,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -60,6 +67,16 @@
           "Climate & Environment"
         ],
         "keyQuote": "A highly advanced civilization might intentionally limit its energy footprint to maintain ecological homeostasis."
+      },
+      "translations": {
+        "es": {
+          "name": "La Escala de Kardashov",
+          "description": "La métrica fundamental y cuantificable del progreso civilizatorio es la magnitud bruta de energía que una sociedad puede aprovechar y manipular. Las civilizaciones se categorizan en tres niveles: Tipo I (maestría de la energía planetaria), Tipo II (captura de energía estelar mediante megaestructuras como las esferas de Dyson) y Tipo III (control de la energía galáctica). Se asume que el avance social y la supervivencia de la especie son directamente proporcionales al gasto exponencial de energía."
+        },
+        "hu": {
+          "name": "Kardashev-skála",
+          "description": "A civilizációs fejlődés alapvető, számszerűsíthető mérőszáma az az energiamennyiség, amelyet egy társadalom képes mozgósítani és manipulálni. A civilizációkat három szintre sorolják: I. típus (bolygószintű energia-uralom), II. típus (csillagközi energia-befogás olyan megastruktúrákkal, mint a Dyson-gömbök) és III. típus (galaktikus szintű energia-kontroll). A társadalmi haladásról és a faj túléléséről feltételezik, hogy egyenesen arányos az exponenciális energiafelhasználással."
+        }
       }
     },
     {
@@ -112,6 +129,16 @@
           "Governance"
         ],
         "keyQuote": "Intelligence is a collective, emergent property that arises when a planet's biosphere and technosphere couple via dense information flows."
+      },
+      "translations": {
+        "es": {
+          "name": "Inteligencia Planetaria",
+          "description": "La inteligencia planetaria es la adquisición colectiva, retención y despliegue orientado a objetivos de conocimiento por parte de un complejo integrado vida-ambiente-tecnología que opera a escala global durante el tiempo geológico. La inteligencia es una propiedad colectiva y emergente que surge cuando la biosfera y la tecnosfera de un planeta se acoplan mediante flujos densos de información, lo que permite al planeta procesar la retroalimentación y autorregularse para la habitabilidad a largo plazo."
+        },
+        "hu": {
+          "name": "Bolygószintű Intelligencia",
+          "description": "A bolygószintű intelligencia a tudás kollektív megszerzése, megőrzése és célzott alkalmazása egy integrált élet-környezet-technológia komplexum által, amely globális szinten, geológiai időskálán működik. Az intelligencia egy kollektív, emergent tulajdonság, amely akkor jön létre, ha a bolygó bioszférája és technoszférája sűrű információáramlás révén összekapcsolódik, lehetővé téve a bolygó számára a visszacsatolások feldolgozását és az önszabályozást a hosszú távú lakhatóság érdekében."
+        }
       }
     },
     {
@@ -165,6 +192,16 @@
           "Organizational Design"
         ],
         "keyQuote": "A changemaker can deliberately induce a controlled collapse into a more resilient, decentralized state before an uncontrolled, catastrophic failure occurs."
+      },
+      "translations": {
+        "es": {
+          "name": "Rendimientos Decrecientes de la Complejidad",
+          "description": "A medida que las sociedades enfrentan desafíos, innovan añadiendo capas de complejidad tecnológica, infraestructural y burocrática. Inicialmente esto produce altos rendimientos, pero las capas acumuladas se vuelven exponencialmente costosas de mantener. Eventualmente la sociedad alcanza rendimientos marginales decrecientes donde las nuevas inversiones a gran escala producen beneficios nulos o negativos. Cuando los costos de mantenimiento exceden los subsidios energéticos disponibles, la simplificación rápida—el 'colapso'—restaura la coherencia económica."
+        },
+        "hu": {
+          "name": "Csökkenő Hozadék az Összetettségen",
+          "description": "Ahogy a társadalmak kihívásokkal szembesülnek, technológiai, infrastrukturális és bürokratikus összetettségi rétegek hozzáadásával innoválnak. Kezdetben ez magas hozamot hoz, de a felhalmozott rétegek fenntartása exponenciálisan drágává válik. Végül a társadalom eléri a csökkenő marginális hozadékot, ahol a hatalmas új befektetések nulla vagy negatív hasznot hoznak. Amikor a fenntartási költségek meghaladják a rendelkezésre álló energia-támogatásokat, a gyors egyszerűsödés – az 'összeomlás' – helyreállítja a gazdasági koherenciát."
+        }
       }
     },
     {
@@ -217,6 +254,16 @@
           "Governance"
         ],
         "keyQuote": "Changemakers can use shared existential threats as the modern anvil upon which to forge deep cooperative solidarity."
+      },
+      "translations": {
+        "es": {
+          "name": "Asabiyyah",
+          "description": "Asabiyyah—que se traduce aproximadamente como cohesión social, solidaridad de grupo o propósito colectivo—es el motor del poder político. La vitalidad civilizatoria se origina en grupos cohesivos forjados en duras condiciones de frontera. Esta solidaridad permite la conquista y la construcción de la civilización. Pero a medida que la sociedad se urbaniza y sus miembros se acostumbran al lujo y al individualismo, la Asabiyyah se diluye, lo que lleva a la fragmentación, la decadencia moral y la eventual conquista por parte de un nuevo grupo periférico con una Asabiyyah más fuerte."
+        },
+        "hu": {
+          "name": "Asabiyyah",
+          "description": "Az Asabiyyah – nagyjából társadalmi kohéziónak, csoportos szolidaritásnak vagy kollektív célnak fordítható – a politikai hatalom motorja. A civilizációs vitalitás a zord határvidéki körülmények között kovácsolódott összetartó csoportokból ered. Ez a szolidaritás teszi lehetővé a hódítást és a civilizációépítést. Ám ahogy a társadalom urbanizálódik és tagjai hozzászoknak a luxushoz és az individualizmushoz, az Asabiyyah felhígul, ami fragmentációhoz, morális hanyatláshoz és végül egy új, erősebb Asabiyyával rendelkező periférikus csoport általi hódításhoz vezet."
+        }
       }
     },
     {
@@ -271,6 +318,16 @@
           "Philosophy & Ethics"
         ],
         "keyQuote": "Attempting systemic change without first achieving internal spiritual realization merely replaces foreign oppressors with domestic ones."
+      },
+      "translations": {
+        "es": {
+          "name": "Swaraj",
+          "description": "Swaraj—literalmente 'autonormatividad' o 'autogobierno'—postula que la verdadera libertad sistémica es una transformación interconectada donde la disciplina moral individual forma el prerrequisito para la liberación social. Opera en dos niveles: Vyakti Swaraj (maestría sobre el propio ego, deseos y miedos) y Gram Swaraj (gobernanza de aldea descentralizada y autosuficiente). Intentar el cambio sistémico sin una realización espiritual interna simplemente reemplaza a los opresores extranjeros por otros nacionales, dejando intacta la maquinaria de explotación."
+        },
+        "hu": {
+          "name": "Swaraj",
+          "description": "A Swaraj – szó szerint 'önuralom' – azt állítja, hogy a valódi rendszerszintű szabadság egy olyan összekapcsolt átalakulás, ahol az egyéni morális fegyelem a társadalmi felszabadulás előfeltétele. Két szinten működik: Vyakti Swaraj (uralom saját egónk, vágyaink és félelmeink felett) és Gram Swaraj (decentralizált, önellátó falusi kormányzás). A rendszerszintű változás megkísérlése belső spirituális megvalósítás nélkül csupán a külső elnyomókat cseréli le belsőkre, érintetlenül hagyva a kizsákmányolás gépezetét."
+        }
       }
     },
     {
@@ -325,6 +382,16 @@
           "Philosophy & Ethics"
         ],
         "keyQuote": "Forward systemic movement is impossible without explicitly integrating the lessons and systemic memories of the past."
+      },
+      "translations": {
+        "es": {
+          "name": "Sankofa",
+          "description": "Derivado de las palabras Akan San (regresar), Ko (ir) y Fa (buscar y tomar). El mecanismo central es la recuperación deliberada y crítica de la sabiduría ancestral y la verdad histórica para anclar el progreso futuro. El movimiento sistémico hacia adelante es imposible sin integrar explícitamente las lecciones, el patrimonio cultural y las memorias sistémicas del pasado. Funciona como un bucle de retroalimentación cibernético activo entre la ontología histórica y el diseño futuro, asegurando que lo que se perdió o se marginó sea reclamado para fortalecer el tejido social."
+        },
+        "hu": {
+          "name": "Sankofa",
+          "description": "Az akan San (visszatérni), Ko (menni) és Fa (keresni és elvenni) szavakból származik. Az alapvető mechanizmus az ősi bölcsesség és a történelmi igazság tudatos, kritikus visszakeresése a jövőbeli haladás megalapozásához. Az előre mutató rendszerszintű mozgás lehetetlen a múlt tanulságainak, kulturális örökségének és rendszerszintű emlékezetének kifejezett integrálása nélkül. Aktív kibernetikus visszacsatolási hurokként működik a történelmi lételmélet és a jövőbeli tervezés között, biztosítva, hogy amit elveszítettünk vagy marginalizáltunk, azt visszaköveteljük a társadalmi szövet megerősítésére."
+        }
       }
     },
     {
@@ -380,6 +447,16 @@
           "Philosophy & Ethics"
         ],
         "keyQuote": "Individual well-being is deemed impossible outside of a community that explicitly includes the non-human natural environment as a subject with legal rights."
+      },
+      "translations": {
+        "es": {
+          "name": "Buen Vivir / Sumak Kawsay",
+          "description": "Sumak Kawsay constituye un rechazo ontológico completo de la separación occidental entre humanidad y naturaleza. Opera sobre una lógica biocéntrica y comunitaria donde el bienestar individual es imposible fuera de la comunidad, y esa comunidad incluye explícitamente el entorno natural no humano (ríos, bosques, animales) como sujetos con derechos legales. Reemplaza la búsqueda lineal de la acumulación económica infinita con la búsqueda cíclica del equilibrio y la reciprocidad socio-ecológica."
+        },
+        "hu": {
+          "name": "Buen Vivir / Sumak Kawsay",
+          "description": "Nagyjából 'jó életnek' fordítható, a Sumak Kawsay az emberiség és a természet közötti nyugati szétválasztás teljes ontológiai elutasítását jelenti. Biocentrikus és közösségi logikán alapul, ahol az egyéni jólét lehetetlen a közösségen kívül, és ez a közösség kifejezetten magában foglalja a nem-emberi természeti környezetet (folyók, erdők, állatok), mint jogokkal rendelkező alanyokat. A végtelen gazdasági felhalmozás lineáris hajszolását a szocio-ökológiai egyensúly és reciprocitás ciklikus keresésével váltja fel."
+        }
       }
     },
     {
@@ -434,6 +511,16 @@
           "Governance"
         ],
         "keyQuote": "Rather than injecting resources into a failing intervention, a changemaker can intentionally trigger a controlled collapse, then build a novel model free of legacy constraints."
+      },
+      "translations": {
+        "es": {
+          "name": "Panarquía y el Ciclo Adaptativo",
+          "description": "Todos los sistemas complejos se mueven a través de una trayectoria anidada y continua en forma de ocho, conocida como el Ciclo Adaptativo: crecimiento rápido y explotación (r), conservación y estabilidad rígida (K), liberación o destrucción creativa (Ω), y reorganización y renovación (α). Estos ciclos están anidados a través de escalas de espacio y tiempo. La 'Revuelta' ocurre cuando un colapso en una escala pequeña y rápida cae en cascada hacia arriba para desestabilizar una escala mayor y rígida, mientras que el 'Recuerdo' ocurre cuando una escala mayor y estable proporciona recursos para que una escala menor y colapsada se reorganice."
+        },
+        "hu": {
+          "name": "Panarchia és az Adaptív Ciklus",
+          "description": "Minden összetett rendszer egy egymásba ágyazott, folytonos nyolcas alakú pályán mozog, amelyet Adaptív Ciklusnak neveznek: gyors növekedés és kiaknázás (r), megőrzés és merev stabilitás (K), kibocsátás vagy kreatív rombolás (Ω), valamint átszervezés és megújulás (α). Ezek a ciklusok térben és időben egymásba ágyazódnak. 'Lázadás' (Revolt) akkor következik be, ha egy gyors, kis léptékű összeomlás felfelé gyűrűzik, és destabilizál egy merev nagyobb léptéket, míg az 'Emlékezés' (Remember) akkor, ha egy stabil nagyobb lépték erőforrásokat biztosít egy összeomlott kisebb lépték átszervezéséhez."
+        }
       }
     },
     {
@@ -490,6 +577,16 @@
           "Community Building"
         ],
         "keyQuote": "Shared resources don't inevitably face depletion—sustainable self-governance is possible when eight institutional design principles are followed."
+      },
+      "translations": {
+        "es": {
+          "name": "Los 8 Principios de Ostrom",
+          "description": "Desmanteló el dogma de la 'Tragedia de los Bienes Comunes'. Ocho principios de diseño institucional permiten el autogobierno sostenible: (1) Límites claramente definidos; (2) Reglas adaptadas a las condiciones locales; (3) Toma de decisiones participativa por los afectados; (4) Monitoreo efectivo por partes responsables; (5) Sanciones graduadas para los infractores de las reglas; (6) Mecanismos de resolución de conflictos accesibles; (7) Derechos reconocidos para organizarse; y (8) Empresas anidadas para sistemas más grandes e interconectados."
+        },
+        "hu": {
+          "name": "Ostrom 8 alapelve",
+          "description": "Megdöntötte a 'közlegelők tragédiája' dogmát. Nyolc intézményi tervezési alapelv teszi lehetővé a fenntartható önkormányzatiságot: (1) Világosan meghatározott határok; (2) A helyi körülményekhez igazított szabályok; (3) Részvételi döntéshozatal az érintettek által; (4) Hatékony ellenőrzés elszámoltatható felek által; (5) Kadematos szankciók a szabályszegőkkel szemben; (6) Hozzáférhető konfliktuskezelési mechanizmusok; (7) Elismert szerveződési jogok; és (8) Egymásba ágyazott vállalkozások a nagyobb, összekapcsolt rendszerek számára."
+        }
       }
     },
     {
@@ -543,6 +640,16 @@
           "Social Justice"
         ],
         "keyQuote": "Attempting to dominate or engineer the environment is viewed as a dangerous systemic fallacy; survival depends on hyper-attuned observation and deep humility."
+      },
+      "translations": {
+        "es": {
+          "name": "Sila",
+          "description": "Traduciéndose simultáneamente como clima, medio ambiente, aliento, inteligencia y conciencia, Sila postula una profunda impregnación ecológica: la inteligencia humana y la dinámica ambiental no son fenómenos separados sino expresiones de la misma fuerza vital exacta. Debido a que los humanos respiran literalmente a Sila, su conciencia está inextricablemente vinculada a las fluctuaciones ambientales. Intentar dominar o manipular el medio ambiente es una falacia sistémica peligrosa; la supervivencia depende enteramente de una observación hiperatenta, una profunda humildad y una adaptación conductual continua."
+        },
+        "hu": {
+          "name": "Sila",
+          "description": "Egyszerre jelent időjárást, éghajlatot, környezetet, lélegzetet, intelligenciát és tudatosságot. A Sila mély ökológiai áthatottságot feltételez: az emberi intelligencia és a környezeti dinamika nem különálló jelenségek, hanem ugyanazon életerő kifejeződései. Mivel az emberek szó szerint a Silát lélegzik be, tudatuk elválaszthatatlanul kapcsolódik a környezeti ingadozásokhoz. A környezet uralására vagy mérnöki átalakítására tett kísérlet veszélyes rendszerszintű tévedés; a túlélés kizárólag a hiper-érzékeny megfigyelésen, a mély alázaton és a folyamatos viselkedési alkalmazkodáson múlik."
+        }
       }
     },
     {
@@ -597,6 +704,16 @@
           "Systems Thinking"
         ],
         "keyQuote": "A changemaker can demonstrate that a coalition is failing not because of ideological differences, but simply because the coordination channel lacks the bandwidth to process data from local chapters."
+      },
+      "translations": {
+        "es": {
+          "name": "El Modelo de Sistema Viable (VSM)",
+          "description": "Basado en la neurofisiología y la Ley de Variedad Requisita de Ashby, el VSM mapea las condiciones necesarias y suficientes para que cualquier organización mantenga su autonomía y sobreviva en un entorno cambiante. Un sistema viable debe contener cinco subsistemas cibernéticos que interactúan: Sistema 1 (operaciones primarias que crean valor), Sistema 2 (coordinación y resolución de conflictos), Sistema 3 (optimización y asignación de recursos), Sistema 4 (escaneo ambiental y estrategia futura) y Sistema 5 (política, identidad y gobernanza última). El teorema de la recursividad permite que se escale infinitamente."
+        },
+        "hu": {
+          "name": "Életképes Rendszer Modell (VSM)",
+          "description": "A neurofiziológián és Ashby törvényén (szükséges variabilitás) alapuló VSM feltérképezi azokat a szükséges és elégséges feltételeket, amelyek révén bármely szervezet fenntarthatja autonómiáját és túlélhet a változó környezetben. Egy életképes rendszernek öt kölcsönható kibernetikus alrendszert kell tartalmaznia: 1. rendszer (elsődleges értékteremtő műveletek), 2. rendszer (koordináció és konfliktuskezelés), 3. rendszer (optimalizálás és erőforrás-elosztás), 4. rendszer (környezeti pásztázás és jövőbeli stratégia) és 5. rendszer (irányelvek, identitás és legfőbb kormányzás). A rekurzió tétele lehetővé teszi a végtelen skálázódást."
+        }
       }
     },
     {
@@ -652,6 +769,16 @@
           "Philosophy & Ethics"
         ],
         "keyQuote": "I am because we are. Human personhood is a deeply relational construct achieved through continuous interaction with others."
+      },
+      "translations": {
+        "es": {
+          "name": "Ubuntu",
+          "description": "Encapsulado en la máxima 'Soy porque somos'. Ubuntu afirma que la condición de persona humana no es un estado individual preexistente, sino un constructo profundamente relacional que se logra a través de la interacción continua con los demás. Opera a través de una reciprocidad estricta, humanidad compartida y morada mutua. La resolución de conflictos rechaza la retribución punitiva, centrándose en cambio en la 'disculpa transformadora', un catalizador sistémico que aclara las obligaciones mutuas, restaura el equilibrio social y sana la red relacional de la comunidad."
+        },
+        "hu": {
+          "name": "Ubuntu",
+          "description": "A 'vagyok, mert vagyunk' maximában foglalható össze. Az Ubuntu azt állítja, hogy az emberi személyiség nem egy előre létező, egyéni állapot, hanem egy mélyen kapcsolati konstrukció, amely a másokkal való folyamatos interakció során jön létre. Szigorú reciprocitáson, megosztott emberségen és kölcsönös bennlakozáson keresztül működik. A konfliktuskezelés elutasítja a büntető megtorlást, helyette a 'transzformatív bocsánatkérést' helyezi a középpontba – egy olyan rendszerszintű katalizátort, amely tisztázza a kölcsönös kötelezettségeket, helyreállítja a társadalmi egyensúlyt és gyógyítja a közösség kapcsolati hálóját."
+        }
       }
     },
     {
@@ -706,6 +833,16 @@
           "Community Building"
         ],
         "keyQuote": "Maintain an unwavering internal vision of the destination, but maintain absolute tactical flexibility in the path taken."
+      },
+      "translations": {
+        "es": {
+          "name": "Wayfinding",
+          "description": "A diferencia de la navegación occidental que utiliza mapas estáticos e instrumentación objetiva, el Wayfinding se basa en la lectura multisensorial continua de señales ambientales dinámicas: patrones estelares, oleaje del océano, dirección del viento y comportamiento animal. El navegante mantiene una visión interna inquebrantable del destino, pero mantiene una flexibilidad táctica absoluta en el camino tomado. El navegante permanece conceptualmente estacionario mientras el entorno fluye a su lado, lo que requiere constantes microajustes en tiempo real y una profunda alineación fisiológica con el ecosistema circundante."
+        },
+        "hu": {
+          "name": "Wayfinding",
+          "description": "A statikus térképeket és objektív műszereket használó nyugati navigációval ellentétben a Wayfinding a dinamikus környezeti jelek – csillagképek, óceáni hullámzás, szélirány és állati viselkedés – folyamatos, több érzékszervvel történő olvasására támaszkodik. A navigátor megingathatatlan belső víziót tart fenn az úti célról, de abszolút taktikai rugalmasságot biztosít a választott úton. A navigátor fogalmilag állandó marad, miközben a környezet áramlik mellette, ami folyamatos valós idejű mikro-beállításokat és a környező ökoszisztémával való mély fiziológiai összehangolódást igényel."
+        }
       }
     },
     {
@@ -762,6 +899,16 @@
           "Social Justice"
         ],
         "keyQuote": "Rather than fighting a costly political battle to change a law, build a new feedback loop—making previously invisible data visible so the system self-corrects through public pressure."
+      },
+      "translations": {
+        "es": {
+          "name": "Puntos de Apalancamiento",
+          "description": "Los sistemas complejos son intrínsecamente contraintuitivos. Los esfuerzos por cambiarlos fallan porque los humanos instintivamente presionan en puntos de bajo apalancamiento (ajuste de parámetros, subsidios, impuestos), lo que requiere un esfuerzo masivo pero resulta en que el sistema responda con la misma fuerza. Meadows mapeó una jerarquía de doce puntos de apalancamiento que ascienden desde ajustes superficiales (constantes, tamaños de buffers) a través de cambios estructurales (flujos de información, reglas), hasta los puntos de mayor apalancamiento: las metas del sistema, el paradigma del cual surge el sistema y, finalmente, el poder de trascender los paradigmas por completo."
+        },
+        "hu": {
+          "name": "Hatáspontok",
+          "description": "Az összetett rendszerek természetükből adódóan ellentmondásosak. A megváltoztatásukra tett kísérletek azért buknak el, mert az emberek ösztönösen alacsony hatáspontokat erőltetnek (paraméterek finomhangolása, támogatások, adók), ami hatalmas erőfeszítést igényel, de a rendszer visszalök. Meadows felvázolta tizenkét hatáspont hierarchiáját a felületes módosításoktól (állandók, pufferek mérete) a strukturális változásokon át (információáramlás, szabályok) a legmagasabb hatáspontokig: a rendszer céljaiig, a paradigmáig, amelyből a rendszer fakad, és végül magáig a paradigmák meghaladásának hatalmáig."
+        }
       }
     },
     {
@@ -820,6 +967,16 @@
           "Social Justice"
         ],
         "keyQuote": "Re-code the exact same environmental policy using the target community's value-system language, successfully bypassing cognitive resistance."
+      },
+      "translations": {
+        "es": {
+          "name": "Dinámica Espiral",
+          "description": "Los sistemas de valores humanos y las visiones del mundo (denominados vMEMEs, representados por colores) evolucionan en una espiral cíclica y abierta en respuesta directa a las condiciones de vida cambiantes. Las etapas alternan entre temas expresivos/individualistas (p. ej., poder Rojo, logro Naranja) y temas de sacrificio/comunitarios (p. ej., orden Azul, igualitarismo Verde). Los sistemas de primer nivel creen que su visión del mundo es la verdad absoluta; los sistemas de segundo nivel (Amarillo/Turquesa) son los primeros en reconocer la necesidad y la validez de todas las etapas anteriores."
+        },
+        "hu": {
+          "name": "Spirál Dinamika",
+          "description": "Az emberi értékrendszerek és világképek (vMEME-ek, színekkel jelölve) egy nyílt végű, ciklikus spirálban fejlődnek a változó életkörülményekre adott közvetlen válaszként. A szakaszok váltakoznak az önkifejező/individualista témák (pl. vörös hatalom, narancs teljesítmény) és az önfeláldozó/közösségi témák (pl. kék rend, zöld egyenlőség) között. Az első szintű rendszerek hisznek abban, hogy az ő világképük az abszolút igazság; a második szintű rendszerek (sárga/türkiz) ismerik fel először az összes korábbi szakasz szükségességét és érvényességét."
+        }
       }
     },
     {
@@ -875,6 +1032,16 @@
           "Community Building"
         ],
         "keyQuote": "Rather than using oppositional force to stop an undesirable behavior, stimulate the phase's natural controlling element to restore harmony without conflict."
+      },
+      "translations": {
+        "es": {
+          "name": "Wuxing",
+          "description": "El universo no es materia estática e inmutable, sino cinco fases dinámicas e interdependientes: Madera (mu), Fuego (huo), Tierra (tu), Metal (jin) y Agua (shui). Estas fases interactúan a través de dos bucles cibernéticos primarios: un ciclo generativo/promotor (p. ej., el Agua nutre a la Madera, la Madera alimenta al Fuego) y un ciclo destructivo/controlador (p. ej., el Agua extingue al Fuego, el Fuego funde al Metal). Ningún fenómeno puede ser analizado de forma aislada; un comportamiento o sistema se define estrictamente por cómo nutre o inhibe su entorno circundante."
+        },
+        "hu": {
+          "name": "Wuxing",
+          "description": "A világegyetem nem statikus, változatlan anyag, hanem öt dinamikus, egymástól függő fázis: Fa (mu), Tűz (huo), Föld (tu), Fém (jin) és Víz (shui). Ezek a fázisok két elsődleges kibernetikai hurok révén hatnak egymásra: egy generatív/támogató ciklus (pl. a Víz táplálja a Fát, a Fa élteti a Tüzet) és egy romboló/szabályozó ciklus (pl. a Víz eloltja a Tüzet, a Tűz megolvasztja a Fémet). Semmilyen jelenség nem elemezhető elszigetelten; egy viselkedést vagy rendszert szigorúan az határoz meg, hogyan táplálja vagy gátolja környezetét."
+        }
       }
     }
   ]

@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "practice",
-    "schema": "https://changemappers.org/schemas/entities/practice.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/practice.schema.json",
     "sources": [
       "changemappers:docs/data/en/practice-cards.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 8,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -35,7 +42,17 @@
           "order": 3,
           "description": "Ask yourself what would help right now: water, food, rest, warmth or movement. Choose one if you can."
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "name": "Llega a donde estás",
+          "description": "Unos minutos para tu cuerpo, antes que todo lo demás."
+        },
+        "hu": {
+          "name": "Érkezz meg oda, ahol vagy",
+          "description": "Néhány perc a testednek, minden más előtt."
+        }
+      }
     },
     {
       "id": "e2ca023f-6ae3-5a50-8956-367e12f97aa2",
@@ -61,7 +78,17 @@
           "order": 3,
           "description": "If you like, choose a moment when you could do it again."
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "name": "Un pequeño ritual de pertenencia",
+          "description": "La pertenencia suele crecer de cosas pequeñas que se repiten."
+        },
+        "hu": {
+          "name": "Egy kis rituálé az összetartozásért",
+          "description": "Az összetartozás gyakran apró, újra meg újra megtett dolgokból nő ki."
+        }
+      }
     },
     {
       "id": "f26c7400-6fed-5a7e-8023-be60b211c0b4",
@@ -87,7 +114,17 @@
           "order": 3,
           "description": "Choose a low-risk moment with someone you feel safe with. You decide whether to use it."
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "name": "Encuentra tu voz clara",
+          "description": "Tu «sí» significa más cuando tu «no» es posible."
+        },
+        "hu": {
+          "name": "Találd meg a tiszta hangodat",
+          "description": "Az igen többet jelent, ha a nem is lehetséges."
+        }
+      }
     },
     {
       "id": "900c9ab6-fb83-5795-bdf1-36e3f9712f97",
@@ -113,7 +150,17 @@
           "order": 3,
           "description": "If it does not happen, adjust it with kindness. It is yours to shape."
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "name": "Una promesa contigo",
+          "description": "Un poco de constancia puede abrir espacio para lo demás."
+        },
+        "hu": {
+          "name": "Egy ígéret magadnak",
+          "description": "Egy kis állandóság helyet adhat a többinek."
+        }
+      }
     },
     {
       "id": "0ba0f0d7-cb74-5cb2-8e42-cfa3f6a34ffd",
@@ -139,7 +186,17 @@
           "order": 3,
           "description": "Afterwards, ask what you learned. Any answer is useful."
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "name": "Un pequeño experimento",
+          "description": "La curiosidad puede pesar menos que hacerlo perfecto."
+        },
+        "hu": {
+          "name": "Egy kis kísérlet",
+          "description": "A kíváncsiság könnyebb lehet, mint a hibátlanság."
+        }
+      }
     },
     {
       "id": "d6a5830c-9d30-5ba9-82da-a2975e9ecc37",
@@ -165,7 +222,17 @@
           "order": 3,
           "description": "Say back what you heard, and ask what you missed."
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "name": "Escucha para comprender",
+          "description": "La escucha es un regalo que puedes dar y recibir."
+        },
+        "hu": {
+          "name": "Figyelj, hogy megérts",
+          "description": "A meghallgatás ajándék, amelyet adhatsz és kaphatsz."
+        }
+      }
     },
     {
       "id": "cfa8dab5-8a04-5072-a3a8-0a8308e2676e",
@@ -191,7 +258,17 @@
           "order": 3,
           "description": "Notice whether any new option appears."
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "name": "Mira desde tres lados",
+          "description": "Una situación suele tener más de una historia verdadera."
+        },
+        "hu": {
+          "name": "Nézd három oldalról",
+          "description": "Egy helyzetnek gyakran több igaz története van."
+        }
+      }
     },
     {
       "id": "bee13aa1-c1c0-5d6e-a314-33e651e7b1c5",
@@ -217,7 +294,17 @@
           "order": 3,
           "description": "If you wish, choose one small way to give something back."
         }
-      ]
+      ],
+      "translations": {
+        "es": {
+          "name": "Percibe la red más amplia",
+          "description": "Muchas manos y seres vivos forman parte de un día corriente."
+        },
+        "hu": {
+          "name": "Vedd észre a tágabb szövevényt",
+          "description": "Egy átlagos napnak sok kéz és élőlény a része."
+        }
+      }
     }
   ]
 }

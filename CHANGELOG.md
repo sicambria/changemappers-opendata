@@ -9,6 +9,35 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [2.0.0] - 2026-12-09
+
+### Changed — breaking
+- **The ontology is now a LinkML schema** (`ontology/schema/`), the single source of truth. JSON Schemas (`schemas/`), a JSON-LD context, SHACL shapes, OWL and the class reference (`docs/ontology/`) are generated from it by `scripts/generate_artifacts.py`, and CI fails when any of them is stale. `ontology/entities/*.yml`, `ontology/relationships/*.yml`, `schemas/utilities/`, `scripts/generate_relationship_schemas.py` and the hand-written `docs/entities/*.md` were removed.
+- **Persistent identifiers**: schemas, context, ontology terms and records use `https://w3id.org/changemappers/` (records: `…/id/<uuid>`, terms: `…/ontology/<Term>`). Every data file carries an `@context`, so records are JSON-LD.
+- **Vocabulary reuse**: classes and slots map to schema.org, W3C ORG, PROV-O, DCAT, SKOS, Dublin Core, ESCO and SOSA. Each class keeps its own `cm:` IRI and declares the external term as an exact or close match.
+- **Classifications are SKOS concept schemes, not entity types**: Domain, Subdomain, Function, Scale, Sector, Topic and Phase were removed (35 → 28 entity types). RDG goals and domains, functions and scales are referenced by concept id (`RdgGoalEnum`, `RdgDomainEnum`, `FunctionEnum`, `ScaleEnum`). Functions and scales are published as SKOS in `ontology/taxonomies/`.
+- Relationship records require `source_type` and `target_type`; each type restricts them to its allowed classes.
+- Stories: the free-text outcome moved from `outcomes` (an id list) to `result`.
+- `api/graph/schema.json` and `api/endpoints/*.json` were removed. They were unchecked hand-written drafts; the API serves its own OpenAPI description.
+- Repository layout: `md/` → `docs/knowledge/`, `research/` → `docs/research/`, `html/` → `visualizer/pages/`, `geo/` → `examples/geo/` (its features referenced no published record).
+
+### Added
+- `data/rdf/changemappers.nt`: all records and relationships as RDF (13.8k triples), validated against the SHACL shapes in CI (`scripts/check_shacl.py`).
+- Competency questions (`ontology/competency/questions.yaml`, [docs/COMPETENCY_QUESTIONS.md](docs/COMPETENCY_QUESTIONS.md)): 14 SPARQL queries that CI runs over the graph. Ten are answered by today's data; four mark gaps and say what data would answer them.
+- Translations: skills (Spanish and Hungarian, 134 records), causes, patterns, initiatives and events carry `translations` from the upstream locales; in RDF they are language-tagged literals.
+- 3 `relates_to` links between patterns that two source datasets describe under the same name (Flash Mobs, Sanctuary Spaces, Social Ostracism).
+- 2 more story → tactic links: "Invisible/Silent Theater" now resolves to Invisible Theater (141 links).
+- `datapackage.json`: Frictionless Data Package (v2) with sizes and sha256 hashes, validated in CI.
+- `.github/workflows/upstream-drift.yml`: weekly check that the mirror still matches the app repository (needs an `UPSTREAM_TOKEN` secret).
+- `w3id/`: redirect rules and instructions for registering `https://w3id.org/changemappers/`.
+- `linkml-lint` in CI; every class and slot has a description.
+
+### Fixed
+- All `examples/` records validate: placeholder ids became UUIDs, required fields were filled, values outside the enums were mapped (originals kept in `extensions`), and each relationship type has at least one example. CI now validates examples on every run.
+- `docs/DATA_DICTIONARY.md` listed relationship types and enums that do not exist; it now explains how to read the records and links to the generated reference. `docs/taxonomies/functions.md` and `scales.md` described removed entity types and are now generated from the taxonomy files.
+
+---
+
 ## [1.2.0] - 2026-12-08
 
 ### Changed — breaking
@@ -26,7 +55,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Validation of relationship domain and range, RDG references, and ontology/schema alignment. Common record fields: `source`, `source_record_id`, `extensions`.
 - `docs/ONTOLOGY_REVIEW.md`: review of the modelling approach against current practice.
 - `docs/DATA_DICTIONARY.md` documents which field values the build sets, as opposed to values taken from the source.
-- `html/grassroots-change-patterns.html` now loads its data from the upstream mirror instead of an inline copy.
+- `html/grassroots-change-patterns.html` (now `visualizer/pages/`) loads its data from the upstream mirror instead of an inline copy.
 
 ### Fixed
 - CI could not fail: the schema step matched no files and ignored errors, and the JSON check never set a failing exit code. One workflow now runs the sync check, the build check, full validation and an API smoke test.

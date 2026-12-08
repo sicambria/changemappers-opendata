@@ -1,0 +1,270 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/resource
+name: changemappers-entities-resource
+title: Resource entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Resource:
+    is_a: Entity
+    description: An asset, material, or support available for use in change initiatives and projects.
+    class_uri: cm:Resource
+    annotations:
+      category: asset
+    slots:
+      - id
+      - slug
+      - title
+      - description
+      - url
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - name
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the resource
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440015
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: community-organizing-guide
+        required: true
+      title:
+        description: Title of the resource
+        pattern: ^[\s\S]{1,300}$
+        examples:
+          - value: 'Community Organizing: A Practical Guide'
+        required: true
+      description:
+        description: Description of the resource
+        pattern: ^[\s\S]{0,2000}$
+        required: true
+      url:
+        description: URL to access the resource
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      name:
+        description: Name of the resource
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of resource
+        range: ResourceTypeEnum
+        examples:
+          - value: guide
+        required: true
+      format:
+        description: Format of the resource
+        range: ResourceFormatEnum
+      author:
+        description: Author(s)
+        range: string
+      publisher:
+        description: Publisher
+        range: string
+      publication_date:
+        description: Publication date
+        range: date
+      language:
+        description: ISO 639-1 language code
+        range: string
+        pattern: ^[a-z]{2}$
+        examples:
+          - value: en
+      languages_available:
+        description: Languages available
+        multivalued: true
+        range: string
+        pattern: ^[a-z]{2}$
+      access:
+        description: Access type
+        range: ResourceAccessEnum
+        examples:
+          - value: open_access
+      cost:
+        description: Cost information
+        range: ResourceCost
+        inlined: true
+      license:
+        description: License type
+        range: string
+        examples:
+          - value: CC-BY-SA-4.0
+      isbn:
+        description: ISBN if applicable
+        range: string
+        pattern: ^[0-9-]+$
+      doi:
+        description: DOI if applicable
+        range: string
+        pattern: ^10\..+$
+      pages:
+        description: Number of pages
+        range: integer
+        minimum_value: 1
+      duration:
+        description: Duration for video/audio
+        range: string
+      topics:
+        description: Topics covered
+        multivalued: true
+        range: string
+      domains:
+        description: Domains covered
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_resources:
+        description: Related resources
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_tools:
+        description: Related tools
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_patterns:
+        description: Related patterns
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_methods:
+        description: Related methodologies
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      target_audience:
+        description: Target audience
+        multivalued: true
+        range: string
+      difficulty:
+        description: Difficulty level
+        range: ResourceDifficultyEnum
+      rating:
+        description: User rating
+        range: float
+        minimum_value: 0
+        maximum_value: 5
+      reviews_count:
+        description: Number of reviews
+        range: integer
+        minimum_value: 0
+      downloads_count:
+        description: Number of downloads
+        range: integer
+        minimum_value: 0
+      category:
+        description: Resource category
+        range: ResourceCategoryEnum
+      owner_id:
+        description: Actor or organization that owns the resource
+        range: string
+      availability:
+        description: Availability status
+        range: ResourceAvailabilityEnum
+      access_requirements:
+        description: Requirements to access this resource
+        multivalued: true
+        range: string
+      quantity:
+        description: Quantity available
+        range: float
+      unit:
+        description: Unit of measurement
+        range: string
+      location_id:
+        description: Physical location
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      project_ids:
+        description: Projects using this resource
+        multivalued: true
+        range: string
+  ResourceCost:
+    attributes:
+      amount:
+        description: Amount
+        range: float
+      currency:
+        description: Currency
+        range: string
+        pattern: ^[A-Z]{3}$
+enums:
+  ResourceTypeEnum:
+    permissible_values:
+      financial: {}
+      physical: {}
+      human: {}
+      informational: {}
+      network: {}
+      technical: {}
+      political: {}
+  ResourceFormatEnum:
+    permissible_values:
+      pdf: {}
+      web: {}
+      video: {}
+      audio: {}
+      interactive: {}
+      print: {}
+      downloadable: {}
+  ResourceAccessEnum:
+    permissible_values:
+      free: {}
+      paid: {}
+      subscription: {}
+      restricted: {}
+      open_access: {}
+  ResourceDifficultyEnum:
+    permissible_values:
+      beginner: {}
+      intermediate: {}
+      advanced: {}
+      all_levels: {}
+  ResourceCategoryEnum:
+    permissible_values:
+      funding: {}
+      space: {}
+      equipment: {}
+      expertise: {}
+      data: {}
+      relationships: {}
+      tools: {}
+  ResourceAvailabilityEnum:
+    permissible_values:
+      available: {}
+      limited: {}
+      restricted: {}
+      unavailable: {}

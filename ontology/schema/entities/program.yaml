@@ -1,0 +1,354 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/program
+name: changemappers-entities-program
+title: Program entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Program:
+    is_a: Entity
+    description: An educational or training program that builds capacity, transfers knowledge, or develops skills
+      for change work.
+    class_uri: cm:Program
+    close_mappings:
+      - sdo:EducationalOccupationalProgram
+    annotations:
+      category: activity
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the program
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440010
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: youth-leadership-academy
+        required: true
+      name:
+        description: Name of the program
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Youth Leadership Academy
+        required: true
+      description:
+        description: Description of the program
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: A year-long leadership development program for young changemakers aged 18-25.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      status:
+        description: Current status of the program
+        range: ProgramStatusEnum
+        examples:
+          - value: active
+      type:
+        description: Type of program
+        range: ProgramTypeEnum
+        examples:
+          - value: training
+        required: true
+      lead_organization:
+        description: Organization running the program
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      partner_organizations:
+        description: Partner organizations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      funders:
+        description: Funding organizations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      timeline:
+        description: Program timeline
+        range: ProgramTimeline
+        inlined: true
+      eligibility:
+        description: Eligibility criteria
+        range: ProgramEligibility
+        inlined: true
+      application_process:
+        description: Application process details
+        range: ProgramApplicationProcess
+        inlined: true
+      curriculum:
+        description: Program curriculum/modules
+        multivalued: true
+        inlined_as_list: true
+        range: ProgramCurriculum
+        inlined: true
+      projects:
+        description: Projects under this program
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      participants:
+        description: Program participants
+        multivalued: true
+        inlined_as_list: true
+        range: ProgramParticipant
+        inlined: true
+      staff:
+        description: Program staff
+        multivalued: true
+        inlined_as_list: true
+        range: ProgramStaff
+        inlined: true
+      locations:
+        description: Program locations
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains addressed
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      outcomes:
+        description: Expected outcomes
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      impacts:
+        description: Measured impacts
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      budget:
+        description: Program budget
+        range: ProgramBudget
+        inlined: true
+      resources:
+        description: Program resources
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      organization_id:
+        description: Organization offering the program
+        range: string
+      skill_ids:
+        description: Skills taught in the program
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+      duration:
+        description: Duration of the program
+        range: string
+      format:
+        description: Delivery format
+        range: ProgramFormatEnum
+      cost:
+        description: Cost structure
+        range: ProgramCostEnum
+      cohort_based:
+        description: Whether program has cohorts
+        range: boolean
+      location_ids:
+        description: Program locations
+        multivalued: true
+        range: string
+      prerequisite_skills:
+        description: Required prerequisite skills
+        multivalued: true
+        range: string
+      target_audience:
+        description: Target audience for the program
+        range: string
+      alumni_network:
+        description: Whether program has alumni network
+        range: boolean
+  ProgramTimelineCohort:
+    attributes:
+      name:
+        description: Name
+        range: string
+        slot_uri: sdo:name
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+  ProgramTimeline:
+    attributes:
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+      duration:
+        description: Duration
+        range: string
+      cohorts:
+        description: Cohorts
+        multivalued: true
+        inlined_as_list: true
+        range: ProgramTimelineCohort
+        inlined: true
+  ProgramEligibilityAgeRange:
+    attributes:
+      min:
+        description: Min
+        range: integer
+      max:
+        description: Max
+        range: integer
+  ProgramEligibility:
+    attributes:
+      age_range:
+        description: Age range
+        range: ProgramEligibilityAgeRange
+        inlined: true
+      geographic_scope:
+        description: Geographic scope
+        range: string
+      other_criteria:
+        description: Other criteria
+        multivalued: true
+        range: string
+  ProgramApplicationProcess:
+    attributes:
+      deadline:
+        description: Deadline
+        range: date
+      requirements:
+        description: Requirements
+        multivalued: true
+        range: string
+      selection_criteria:
+        description: Selection criteria
+        multivalued: true
+        range: string
+  ProgramCurriculum:
+    attributes:
+      name:
+        description: Name
+        range: string
+        slot_uri: sdo:name
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      duration:
+        description: Duration
+        range: string
+      topics:
+        description: Topics
+        multivalued: true
+        range: string
+  ProgramParticipant:
+    attributes:
+      actor_id:
+        description: Actor id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        required: true
+      cohort:
+        description: Cohort
+        range: string
+      status:
+        description: Status
+        range: ProgramParticipantStatusEnum
+  ProgramStaff:
+    attributes:
+      actor_id:
+        description: Actor id
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        required: true
+      role:
+        description: Role
+        range: string
+  ProgramBudget:
+    attributes:
+      total:
+        description: Total
+        range: float
+        minimum_value: 0
+      currency:
+        description: Currency
+        range: string
+        pattern: ^[A-Z]{3}$
+      per_participant:
+        description: Per participant
+        range: float
+        minimum_value: 0
+enums:
+  ProgramStatusEnum:
+    permissible_values:
+      planning: {}
+      active: {}
+      paused: {}
+      completed: {}
+      archived: {}
+  ProgramTypeEnum:
+    permissible_values:
+      training: {}
+      fellowship: {}
+      apprenticeship: {}
+      certification: {}
+      workshop_series: {}
+      mentorship: {}
+      educational: {}
+  ProgramParticipantStatusEnum:
+    permissible_values:
+      applicant: {}
+      selected: {}
+      active: {}
+      completed: {}
+      alumni: {}
+  ProgramFormatEnum:
+    permissible_values:
+      in_person: {}
+      online: {}
+      hybrid: {}
+      self_paced: {}
+  ProgramCostEnum:
+    permissible_values:
+      free: {}
+      sliding_scale: {}
+      fixed_fee: {}
+      stipend: {}

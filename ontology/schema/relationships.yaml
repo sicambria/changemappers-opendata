@@ -1,0 +1,904 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/relationships
+name: changemappers-relationships
+title: Relationship types
+imports:
+  - linkml:types
+  - core
+default_prefix: cm
+default_range: string
+classes:
+  Addresses:
+    is_a: Relationship
+    description: An Initiative, Project, or Intervention targets or seeks to solve a specific Cause, Problem, Issue,
+      or Challenge. This relationship connects action to the problem space.
+    class_uri: cm:Addresses
+    annotations:
+      cardinality: many-to-many
+      inverse: addressed_by
+    slot_usage:
+      relationship_type:
+        equals_string: addresses
+      source_type:
+        range: AddressesSourceTypeEnum
+      target_type:
+        range: AddressesTargetTypeEnum
+    attributes:
+      primary_focus:
+        description: Whether this is the main problem being addressed
+        range: boolean
+      approach:
+        description: How the initiative addresses the problem (direct, indirect, systemic)
+        range: string
+      scope:
+        description: The scale of intervention (local, regional, national, global)
+        range: string
+      target_population:
+        description: Who is primarily affected by the problem
+        range: string
+  CollaboratesWith:
+    is_a: Relationship
+    description: An Actor works jointly, cooperatively, or in partnership with another Actor. This captures cooperative
+      relationships and alliances.
+    class_uri: cm:CollaboratesWith
+    annotations:
+      cardinality: many-to-many
+      inverse: collaborates_with
+    slot_usage:
+      relationship_type:
+        equals_string: collaborates_with
+      source_type:
+        range: CollaboratesWithSourceTypeEnum
+      target_type:
+        range: CollaboratesWithTargetTypeEnum
+    attributes:
+      collaboration_type:
+        description: Type of collaboration (partnership, coalition, network, alliance)
+        range: string
+      scope:
+        description: Scope of collaboration (project, program, strategic)
+        range: string
+      start_date:
+        description: When collaboration began
+        range: date
+      end_date:
+        description: When collaboration ended
+        range: date
+      shared_goals:
+        description: Goals shared by collaborators
+        range: string
+        multivalued: true
+      governance:
+        description: How decisions are made
+        range: string
+  Contradicts:
+    is_a: Relationship
+    description: An Entity opposes, conflicts with, or is incompatible with another Entity. This captures adversarial,
+      oppositional, or tension relationships.
+    class_uri: cm:Contradicts
+    annotations:
+      cardinality: many-to-many
+      inverse: contradicted_by
+    slot_usage:
+      relationship_type:
+        equals_string: contradicts
+      source_type:
+        range: EntityTypeEnum
+      target_type:
+        range: EntityTypeEnum
+    attributes:
+      contradiction_type:
+        description: Type of contradiction (ideological, strategic, factual, interest_based)
+        range: string
+      intensity:
+        description: Strength of contradiction (0.0-1.0)
+        range: float
+      open_conflict:
+        description: Whether there is active conflict
+        range: boolean
+      potential_resolution:
+        description: Whether and how contradiction could be resolved
+        range: string
+      historical_context:
+        description: Historical background of the contradiction
+        range: string
+  DerivesFrom:
+    is_a: Relationship
+    description: An Entity is sourced, originated, or derived from another Entity. This captures lineage, origins,
+      and evolutionary relationships.
+    class_uri: cm:DerivesFrom
+    annotations:
+      cardinality: many-to-one
+      inverse: derived_into
+    slot_usage:
+      relationship_type:
+        equals_string: derives_from
+      source_type:
+        range: DerivesFromSourceTypeEnum
+      target_type:
+        range: DerivesFromTargetTypeEnum
+    attributes:
+      derivation_type:
+        description: How it derived (adaptation, inspiration, evolution, fork)
+        range: string
+      modifications:
+        description: What was modified from the source
+        range: string
+        multivalued: true
+      derivation_date:
+        description: When the derivation occurred
+        range: date
+      attribution:
+        description: How the source is credited
+        range: string
+  Enables:
+    is_a: Relationship
+    description: An Entity facilitates, makes possible, or creates conditions for another Entity. This captures
+      facilitative and supportive relationships.
+    class_uri: cm:Enables
+    annotations:
+      cardinality: many-to-many
+      inverse: enabled_by
+    slot_usage:
+      relationship_type:
+        equals_string: enables
+      source_type:
+        range: EntityTypeEnum
+      target_type:
+        range: EntityTypeEnum
+    attributes:
+      enablement_type:
+        description: How enablement occurs (provides_infrastructure, creates_opportunity, removes_barrier)
+        range: string
+      necessity_level:
+        description: Whether enablement is required (essential, helpful, optional)
+        range: string
+      mechanism:
+        description: The mechanism of enablement
+        range: string
+      conditions:
+        description: Conditions under which enablement works
+        range: string
+        multivalued: true
+  Follows:
+    is_a: Relationship
+    description: An Entity comes after, succeeds, or is subsequent to another Entity in time or sequence. This captures
+      temporal ordering relationships.
+    class_uri: cm:Follows
+    annotations:
+      cardinality: one-to-one
+      inverse: precedes
+    slot_usage:
+      relationship_type:
+        equals_string: follows
+      source_type:
+        range: EntityTypeEnum
+      target_type:
+        range: EntityTypeEnum
+    attributes:
+      temporal_gap:
+        description: Time between entities
+        range: string
+      causal_relationship:
+        description: Whether there is a causal connection
+        range: boolean
+      sequence_type:
+        description: Type of sequence (chronological, logical, developmental)
+        range: string
+      learning_from:
+        description: Whether the later entity learned from the earlier
+        range: boolean
+  Funds:
+    is_a: Relationship
+    description: An Organization or Actor provides financial resources, grants, or funding to another Entity. This
+      captures financial support relationships.
+    class_uri: cm:Funds
+    annotations:
+      cardinality: many-to-many
+      inverse: funded_by
+    slot_usage:
+      relationship_type:
+        equals_string: funds
+      source_type:
+        range: FundsSourceTypeEnum
+      target_type:
+        range: FundsTargetTypeEnum
+    attributes:
+      funding_type:
+        description: Type of funding (grant, donation, investment, loan)
+        range: string
+        required: true
+      amount:
+        description: Amount of funding
+        range: float
+      currency:
+        description: Currency of funding
+        range: string
+      date:
+        description: Date funding was provided
+        range: date
+      duration:
+        description: Period funding covers
+        range: string
+      restrictions:
+        description: Conditions or restrictions on funding use
+        range: string
+        multivalued: true
+      renewal_status:
+        description: Whether funding is one-time or recurring
+        range: string
+  Implements:
+    is_a: Relationship
+    description: An Initiative or Project applies, uses, or puts into practice a specific Pattern, Methodology,
+      Framework, or Approach. This relationship captures the translation of abstract solutions into concrete action.
+    class_uri: cm:Implements
+    annotations:
+      cardinality: many-to-many
+      inverse: implemented_by
+    slot_usage:
+      relationship_type:
+        equals_string: implements
+      source_type:
+        range: ImplementsSourceTypeEnum
+      target_type:
+        range: ImplementsTargetTypeEnum
+    attributes:
+      adaptation_level:
+        description: How much the pattern was adapted (faithful, adapted, hybrid)
+        range: string
+      implementation_date:
+        description: When implementation began
+        range: date
+      fidelity:
+        description: Degree of fidelity to original pattern (0.0-1.0)
+        range: float
+      customizations:
+        description: Specific modifications made to the pattern
+        range: string
+        multivalued: true
+  Initiates:
+    is_a: Relationship
+    description: An Actor (person, organization, or group) starts, launches, or begins an Initiative, Project, or
+      Campaign. This relationship captures the origin point and ownership of change-making activities.
+    class_uri: cm:Initiates
+    annotations:
+      cardinality: one-to-many
+      inverse: initiated_by
+    slot_usage:
+      relationship_type:
+        equals_string: initiates
+      source_type:
+        range: InitiatesSourceTypeEnum
+      target_type:
+        range: InitiatesTargetTypeEnum
+    attributes:
+      role:
+        description: The specific role the actor plays in initiating (e.g., founder, co-initiator, sponsor)
+        range: string
+      start_date:
+        description: When the initiation occurred
+        range: date
+      motivation:
+        description: The stated motivation for initiating
+        range: string
+      context:
+        description: Circumstances or events that led to initiation
+        range: string
+  LocatedIn:
+    is_a: Relationship
+    description: An Entity is physically positioned, situated, or based in a Location. This captures geographic
+      and spatial context.
+    class_uri: cm:LocatedIn
+    annotations:
+      cardinality: many-to-one
+      inverse: contains
+    slot_usage:
+      relationship_type:
+        equals_string: located_in
+      source_type:
+        range: LocatedInSourceTypeEnum
+      target_type:
+        range: LocatedInTargetTypeEnum
+    attributes:
+      location_type:
+        description: Type of location presence (headquarters, branch, virtual, distributed)
+        range: string
+      primary_location:
+        description: Whether this is the main location
+        range: boolean
+      coordinates:
+        description: Geographic coordinates (lat, long)
+        range: string
+      address:
+        description: Physical address
+        range: string
+      date_established:
+        description: When the entity was established at this location
+        range: date
+  Measures:
+    is_a: Relationship
+    description: An Indicator, Metric, or Assessment tool measures an Impact, Outcome, or Progress. This captures
+      evaluation and monitoring relationships.
+    class_uri: cm:Measures
+    annotations:
+      cardinality: many-to-one
+      inverse: measured_by
+    slot_usage:
+      relationship_type:
+        equals_string: measures
+      source_type:
+        range: MeasuresSourceTypeEnum
+      target_type:
+        range: MeasuresTargetTypeEnum
+    attributes:
+      measurement_frequency:
+        description: How often measurement occurs (continuous, daily, monthly, annually)
+        range: string
+      unit:
+        description: Unit of measurement
+        range: string
+      baseline:
+        description: Starting value for comparison
+        range: float
+      target:
+        description: Goal value
+        range: float
+      data_source:
+        description: Where the measurement data comes from
+        range: string
+      reliability:
+        description: Reliability of the measurement (0.0-1.0)
+        range: float
+  OccursAt:
+    is_a: Relationship
+    description: An Event, Activity, or Occurrence happens at a specific Location and/or Time. This captures spatiotemporal
+      context.
+    class_uri: cm:OccursAt
+    annotations:
+      cardinality: many-to-one
+      inverse: hosts
+    slot_usage:
+      relationship_type:
+        equals_string: occurs_at
+      source_type:
+        range: OccursAtSourceTypeEnum
+      target_type:
+        range: OccursAtTargetTypeEnum
+    attributes:
+      start_time:
+        description: When the event begins
+        range: datetime
+      end_time:
+        description: When the event ends
+        range: datetime
+      duration:
+        description: Length of the event
+        range: string
+      recurring:
+        description: Whether the event recurs
+        range: boolean
+      recurrence_pattern:
+        description: How often it recurs (daily, weekly, monthly, annually)
+        range: string
+      participants_count:
+        description: Number of participants
+        range: float
+  PartOf:
+    is_a: Relationship
+    description: An Entity belongs to, is contained within, or is a component of a larger Entity. This captures
+      hierarchical and compositional relationships.
+    class_uri: cm:PartOf
+    annotations:
+      cardinality: many-to-one
+      inverse: has_part
+    slot_usage:
+      relationship_type:
+        equals_string: part_of
+      source_type:
+        range: PartOfSourceTypeEnum
+      target_type:
+        range: PartOfTargetTypeEnum
+    attributes:
+      role:
+        description: The specific role within the larger entity
+        range: string
+      join_date:
+        description: When the entity became part of the larger entity
+        range: date
+      autonomy_level:
+        description: Degree of independence (autonomous, semi-autonomous, integrated)
+        range: string
+      contribution:
+        description: What the sub-entity contributes
+        range: string
+  Precedes:
+    is_a: Relationship
+    description: An Entity comes before, antecedes, or is a precursor to another Entity in time or sequence. This
+      captures temporal ordering relationships.
+    class_uri: cm:Precedes
+    annotations:
+      cardinality: one-to-one
+      inverse: follows
+    slot_usage:
+      relationship_type:
+        equals_string: precedes
+      source_type:
+        range: EntityTypeEnum
+      target_type:
+        range: EntityTypeEnum
+    attributes:
+      temporal_gap:
+        description: Time between entities
+        range: string
+      causal_relationship:
+        description: Whether there is a causal connection
+        range: boolean
+      sequence_type:
+        description: Type of sequence (chronological, logical, developmental)
+        range: string
+      influence_level:
+        description: How much the first influenced the second (0.0-1.0)
+        range: float
+  Produces:
+    is_a: Relationship
+    description: An Entity creates, generates, or results in an Outcome, Impact, Product, or Deliverable. This captures
+      the results and outputs of activities.
+    class_uri: cm:Produces
+    annotations:
+      cardinality: one-to-many
+      inverse: produced_by
+    slot_usage:
+      relationship_type:
+        equals_string: produces
+      source_type:
+        range: ProducesSourceTypeEnum
+      target_type:
+        range: ProducesTargetTypeEnum
+    attributes:
+      outcome_type:
+        description: Type of output (intended, unintended, positive, negative)
+        range: string
+      measurement_unit:
+        description: How the outcome is measured
+        range: string
+      quantity:
+        description: Amount produced
+        range: float
+      timeframe:
+        description: Time period for production
+        range: string
+      verification_status:
+        description: Whether outcome has been verified (verified, claimed, disputed)
+        range: string
+  RelatesTo:
+    is_a: Relationship
+    description: A general connection between two Entities that doesn't fit other specific relationship types. This
+      captures associations, correlations, or thematic connections.
+    class_uri: cm:RelatesTo
+    annotations:
+      cardinality: many-to-many
+      inverse: relates_to
+    slot_usage:
+      relationship_type:
+        equals_string: relates_to
+      source_type:
+        range: EntityTypeEnum
+      target_type:
+        range: EntityTypeEnum
+    attributes:
+      relationship_nature:
+        description: Nature of the relationship (thematic, historical, contextual, analogous)
+        range: string
+      strength:
+        description: Strength of relationship (0.0-1.0)
+        range: float
+      context:
+        description: Additional context about the relationship
+        range: string
+      discoverable:
+        description: Whether this relationship was discovered through analysis
+        range: boolean
+  Requires:
+    is_a: Relationship
+    description: An Entity depends on, needs, or cannot function without another Entity. This captures dependencies,
+      prerequisites, and resource requirements.
+    class_uri: cm:Requires
+    annotations:
+      cardinality: many-to-many
+      inverse: required_by
+    slot_usage:
+      relationship_type:
+        equals_string: requires
+      source_type:
+        range: RequiresSourceTypeEnum
+      target_type:
+        range: RequiresTargetTypeEnum
+    attributes:
+      requirement_type:
+        description: Type of requirement (essential, recommended, optional)
+        range: string
+        required: true
+      availability_status:
+        description: Current availability (available, scarce, unavailable)
+        range: string
+      quantity_needed:
+        description: Amount or quantity required
+        range: string
+      timeframe:
+        description: When the requirement is needed
+        range: string
+      consequence_if_missing:
+        description: What happens if requirement is not met
+        range: string
+  Supports:
+    is_a: Relationship
+    description: An Entity validates, endorses, helps, or reinforces another Entity. This captures supportive, affirmative,
+      and strengthening relationships.
+    class_uri: cm:Supports
+    annotations:
+      cardinality: many-to-many
+      inverse: supported_by
+    slot_usage:
+      relationship_type:
+        equals_string: supports
+      source_type:
+        range: EntityTypeEnum
+      target_type:
+        range: EntityTypeEnum
+    attributes:
+      support_type:
+        description: Type of support (endorsement, evidence, resources, solidarity)
+        range: string
+      support_level:
+        description: Degree of support (strong, moderate, conditional)
+        range: string
+      evidence_strength:
+        description: Strength of supporting evidence if applicable (0.0-1.0)
+        range: float
+      public_visibility:
+        description: Whether support is public
+        range: boolean
+      support_date:
+        description: When support was provided
+        range: date
+  TransformsTo:
+    is_a: Relationship
+    description: An Entity changes, evolves, or becomes another Entity through a transformation process. This captures
+      state changes and metamorphoses.
+    class_uri: cm:TransformsTo
+    annotations:
+      cardinality: one-to-one
+      inverse: transformed_from
+    slot_usage:
+      relationship_type:
+        equals_string: transforms_to
+      source_type:
+        range: EntityTypeEnum
+      target_type:
+        range: EntityTypeEnum
+    attributes:
+      transformation_type:
+        description: Nature of transformation (growth, reorganization, rebranding, evolution)
+        range: string
+      transformation_date:
+        description: When the transformation occurred
+        range: date
+      driver:
+        description: What caused the transformation
+        range: string
+      continuity_level:
+        description: How much continuity exists (high, medium, low)
+        range: string
+      assets_transferred:
+        description: What was carried over
+        range: string
+        multivalued: true
+  Uses:
+    is_a: Relationship
+    description: An Entity employs, utilizes, or leverages a Tool, Resource, Technology, or Platform. This captures
+      the means and methods employed.
+    class_uri: cm:Uses
+    annotations:
+      cardinality: many-to-many
+      inverse: used_by
+    slot_usage:
+      relationship_type:
+        equals_string: uses
+      source_type:
+        range: UsesSourceTypeEnum
+      target_type:
+        range: UsesTargetTypeEnum
+    attributes:
+      usage_frequency:
+        description: How often the tool is used (continuous, daily, weekly, occasional)
+        range: string
+      adoption_date:
+        description: When the tool was adopted
+        range: date
+      effectiveness:
+        description: How effective the tool is (0.0-1.0)
+        range: float
+      cost:
+        description: Cost of using the tool
+        range: string
+      training_required:
+        description: Whether training is needed to use the tool
+        range: boolean
+enums:
+  AddressesSourceTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Project:
+        meaning: cm:Project
+      Resource:
+        meaning: cm:Resource
+  AddressesTargetTypeEnum:
+    permissible_values:
+      Cause:
+        meaning: cm:Cause
+  CollaboratesWithSourceTypeEnum:
+    permissible_values:
+      Actor:
+        meaning: cm:Actor
+      Organization:
+        meaning: cm:Organization
+  CollaboratesWithTargetTypeEnum:
+    permissible_values:
+      Actor:
+        meaning: cm:Actor
+      Organization:
+        meaning: cm:Organization
+  EntityTypeEnum:
+    description: Any entity class
+    permissible_values:
+      Actor:
+        meaning: cm:Actor
+      Cause:
+        meaning: cm:Cause
+      Citation:
+        meaning: cm:Citation
+      Dataset:
+        meaning: cm:Dataset
+      Event:
+        meaning: cm:Event
+      Framework:
+        meaning: cm:Framework
+      Impact:
+        meaning: cm:Impact
+      Indicator:
+        meaning: cm:Indicator
+      Initiative:
+        meaning: cm:Initiative
+      Location:
+        meaning: cm:Location
+      Media:
+        meaning: cm:Media
+      Metamodel:
+        meaning: cm:Metamodel
+      Methodology:
+        meaning: cm:Methodology
+      Metric:
+        meaning: cm:Metric
+      Narrative:
+        meaning: cm:Narrative
+      Organization:
+        meaning: cm:Organization
+      Outcome:
+        meaning: cm:Outcome
+      Pattern:
+        meaning: cm:Pattern
+      Practice:
+        meaning: cm:Practice
+      Program:
+        meaning: cm:Program
+      Project:
+        meaning: cm:Project
+      Resource:
+        meaning: cm:Resource
+      Skill:
+        meaning: cm:Skill
+      Story:
+        meaning: cm:Story
+      Timeline:
+        meaning: cm:Timeline
+      Tool:
+        meaning: cm:Tool
+      Tradition:
+        meaning: cm:Tradition
+      Transition:
+        meaning: cm:Transition
+  DerivesFromSourceTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Pattern:
+        meaning: cm:Pattern
+      Methodology:
+        meaning: cm:Methodology
+      Organization:
+        meaning: cm:Organization
+      Resource:
+        meaning: cm:Resource
+  DerivesFromTargetTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Pattern:
+        meaning: cm:Pattern
+      Methodology:
+        meaning: cm:Methodology
+      Organization:
+        meaning: cm:Organization
+      Resource:
+        meaning: cm:Resource
+  FundsSourceTypeEnum:
+    permissible_values:
+      Organization:
+        meaning: cm:Organization
+      Actor:
+        meaning: cm:Actor
+  FundsTargetTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Organization:
+        meaning: cm:Organization
+      Project:
+        meaning: cm:Project
+  ImplementsSourceTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Project:
+        meaning: cm:Project
+      Program:
+        meaning: cm:Program
+  ImplementsTargetTypeEnum:
+    permissible_values:
+      Pattern:
+        meaning: cm:Pattern
+      Methodology:
+        meaning: cm:Methodology
+      Framework:
+        meaning: cm:Framework
+      Practice:
+        meaning: cm:Practice
+  InitiatesSourceTypeEnum:
+    permissible_values:
+      Actor:
+        meaning: cm:Actor
+      Organization:
+        meaning: cm:Organization
+  InitiatesTargetTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Project:
+        meaning: cm:Project
+  LocatedInSourceTypeEnum:
+    permissible_values:
+      Organization:
+        meaning: cm:Organization
+      Initiative:
+        meaning: cm:Initiative
+      Project:
+        meaning: cm:Project
+      Event:
+        meaning: cm:Event
+      Resource:
+        meaning: cm:Resource
+      Actor:
+        meaning: cm:Actor
+  LocatedInTargetTypeEnum:
+    permissible_values:
+      Location:
+        meaning: cm:Location
+  MeasuresSourceTypeEnum:
+    permissible_values:
+      Indicator:
+        meaning: cm:Indicator
+      Metric:
+        meaning: cm:Metric
+      Methodology:
+        meaning: cm:Methodology
+  MeasuresTargetTypeEnum:
+    permissible_values:
+      Impact:
+        meaning: cm:Impact
+      Outcome:
+        meaning: cm:Outcome
+      Transition:
+        meaning: cm:Transition
+  OccursAtSourceTypeEnum:
+    permissible_values:
+      Event:
+        meaning: cm:Event
+      Project:
+        meaning: cm:Project
+  OccursAtTargetTypeEnum:
+    permissible_values:
+      Location:
+        meaning: cm:Location
+      Timeline:
+        meaning: cm:Timeline
+      Tool:
+        meaning: cm:Tool
+  PartOfSourceTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Organization:
+        meaning: cm:Organization
+      Project:
+        meaning: cm:Project
+  PartOfTargetTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Organization:
+        meaning: cm:Organization
+  ProducesSourceTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Project:
+        meaning: cm:Project
+      Organization:
+        meaning: cm:Organization
+      Methodology:
+        meaning: cm:Methodology
+  ProducesTargetTypeEnum:
+    permissible_values:
+      Outcome:
+        meaning: cm:Outcome
+      Impact:
+        meaning: cm:Impact
+      Resource:
+        meaning: cm:Resource
+      Dataset:
+        meaning: cm:Dataset
+  RequiresSourceTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Project:
+        meaning: cm:Project
+      Organization:
+        meaning: cm:Organization
+      Pattern:
+        meaning: cm:Pattern
+      Methodology:
+        meaning: cm:Methodology
+  RequiresTargetTypeEnum:
+    permissible_values:
+      Resource:
+        meaning: cm:Resource
+      Skill:
+        meaning: cm:Skill
+      Tool:
+        meaning: cm:Tool
+      Initiative:
+        meaning: cm:Initiative
+  UsesSourceTypeEnum:
+    permissible_values:
+      Initiative:
+        meaning: cm:Initiative
+      Project:
+        meaning: cm:Project
+      Organization:
+        meaning: cm:Organization
+      Actor:
+        meaning: cm:Actor
+      Story:
+        meaning: cm:Story
+  UsesTargetTypeEnum:
+    permissible_values:
+      Tool:
+        meaning: cm:Tool
+      Resource:
+        meaning: cm:Resource
+      Methodology:
+        meaning: cm:Methodology
+      Pattern:
+        meaning: cm:Pattern

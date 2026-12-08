@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "program",
-    "schema": "https://changemappers.org/schemas/entities/program.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/program.schema.json",
     "sources": [
       "changemappers:docs/data/en/learning-programs.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 63,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -34,6 +41,16 @@
         "rdg": "Joyful Inclusion, Equity & Justice",
         "level": "Beginner",
         "link": "https://acumenacademy.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Introducción al Diseño Centrado en el Humano",
+          "description": "Enseña ideación, prototipado e implementación; requiere pruebas con usuarios."
+        },
+        "hu": {
+          "name": "Bevezetés az Emberközpontú Tervezésbe",
+          "description": "Ötletelés, prototípus-készítés és megvalósítás oktatása; felhasználói tesztelést igényel."
+        }
       }
     },
     {
@@ -59,6 +76,16 @@
         "rdg": "Systems Transformation",
         "level": "Intermediate",
         "link": "https://acumenacademy.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Análisis de Impacto Social",
+          "description": "Utiliza marcos de 'Lean Data' para construir teorías cuantitativas del cambio."
+        },
+        "hu": {
+          "name": "Társadalmi Hatásvizsgálat",
+          "description": "'Lean Data' keretrendszereket használ a változás kvantitatív elméleteinek kidolgozásához."
+        }
       }
     },
     {
@@ -84,6 +111,16 @@
         "rdg": "Integrated Inner Development",
         "level": "Intermediate",
         "link": "https://u-school.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Liderando desde el Futuro Emergente",
+          "description": "Utiliza la metodología de la Teoría U; más de 200,000 participantes globales. El curso es gratuito, el certificado es opcional."
+        },
+        "hu": {
+          "name": "Vezetés a Felbukkanó Jövőből",
+          "description": "Theory U módszertant használ; több mint 200 000 résztvevő világszerte. A kurzus ingyenes, a tanúsítvány opcionális."
+        }
       }
     },
     {
@@ -109,6 +146,16 @@
         "rdg": "Post-Growth Circular Economy",
         "level": "Advanced",
         "link": "https://commonearth.com"
+      },
+      "translations": {
+        "es": {
+          "name": "Perspectivas de la Tierra Común",
+          "description": "Sesiones en vivo e interactivas centradas en la interconexión y la resiliencia psicológica. Totalmente patrocinado."
+        },
+        "hu": {
+          "name": "Közös Föld Betekintések",
+          "description": "Élő, interaktív foglalkozások az összekapcsoltságra és a pszichológiai rugalmasságra összpontosítva. Teljesen szponzorált."
+        }
       }
     },
     {
@@ -134,6 +181,16 @@
         "rdg": "Deep-Time Ecological Stewardship",
         "level": "Intermediate",
         "link": "https://pachamama.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Intensivo para Cambiadores de Juego",
+          "description": "Explora la intersección entre el clima, la democracia y la justicia sistémica."
+        },
+        "hu": {
+          "name": "Sorsfordító Intenzív Kurzus",
+          "description": "A klíma, a demokrácia és a rendszerszintű igazságosság metszéspontjait vizsgálja."
+        }
       }
     },
     {
@@ -159,6 +216,16 @@
         "rdg": "Deep-Time Ecological Stewardship",
         "level": "Beginner",
         "link": "https://savory.shop"
+      },
+      "translations": {
+        "es": {
+          "name": "101: Introducción a la Gestión Holística",
+          "description": "Cubre los cuatro procesos de los ecosistemas y la toma de decisiones para los gestores de la tierra."
+        },
+        "hu": {
+          "name": "101: Bevezetés a Holisztikus Menedzsmentbe",
+          "description": "A négy ökoszisztéma-folyamatot és a földhasználók döntéshozatali módszereit tárgyalja."
+        }
       }
     },
     {
@@ -184,6 +251,16 @@
         "rdg": "Polycentric Governance",
         "level": "Beginner",
         "link": "https://risingorganizers.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Capacitación en Organización Pública",
+          "description": "Se centra en el análisis del poder desde las bases y en la comunicación estratégica cara a cara."
+        },
+        "hu": {
+          "name": "Nyilvános Szervezői Képzés",
+          "description": "Az alulról építkező hatalmi elemzésre és a stratégiai személyes kommunikációra összpontosít."
+        }
       }
     },
     {
@@ -209,6 +286,16 @@
         "rdg": "Integrated Inner Development",
         "level": "Beginner",
         "link": "https://grayarea.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Construcción de Mundos Regenerativos",
+          "description": "Utiliza la construcción de mundos ficticios para desarrollar modelos fundamentales de comunidad regenerativa."
+        },
+        "hu": {
+          "name": "Regeneratív Világépítés",
+          "description": "Fiktív világépítést használ az alapvető regeneratív közösségi modellek kidolgozásához."
+        }
       }
     },
     {
@@ -234,6 +321,16 @@
         "rdg": "Deep-Time Ecological Stewardship",
         "level": "Intermediate",
         "link": "https://planethealers.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Aprendizaje en Restauración de Ecosistemas",
+          "description": "Experiencia práctica con biochar, propagación de plantas nativas y regeneración de suelos en selvas tropicales. Modelo de intercambio de trabajo."
+        },
+        "hu": {
+          "name": "Ökoszisztéma-helyreállítási gyakornoki program",
+          "description": "Gyakorlati bioszén-készítés, őshonos növények szaporítása és talaj-regeneráció trópusi erdőkben. Munkaerő-csere modell."
+        }
       }
     },
     {
@@ -259,6 +356,16 @@
         "rdg": "Polycentric Governance",
         "level": "Intermediate",
         "link": "https://cec.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Escuela de Agroforestería Maya",
+          "description": "Recuperación de la soberanía alimentaria para superar los sistemas de explotación de mano de obra migrante. Financiado por becas."
+        },
+        "hu": {
+          "name": "Maja Agrárerdészeti Iskola",
+          "description": "Az élelmiszer-önrendelkezés visszaszerzése a kizsákmányoló migráns munkarendszerek megkerülésére. Alapítványi finanszírozás."
+        }
       }
     },
     {
@@ -284,6 +391,16 @@
         "rdg": "Polycentric Governance",
         "level": "Intermediate",
         "link": "https://meli-bees.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Apoyo Regenerativo Indígena",
+          "description": "Apoya semilleros autodeterminados y georeferenciación para proteger bosques primarios."
+        },
+        "hu": {
+          "name": "Őshonos Regeneratív Támogatás",
+          "description": "Önrendelkező faiskolákat és georeferálást támogat az őserdők védelme érdekében."
+        }
       }
     },
     {
@@ -309,6 +426,16 @@
         "rdg": "Post-Growth Circular Economy",
         "level": "Beginner",
         "link": "https://scu.edu"
+      },
+      "translations": {
+        "es": {
+          "name": "Emprendimiento MOBI",
+          "description": "Educación empresarial de alta calidad dirigida específicamente a emprendedores marginados."
+        },
+        "hu": {
+          "name": "MOBI Vállalkozói Képzés",
+          "description": "Kiváló minőségű üzleti oktatás kifejezetten marginalizált vállalkozók számára."
+        }
       }
     },
     {
@@ -334,6 +461,16 @@
         "rdg": "Joyful Inclusion, Equity & Justice",
         "level": "Advanced",
         "link": "https://africanwomenrising.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Capacitación en Diseño de Resiliencia",
+          "description": "Modelo de formación de formadores implementado directamente dentro de los campamentos de refugiados."
+        },
+        "hu": {
+          "name": "Resziliencia Tervezési Képzés",
+          "description": "Képzők képzése modell, közvetlenül a menekülttáborokban megvalósítva."
+        }
       }
     },
     {
@@ -359,6 +496,16 @@
         "rdg": "Post-Growth Circular Economy",
         "level": "Intermediate",
         "link": "https://regenerateafrica.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Gestión de Proyectos Verdes",
+          "description": "Acreditado internacionalmente, pero utiliza estudios de casos africanos muy localizados. Becas disponibles."
+        },
+        "hu": {
+          "name": "Zöld Projektmenedzsment",
+          "description": "Nemzetközileg akkreditált, de erősen lokalizált afrikai esettanulmányokat használ. Ösztöndíjak elérhetők."
+        }
       }
     },
     {
@@ -384,6 +531,16 @@
         "rdg": "Polycentric Governance",
         "level": "Beginner",
         "link": "https://yali.state.gov"
+      },
+      "translations": {
+        "es": {
+          "name": "Cursos de la Red YALI",
+          "description": "Cubre emprendimiento agrícola, desarrollo organizacional y periodismo comunitario."
+        },
+        "hu": {
+          "name": "YALI Hálózati Kurzusok",
+          "description": "Agrárvállalkozás, szervezetfejlesztés és közösségi újságírás témaköreit érinti."
+        }
       }
     },
     {
@@ -409,6 +566,16 @@
         "rdg": "Deep-Time Ecological Stewardship",
         "level": "Advanced",
         "link": "https://livingecology.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Retención de Agua en Tierras Secas",
+          "description": "Formación avanzada altamente subvencionada sobre retención de agua vegetativa para agricultores."
+        },
+        "hu": {
+          "name": "Vízmegtartás Száraz Vidékeken",
+          "description": "Erősen szubvencionált haladó képzés gazdálkodók számára a növényzettel történő vízmegtartásról."
+        }
       }
     },
     {
@@ -434,6 +601,16 @@
         "rdg": "Post-Growth Circular Economy",
         "level": "Intermediate",
         "link": "https://oilpalm.wildasia.org"
+      },
+      "translations": {
+        "es": {
+          "name": "Transición Agrícola BIO de WAGS",
+          "description": "Transforma los monocultivos de palma aceitera en policultivos para aumentar el carbono orgánico del suelo."
+        },
+        "hu": {
+          "name": "WAGS BIO Mezőgazdasági Átállás",
+          "description": "Az olajpálma-monokultúrákat polikultúrákká alakítja a talaj szerves szén tartalmának növelése érdekében."
+        }
       }
     },
     {
@@ -459,6 +636,16 @@
         "rdg": "Polycentric Governance",
         "level": "Beginner",
         "link": "https://ari.ac.jp"
+      },
+      "translations": {
+        "es": {
+          "name": "Programa de Visitas de Trabajo",
+          "description": "Construcción de comunidad inmersiva centrada en la paz, el servicio y la ecología de la red de vida. Intercambio de trabajo."
+        },
+        "hu": {
+          "name": "Munkalátogató program",
+          "description": "Mélyreható közösségépítés a béke, a szolgálat és az életháló ökológiája mentén. Munkaalapú részvétel."
+        }
       }
     },
     {
@@ -484,6 +671,16 @@
         "rdg": "Systems Transformation",
         "level": "Intermediate",
         "link": "https://una-europa.eu"
+      },
+      "translations": {
+        "es": {
+          "name": "Micro-credencial en Sostenibilidad",
+          "description": "Consta de 5 MOOC que otorgan 10 créditos ECTS universitarios reales."
+        },
+        "hu": {
+          "name": "Fenntarthatósági Mikrotanúsítvány",
+          "description": "5 MOOC kurzusból áll, amely 10 tényleges egyetemi ECTS kreditet biztosít."
+        }
       }
     },
     {
@@ -509,6 +706,16 @@
         "rdg": "Polycentric Governance",
         "level": "Beginner",
         "link": "https://thelivingpath.co.uk"
+      },
+      "translations": {
+        "es": {
+          "name": "Introducción a la Permacultura",
+          "description": "Se centra específicamente en la integración de la permacultura en organizaciones comunitarias. Precios en escala móvil."
+        },
+        "hu": {
+          "name": "Bevezetés a Permakultúrába",
+          "description": "Kifejezetten a permakultúra közösségi szervezetekbe való integrálására összpontosít. Csúsztatható árazás."
+        }
       }
     },
     {
@@ -534,6 +741,16 @@
         "rdg": "Deep-Time Ecological Stewardship",
         "level": "Beginner",
         "link": "https://korito.co.nz"
+      },
+      "translations": {
+        "es": {
+          "name": "Fin de Semana de Introducción a la Permacultura",
+          "description": "Enseña el análisis de zonas y sectores, funciones de múltiples elementos y la ubicación relativa."
+        },
+        "hu": {
+          "name": "Permakultúra Bevezető Hétvége",
+          "description": "Zóna- és szektorelemzést, többelemű funkciókat és relatív elhelyezkedést tanít."
+        }
       }
     },
     {
@@ -559,6 +776,16 @@
         "rdg": "Soil Regeneration and Biodiversity",
         "level": "Beginner",
         "link": "https://akmi-international.com/free-online-course-on-regenerative-agriculture/"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Gratuito Online de Agricultura Regenerativa",
+          "description": "Cubre principios de la agricultura regenerativa, salud del suelo, métodos de permacultura como cultivos de cobertura y diseño keyline."
+        },
+        "hu": {
+          "name": "Ingyenes Online Kurzus a Regeneratív Mezőgazdaságról",
+          "description": "A regeneratív mezőgazdaság elveit, a talaj egészségét, permakultúra módszereket (pl. takarónövényezés, keyline tervezés) tárgyalja."
+        }
       }
     },
     {
@@ -584,6 +811,16 @@
         "rdg": "Sustainable Systems Design",
         "level": "Beginner",
         "link": "https://www.permaculturecourseonline.com"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Gratuito de Introducción a la Permacultura",
+          "description": "Vídeos de introducción a la ética, historia y principios de diseño de la permacultura de pioneros australianos, con acceso a la comunidad."
+        },
+        "hu": {
+          "name": "Ingyenes Permakultúra Bevezető Kurzus",
+          "description": "Bevezető videók a permakultúra etikájáról, történetéről és tervezési elveiről ausztrál úttörőktől, közösségi hozzáféréssel."
+        }
       }
     },
     {
@@ -609,6 +846,16 @@
         "rdg": "Soil Food Web Restoration",
         "level": "Beginner to Intermediate",
         "link": "https://www.coursera.org/learn/sustainable-soil-management"
+      },
+      "translations": {
+        "es": {
+          "name": "Gestión Sostenible del Suelo",
+          "description": "Curso completo sobre el microbioma del suelo, prevención de erosión, ciclos del agua y mejores prácticas para la gestión regenerativa del suelo."
+        },
+        "hu": {
+          "name": "Fenntartható Talajgazdálkodás",
+          "description": "Átfogó kurzus a talaj mikrobiomjáról, az erózió megelőzéséről, a vízciklusokról és a regeneratív talajgazdálkodás legjobb gyakorlatairól."
+        }
       }
     },
     {
@@ -634,6 +881,16 @@
         "rdg": "No-Till and Sustainability",
         "level": "Beginner",
         "link": "https://regagri4europe.org/training/"
+      },
+      "translations": {
+        "es": {
+          "name": "RegAgri4Europe Agricultura Regenerativa",
+          "description": "Descripción general de la historia de la agricultura regenerativa, ciencia, huertos comerciales, granjas a gran escala y beneficios sociales."
+        },
+        "hu": {
+          "name": "RegAgri4Europe Regeneratív Mezőgazdaság",
+          "description": "Áttekintés a regeneratív mezőgazdaság történetéről, tudományáról, piaci kertekről, nagyüzemi gazdaságokról és társadalmi előnyökről."
+        }
       }
     },
     {
@@ -659,6 +916,16 @@
         "rdg": "Sustainable Farming Transition",
         "level": "Beginner",
         "link": "https://www.futurelearn.com/courses/the-regenerative-agriculture-revolution"
+      },
+      "translations": {
+        "es": {
+          "name": "La Revolución de la Agricultura Regenerativa",
+          "description": "Desarrolla conocimientos sobre métodos sostenibles, habilidades y políticas para cambiar a modelos regenerativos."
+        },
+        "hu": {
+          "name": "A Regeneratív Mezőgazdasági Forradalom",
+          "description": "Tudást épít a fenntartható módszerekről, készségekről és politikákról a regeneratív modellekre való áttéréshez."
+        }
       }
     },
     {
@@ -684,6 +951,16 @@
         "rdg": "Systemic Design and Resilience",
         "level": "Beginner to Intermediate",
         "link": "https://systemicdesignlabs.ethz.ch/drrs/"
+      },
+      "translations": {
+        "es": {
+          "name": "Diseño de Sistemas Regenerativos Resilientes MOOC",
+          "description": "Hibrida la ciencia de la sostenibilidad, el diseño sistémico y la acción con herramientas para la innovación en sistemas complejos."
+        },
+        "hu": {
+          "name": "Resziliens Regeneratív Rendszerek Tervezése MOOC",
+          "description": "Ötvözi a fenntarthatósági tudományt, a rendszerszintű tervezést és a cselekvést a komplex rendszerek innovációjához szükséges eszközökkel."
+        }
       }
     },
     {
@@ -709,6 +986,16 @@
         "rdg": "Climate-Resilient Farming",
         "level": "Beginner",
         "link": "https://www.terra.do/climate-change-courses/soil-health-regenerative-farming/"
+      },
+      "translations": {
+        "es": {
+          "name": "Salud del Suelo y Agricultura Regenerativa",
+          "description": "Cubre cinco principios de salud del suelo, secuestro de carbono y prácticas regenerativas con ejemplos del mundo real."
+        },
+        "hu": {
+          "name": "Talajegészség és Regeneratív Gazdálkodás",
+          "description": "Öt talajegészségügyi alapelvet, a szénmegkötést és a regeneratív gyakorlatokat tárgyalja valós példákon keresztül."
+        }
       }
     },
     {
@@ -734,6 +1021,16 @@
         "rdg": "Practical Farmer Tools",
         "level": "Beginner",
         "link": "https://learning.eitfood.eu/courses/a-farmer-guide-to-regenerative-agriculture"
+      },
+      "translations": {
+        "es": {
+          "name": "Guía del Granjero para la Agricultura Regenerativa",
+          "description": "Guía para agricultores sobre prácticas regenerativas, con enfoque en la implementación y los beneficios."
+        },
+        "hu": {
+          "name": "Útmutató Gazdálkodóknak a Regeneratív Mezőgazdasághoz",
+          "description": "Útmutató gazdálkodóknak a regeneratív gyakorlatokról, a megvalósításra és az előnyökre összpontosítva."
+        }
       }
     },
     {
@@ -759,6 +1056,16 @@
         "rdg": "Ranching Principles",
         "level": "Beginner",
         "link": "https://www.noble.org/regenerative-agriculture/free-learning-resources-for-regenerative-ranchers/"
+      },
+      "translations": {
+        "es": {
+          "name": "Recursos Gratuitos para Ganaderos Regenerativos",
+          "description": "Vídeos sobre principios e historias de ganaderos en transición a prácticas regenerativas."
+        },
+        "hu": {
+          "name": "Ingyenes Tanulási Források Regeneratív Állattenyésztőknek",
+          "description": "Videók alapelvekről és történetekről olyan állattenyésztőktől, akik regeneratív gyakorlatokra váltottak."
+        }
       }
     },
     {
@@ -784,6 +1091,16 @@
         "rdg": "Farm System Design",
         "level": "Intermediate",
         "link": "https://www.elevify.com/en/courses/agriculture-and-agribusiness/agriculture/regenerative-agriculture-course-7f954"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso de Agricultura Regenerativa",
+          "description": "Diseña sistemas regenerativos para la salud del suelo, densidad de nutrientes, calidad de alimentos y regeneración de la dieta."
+        },
+        "hu": {
+          "name": "Regeneratív Mezőgazdasági Kurzus",
+          "description": "Regeneratív rendszereket tervez a talajegészség, a tápanyagsűrűség, az élelmiszerminőség és az étrend regenerációja érdekében."
+        }
       }
     },
     {
@@ -809,6 +1126,16 @@
         "rdg": "Garden Design",
         "level": "Beginner",
         "link": "https://ecovillage.org/ecovillages-in-times-of-transition/"
+      },
+      "translations": {
+        "es": {
+          "name": "Taller de 5 Pasos para un Huerto de Permacultura",
+          "description": "Taller gratuito que enseña pasos prácticos para crear un huerto de permacultura."
+        },
+        "hu": {
+          "name": "5 lépés a permakultúrás kerthez workshop",
+          "description": "Ingyenes workshop, amely gyakorlati lépéseket tanít permakultúrás kert létrehozásához."
+        }
       }
     },
     {
@@ -834,6 +1161,16 @@
         "rdg": "Soil Health Basics",
         "level": "Beginner",
         "link": "https://soilhealthacademy.org/regen-ag-online-courses/"
+      },
+      "translations": {
+        "es": {
+          "name": "Introducción a los Cursos Online de Regen Ag",
+          "description": "Módulos de introducción a los principios de agricultura regenerativa de la Academia de Salud del Suelo."
+        },
+        "hu": {
+          "name": "Bevezetés a Regeneratív Mezőgazdaságba Online",
+          "description": "Bevezető modulok a regeneratív mezőgazdaság alapelveiről a Soil Health Academy-től."
+        }
       }
     },
     {
@@ -859,6 +1196,16 @@
         "rdg": "Soil Fertility Improvement",
         "level": "Beginner",
         "link": "https://theregenacademy.com/curso-gratuito-3-pasos-ag-video-20-mins-evergreen-organico-2/"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Gratuito de Agricultura Regenerativa en 3 Pasos",
+          "description": "Introduce 3 pasos fundamentales para comenzar la agricultura regenerativa, mejorando la fertilidad del suelo sin insumos químicos."
+        },
+        "hu": {
+          "name": "Ingyenes Regeneratív Mezőgazdaság Kurzus 3 Lépésben",
+          "description": "Bemutatja a regeneratív mezőgazdaság megkezdésének 3 alapvető lépését, a talaj termékenységének javítását vegyszerek nélkül."
+        }
       }
     },
     {
@@ -884,6 +1231,16 @@
         "rdg": "Soil and Water Management",
         "level": "Intermediate",
         "link": "https://www.caixabankdualiza.es/curso-gratuito-de-actualizacion-sobre-agricultura-regenerativa/"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Gratuito de Actualización en Agricultura Regenerativa",
+          "description": "Actualizaciones sobre técnicas regenerativas para la fertilidad del suelo, eficiencia hídrica y mitigación climática."
+        },
+        "hu": {
+          "name": "Ingyenes Regeneratív Mezőgazdasági Frissítő Kurzus",
+          "description": "Friss információk a regeneratív technikákról a talajtermékenység, a vízhatékonyság és a klímavédelem érdekében."
+        }
       }
     },
     {
@@ -909,6 +1266,16 @@
         "rdg": "Regenerative Practices Exchange",
         "level": "Beginner",
         "link": "https://regeneracionenaccion.org/courses/curso-agricultura-regenerativa/"
+      },
+      "translations": {
+        "es": {
+          "name": "Introducción a las Agriculturas Regenerativas",
+          "description": "Fundamentos de las agriculturas regenerativas, sistemas de suelo y experiencias prácticas para la transformación."
+        },
+        "hu": {
+          "name": "Bevezetés a Regeneratív Mezőgazdaságba",
+          "description": "A regeneratív mezőgazdaság alapjai, talajrendszerek és gyakorlati tapasztalatok az átalakuláshoz."
+        }
       }
     },
     {
@@ -934,6 +1301,16 @@
         "rdg": "Soil Fertility and Principles",
         "level": "Beginner",
         "link": "https://reseau-formabio.educagri.fr/?MoocGratuitSurLesFondamentauxDeLagricult"
+      },
+      "translations": {
+        "es": {
+          "name": "MOOC Fundamentos de la Agricultura Orgánica",
+          "description": "Fundamentos de la agricultura orgánica, fertilidad del suelo, producción vegetal y habilidades de asesoría."
+        },
+        "hu": {
+          "name": "Ökológiai Mezőgazdaság Alapjai MOOC",
+          "description": "Az ökológiai mezőgazdaság alapjai, talajtermékenység, növénytermesztés és tanácsadói készségek."
+        }
       }
     },
     {
@@ -959,6 +1336,16 @@
         "rdg": "Regenerative Consumers Intro",
         "level": "Beginner",
         "link": "https://note.com/monkeygarden/n/n5145c5dabc5b"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Online de Regeneración en el Instituto Rodale JP",
+          "description": "Curso gratuito sobre agricultura orgánica regenerativa, importancia del suelo, impactos en la salud del Instituto Rodale."
+        },
+        "hu": {
+          "name": "Rodale Institute Regeneratív Online Kurzus JP",
+          "description": "Ingyenes kurzus a regeneratív ökológiai mezőgazdaságról, a talaj fontosságáról és az egészségügyi hatásokról a Rodale Institute-tól."
+        }
       }
     },
     {
@@ -984,6 +1371,16 @@
         "rdg": "RegAg Principles and Practices",
         "level": "Beginner to Intermediate",
         "link": "https://aufbauende-landwirtschaft.de/gratis-universitaerer-online-kurs-zur-regenerativen-landwirtschaft/"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Universitario Online de Agricultura Regenerativa",
+          "description": "Curso de nivel universitario sobre teoría, principios y producción de hortalizas y cultivos en agricultura regenerativa."
+        },
+        "hu": {
+          "name": "Egyetemi Online Kurzus: Regeneratív Mezőgazdaság",
+          "description": "Egyetemi szintű kurzus a regeneratív gazdálkodás elméletéről, alapelveiről, zöldség- és növénytermesztésről."
+        }
       }
     },
     {
@@ -1009,6 +1406,16 @@
         "rdg": "Soil Health and Biodiversity",
         "level": "Beginner",
         "link": "https://www.agroportal.pt/curso-agricultura-regenerativa/"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso de Agricultura Regenerativa AgroPortal",
+          "description": "Introducción a la agricultura regenerativa con teoría y prácticas de campo sobre suelo, agua y plantas perennes."
+        },
+        "hu": {
+          "name": "Regeneratív Mezőgazdaság Kurzus AgroPortal",
+          "description": "Bevezetés a regeneratív mezőgazdaságba elmélettel és terepi gyakorlatokkal a talajról, vízről és évelőkről."
+        }
       }
     },
     {
@@ -1034,6 +1441,16 @@
         "rdg": "Autonomous Systems",
         "level": "Beginner",
         "link": "https://www.youtube.com/watch?v=MHB4zZ2JfEE"
+      },
+      "translations": {
+        "es": {
+          "name": "Introducción a la Agricultura Regenerativa en YouTube",
+          "description": "Curso de introducción a los fundamentos de la agricultura regenerativa, eliminando dependencias externas."
+        },
+        "hu": {
+          "name": "Bevezetés a Regeneratív Mezőgazdaságba (YouTube)",
+          "description": "Bevezető kurzus a regeneratív mezőgazdaság alapjairól, a külső függőségek megszüntetéséről."
+        }
       }
     },
     {
@@ -1059,6 +1476,16 @@
         "rdg": "Experimental Parcels",
         "level": "Beginner",
         "link": "https://www.ailimpo.com/%F0%9F%8C%B1-curso-gratuito-de-introduccion-a-la-agricultura-regenerativa-%F0%9F%8C%B1/"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Gratuito de Introducción de Ailimpo",
+          "description": "Taller de introducción con teoría, aplicaciones prácticas, visita de campo y comida de clausura."
+        },
+        "hu": {
+          "name": "Ingyenes Bevezető Kurzus: Ailimpo",
+          "description": "Bevezető workshop elmélettel, gyakorlattal, tereplátogatással és közös étkezéssel."
+        }
       }
     },
     {
@@ -1084,6 +1511,16 @@
         "rdg": "Large-Scale Implementation",
         "level": "Intermediate",
         "link": "https://regagri4europe.org/training/"
+      },
+      "translations": {
+        "es": {
+          "name": "Capacitación RegAgri4Europe en Español",
+          "description": "Módulos financiados por la UE sobre el contexto de RegAg, sus principios y prácticas para hortalizas, cultivos y escalamiento."
+        },
+        "hu": {
+          "name": "RegAgri4Europe Képzés Spanyolul",
+          "description": "EU-finanszírozott modulok a RegAg kontextusáról, elveiről, zöldségtermesztési és felskálázási gyakorlatokról."
+        }
       }
     },
     {
@@ -1109,6 +1546,16 @@
         "rdg": "Soil Fertility and Ethics",
         "level": "Beginner",
         "link": "https://www.permacultura-transizione.com/"
+      },
+      "translations": {
+        "es": {
+          "name": "Cursos Gratuitos de Permacultura en Italia",
+          "description": "Recursos gratuitos y cursos de introducción sobre diseño de permacultura, ética y ecología."
+        },
+        "hu": {
+          "name": "Ingyenes Permakultúra Kurzusok: Olaszország",
+          "description": "Ingyenes források és bevezető kurzusok a permakultúra tervezésről, etikáról és ökológiáról."
+        }
       }
     },
     {
@@ -1134,6 +1581,16 @@
         "rdg": "Organic Regenerative Basics",
         "level": "Beginner",
         "link": "https://rodaleinstitute.org/online-courses/"
+      },
+      "translations": {
+        "es": {
+          "name": "Rodale Institute Regeneración en Francés",
+          "description": "Curso gratuito del Instituto Rodale traducido sobre agricultura orgánica regenerativa, suelo y salud."
+        },
+        "hu": {
+          "name": "Rodale Institute Regeneratív Franciául",
+          "description": "A Rodale ingyenes kurzusának fordítása a regeneratív ökológiai gazdálkodásról, a talajról és az egészségről."
+        }
       }
     },
     {
@@ -1159,6 +1616,16 @@
         "rdg": "Local Adaptation",
         "level": "Beginner",
         "link": "https://www.youtube.com/playlist?list=PLregenerativehindi"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Gratuito de Regeneración en Hindi",
+          "description": "Vídeos de introducción en hindi sobre prácticas regenerativas para agricultores indios."
+        },
+        "hu": {
+          "name": "Ingyenes Regeneratív Kurzus Hindi nyelven",
+          "description": "Bevezető videók hindi nyelven a regeneratív gyakorlatokról indiai gazdák számára."
+        }
       }
     },
     {
@@ -1184,6 +1651,16 @@
         "rdg": "Tropical Systems",
         "level": "Beginner",
         "link": "https://www.embrapa.br/cursos/regenerativa"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso Gratuito de Agricultura Regenerativa en Brasil",
+          "description": "Curso gratuito de EMBRAPA sobre agricultura regenerativa para contextos brasileños."
+        },
+        "hu": {
+          "name": "Ingyenes Regeneratív Mezőgazdaság Kurzus: Brazília",
+          "description": "EMBRAPA ingyenes kurzus a regeneratív mezőgazdaságról brazíliai kontextusban."
+        }
       }
     },
     {
@@ -1209,6 +1686,16 @@
         "rdg": "Japanese Adaptation",
         "level": "Beginner",
         "link": "https://rodaleinstitute.org/jp-online-courses/"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso de Introducción a la Agricultura Regenerativa",
+          "description": "Introducción gratuita a la agricultura regenerativa inspirada en Rodale en japonés."
+        },
+        "hu": {
+          "name": "Bevezetés a Regeneratív Mezőgazdaságba (Japánul)",
+          "description": "Rodale-inspirálta ingyenes bevezetés a regeneratív mezőgazdaságba japán nyelven."
+        }
       }
     },
     {
@@ -1234,6 +1721,16 @@
         "rdg": "European Practices",
         "level": "Beginner",
         "link": "https://www.odnowarolnictwa.pl/kursy-gratuitowe"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso de Agricultura Regenerativa PL",
+          "description": "Curso gratuito sobre principios de agricultura regenerativa en polaco."
+        },
+        "hu": {
+          "name": "Regeneratív Gazdálkodási Kurzus PL",
+          "description": "Ingyenes kurzus a regeneratív gazdálkodás elveiről lengyel nyelven."
+        }
       }
     },
     {
@@ -1259,6 +1756,16 @@
         "rdg": "South American Context",
         "level": "Beginner",
         "link": "https://inta.gob.ar/cursos/regenerativa-gratis"
+      },
+      "translations": {
+        "es": {
+          "name": "Agricultura Regenerativa Gratuita AR",
+          "description": "Capacitación gratuita del INTA sobre técnicas regenerativas para productores argentinos."
+        },
+        "hu": {
+          "name": "Ingyenes Regeneratív Mezőgazdaság AR",
+          "description": "INTA ingyenes képzés regeneratív technikákról argentin termelőknek."
+        }
       }
     },
     {
@@ -1284,6 +1791,16 @@
         "rdg": "African Smallholder",
         "level": "Beginner",
         "link": "https://www.youtube.com/playlist?list=PLregen_swahili"
+      },
+      "translations": {
+        "es": {
+          "name": "Agricultura Regenerativa en Suajili",
+          "description": "Vídeos de introducción sobre agricultura regenerativa para contextos africanos."
+        },
+        "hu": {
+          "name": "Regeneratív Gazdálkodás Szuahéli nyelven",
+          "description": "Bevezető videók a regeneratív gazdálkodásról afrikai kontextusban."
+        }
       }
     },
     {
@@ -1309,6 +1826,16 @@
         "rdg": "African Resilience",
         "level": "Beginner",
         "link": "https://www.fao.org/africa/regenerative-fr"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso de Agricultura Regenerativa en África",
+          "description": "Curso gratuito de la FAO sobre prácticas regenerativas para el África francófona."
+        },
+        "hu": {
+          "name": "Regeneratív Mezőgazdaság Kurzus: Afrika",
+          "description": "FAO ingyenes kurzus a regeneratív gyakorlatokról francia nyelvű Afrika számára."
+        }
       }
     },
     {
@@ -1334,6 +1861,16 @@
         "rdg": "Indigenous Knowledge",
         "level": "Beginner",
         "link": "https://permaculture.org.au/free-regen"
+      },
+      "translations": {
+        "es": {
+          "name": "Regeneración Indígena Australiana",
+          "description": "Introducción gratuita que fusiona la permacultura con los métodos regenerativos indígenas australianos."
+        },
+        "hu": {
+          "name": "Regeneratív Ausztrál Őshonos Módszerek",
+          "description": "Ingyenes bevezetés, amely ötvözi a permakultúrát az ausztrál őshonos regeneratív módszerekkel."
+        }
       }
     },
     {
@@ -1359,6 +1896,16 @@
         "rdg": "Regeneratív Közösségfejlesztés",
         "level": "Beginner to Advanced",
         "link": "https://www.elevify.com/hu-hu/courses/education-humanities-and-social-sciences-hu/humanities-hu/community-building-course-cba0a"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso de Construcción Comunitaria Elevify",
+          "description": "Herramientas para el mapeo de partes interesadas, comprensión de dinámicas locales, diseño de actividades inclusivas y medición de impacto en comunidades urbanas."
+        },
+        "hu": {
+          "name": "Közösségépítési Tanfolyam Elevify",
+          "description": "Eszközök stakeholder mappinghez, helyi dinamikák megértéséhez, inkluzív tevékenységek tervezéséhez, hatásméréshez városi közösségekben."
+        }
       }
     },
     {
@@ -1384,6 +1931,16 @@
         "rdg": "Regeneratív Személyes Fejlődés",
         "level": "Beginner",
         "link": "https://www.hernerdorka.hu/ingyenes-kurzus"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso de Autoconocimiento 'El Yo Reciclado'",
+          "description": "Curso de autoconocimiento para un estilo de vida consciente del medio ambiente, reciclaje de energías internas y limitación de patrones dañinos con ejercicios."
+        },
+        "hu": {
+          "name": "Az Újrahasznosított Én Önismereti Kurzus",
+          "description": "Önismereti kurzus környezettudatos életvitelhez, belső energiák újrahasznosításához, káros minták limitálásához gyakorlatokkal."
+        }
       }
     },
     {
@@ -1409,6 +1966,16 @@
         "rdg": "Regeneratív Gazdaság ESG",
         "level": "Intermediate",
         "link": "https://www.i40platform.hu/hu/hirek/termelo-vallalatok-szamara-tart-ingyenes-fenntarthatosagi-kepzest-hun-ren-sztaki"
+      },
+      "translations": {
+        "es": {
+          "name": "Capacitación en Sostenibilidad para Empresas Productoras",
+          "description": "Capacitación HUN-REN SZTAKI sobre normativas ESG, CSRD, gestión de carbono y gestión de residuos con digitalización."
+        },
+        "hu": {
+          "name": "Fenntarthatósági Képzés Termelő Vállalatoknak",
+          "description": "HUN-REN SZTAKI képzés ESG, CSRD szabályokról, karbonmenedzsmentről, hulladékgazdálkodásról digitalizációval."
+        }
       }
     },
     {
@@ -1434,6 +2001,16 @@
         "rdg": "Társadalmi Regeneráció",
         "level": "Beginner",
         "link": "https://tudatosoregedes.org/2017/12/21/a-permakultura-szellemisege-es-a-tarsadalmi-fenntarthatosag/"
+      },
+      "translations": {
+        "es": {
+          "name": "Espíritu de Permacultura y Sostenibilidad Social",
+          "description": "Aplicación de principios de permacultura a las relaciones sociales, desarrollo comunitario y vida sostenible."
+        },
+        "hu": {
+          "name": "Permakultúra Szellemiség Társadalmi Fenntarthatóság",
+          "description": "Permakultúra elvek alkalmazása társadalmi kapcsolatokra, közösségfejlesztésre, fenntartható életvezetésre."
+        }
       }
     },
     {
@@ -1459,6 +2036,16 @@
         "rdg": "Személyes Egészség Regeneráció",
         "level": "Beginner",
         "link": "https://www.paudelegeszsegakademia.hu/sejtregeneralo-mesterkurzus"
+      },
+      "translations": {
+        "es": {
+          "name": "Masterclass de Regeneración Celular",
+          "description": "Programa de 5 semanas para la regeneración a nivel celular con dieta, estilo de vida y enfoque médico funcional para el rejuvenecimiento."
+        },
+        "hu": {
+          "name": "Sejtregeneráló Mesterkurzus",
+          "description": "5 hetes program sejtszintű regenerációra étrenddel, életmóddal, funkcionális orvosi szemlélettel a fiatalodásért."
+        }
       }
     },
     {
@@ -1484,6 +2071,16 @@
         "rdg": "Megújuló Gazdálkodás",
         "level": "Beginner",
         "link": "https://organic-farmknowledge.org/hu/tool/55237"
+      },
+      "translations": {
+        "es": {
+          "name": "Curso E-Learning de Agricultura Regenerativa",
+          "description": "Curso de 11 capítulos sobre la renovación de la agricultura, suelo, diversidad, carbono-agua-clima y labranza."
+        },
+        "hu": {
+          "name": "E-tanfolyam: Regeneratív Gazdálkodás",
+          "description": "11 fejezetes kurzus a gazdálkodás megújításáról, a talajról, sokszínűségről, szén-víz-éghajlat összefüggéseiről."
+        }
       }
     },
     {
@@ -1509,6 +2106,16 @@
         "rdg": "Mentorált Fejlődés",
         "level": "Beginner",
         "link": "https://www.regena.hu/mentoracio/"
+      },
+      "translations": {
+        "es": {
+          "name": "Fundamentos de Mentoría Regena",
+          "description": "Mentoría anual con Zoltán Lengyel, con fundamentos de construcción de comunidades regenerativas y consejos prácticos."
+        },
+        "hu": {
+          "name": "Regena Mentoráció Alapok",
+          "description": "Éves mentoráció Lengyel Zoltánnal, regeneratív közösségépítési alapokkal, gyakorlati tanácsokkal."
+        }
       }
     },
     {
@@ -1534,6 +2141,16 @@
         "rdg": "Reszilens Regeneratív Rendszerek",
         "level": "Intermediate",
         "link": "https://systemicdesignlabs.ethz.ch/drrs/"
+      },
+      "translations": {
+        "es": {
+          "name": "DRRS: Diseñando Sistemas Regenerativos Resilientes",
+          "description": "Ciencia de la sostenibilidad MOOC, diseño sistémico, herramientas de acción para la innovación en sistemas complejos."
+        },
+        "hu": {
+          "name": "DRRS: Resziliens Regeneratív Rendszerek Tervezése",
+          "description": "MOOC fenntarthatósági tudomány, rendszerszintű tervezés és cselekvési eszközök komplex rendszerek innovációjához."
+        }
       }
     },
     {
@@ -1559,6 +2176,16 @@
         "rdg": "Inkluzív Részvétel",
         "level": "Beginner",
         "link": "https://www.elevify.com/hu-hu/community-regen"
+      },
+      "translations": {
+        "es": {
+          "name": "Construcción Comunitaria Regenerativa Elevify",
+          "description": "Desarrollo comunitario con enfoque regenerativo, construcción de confianza y herramientas para aumentar la participación."
+        },
+        "hu": {
+          "name": "Regeneratív Közösségépítés (Elevify)",
+          "description": "Közösségfejlesztés regeneratív fókusszal, bizalomépítés és a részvétel növelésének eszközei."
+        }
       }
     },
     {
@@ -1584,6 +2211,16 @@
         "rdg": "Társadalmi Harmónia",
         "level": "Beginner",
         "link": "https://tudatosoregedes.org/permakultura-tarsadalmi"
+      },
+      "translations": {
+        "es": {
+          "name": "Envejecimiento Consciente y Permacultura Social",
+          "description": "Aplicación de la permacultura para la sostenibilidad social, armonización comunitaria y existencia consciente."
+        },
+        "hu": {
+          "name": "Tudatos Öregedés: Társadalmi Permakultúra",
+          "description": "A permakultúra alkalmazása a társadalmi fenntarthatóságra, közösségi harmonizálásra és tudatos létezésre."
+        }
       }
     }
   ]

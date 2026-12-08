@@ -1,0 +1,319 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/dataset
+name: changemappers-entities-dataset
+title: Dataset entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Dataset:
+    is_a: Entity
+    description: A collection of structured data related to change initiatives, actors, outcomes, or other entities.
+    class_uri: cm:Dataset
+    exact_mappings:
+      - dcat:Dataset
+    close_mappings:
+      - sdo:Dataset
+    annotations:
+      category: information
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - source
+      - url
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the dataset
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440016
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: global-climate-protest-events
+        required: true
+      name:
+        description: Name of the dataset
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Global Climate Protest Events Dataset
+        required: true
+      description:
+        description: Description of the dataset
+        pattern: ^[\s\S]{0,3000}$
+        examples:
+          - value: A comprehensive database of climate-related protest events worldwide from 2018-2024.
+        required: true
+      source:
+        description: Data source information
+        range: DatasetSource
+        inlined: true
+      url:
+        description: URL to access the dataset
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of dataset
+        range: DatasetTypeEnum
+        examples:
+          - value: events
+        required: true
+      download_url:
+        description: Direct download URL
+        range: uri
+      api_url:
+        description: API endpoint if available
+        range: uri
+      format:
+        description: Data format
+        range: DatasetFormatEnum
+        examples:
+          - value: csv
+      schema:
+        description: URL to the dataset schema
+        range: uri
+      license:
+        description: License type
+        range: string
+        examples:
+          - value: CC0-1.0
+      access:
+        description: Access level
+        range: DatasetAccessEnum
+        examples:
+          - value: open
+      time_period:
+        description: Time period covered
+        range: DatasetTimePeriod
+        inlined: true
+      geographic_coverage:
+        description: Geographic areas covered
+        multivalued: true
+        range: string
+      variables:
+        description: Variables in the dataset
+        multivalued: true
+        inlined_as_list: true
+        range: DatasetVariable
+        inlined: true
+      record_count:
+        description: Number of records
+        range: integer
+        minimum_value: 0
+      file_size:
+        description: File size information
+        range: DatasetFileSize
+        inlined: true
+      quality:
+        description: Data quality information
+        range: DatasetQuality
+        inlined: true
+      update_frequency:
+        description: How often the dataset is updated
+        range: DatasetUpdateFrequencyEnum
+      last_updated:
+        description: Last update date
+        range: datetime
+      version:
+        description: Dataset version
+        range: string
+      citations:
+        description: How to cite this dataset
+        range: string
+      related_datasets:
+        description: Related datasets
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains covered
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      indicators:
+        description: Indicators derived from this dataset
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects_using:
+        description: Projects using this dataset
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      schema_url:
+        description: URL to dataset schema documentation
+        range: string
+      owner_id:
+        description: Actor or organization that owns the dataset
+        range: string
+      access_level:
+        description: Access level
+        range: DatasetAccessLevelEnum
+        required: true
+      temporal_coverage:
+        description: Time period covered
+        range: string
+      entity_types:
+        description: Entity types included in dataset
+        multivalued: true
+        range: string
+      quality_notes:
+        description: Notes on data quality
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+  DatasetSource:
+    attributes:
+      name:
+        description: Name
+        range: string
+        slot_uri: sdo:name
+      url:
+        description: Url
+        range: uri
+        slot_uri: sdo:url
+      organization:
+        description: Organization
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      collection_method:
+        description: Collection method
+        range: string
+  DatasetTimePeriod:
+    attributes:
+      start_date:
+        description: Start date
+        range: date
+      end_date:
+        description: End date
+        range: date
+      frequency:
+        description: Frequency
+        range: DatasetTimePeriodFrequencyEnum
+  DatasetVariable:
+    attributes:
+      name:
+        description: Name
+        range: string
+        required: true
+        slot_uri: sdo:name
+      type:
+        description: Type
+        range: string
+        required: true
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      unit:
+        description: Unit
+        range: string
+      required:
+        description: Required
+        range: boolean
+  DatasetFileSize:
+    attributes:
+      value:
+        description: Value
+        range: float
+      unit:
+        description: Unit
+        range: DatasetFileSizeUnitEnum
+  DatasetQuality:
+    attributes:
+      completeness:
+        description: Completeness
+        range: float
+        minimum_value: 0
+        maximum_value: 100
+      accuracy:
+        description: Accuracy
+        range: string
+      last_verified:
+        description: Last verified
+        range: date
+      limitations:
+        description: Limitations
+        multivalued: true
+        range: string
+enums:
+  DatasetTypeEnum:
+    permissible_values:
+      operational: {}
+      research: {}
+      monitoring: {}
+      evaluation: {}
+      geographic: {}
+      historical: {}
+      reference: {}
+  DatasetFormatEnum:
+    permissible_values:
+      csv: {}
+      json: {}
+      geojson: {}
+      yaml: {}
+      xml: {}
+      database: {}
+  DatasetAccessEnum:
+    permissible_values:
+      open: {}
+      restricted: {}
+      private: {}
+      request_access: {}
+  DatasetTimePeriodFrequencyEnum:
+    permissible_values:
+      daily: {}
+      weekly: {}
+      monthly: {}
+      quarterly: {}
+      yearly: {}
+      irregular: {}
+  DatasetFileSizeUnitEnum:
+    permissible_values:
+      bytes: {}
+      kb: {}
+      mb: {}
+      gb: {}
+  DatasetUpdateFrequencyEnum:
+    permissible_values:
+      realtime: {}
+      daily: {}
+      weekly: {}
+      monthly: {}
+      quarterly: {}
+      annually: {}
+      static: {}
+  DatasetAccessLevelEnum:
+    permissible_values:
+      public: {}
+      restricted: {}
+      private: {}

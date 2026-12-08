@@ -1,0 +1,148 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/core
+name: changemappers-core
+title: Core classes, shared slots and prefixes
+description: Base classes for entities and relationships, and the slots every entity type shares.
+license: https://creativecommons.org/licenses/by-sa/4.0/
+default_prefix: cm
+default_range: string
+prefixes:
+  linkml: https://w3id.org/linkml/
+  cm: https://w3id.org/changemappers/ontology/
+  cmid: https://w3id.org/changemappers/id/
+  sdo: http://schema.org/
+  dct: http://purl.org/dc/terms/
+  prov: http://www.w3.org/ns/prov#
+  org: http://www.w3.org/ns/org#
+  foaf: http://xmlns.com/foaf/0.1/
+  dcat: http://www.w3.org/ns/dcat#
+  skos: http://www.w3.org/2004/02/skos/core#
+  bibo: http://purl.org/ontology/bibo/
+  esco: http://data.europa.eu/esco/model#
+  sosa: http://www.w3.org/ns/sosa/
+  rdg: https://w3id.org/changemappers/ontology/rdg/
+imports:
+  - linkml:types
+  - rdg
+  - taxonomies
+classes:
+  Any:
+    class_uri: linkml:Any
+    description: Unconstrained value; used for free-form objects such as `extensions`.
+  Entity:
+    abstract: true
+    class_uri: cm:Entity
+    description: Anything described in the Changemappers knowledge graph. Identified by a UUID.
+    slots:
+      - id
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+      - translations
+  Relationship:
+    abstract: true
+    class_uri: cm:Relationship
+    description: A typed, directed link between two entities, stored as its own record so it can carry provenance,
+      confidence and validity dates. Subclasses restrict the allowed source and target types.
+    slots:
+      - id
+      - relationship_type
+      - source_id
+      - target_id
+      - source_type
+      - target_type
+      - confidence
+      - source_reference
+      - valid_from
+      - valid_to
+      - is_current
+      - notes
+      - tags
+      - created_at
+      - updated_at
+      - source
+slots:
+  id:
+    identifier: true
+    slot_uri: sdo:identifier
+    pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+    description: UUID of the record. Its IRI is `cmid:<uuid>`.
+  slug:
+    slot_uri: cm:slug
+    pattern: ^(?=[\s\S]{1,100}$)[a-z0-9]+(?:-[a-z0-9]+)*$
+    description: Human-readable, URL-safe identifier, unique per entity type.
+  name:
+    slot_uri: sdo:name
+  title:
+    slot_uri: dct:title
+  description:
+    slot_uri: sdo:description
+  created_at:
+    range: datetime
+    slot_uri: dct:created
+  updated_at:
+    range: datetime
+    slot_uri: dct:modified
+  source:
+    slot_uri: dct:source
+    description: 'Provenance: `<repository>:<path>` of the dataset this record was built from.'
+  source_record_id:
+    slot_uri: cm:source_record_id
+    description: Identifier of the record inside its source dataset.
+  extensions:
+    range: Any
+    slot_uri: cm:extensions
+    description: Source fields not yet modelled by the ontology, kept verbatim.
+  metadata:
+    range: Any
+    slot_uri: cm:metadata
+  tags:
+    multivalued: true
+    slot_uri: sdo:keywords
+  url:
+    range: uri
+    slot_uri: sdo:url
+  website:
+    range: uri
+    slot_uri: sdo:url
+  translations:
+    range: Any
+    slot_uri: cm:translations
+    annotations:
+      translatable_slots: name description problems solutions problem_statement solution_statement sub_category
+    description: 'Localized values keyed by BCP 47 language tag, for example `{"hu": {"name": "...", "description":
+      "..."}}`. English values are the record''s own fields.'
+  relationship_type:
+    required: true
+    description: The relationship type id, for example `uses`.
+  source_id:
+    required: true
+    pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+    description: Id of the entity the relationship starts from.
+  target_id:
+    required: true
+    pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+    description: Id of the entity the relationship points to.
+  source_type:
+    required: true
+    description: Entity class of the source, for example `Story`.
+  target_type:
+    required: true
+    description: Entity class of the target, for example `Pattern`.
+  confidence:
+    range: float
+    minimum_value: 0
+    maximum_value: 1
+    description: Confidence that the relationship holds, from 0 to 1.
+  source_reference:
+    range: Any
+    description: Where the relationship was observed (document, page, quote).
+  valid_from:
+    range: datetime
+  valid_to:
+    range: datetime
+  is_current:
+    range: boolean
+  notes: {}

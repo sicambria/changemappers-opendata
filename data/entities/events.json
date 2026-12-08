@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "event",
-    "schema": "https://changemappers.org/schemas/entities/event.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/event.schema.json",
     "sources": [
       "changemappers:docs/data/en/initiatives.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 21,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -19,6 +26,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "1",
       "type": "gathering",
       "location": "National",
       "start_date": "2025-03-10",
@@ -26,6 +34,12 @@
         "date": "2025. Mar. 10.",
         "topic": "Education, awareness raising",
         "season": "2025. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Día de la Pedagogía de la Protección Animal",
+          "description": "Educación, concienciación"
+        }
       }
     },
     {
@@ -36,6 +50,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "2",
       "type": "gathering",
       "location": "Szabolcs-Szatmár-Bereg",
       "start_date": "2025-03-20",
@@ -44,6 +59,12 @@
         "date": "2025. Mar. 20-21.",
         "topic": "Environmental protection, water resources",
         "season": "2025. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Celebraciones del Día Mundial del Agua",
+          "description": "Protección ambiental, recursos hídricos"
+        }
       }
     },
     {
@@ -54,6 +75,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "3",
       "type": "gathering",
       "location": "Budapest",
       "start_date": "2025-04-14",
@@ -61,6 +83,12 @@
         "date": "2025. Apr. 14.",
         "topic": "Support for the civil sector",
         "season": "2025. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Taller de Propuestas de ONG",
+          "description": "Apoyo al sector civil"
+        }
       }
     },
     {
@@ -71,6 +99,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "4",
       "type": "gathering",
       "location": "National (Schools)",
       "start_date": "2025-04-22",
@@ -79,6 +108,12 @@
         "date": "2025. Apr. 22-26.",
         "topic": "Ecological education",
         "season": "2025. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Semana Temática de Sostenibilidad",
+          "description": "Educación ecológica"
+        }
       }
     },
     {
@@ -89,6 +124,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "5",
       "type": "gathering",
       "location": "Tolna (Bonyhád, Dombóvár)",
       "start_date": "2025-05-01",
@@ -96,6 +132,12 @@
         "date": "2025. May 1.",
         "topic": "Community building, celebration",
         "season": "2025. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Días de Mayo Civiles",
+          "description": "Construcción de comunidad, celebración"
+        }
       }
     },
     {
@@ -106,6 +148,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "6",
       "type": "gathering",
       "location": "Budapest Zoo, National",
       "start_date": "2025-05-09",
@@ -114,6 +157,12 @@
         "date": "2025. May 9-10.",
         "topic": "Nature conservation",
         "season": "2025. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Día de los Pájaros y los Árboles",
+          "description": "Conservación de la naturaleza"
+        }
       }
     },
     {
@@ -124,6 +173,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "7",
       "type": "gathering",
       "location": "Budapest",
       "start_date": "2025-05-23",
@@ -132,6 +182,12 @@
         "date": "2025. May 23-24.",
         "topic": "Gardening, Permaculture",
         "season": "2025. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Festival del Huerto",
+          "description": "Jardinería, Permacultura"
+        }
       }
     },
     {
@@ -142,6 +198,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "8",
       "type": "gathering",
       "location": "Siófok-Sóstó (Somogy)",
       "start_date": "2025-06-24",
@@ -150,6 +207,12 @@
         "date": "2025. Jun. 24-30.",
         "topic": "Spirituality, Self-knowledge, Music",
         "season": "2025. Summer"
+      },
+      "translations": {
+        "es": {
+          "name": "Festival Everness",
+          "description": "Espiritualidad, Autoconocimiento, Música"
+        }
       }
     },
     {
@@ -160,6 +223,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "9",
       "type": "gathering",
       "location": "Ráckeve (Pest)",
       "start_date": "2025-07-03",
@@ -168,6 +232,12 @@
         "date": "2025. Jul. 3-5.",
         "topic": "Music, community",
         "season": "2025. Summer"
+      },
+      "translations": {
+        "es": {
+          "name": "Danube-Bank Fest",
+          "description": "Música, comunidad"
+        }
       }
     },
     {
@@ -178,6 +248,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "10",
       "type": "gathering",
       "location": "Bátonyterenye (Nógrád)",
       "start_date": "2025-07-18",
@@ -186,6 +257,12 @@
         "date": "2025. Jul. 18-27.",
         "topic": "Nonviolent communication",
         "season": "2025. Summer"
+      },
+      "translations": {
+        "es": {
+          "name": "Formación Internacional de CNV (IIT)",
+          "description": "Comunicación no violenta"
+        }
       }
     },
     {
@@ -196,6 +273,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "11",
       "type": "gathering",
       "location": "Bölcske (Tolna)",
       "start_date": "2025-08-26",
@@ -204,6 +282,12 @@
         "date": "2025. Aug. 26-31.",
         "topic": "Integral psychology, retreat",
         "season": "2025. Summer"
+      },
+      "translations": {
+        "es": {
+          "name": "Campamento de Verano Integral",
+          "description": "Psicología integral, retiro"
+        }
       }
     },
     {
@@ -214,6 +298,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "12",
       "type": "gathering",
       "location": "National",
       "start_date": "2025-09-22",
@@ -221,6 +306,12 @@
         "date": "2025. Sep. 22.",
         "topic": "Sustainable transport",
         "season": "2025. Autumn-Winter"
+      },
+      "translations": {
+        "es": {
+          "name": "Día Europeo Sin Coche",
+          "description": "Transporte sostenible"
+        }
       }
     },
     {
@@ -231,6 +322,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "13",
       "type": "gathering",
       "location": "Kaposvár (Somogy)",
       "start_date": "2025-10-01",
@@ -239,6 +331,12 @@
         "date": "2025. Oct. 1-3.",
         "topic": "Civil sector coordination",
         "season": "2025. Autumn-Winter"
+      },
+      "translations": {
+        "es": {
+          "name": "Encuentro Nacional de Centros Civiles",
+          "description": "Coordinación del sector civil"
+        }
       }
     },
     {
@@ -249,6 +347,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "14",
       "type": "gathering",
       "location": "National",
       "start_date": "2025-10-01",
@@ -257,6 +356,12 @@
         "date": "2025. Oct. 1-5.",
         "topic": "Animal protection, education",
         "season": "2025. Autumn-Winter"
+      },
+      "translations": {
+        "es": {
+          "name": "Semana Temática de Protección Animal",
+          "description": "Protección animal, educación"
+        }
       }
     },
     {
@@ -267,6 +372,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "15",
       "type": "gathering",
       "location": "National (Shelters)",
       "start_date": "2025-10-04",
@@ -274,6 +380,12 @@
         "date": "2025. Oct. 4.",
         "topic": "Open days, adoption",
         "season": "2025. Autumn-Winter"
+      },
+      "translations": {
+        "es": {
+          "name": "Día Mundial de los Animales",
+          "description": "Días de puertas abiertas, adopción"
+        }
       }
     },
     {
@@ -284,6 +396,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "16",
       "type": "gathering",
       "location": "Budapest",
       "start_date": "2025-11-24",
@@ -291,6 +404,12 @@
         "date": "2025. Nov. 24.",
         "topic": "Permaculture science",
         "season": "2025. Autumn-Winter"
+      },
+      "translations": {
+        "es": {
+          "name": "X Conferencia MAPER",
+          "description": "Ciencia de la permacultura"
+        }
       }
     },
     {
@@ -301,6 +420,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "17",
       "type": "gathering",
       "location": "Bölcske (Tolna)",
       "start_date": "2025-12-27",
@@ -309,6 +429,12 @@
         "date": "2025. Dec. 27. - 2026. Jan. 01.",
         "topic": "Year-end retreat",
         "season": "2025. Autumn-Winter"
+      },
+      "translations": {
+        "es": {
+          "name": "Campamento de Invierno Integral",
+          "description": "Retiro de fin de año"
+        }
       }
     },
     {
@@ -319,6 +445,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "18",
       "type": "gathering",
       "location": "Budapest (Railway History Park)",
       "start_date": "2026-02-25",
@@ -327,6 +454,12 @@
         "date": "2026. Feb. 25 - Mar. 1.",
         "topic": "Sustainability Expo",
         "season": "2026. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Planet Budapest 2026",
+          "description": "Expo de Sostenibilidad"
+        }
       }
     },
     {
@@ -337,6 +470,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "19",
       "type": "gathering",
       "location": "National",
       "start_date": "2026-03-02",
@@ -345,6 +479,12 @@
         "date": "2026. Mar. 2-6.",
         "topic": "Economic awareness",
         "season": "2026. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "PENZ7 (Semana Temática Financiera)",
+          "description": "Conciencia económica"
+        }
       }
     },
     {
@@ -355,12 +495,19 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "20",
       "type": "gathering",
       "location": "National",
       "extensions": {
         "date": "2026. Apr. (expected)",
         "topic": "Ecology, climate protection",
         "season": "2026. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Semana Temática de Sostenibilidad 2026",
+          "description": "Ecología, protección climática"
+        }
       }
     },
     {
@@ -371,6 +518,7 @@
       "created_at": "2026-05-08T21:21:43+02:00",
       "updated_at": "2026-05-08T21:21:43+02:00",
       "source": "changemappers:docs/data/en/initiatives.json",
+      "source_record_id": "21",
       "type": "gathering",
       "location": "Budapest",
       "start_date": "2026-04-16",
@@ -378,6 +526,12 @@
         "date": "2026. Apr. 16.",
         "topic": "Education, Spirituality",
         "season": "2026. Spring"
+      },
+      "translations": {
+        "es": {
+          "name": "Día de Puertas Abiertas de la Academia Integral",
+          "description": "Educación, Espiritualidad"
+        }
       }
     }
   ]

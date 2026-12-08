@@ -1,13 +1,20 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "pattern",
-    "schema": "https://changemappers.org/schemas/entities/pattern.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/pattern.schema.json",
     "sources": [
       "changemappers:docs/data/en/grassroots-change-patterns.json",
       "changemappers:docs/data/en/power-patterns.json",
       "opendata:data/sources/systemic-change-patterns.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 265,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -40,6 +47,18 @@
         "chartX": 4.5,
         "chartY": 2,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Organización Comunitaria",
+          "description": "Reunir personas para actuar en interés compartido y construir poder relacional.",
+          "solution_statement": "Transforma agravios individuales en poder relacional colectivo."
+        },
+        "hu": {
+          "name": "Közösségszervezés",
+          "description": "Emberek összehozása közös érdekben való cselekvésre és relációs hatalom építésére.",
+          "solution_statement": "Az egyéni sérelmeket kollektív relációs hatalommá alakítja."
+        }
       }
     },
     {
@@ -69,6 +88,18 @@
         "chartX": 2,
         "chartY": 1.5,
         "chartR": 30
+      },
+      "translations": {
+        "es": {
+          "name": "Ayuda Mutua",
+          "description": "Intercambio voluntario y recíproco de recursos basado en la solidaridad.",
+          "solution_statement": "Satisface necesidades de supervivencia mientras expone los fallos estatales."
+        },
+        "hu": {
+          "name": "Kölcsönös Segítség",
+          "description": "Önkéntes, kölcsönös erőforrás-csere szolidaritás alapján.",
+          "solution_statement": "Kielégíti a túlélési szükségleteket, miközben feltárja az állami kudarcokat."
+        }
       }
     },
     {
@@ -98,6 +129,18 @@
         "chartX": 3,
         "chartY": 4,
         "chartR": 35
+      },
+      "translations": {
+        "es": {
+          "name": "Acción Directa No Violenta",
+          "description": "Presencia física estratégica para interrumpir la injusticia sin violencia.",
+          "solution_statement": "Crea una crisis imposible de ignorar."
+        },
+        "hu": {
+          "name": "Erőszakmentes Közvetlen Akció",
+          "description": "Stratégiai fizikai jelenlét az igazságtalanság erőszakmentes megzavarására.",
+          "solution_statement": "Figyelhetetlen válságot teremt."
+        }
       }
     },
     {
@@ -127,6 +170,18 @@
         "chartX": 3.5,
         "chartY": 3.5,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Boicot y Desinversión",
+          "description": "Retirada económica coordinada para forzar el cambio.",
+          "solution_statement": "Golpea la línea de fondo financiero."
+        },
+        "hu": {
+          "name": "Bojkott és Leszerelés",
+          "description": "Koordinált gazdasági visszavonulás a változás kikényszerítésére.",
+          "solution_statement": "Eléri a pénzügyi alsó vonalat."
+        }
       }
     },
     {
@@ -156,6 +211,18 @@
         "chartX": 4,
         "chartY": 3,
         "chartR": 25
+      },
+      "translations": {
+        "es": {
+          "name": "Campaña Estratégica",
+          "description": "Actividades planificadas hacia un objetivo específico en un marco temporal.",
+          "solution_statement": "Enfoca energía difusa en un objetivo."
+        },
+        "hu": {
+          "name": "Stratégiai Kampány",
+          "description": "Tervezett tevékenységek egy konkrét cél felé meghatározott időkeretben.",
+          "solution_statement": "Fókuszálja a diffúz energiát egy célpontra."
+        }
       }
     },
     {
@@ -185,6 +252,18 @@
         "chartX": 2.5,
         "chartY": 5,
         "chartR": 40
+      },
+      "translations": {
+        "es": {
+          "name": "Influencia Narrativa",
+          "description": "Uso de narrativas y medios para cambiar supuestos culturales.",
+          "solution_statement": "Cambia el 'sentido común cultural'."
+        },
+        "hu": {
+          "name": "Narratív Befolyás",
+          "description": "Történetmesélés és média használata kulturális feltételezések megváltoztatására.",
+          "solution_statement": "Megváltoztatja a 'kulturális józan észt'."
+        }
       }
     },
     {
@@ -214,6 +293,18 @@
         "chartX": 4.5,
         "chartY": 3.5,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Construcción de Coaliciones",
+          "description": "Alianzas entre grupos para amplificar el poder.",
+          "solution_statement": "Agrega poder, demuestra apoyo amplio."
+        },
+        "hu": {
+          "name": "Koalícióépítés",
+          "description": "Szövetségek csoportok között a hatalom felerősítésére.",
+          "solution_statement": "Összesíti a hatalmat, széles támogatást mutat."
+        }
       }
     },
     {
@@ -243,6 +334,18 @@
         "chartX": 5,
         "chartY": 4,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Democracia Participativa",
+          "description": "Entrada directa de ciudadanos en decisiones.",
+          "solution_statement": "Redistribuye el poder institucional directamente."
+        },
+        "hu": {
+          "name": "Részvételi Demokrácia",
+          "description": "Közvetlen polgári bevitel a döntésekbe.",
+          "solution_statement": "Közvetlenül újraelosztja az intézményi hatalmat."
+        }
       }
     },
     {
@@ -272,6 +375,18 @@
         "chartX": 3,
         "chartY": 4.5,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Educación Cívica",
+          "description": "Pedagogía conectando luchas personales con fuerzas sistémicas.",
+          "solution_statement": "Rompe la opresión internalizada."
+        },
+        "hu": {
+          "name": "Polgári Nevelés",
+          "description": "Pedagógia, amely személyes küzdelmeket kapcsol össze rendszerszintű erőkkel.",
+          "solution_statement": "Megtöri az internalizált elnyomást."
+        }
       }
     },
     {
@@ -301,6 +416,18 @@
         "chartX": 5,
         "chartY": 4.5,
         "chartR": 10
+      },
+      "translations": {
+        "es": {
+          "name": "Construcción de Instituciones Locales",
+          "description": "Crear instituciones independientes y prefigurativas.",
+          "solution_statement": "Construye poder dual."
+        },
+        "hu": {
+          "name": "Helyi Intézményépítés",
+          "description": "Független, prefiguratív intézmények létrehozása.",
+          "solution_statement": "Duális hatalmat épít."
+        }
       }
     },
     {
@@ -330,6 +457,18 @@
         "chartX": 3.5,
         "chartY": 3,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Incidencia Política",
+          "description": "Cabildeo impulsado por comunidades afectadas.",
+          "solution_statement": "Traduce la presión social en ley codificada."
+        },
+        "hu": {
+          "name": "Politikai Érvelés",
+          "description": "Érintett közösségek által vezetett lobbizás.",
+          "solution_statement": "Utcáról származó hőt törvénnyé fordítja."
+        }
       }
     },
     {
@@ -359,6 +498,18 @@
         "chartX": 5,
         "chartY": 4.2,
         "chartR": 35
+      },
+      "translations": {
+        "es": {
+          "name": "Acción Laboral y Huelgas",
+          "description": "Retiro coordinado de trabajo.",
+          "solution_statement": "Ataca directamente los motores económicos."
+        },
+        "hu": {
+          "name": "Munkásharc és Sztrájkok",
+          "description": "Koordinált munkavisszavonás.",
+          "solution_statement": "Közvetlenül célozza a gazdasági motorokat."
+        }
       }
     },
     {
@@ -388,6 +539,18 @@
         "chartX": 3,
         "chartY": 4.8,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Comunes de Código Abierto",
+          "description": "Construir/distribuir recursos libremente para eludir monopolios.",
+          "solution_statement": "Vuelve obsoletos los monopolios opresivos."
+        },
+        "hu": {
+          "name": "Nyílt Forrás Közösségek",
+          "description": "Erőforrások szabad építése/elosztása monopóliumok megkerülésére.",
+          "solution_statement": "Elavulttá teszi az elnyomó monopóliumokat."
+        }
       }
     },
     {
@@ -417,6 +580,18 @@
         "chartX": 4,
         "chartY": 4.8,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Justicia Transformadora",
+          "description": "Responsabilidad comunitaria reemplazando a la policía.",
+          "solution_statement": "Cambia del castigo a la sanación de causas raíz."
+        },
+        "hu": {
+          "name": "Transzformatív Igazságosság",
+          "description": "Közösségi elszámoltatás a rendőrség helyett.",
+          "solution_statement": "A büntetésről gyökér-ok gyógyításra vált."
+        }
       }
     },
     {
@@ -446,6 +621,18 @@
         "chartX": 2,
         "chartY": 3.8,
         "chartR": 30
+      },
+      "translations": {
+        "es": {
+          "name": "Denuncia",
+          "description": "Exponer documentos ocultos desde abajo.",
+          "solution_statement": "Rompe la asimetría de información."
+        },
+        "hu": {
+          "name": "Bejelentés",
+          "description": "Rejtett dokumentumok felfedése alulról.",
+          "solution_statement": "Megtöri az információs aszimmetriát."
+        }
       }
     },
     {
@@ -475,6 +662,18 @@
         "chartX": 6,
         "chartY": 3,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Litigio Estratégico",
+          "description": "Usar los tribunales para precedentes amplios.",
+          "solution_statement": "Aprovecha la arquitectura legal estatal."
+        },
+        "hu": {
+          "name": "Stratégiai Pereskedés",
+          "description": "Bíróságok használata széleskörű precedensekhez.",
+          "solution_statement": "Kihasználja az állam jogi architektúráját."
+        }
       }
     },
     {
@@ -504,6 +703,18 @@
         "chartX": 4,
         "chartY": 4.5,
         "chartR": 30
+      },
+      "translations": {
+        "es": {
+          "name": "Huelgas de Deuda y Renta",
+          "description": "Rechazo colectivo a pagar deudas explotadoras.",
+          "solution_statement": "Convierte vergüenza individual en palanca financiera colectiva."
+        },
+        "hu": {
+          "name": "Adósság- és Bérleti Sztrájkok",
+          "description": "Kollektív megtagadás zsaroló adósságok fizetésére.",
+          "solution_statement": "Egyéni szégyent kollektív pénzügyi hatalommá alakít."
+        }
       }
     },
     {
@@ -533,6 +744,18 @@
         "chartX": 3,
         "chartY": 3.5,
         "chartR": 25
+      },
+      "translations": {
+        "es": {
+          "name": "Resistencia Digital",
+          "description": "Usar tácticas cibernéticas para proteger/interrumpir.",
+          "solution_statement": "Explota la dependencia de infraestructura digital."
+        },
+        "hu": {
+          "name": "Digitális Ellenállás",
+          "description": "Kiber taktikák használata védelemre/zavarásra.",
+          "solution_statement": "Kihasználja a digitális infrastruktúra-függőséget."
+        }
       }
     },
     {
@@ -562,6 +785,18 @@
         "chartX": 2,
         "chartY": 5,
         "chartR": 25
+      },
+      "translations": {
+        "es": {
+          "name": "Artivismo y Cultura",
+          "description": "Fusionar arte con activismo para subvertir narrativas.",
+          "solution_statement": "Elude la lógica para tocar la verdad emocional."
+        },
+        "hu": {
+          "name": "Artivizmus és Kultúra",
+          "description": "Művészet és aktivizmus egyesítése narratívák szubvertálására.",
+          "solution_statement": "Megkerüli a logikát, érzelmi igazságot talál."
+        }
       }
     },
     {
@@ -591,6 +826,18 @@
         "chartX": 5,
         "chartY": 3.8,
         "chartR": 35
+      },
+      "translations": {
+        "es": {
+          "name": "Blockadia",
+          "description": "Ocupación física sostenida para proteger espacios.",
+          "solution_statement": "Aumenta la fricción hasta el abandono del proyecto."
+        },
+        "hu": {
+          "name": "Blockadia",
+          "description": "Fenntartott fizikai megszállás tér védelmére.",
+          "solution_statement": "Növeli a súrlódást a projekt feladásáig."
+        }
       }
     },
     {
@@ -620,6 +867,18 @@
         "chartX": 4,
         "chartY": 3.5,
         "chartR": 30
+      },
+      "translations": {
+        "es": {
+          "name": "Sentadas y Ocupaciones",
+          "description": "Tomar control físico de un espacio disputado o simbólico y negarse a abandonar.",
+          "solution_statement": "Detiene operaciones normales y fuerza a autoridades a negociar o usar fuerza visible."
+        },
+        "hu": {
+          "name": "Leülések és Megszállások",
+          "description": "Vitatott vagy szimbolikus tér fizikai ellenőrzésének átvétele és a távozás megtagadása.",
+          "solution_statement": "Megállítja a normál működést és kényszeríti a hatóságokat tárgyalásra vagy látható erőre."
+        }
       }
     },
     {
@@ -649,6 +908,18 @@
         "chartX": 2.5,
         "chartY": 1.5,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Teach-Ins",
+          "description": "Foros educativos públicos ininterrumpidos, a menudo en espacios interrumpidos.",
+          "solution_statement": "Combina disrupción con educación política masiva."
+        },
+        "hu": {
+          "name": "Teach-Inok",
+          "description": "Megszakítás nélküli nyilvános oktatói fórumok, gyakran megzavart terekben.",
+          "solution_statement": "Zavarást tömeges politikai oktatással kombinál."
+        }
       }
     },
     {
@@ -678,6 +949,18 @@
         "chartX": 5.5,
         "chartY": 4,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Resistencia Fiscal",
+          "description": "Rechazo a pagar impuestos a un gobierno que finanza guerras o políticas injustas.",
+          "solution_statement": "Hambrea directamente la maquinaria estatal de recursos."
+        },
+        "hu": {
+          "name": "Adóellenállás",
+          "description": "Adók fizetésének megtagadása egy háborút vagy igazságtalan politikát támogató kormánynak.",
+          "solution_statement": "Közvetlenül éhezteti az állami gépezetet erőforrásoktól."
+        }
       }
     },
     {
@@ -707,6 +990,18 @@
         "chartX": 3.5,
         "chartY": 3,
         "chartR": 25
+      },
+      "translations": {
+        "es": {
+          "name": "Trabajo a Reglamento",
+          "description": "Trabajadores haciendo exactamente lo mínimo requerido por las reglas, ralentizando la producción.",
+          "solution_statement": "Cumplimiento malicioso que rompe sistemas que dependen de la buena voluntad informal."
+        },
+        "hu": {
+          "name": "Munka Szabályhoz",
+          "description": "Munkások pontosan a minimumot teszik a szabályok szerint, lassítva a termelést.",
+          "solution_statement": "Rosszindulatú megfelelés, ami megtöri az informális jóindulaton alapuló rendszereket."
+        }
       }
     },
     {
@@ -736,6 +1031,18 @@
         "chartX": 2.5,
         "chartY": 2,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Jardinería Guerrilla",
+          "description": "Cultivar tierra que organizadores no poseen legalmente, transformando espacios abandonados.",
+          "solution_statement": "Reclamación prefigurativa de los comunes."
+        },
+        "hu": {
+          "name": "Gerilla Kertészet",
+          "description": "Nem legálisan birtokolt föld művelése, elhagyatott terek átalakítása.",
+          "solution_statement": "Prefiguratív közjavak visszahódítása."
+        }
       }
     },
     {
@@ -765,6 +1072,18 @@
         "chartX": 3.5,
         "chartY": 4.2,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Medios Alternativos y Radio Pirata",
+          "description": "Crear redes de transmisión independientes para eludir medios estatales o corporativos.",
+          "solution_statement": "Rompe monopolios mediáticos para distribuir verdad y logística organizativa."
+        },
+        "hu": {
+          "name": "Alternatív Média és Kalóz Rádió",
+          "description": "Független adóhálózatok létrehozása állami vagy vállalati média megkerülésére.",
+          "solution_statement": "Megtöri a média-monopóliumokat igazság és szervezési logisztika terjesztésére."
+        }
       }
     },
     {
@@ -794,6 +1113,18 @@
         "chartX": 4.5,
         "chartY": 4,
         "chartR": 30
+      },
+      "translations": {
+        "es": {
+          "name": "Boicot Electoral",
+          "description": "Rechazo masivo organizado a participar en elecciones amañadas o ilegítimas.",
+          "solution_statement": "Niega al régimen el mandato de legitimidad democrática."
+        },
+        "hu": {
+          "name": "Választási Bojkott",
+          "description": "Tömeges szervezett megtagadás részt venni manipulált vagy illegitim választásokon.",
+          "solution_statement": "Megtagadja a rendszertől a demokratikus legitimitás mandátumát."
+        }
       }
     },
     {
@@ -823,6 +1154,18 @@
         "chartX": 2,
         "chartY": 3,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Huelga de Hambre",
+          "description": "Ayuno voluntario para ejercer inmensa presión moral sobre las autoridades.",
+          "solution_statement": "Arma la responsabilidad estatal por la vida del huelguista."
+        },
+        "hu": {
+          "name": "Éhségsztrájk",
+          "description": "Önkéntes böjt hatalmas morális nyomás gyakorlására a hatóságokra.",
+          "solution_statement": "Felfegyverezi az állam felelősségét a sztrájkoló életéért."
+        }
       }
     },
     {
@@ -852,6 +1195,18 @@
         "chartX": 1.5,
         "chartY": 3.5,
         "chartR": 35
+      },
+      "translations": {
+        "es": {
+          "name": "Declaraciones Masivas",
+          "description": "Compromisos públicos firmados de no cumplimiento o demanda.",
+          "solution_statement": "Proporciona seguridad en números para admitir 'crímenes' o mantener opiniones controversiales."
+        },
+        "hu": {
+          "name": "Tömeges Nyilatkozatok",
+          "description": "Nyilvános, aláírt fogadalmak nem-megfelelésről vagy követelésről.",
+          "solution_statement": "Biztonságot ad számokban 'bűncselekmények' bevallásához vagy vitatott nézetekhez."
+        }
       }
     },
     {
@@ -881,6 +1236,18 @@
         "chartX": 5,
         "chartY": 4.5,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Parlamento Sombra",
+          "description": "Realizar procesos democráticos paralelos para contrastar con los oficiales corrompidos.",
+          "solution_statement": "Destaca el déficit democrático y construye mandato para liderazgo alternativo."
+        },
+        "hu": {
+          "name": "Árnyék Parlamentek",
+          "description": "Párhuzamos demokratikus folyamatok tartása a korrupt hivatalosakkal szemben.",
+          "solution_statement": "Kiemeli a demokratikus deficitet és mandátumot épít alternatív vezetésre."
+        }
       }
     },
     {
@@ -910,6 +1277,18 @@
         "chartX": 2.5,
         "chartY": 2.5,
         "chartR": 40
+      },
+      "translations": {
+        "es": {
+          "name": "Abandonos",
+          "description": "Salida repentina y coordinada de un lugar de trabajo, escuela o institución.",
+          "solution_statement": "Disrupción breve y de alta visibilidad y demostración de números."
+        },
+        "hu": {
+          "name": "Sétálások",
+          "description": "Hirtelen, koordinált kilépés munkahelyről, iskolából vagy intézményből.",
+          "solution_statement": "Rövid, nagy láthatóságú zavarás és számok demonstrálása."
+        }
       }
     },
     {
@@ -939,6 +1318,18 @@
         "chartX": 1.5,
         "chartY": 2,
         "chartR": 45
+      },
+      "translations": {
+        "es": {
+          "name": "Flash Mobs",
+          "description": "Asamblea repentina en un lugar público para una acción breve y coordinada, seguida de dispersión rápida.",
+          "solution_statement": "Explota el elemento sorpresa para captura mediática viral."
+        },
+        "hu": {
+          "name": "Flash Mobok",
+          "description": "Hirtelen összegyülekezés nyilvános helyen rövid, koordinált akcióra, majd gyors szétszóródás.",
+          "solution_statement": "Kihasználja a meglepetés elemet virális médiafelvételhez."
+        }
       }
     },
     {
@@ -968,6 +1359,18 @@
         "chartX": 4,
         "chartY": 4,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Campañas de Desinversión",
+          "description": "Presionar a instituciones para vender activos ligados a industrias dañinas.",
+          "solution_statement": "Remueve licencia social y aumenta costo de capital para actores dañinos."
+        },
+        "hu": {
+          "name": "Leszerelési Kampányok",
+          "description": "Intézmények nyomása káros iparágakhoz kötött eszközök eladására.",
+          "solution_statement": "Eltávolítja a társadalmi engedélyt és növeli a tőkeköltséget rossz szereplőknek."
+        }
       }
     },
     {
@@ -997,6 +1400,18 @@
         "chartX": 3.5,
         "chartY": 2.5,
         "chartR": 25
+      },
+      "translations": {
+        "es": {
+          "name": "Acampadas Corporativas",
+          "description": "Ocupación física sostenida fuera de sedes corporativas o juntas de accionistas.",
+          "solution_statement": "Trae la realidad física del daño corporativo abstracto a la puerta de los ejecutivos."
+        },
+        "hu": {
+          "name": "Vállalati Táborozások",
+          "description": "Fenntartott fizikai megszállás vállalati székházakon vagy részvényesi gyűléseken kívül.",
+          "solution_statement": "Az absztrakt vállalati kár fizikai valóságát az vezetők küszöbére hozza."
+        }
       }
     },
     {
@@ -1026,6 +1441,18 @@
         "chartX": 2,
         "chartY": 1,
         "chartR": 30
+      },
+      "translations": {
+        "es": {
+          "name": "Fraternización",
+          "description": "Compromiso empático directo con agentes de represión para inducir deserción.",
+          "solution_statement": "Rompe la barrera psicológica entre enforcing y ciudadano."
+        },
+        "hu": {
+          "name": "Fraternizáció",
+          "description": "Közvetlen, empatikus kapcsolatfelvétel az elnyomás ügynökeivel dezertálás kiváltására.",
+          "solution_statement": "Megtöri a pszichológiai gátat kikényszerítő és polgár között."
+        }
       }
     },
     {
@@ -1055,6 +1482,18 @@
         "chartX": 4,
         "chartY": 3.5,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Espacios Santuario",
+          "description": "Declarar un espacio fuera del alcance de aplicación estatal específica, proporcionando refugio.",
+          "solution_statement": "Aprovecha la autoridad moral de un espacio contra la autoridad legal del estado."
+        },
+        "hu": {
+          "name": "Menedék Terek",
+          "description": "Tér deklarálása tiltottá specifikus állami végrehajtás elől, menedék nyújtása.",
+          "solution_statement": "Kihasználja a tér morális tekintélyét az állam jogi tekintélye ellen."
+        }
       }
     },
     {
@@ -1084,6 +1523,18 @@
         "chartX": 3,
         "chartY": 3,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Desobediencia Civil",
+          "description": "La violación abierta y pacífica de una ley para protestar su injusticia.",
+          "solution_statement": "Fuerza al estado a arrestar ciudadanos normales, exponiendo la crueldad de la ley."
+        },
+        "hu": {
+          "name": "Polgári Engedetlenség",
+          "description": "Nyílt, békés törvénysértés annak igazságtalansága elleni tiltakozásként.",
+          "solution_statement": "Kényszeríti az államot normál polgárok letartóztatására, feltárva a törvény kegyetlenségét."
+        }
       }
     },
     {
@@ -1113,6 +1564,18 @@
         "chartX": 6,
         "chartY": 5,
         "chartR": 10
+      },
+      "translations": {
+        "es": {
+          "name": "Huelga General",
+          "description": "Huelga cross-sector que involucra una masa crítica de toda la fuerza laboral.",
+          "solution_statement": "Detiene toda la economía."
+        },
+        "hu": {
+          "name": "Általános Sztrájk",
+          "description": "Kereszt-szektora sztrájk a teljes munkaerő kritikus tömegével.",
+          "solution_statement": "Teljesen leállítja a gazdaságot."
+        }
       }
     },
     {
@@ -1142,6 +1605,18 @@
         "chartX": 3,
         "chartY": 3.5,
         "chartR": 25
+      },
+      "translations": {
+        "es": {
+          "name": "Huelga Inversa",
+          "description": "Realizar obras públicas no autorizadas para destacar negligencia gubernamental.",
+          "solution_statement": "Avergüenza al estado haciendo mejor su trabajo."
+        },
+        "hu": {
+          "name": "Fordított Sztrájk",
+          "description": "Jogosulatlan közmunkák végzése a kormányzati hanyagság feltárására.",
+          "solution_statement": "Oszkárogatja az államot azzal, hogy jobban csinálja a munkáját."
+        }
       }
     },
     {
@@ -1171,6 +1646,18 @@
         "chartX": 2.5,
         "chartY": 3,
         "chartR": 35
+      },
+      "translations": {
+        "es": {
+          "name": "Sobrecarga de Sistemas",
+          "description": "Inundar sistemas administrativos con solicitudes legítimas o papeleo para congelar operaciones.",
+          "solution_statement": "Usa las propias reglas de la burocracia contra ella."
+        },
+        "hu": {
+          "name": "Rendszerek Túlterhelése",
+          "description": "Adminisztrációs rendszerek elárasztása jogos kérésekkel vagy papírmunkával a műveletek fagyasztására.",
+          "solution_statement": "A bürokrácia saját szabályait használja ellene."
+        }
       }
     },
     {
@@ -1200,6 +1687,18 @@
         "chartX": 2,
         "chartY": 4.5,
         "chartR": 30
+      },
+      "translations": {
+        "es": {
+          "name": "Teatro Guerrilla",
+          "description": "Actuaciones teatrales sorpresa en espacios públicos para satirizar el poder.",
+          "solution_statement": "Usa humor y absurdo para romper la apatía política."
+        },
+        "hu": {
+          "name": "Gerilla Színház",
+          "description": "Meglepetés színházi előadások nyilvános tereken a hatalom szatirizálására.",
+          "solution_statement": "Humort és abszurditást használ a politikai apátia megtörésére."
+        }
       }
     },
     {
@@ -1229,6 +1728,18 @@
         "chartX": 5,
         "chartY": 5,
         "chartR": 10
+      },
+      "translations": {
+        "es": {
+          "name": "Monedas Alternativas",
+          "description": "Crear monedas locales o digitales y bancos de tiempo para eludir el sistema financiero dominante.",
+          "solution_statement": "Mantiene la riqueza dentro de la comunidad y valora trabajo no monetizado."
+        },
+        "hu": {
+          "name": "Alternatív Valuták",
+          "description": "Helyi vagy digitális valuták és időbankok létrehozása a domináns pénzügyi rendszer megkerülésére.",
+          "solution_statement": "A vagyonat a közösségen belül tartja és értékeli a nem-monetizált munkát."
+        }
       }
     },
     {
@@ -1258,6 +1769,18 @@
         "chartX": 4.5,
         "chartY": 3,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Renuncias Masivas",
+          "description": "Renuncia coordinada de trabajadores calificados o funcionarios para protestar violaciones éticas.",
+          "solution_statement": "Despoja a la institución de su cerebro operativo."
+        },
+        "hu": {
+          "name": "Tömeges Lemondások",
+          "description": "Koordinált felmondás képzett munkások vagy tisztviselők által etikai jogsértések tiltakozására.",
+          "solution_statement": "Megfosztja az intézményt a működési agytrösztől."
+        }
       }
     },
     {
@@ -1287,6 +1810,18 @@
         "chartX": 1.5,
         "chartY": 1.5,
         "chartR": 25
+      },
+      "translations": {
+        "es": {
+          "name": "Ostracismo Social",
+          "description": "Boicot social total de individuos responsables de atrocidades.",
+          "solution_statement": "Impone costos psicológicos masivos a perpetradores."
+        },
+        "hu": {
+          "name": "Társadalmi Kiközösítés",
+          "description": "Teljes társadalmi bojkott atrocitásokért felelős egyének ellen.",
+          "solution_statement": "Hatalmas pszichológiai költségeket ró elkövetőkre."
+        }
       }
     },
     {
@@ -1316,6 +1851,18 @@
         "chartX": 2,
         "chartY": 4,
         "chartR": 35
+      },
+      "translations": {
+        "es": {
+          "name": "Subvertising",
+          "description": "Alterar vallas publicitarias corporativas y anuncios para transmitir mensajes anticapitalistas o activistas.",
+          "solution_statement": "Secuestra espacio visual corporativo para transmitir disidencia."
+        },
+        "hu": {
+          "name": "Subvertising",
+          "description": "Vállalati hirdetőtáblák és hirdetések megváltoztatása antikapitalista vagy aktivista üzenetek közlésére.",
+          "solution_statement": "Eltéríti a vállalati vizuális teret disszemináció sugárzására."
+        }
       }
     },
     {
@@ -1345,6 +1892,18 @@
         "chartX": 6,
         "chartY": 4.5,
         "chartR": 15
+      },
+      "translations": {
+        "es": {
+          "name": "Emigración de Protesta",
+          "description": "Éxodo masivo y altamente visible de un régimen para protestar sus condiciones.",
+          "solution_statement": "Drena cerebros del estado y crea una crisis internacional."
+        },
+        "hu": {
+          "name": "Protest Emigráció",
+          "description": "Tömeges, nagy láthatóságú kivándorlás egy rezsimből a körülmények tiltakozására.",
+          "solution_statement": "Agyelszívja az államot és nemzetközi válságot teremt."
+        }
       }
     },
     {
@@ -1374,6 +1933,18 @@
         "chartX": 4,
         "chartY": 4.8,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Jubileos Rodantes",
+          "description": "Recaudar fondos para comprar deuda en dificultades en el mercado secundario y abolirla legalmente.",
+          "solution_statement": "Usa la mecánica de comercio de deuda para liberación masiva."
+        },
+        "hu": {
+          "name": "Gördülő Jubileumok",
+          "description": "Alapok gyűjtése másodpiaci nehéz adósság vásárlására és jogi eltörlésére.",
+          "solution_statement": "Az adósságkereskedelem mechanikáját használja tömeges felszabadításra."
+        }
       }
     },
     {
@@ -1403,6 +1974,18 @@
         "chartX": 3,
         "chartY": 2.5,
         "chartR": 45
+      },
+      "translations": {
+        "es": {
+          "name": "Cadenas Humanas",
+          "description": "Miles tomándose de los brazos para conectar puntos geográficos o rodear edificios.",
+          "solution_statement": "Demostración visual masiva de unidad y escala."
+        },
+        "hu": {
+          "name": "Emberi Láncok",
+          "description": "Ezreik összekapaszkodása földrajzi pontok összekötésére vagy épületek körülzárására.",
+          "solution_statement": "Masszív vizuális demonstráció az egységről és skáláról."
+        }
       }
     },
     {
@@ -1432,6 +2015,18 @@
         "chartX": 3.5,
         "chartY": 3.5,
         "chartR": 20
+      },
+      "translations": {
+        "es": {
+          "name": "Hackatones Cívicos",
+          "description": "Eventos de programación rápidos y colaborativos para construir herramientas que resuelven problemas cívicos.",
+          "solution_statement": "Aprovecha talento tech para construir infraestructura pública eludiendo tecnología gubernamental lenta."
+        },
+        "hu": {
+          "name": "Polgári Hackathonok",
+          "description": "Gyors, kollaboratív kódoló események polgári problémákat megoldó eszközök építésére.",
+          "solution_statement": "Kihasználja a tech tehetséget közinfrastruktúra építésére a lassú kormányzati tech megkerülésével."
+        }
       }
     },
     {
@@ -1461,6 +2056,18 @@
         "chartX": 2.5,
         "chartY": 3,
         "chartR": 25
+      },
+      "translations": {
+        "es": {
+          "name": "Compra Ética",
+          "description": "Canalización organizada de fondos de consumo solo hacia cooperativas o negocios éticos.",
+          "solution_statement": "Construye el poder económico de instituciones alternativas."
+        },
+        "hu": {
+          "name": "Etikus Vásárlás",
+          "description": "Szervezett fogyasztói források csatornázása csak szövetkezetek vagy etikus vállalkozások felé.",
+          "solution_statement": "Az alternatív intézmények gazdasági hatalmát építi."
+        }
       }
     },
     {
@@ -1482,6 +2089,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Administración de Recursos",
+          "description": "Priorizar estructuralmente la gestión sostenible e intergeneracional de activos sobre la capitalización inmediata y máxima.",
+          "problem_statement": "Supervivencia a largo plazo vs. Extracción a corto plazo"
+        },
+        "hu": {
+          "name": "Erőforrás-sáfárság",
+          "description": "A fenntartható, generációkon átívelő vagyonkezelés strukturális előnyben részesítése az azonnali, maximális tőkésítéssel szemben.",
+          "problem_statement": "Hosszú távú túlélés vs. Rövid távú kitermelés"
+        }
       }
     },
     {
@@ -1503,6 +2122,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Integridad Institucional",
+          "description": "Diseñar supervisión autónoma y estrictas demarcaciones de conflicto de intereses que operen independientemente de la interferencia ejecutiva.",
+          "problem_statement": "Reglas objetivas vs. Subversión faccional"
+        },
+        "hu": {
+          "name": "Intézményi Integritás",
+          "description": "Autonóm felügyelet és szigorú összeférhetetlenségi korlátok kialakítása, amelyek a végrehajtói beavatkozástól függetlenül működnek.",
+          "problem_statement": "Objektív szabályok vs. Frakcionális aláásás"
+        }
       }
     },
     {
@@ -1524,6 +2155,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Transparencia Radical",
+          "description": "Exigir la divulgación universal de procesos, justificaciones y conjuntos de datos para eliminar la información como vector de coerción.",
+          "problem_statement": "Descubrimiento sistémico abierto vs. Ventaja asimétrica"
+        },
+        "hu": {
+          "name": "Radikális átláthatóság",
+          "description": "A folyamatok, indoklások és adatbázisok egyetemes közzétételének előírása, hogy az információ ne lehessen kényszer eszköze.",
+          "problem_statement": "Rendszerszintű nyílt felfedezés vs. Aszimmetrikus előny"
+        }
       }
     },
     {
@@ -1545,6 +2188,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Delegación Proporcional",
+          "description": "Trasladar los derechos de decisión explícitamente a los bordes de la red donde la conciencia contextual es más alta.",
+          "problem_statement": "Acción contextual distribuida vs. Cuello de botella centralizado"
+        },
+        "hu": {
+          "name": "Arányos Delegálás",
+          "description": "A döntési jogok explicit átruházása a hálózat peremére, ahol a kontextuális tudatosság a legmagasabb.",
+          "problem_statement": "Elosztott kontextuális cselekvés vs. Centralizált szűk keresztmetszet"
+        }
       }
     },
     {
@@ -1566,6 +2221,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Adjudicación Sustantiva",
+          "description": "Facultar a los jueces para eludir tecnicismos procesales y garantizar resultados holísticos y equitativos.",
+          "problem_statement": "Justicia equitativa vs. Explotación procesal"
+        },
+        "hu": {
+          "name": "Érdemi Ítélkezés",
+          "description": "A döntéshozók felhatalmazása az eljárási technikalitások megkerülésére a holisztikus, méltányos eredmények biztosítása érdekében.",
+          "problem_statement": "Méltányos igazságszolgáltatás vs. Eljárási kihasználás"
+        }
       }
     },
     {
@@ -1587,6 +2254,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Incentivación Alineada",
+          "description": "Vincular las recompensas formales directamente a la salud verificable a largo plazo de todo el ecosistema, no a objetivos aislados.",
+          "problem_statement": "Salud sistémica holística vs. Métricas gamificadas"
+        },
+        "hu": {
+          "name": "Összehangolt Ösztönzés",
+          "description": "A formális jutalmak közvetlen kapcsolása az egész ökoszisztéma hosszú távú, ellenőrizhető egészségéhez, nem izolált célokhoz.",
+          "problem_statement": "Holisztikus rendszeregészség vs. Gamifikált mutatók"
+        }
       }
     },
     {
@@ -1608,6 +2287,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Canales de Retroalimentación Protegidos",
+          "description": "Establecer vías codificadas e inmunes que permitan que los datos críticos o negativos fluyan hacia arriba sin riesgo de represalias.",
+          "problem_statement": "Mapeo de la realidad vs. Comodidad ejecutiva"
+        },
+        "hu": {
+          "name": "Védett Visszajelzési Csatornák",
+          "description": "Kodifikált, védett útvonalak létrehozása, amelyek lehetővé teszik a kritikus vagy negatív adatok felfelé áramlását megtorlás veszélye nélkül.",
+          "problem_statement": "Valóságtérképezés vs. Vezetői kényelem"
+        }
       }
     },
     {
@@ -1629,6 +2320,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Resiliencia Modular",
+          "description": "Compartimentar unidades operativas para que los fallos localizados puedan contenerse en lugar de desencadenar un colapso en cascada.",
+          "problem_statement": "Adaptabilidad sistémica vs. Hiperacoplamiento frágil"
+        },
+        "hu": {
+          "name": "Moduláris Rugalmasság",
+          "description": "A működési egységek szegmentálása, hogy a lokalizált hibák megfékezhetők legyenek ahelyett, hogy kaszkádszerű összeomlást váltanának ki.",
+          "problem_statement": "Rendszerszintű alkalmazkodóképesség vs. Törékeny hiperkötöttség"
+        }
       }
     },
     {
@@ -1650,6 +2353,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Diseño de Políticas Iterativo",
+          "description": "Diseñar reglas con ciclos de revisión integrados, forzándolas a evolucionar en función de los resultados medidos y a nivel de campo.",
+          "problem_statement": "Realidad empírica vs. Dogma rígido"
+        },
+        "hu": {
+          "name": "Iteratív Szabályzattervezés",
+          "description": "Beépített felülvizsgálati ciklusokkal rendelkező szabályok tervezése, amelyek mért, terepen tapasztalt eredmények alapján fejlődnek.",
+          "problem_statement": "Empirikus valóság vs. Merev dogma"
+        }
       }
     },
     {
@@ -1671,6 +2386,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Simetría Fiduciaria",
+          "description": "Garantizar que las personas con poder formal para tomar decisiones de alto riesgo también asuman una parte proporcional del riesgo negativo.",
+          "problem_statement": "Responsabilidad vs. Imprudencia"
+        },
+        "hu": {
+          "name": "Fiduciáris Szimmetria",
+          "description": "Annak biztosítása, hogy a magas kockázatú döntések formális hatalmával rendelkező személyek a hátrányos kockázat arányos részét is viseljék.",
+          "problem_statement": "Elszámoltathatóság vs. Meggondolatlanság"
+        }
       }
     },
     {
@@ -1692,6 +2419,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Debido Proceso Algorítmico",
+          "description": "Exigir que toda decisión automatizada que afecte al bienestar humano incluya un mecanismo de apelación humana transparente y accesible.",
+          "problem_statement": "Agencia humana vs. Tiranía automatizada"
+        },
+        "hu": {
+          "name": "Algoritmikus Eljárási Igazságosság",
+          "description": "Annak előírása, hogy minden emberi jólétet érintő automatizált döntés átlátható, hozzáférhető emberi fellebbezési mechanizmust tartalmazzon.",
+          "problem_statement": "Emberi cselekvőképesség vs. Automatizált zsarnokság"
+        }
       }
     },
     {
@@ -1713,6 +2452,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Cláusulas de Caducidad Codificadas",
+          "description": "Escribir fechas de caducidad en programas y reglamentos, exigiendo una renovación activa y justificada para prevenir la esclerosis institucional.",
+          "problem_statement": "Agilidad burocrática vs. Hinchazón zombie"
+        },
+        "hu": {
+          "name": "Kodifikált Lejárati Záradékok",
+          "description": "Lejárati dátumok beírása a programokba és rendeletekbe, aktív, indokolt megújítás előírásával az intézményi szklerózis megelőzésére.",
+          "problem_statement": "Bürokratikus agilitás vs. Zombi duzzanat"
+        }
       }
     },
     {
@@ -1734,6 +2485,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Captura Institucional",
+          "description": "Secuestrar el aparato legítimo y formal de una organización para servir a los intereses privados y extractivos de una facción élite.",
+          "problem_statement": "Mandato público vs. Extracción privada"
+        },
+        "hu": {
+          "name": "Intézményi Foglyul Ejtés",
+          "description": "Egy szervezet legitim, formális apparátusának eltérítése egy elitfrakció magán, kisajátító érdekeinek szolgálatára.",
+          "problem_statement": "Közérdekű megbízás vs. Magánkitermelés"
+        }
       }
     },
     {
@@ -1755,6 +2518,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Jerarquía en las Sombras",
+          "description": "Redes informales y encubiertas que cooptan o anulan completamente la cadena de mando formal basada en lealtad personal.",
+          "problem_statement": "Lealtad encubierta vs. Estructura codificada"
+        },
+        "hu": {
+          "name": "Árnyékhierarchia",
+          "description": "Titkos, informális hálózatok, amelyek személyes lojalitás alapján teljesen aláássák vagy felülírják a formális parancsnoki láncot.",
+          "problem_statement": "Rejtett lojalitás vs. Kodifikált struktúra"
+        }
       }
     },
     {
@@ -1776,6 +2551,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Acaparamiento de Información",
+          "description": "Guardar agresivamente los datos operacionales o el acceso para inflar artificialmente la propia indispensabilidad estructural.",
+          "problem_statement": "Dependencia artificial vs. Inteligencia sistémica"
+        },
+        "hu": {
+          "name": "Információfelhalmozás",
+          "description": "A működési adatok vagy hozzáférések agresszív kapuőrzése saját strukturális nélkülözhetetlenség mesterséges növelésére.",
+          "problem_statement": "Mesterséges függőség vs. Rendszerszintű intelligencia"
+        }
       }
     },
     {
@@ -1797,6 +2584,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Centralización Rígida",
+          "description": "Despojar a la periferia de los derechos de decisión y forzar todas las aprobaciones a través de un cuello de botella central sobrecargado.",
+          "problem_statement": "Búsqueda de control vs. Realidad compleja"
+        },
+        "hu": {
+          "name": "Merev Centralizáció",
+          "description": "A döntési jogok elvonása a peremtől és minden jóváhagyás kényszerítése egy túlterhelt központi szűk keresztmetszetbe.",
+          "problem_statement": "Kontrolligény vs. Összetett valóság"
+        }
       }
     },
     {
@@ -1818,6 +2617,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Procedimentalismo Subversivo",
+          "description": "Weaponizar la burocracia y las reglas complejas para ahogar, arruinar o retrasar a las partes interesadas con menos recursos.",
+          "problem_statement": "Agotamiento procesal vs. Daño sustantivo"
+        },
+        "hu": {
+          "name": "Felforgató Proceduralizmus",
+          "description": "A bürokratikus akadályok és összetett szabályok fegyverré alakítása a kevesebb erőforrással rendelkező érdekelt felek elsüllyesztésére vagy késleltetésére.",
+          "problem_statement": "Eljárási kimerítés vs. Érdemi kár"
+        }
       }
     },
     {
@@ -1839,6 +2650,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Métricas Perversas",
+          "description": "Recompensar la optimización de una métrica proxy a expensas directas del resultado real.",
+          "problem_statement": "Optimización de métricas vs. Objetivos sistémicos reales"
+        },
+        "hu": {
+          "name": "Perverzált Mutatók",
+          "description": "Egy helyettesítő mutató optimalizálásának jutalmazása a tényleges eredmény közvetlen kárára.",
+          "problem_statement": "Mutatóoptimalizálás vs. Tényleges rendszercélok"
+        }
       }
     },
     {
@@ -1860,6 +2683,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Sordera Sistémica",
+          "description": "Filtrar estructuralmente los datos negativos para proteger los egos del liderazgo, garantizando el fracaso al desconectar el centro de la realidad.",
+          "problem_statement": "Ceguera deliberada vs. Verdad incómoda"
+        },
+        "hu": {
+          "name": "Rendszerszintű Süketség",
+          "description": "A negatív adatok strukturális kiszűrése a vezetői ego védelmére, ami a valóságtól való elszakadással garantálja a kudarcot.",
+          "problem_statement": "Szándékos vakság vs. Kényelmetlen igazság"
+        }
       }
     },
     {
@@ -1881,6 +2716,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Entrelazamiento Monolítico",
+          "description": "Acoplar tan firmemente los sistemas que un error menor y localizado se convierta rápidamente en un colapso organizacional total.",
+          "problem_statement": "Fragilidad arquitectónica vs. Contención"
+        },
+        "hu": {
+          "name": "Monolitikus Összefonódás",
+          "description": "Rendszerek annyira szoros összekapcsolása, hogy egy kisebb, lokalizált hiba gyorsan teljes szervezeti összeomláshoz vezet.",
+          "problem_statement": "Architekturális törékenység vs. Megfékezés"
+        }
       }
     },
     {
@@ -1902,6 +2749,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Calcificación de Políticas",
+          "description": "La aplicación estricta e inflexible de reglas heredadas que ya no se corresponden con la realidad externa, paralizando la acción.",
+          "problem_statement": "Cumplimiento estancado vs. Entornos cambiantes"
+        },
+        "hu": {
+          "name": "Szabályzati Elmeszesedés",
+          "description": "Az elavult, a külső valósághoz már nem illeszkedő szabályok szigorú, rugalmatlan érvényesítése, amely megbénítja a cselekvést.",
+          "problem_statement": "Stagnáló megfelelés vs. Változó környezetek"
+        }
       }
     },
     {
@@ -1923,6 +2782,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Traslado de Riesgos",
+          "description": "Utilizar el poder estructural para extraer toda la ventaja financiera o reputacional mientras se fuerza sistemáticamente el resultado del fracaso sobre subordinados o el público.",
+          "problem_statement": "Ganancias privatizadas vs. Pérdidas socializadas"
+        },
+        "hu": {
+          "name": "Kockázat-áthárítás",
+          "description": "Strukturális hatalom felhasználása az összes pénzügyi vagy reputációs előny kinyerésére, miközben a kudarc következményeit szisztematikusan beosztottakra vagy a közvéleményre hárítják.",
+          "problem_statement": "Privatizált nyereség vs. Szocializált veszteség"
+        }
       }
     },
     {
@@ -1944,6 +2815,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Ofuscación Algorítmica",
+          "description": "Ocultar lógica discriminatoria, defectuosa o interesada dentro de sistemas técnicos ilegibles para evitar la responsabilidad.",
+          "problem_statement": "Sesgo de caja negra vs. Explicabilidad"
+        },
+        "hu": {
+          "name": "Algoritmikus Elhomályosítás",
+          "description": "Megkülönböztető, hibás vagy önérdekű logika elrejtése olvashatatlan technikai rendszerekben az elszámoltathatóság elkerülésére.",
+          "problem_statement": "Fekete doboz elfogultság vs. Magyarázhatóság"
+        }
       }
     },
     {
@@ -1965,6 +2848,18 @@
         "domain": "formal",
         "part": 1,
         "section": "1.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Inmortalidad Burocrática",
+          "description": "Departamentos o programas que han cumplido su mandato original pero inventan crisis artificiales para justificar su financiación continua.",
+          "problem_statement": "Autopreservación vs. Obsolescencia"
+        },
+        "hu": {
+          "name": "Bürokratikus Halhatatlanság",
+          "description": "Osztályok vagy programok, amelyek megoldották eredeti megbízatásukat, de mesterséges válságokat találnak ki folyamatos finanszírozásuk indoklására.",
+          "problem_statement": "Önfenntartás vs. Elavultság"
+        }
       }
     },
     {
@@ -1986,6 +2881,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Portador de Cultura",
+          "description": "Individuos de alta confianza que utilizan profundo capital social para hacer cumplir, traducir y modelar informalmente el ethos central de la organización.",
+          "problem_statement": "Continuidad organizacional vs. Desarraigo"
+        },
+        "hu": {
+          "name": "Kultúrahordozó",
+          "description": "Magas bizalmú egyének mély társadalmi tőkéjük felhasználásával informálisan érvényesítik, értelmezik és modellezik a szervezet alapetoszát.",
+          "problem_statement": "Szervezeti folytonosság vs. Gyökértelenség"
+        }
       }
     },
     {
@@ -2007,6 +2914,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Corretaje de Conocimiento",
+          "description": "Cruzar fronteras estructurales para traducir y transmitir perspectivas entre departamentos aislados, democratizando la inteligencia.",
+          "problem_statement": "Polinización cruzada vs. Especialización profunda"
+        },
+        "hu": {
+          "name": "Tudásközvetítés",
+          "description": "Strukturális határok átlépése az elkülönült részlegek közötti felismerések lefordítása és továbbítása révén, az intelligencia demokratizálásával.",
+          "problem_statement": "Keresztbeporzás vs. Mély specializáció"
+        }
       }
     },
     {
@@ -2028,6 +2947,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Red de Susurros Protectora",
+          "description": "Protocolos de comunicación subterráneos usados para advertir y proteger física/profesionalmente a miembros marginados de actores tóxicos.",
+          "problem_statement": "Defensa vulnerable vs. Daño predatorio"
+        },
+        "hu": {
+          "name": "Védő Suttogóhálózat",
+          "description": "Földalatti kommunikációs protokollok a peremre szorult tagok figyelmeztetésére és fizikai/szakmai védelme érdekében a mérgező szereplőktől.",
+          "problem_statement": "Sebezhető védelem vs. Ragadozó kár"
+        }
       }
     },
     {
@@ -2049,6 +2980,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Alineación Narrativa",
+          "description": "Conectar facciones dispares elaborando una estructura de significado coherente y abarcadora que integre perspectivas únicas de subgrupos.",
+          "problem_statement": "Significado co-creado vs. Realidades fragmentadas"
+        },
+        "hu": {
+          "name": "Narratív Összehangolás",
+          "description": "Különböző frakciók áthidalása egy koherens, átfogó értelmezési struktúra kidolgozásával, amely integrálja az egyedi alcsoporti perspektívákat.",
+          "problem_statement": "Közösen teremtett értelem vs. Töredezett valóságok"
+        }
       }
     },
     {
@@ -2070,6 +3013,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Equidad Relacional",
+          "description": "Suavizar intencionalmente los diferenciales de poder para distribuir voz y seguridad psicológica equitativamente en toda la red.",
+          "problem_statement": "Confianza horizontal vs. Miedo jerárquico"
+        },
+        "hu": {
+          "name": "Kapcsolati Méltányosság",
+          "description": "A hatalmi különbségek szándékos enyhítése a hang és a pszichológiai biztonság méltányos elosztása érdekében a hálózatban.",
+          "problem_statement": "Horizontális bizalom vs. Hierarchikus félelem"
+        }
       }
     },
     {
@@ -2091,6 +3046,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Fricción Generativa",
+          "description": "Normalizar el debate intenso y despersonalizado como acto de cuidado para someter a estrés agresivo las ideas sin dañar las relaciones.",
+          "problem_statement": "Rigor intelectual vs. Apaciguamiento social"
+        },
+        "hu": {
+          "name": "Generatív Súrlódás",
+          "description": "Az intenzív, személytelenített vita normalizálása törődési aktusként, hogy agresszíven teszteljük az ötleteket anélkül, hogy a kapcsolatokat károsítanánk.",
+          "problem_statement": "Intellektuális szigor vs. Társadalmi megbékélés"
+        }
       }
     },
     {
@@ -2112,6 +3079,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Pericia Fluida",
+          "description": "Permitir que el liderazgo informal se desplace temporalmente a quien posea el conocimiento contextual más relevante para un problema específico.",
+          "problem_statement": "Utilidad contextual vs. Ego posicional"
+        },
+        "hu": {
+          "name": "Folyékony Szakértelem",
+          "description": "Az informális vezetés ideiglenes átruházásának lehetővé tétele annak, aki a leginkább releváns kontextuális tudással rendelkezik az adott problémához.",
+          "problem_statement": "Kontextuális hasznosság vs. Pozicionális ego"
+        }
       }
     },
     {
@@ -2133,6 +3112,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Integración Andamiada",
+          "description": "Transferir activa y explícitamente el conocimiento tácito y no escrito a los recién llegados para acelerar rápidamente su agencia operacional.",
+          "problem_statement": "Crecimiento colectivo vs. Incorporación de nadar o hundirse"
+        },
+        "hu": {
+          "name": "Állványzatolt Integráció",
+          "description": "A tacit, íratlan tudás aktív és explicit átadása az újonnan érkezőknek, hogy gyorsan felgyorsítsák működési cselekvőképességüket.",
+          "problem_statement": "Kollektív növekedés vs. Úszás vagy fulladás beilleszkedés"
+        }
       }
     },
     {
@@ -2154,6 +3145,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Salida Compasiva",
+          "description": "Tratar a los miembros que se van con alto respeto y apoyo material, convirtiéndolos en una red de exalumnos de alta confianza.",
+          "problem_statement": "Expansión de la red vs. Traición tribal"
+        },
+        "hu": {
+          "name": "Együttérző Kiléptetés",
+          "description": "A távozó tagok magas tisztelettel és anyagi támogatással való kezelése, és átalakításuk magas bizalmú alumni-hálózattá.",
+          "problem_statement": "Hálózatbővítés vs. Törzsi árulás"
+        }
       }
     },
     {
@@ -2175,6 +3178,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Humildad Epistémica",
+          "description": "Líderes de alto estatus que frecuente y públicamente reconocen lo que no saben, reduciendo permanentemente el costo de decir la verdad para el colectivo.",
+          "problem_statement": "Búsqueda de la verdad vs. Omnisciencia performativa"
+        },
+        "hu": {
+          "name": "Episztemikus Alázat",
+          "description": "Magas státuszú vezetők gyakran és nyilvánosan elismerik, amit nem tudnak, tartósan csökkentve az igazságmondás költségét a kollektíva számára.",
+          "problem_statement": "Igazságkeresés vs. Performatív mindentudás"
+        }
       }
     },
     {
@@ -2196,6 +3211,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Colectivos de Creación de Sentido",
+          "description": "Grupos informales y multifuncionales que se autoensamblan durante las crisis para sintetizar datos altamente ambiguos antes de que puedan reaccionar las estructuras formales.",
+          "problem_statement": "Síntesis colectiva vs. Sobrecarga cognitiva"
+        },
+        "hu": {
+          "name": "Értelmezői Kollektívák",
+          "description": "Informális, funkciók közötti csoportok, amelyek válságok idején önállóan szerveződnek, hogy nagy bizonytalanságú adatokat szintetizáljanak, mielőtt a formális struktúrák reagálni tudnának.",
+          "problem_statement": "Kollektív szintézis vs. Kognitív túlterhelés"
+        }
       }
     },
     {
@@ -2217,6 +3244,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Reparación Restaurativa",
+          "description": "Mecanismos culturales no escritos donde los actores abordan y reparan inmediatamente las rupturas interpersonales, previniendo la fricción estructural.",
+          "problem_statement": "Sanación interpersonal vs. Acumulación de rencores"
+        },
+        "hu": {
+          "name": "Helyreállító Javítás",
+          "description": "Íratlan kulturális mechanizmusok, ahol a szereplők azonnal kezelik és helyreállítják a személyközi töréseket, megelőzve a strukturális súrlódást.",
+          "problem_statement": "Személyközi gyógyulás vs. Haragfelhalmozás"
+        }
       }
     },
     {
@@ -2238,6 +3277,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.1"
+      },
+      "translations": {
+        "es": {
+          "name": "Acreditación del Margen",
+          "description": "Actores de alto estatus que aprovechan deliberadamente su visibilidad para atribuir éxitos críticos a los trabajadores invisibles o de bajo estatus que realmente ejecutaron el trabajo.",
+          "problem_statement": "Atribución precisa vs. Acaparamiento de créditos hacia arriba"
+        },
+        "hu": {
+          "name": "Margó-jóváírás",
+          "description": "Magas státuszú szereplők szándékosan kihasználják láthatóságukat, hogy a kritikus sikereket a tényleges végrehajtó láthatatlan vagy alacsony státuszú dolgozóknak tulajdonítsák.",
+          "problem_statement": "Pontos attribúció vs. Felfelé irányuló érdemelszívás"
+        }
       }
     },
     {
@@ -2259,6 +3310,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Vigilancia Cultural",
+          "description": "Weaponizar el concepto de 'ajuste cultural' para bloquear explícitamente el avance de la novedad, las perspectivas diversas o los reformadores operacionales.",
+          "problem_statement": "Estancamiento xenofóbico vs. Diversidad adaptativa"
+        },
+        "hu": {
+          "name": "Kulturális Kapuőrzés",
+          "description": "A 'kulturális illeszkedés' fogalmának fegyverré alakítása az újszerűség, a különböző nézőpontok vagy az operatív reformerek előmenetelének blokkolásához.",
+          "problem_statement": "Idegengyűlölő stagnálás vs. Adaptív sokszínűség"
+        }
       }
     },
     {
@@ -2280,6 +3343,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Siloficación de Redes",
+          "description": "Fomentar un intenso tribalismo 'nosotros vs. ellos' para cortar los lazos de comunicación, permitiendo a un líder consolidar el poder local.",
+          "problem_statement": "Fricción artificial vs. Integración sistémica"
+        },
+        "hu": {
+          "name": "Hálózati Silózás",
+          "description": "Intenzív 'mi vs. ők' törzsiség ápolása a kommunikációs kapcsolatok megszakítására, hogy egy vezető helyi hatalmat konszolidáljon.",
+          "problem_statement": "Mesterséges súrlódás vs. Rendszerszintű integráció"
+        }
       }
     },
     {
@@ -2301,6 +3376,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Red de Susurros Excluyente",
+          "description": "Usar canales informales para difundir chismes maliciosos, guardar datos y aislar sistemáticamente a las personas que amenazan a la camarilla gobernante.",
+          "problem_statement": "Tiranía encubierta vs. Discurso abierto"
+        },
+        "hu": {
+          "name": "Kizáró Suttogóhálózat",
+          "description": "Informális csatornák használata rosszindulatú pletykák terjesztésére, adatok kapuőrzésére és az uralkodó klikket fenyegető egyének szisztematikus elszigetelésére.",
+          "problem_statement": "Titkos zsarnokság vs. Nyílt diskurzus"
+        }
       }
     },
     {
@@ -2322,6 +3409,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Control Narrativo",
+          "description": "Moldear agresivamente los términos del debate y utilizar propaganda tan intensamente que la oposición se vuelve conceptualmente imposible.",
+          "problem_statement": "Realidad monopolizada vs. Escrutinio legítimo"
+        },
+        "hu": {
+          "name": "Narratív Kontroll",
+          "description": "A vita feltételeinek agresszív formálása és propaganda annyira intenzív alkalmazása, hogy az ellenzék fogalmilag lehetetlenné válik.",
+          "problem_statement": "Monopolizált valóság vs. Legitim vizsgálat"
+        }
       }
     },
     {
@@ -2343,6 +3442,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Ocupación del Terreno Moral Elevado",
+          "description": "Reclamar una superioridad ética absoluta e inexpugnable para invalidar preventivamente la humanidad o las perspectivas de un grupo externo.",
+          "problem_statement": "Superioridad soberana vs. Debate lógico"
+        },
+        "hu": {
+          "name": "Erkölcsi Magasföld-foglalás",
+          "description": "Abszolút, megkérdőjelezhetetlen etikai felsőbbrendűség követelése a külső csoport emberségének vagy nézőpontjainak előzetes érvénytelenítésére.",
+          "problem_statement": "Szuverén felsőbbrendűség vs. Logikai vita"
+        }
       }
     },
     {
@@ -2364,6 +3475,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Consenso Artificial",
+          "description": "Imponer el acuerdo cortés a través del sutil miedo a la marginalización, resultando en decisiones terribles porque nadie está dispuesto a disentir.",
+          "problem_statement": "Pensamiento grupal catastrófico vs. Fricción auténtica"
+        },
+        "hu": {
+          "name": "Mesterséges Konszenzus",
+          "description": "Udvarias egyetértés kikényszerítése a marginalizálódástól való finom félelmen keresztül, ami szörnyű döntéseket eredményez, mert senki nem mer ellentmondani.",
+          "problem_statement": "Katasztrofális csoportgondolkodás vs. Hiteles súrlódás"
+        }
       }
     },
     {
@@ -2385,6 +3508,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Rigidez de Estatus",
+          "description": "Anclar permanentemente la influencia al éxito pasado o la antigüedad de una persona, permitiéndoles dictar resultados mucho después de que sus habilidades se hayan atrofiado.",
+          "problem_statement": "Ego arraigado vs. Competencia cambiante"
+        },
+        "hu": {
+          "name": "Státuszmerevség",
+          "description": "A befolyás állandó kötése egy személy múltbeli sikereihez vagy végzettségéhez, lehetővé téve számukra az eredmények diktálását jóval azután, hogy készségeik sorvadtak.",
+          "problem_statement": "Beágyazott ego vs. Változó kompetencia"
+        }
       }
     },
     {
@@ -2406,6 +3541,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Novatada por Oscuridad",
+          "description": "Retener deliberadamente las reglas no escritas y el conocimiento tácito de los recién llegados para configurarlos para el fracaso y hacer cumplir su estatus subordinado.",
+          "problem_statement": "Novatada grupal vs. Eficiencia sistémica"
+        },
+        "hu": {
+          "name": "Homályos Beavatási Kínzás",
+          "description": "Az íratlan szabályok és tacit tudás szándékos visszatartása az újonnan érkezőktől, hogy kudarcra ítéljük és alárendelt státuszukat érvényesítsük.",
+          "problem_statement": "Csoportbeavatás vs. Rendszerszintű hatékonyság"
+        }
       }
     },
     {
@@ -2427,6 +3574,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Salida Estigmatizada",
+          "description": "Marcar culturalmente como traidor a cualquiera que renuncie o transfiera, generando paranoia intensa y silenciando la retroalimentación interna honesta.",
+          "problem_statement": "Miedo a la partida vs. Fluidez del talento"
+        },
+        "hu": {
+          "name": "Megbélyegzett Kilépés",
+          "description": "Mindenki kulturális megbélyegzése, aki lemond vagy áthelyeztetést kér árulóként, intenzív paranoiát tenyésztve és az őszinte belső visszajelzést elnémítva.",
+          "problem_statement": "Elvándorlástól való félelem vs. Tehetségfluiditás"
+        }
       }
     },
     {
@@ -2448,6 +3607,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Farsa Carismática",
+          "description": "Utilizar intensa magnetismo personal y retórica para enmascarar continuamente la profunda incompetencia operacional y los fracasos estructurales.",
+          "problem_statement": "Culto a la personalidad vs. Competencia estructural"
+        },
+        "hu": {
+          "name": "Karizmatikus Képmutató Show",
+          "description": "Intenzív személyes vonzerő és retorika felhasználása a mély operatív inkompetencia és strukturális kudarcok folyamatos leplezésére.",
+          "problem_statement": "Személyiségkultusz vs. Strukturális kompetencia"
+        }
       }
     },
     {
@@ -2469,6 +3640,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Urgencia Manufacturada",
+          "description": "Crear un estado permanente de emergencia para eludir la supervisión, exigir cumplimiento incondicional y agotar a los críticos potenciales.",
+          "problem_statement": "Crisis perpetua vs. Estrategia deliberada"
+        },
+        "hu": {
+          "name": "Gyártott Sürgősség",
+          "description": "Állandó vészhelyzet létrehozása a felügyelet megkerülésére, feltétlen megfelelés követelésére és a potenciális kritikusok kimerítésére.",
+          "problem_statement": "Örök válság vs. Szándékos stratégia"
+        }
       }
     },
     {
@@ -2490,6 +3673,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Gaslighting Operacional",
+          "description": "Negar sistemáticamente la realidad operacional verificable de un subordinado o mover las porterías para mantenerlos constantemente desequilibrados y complacientes.",
+          "problem_statement": "Desestabilización psicológica vs. Realidad compartida"
+        },
+        "hu": {
+          "name": "Operatív Gázvilágítás",
+          "description": "Egy beosztott ellenőrizhető operatív valóságának szisztematikus tagadása vagy a célpontok mozgatása, hogy folyamatosan egyensúlyvesztésben és megfelelésre készen tartsák.",
+          "problem_statement": "Pszichológiai destabilizáció vs. Közös valóság"
+        }
       }
     },
     {
@@ -2511,6 +3706,18 @@
         "domain": "informal",
         "part": 2,
         "section": "2.2"
+      },
+      "translations": {
+        "es": {
+          "name": "Plagio de Ideas",
+          "description": "Actores de alto estatus que absorben rutinariamente las perspectivas y el trabajo de nodos de menor estatus, presentándolos como propios sin penalización.",
+          "problem_statement": "Robo ascendente vs. Atribución precisa"
+        },
+        "hu": {
+          "name": "Ötletplágium",
+          "description": "Magas státuszú szereplők rutinszerűen magukba szívják az alacsonyabb státuszú csomópontok felismeréseit és munkáját, büntetlenül a sajátjukként tálalva azokat.",
+          "problem_statement": "Felfelé irányuló lopás vs. Pontos attribúció"
+        }
       }
     },
     {

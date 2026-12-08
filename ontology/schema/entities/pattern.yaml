@@ -1,0 +1,252 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/pattern
+name: changemappers-entities-pattern
+title: Pattern entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Pattern:
+    is_a: Entity
+    description: A repeated, transferable solution approach that can be applied across different contexts to address
+      similar challenges.
+    class_uri: cm:Pattern
+    annotations:
+      category: knowledge
+    slots:
+      - id
+      - slug
+      - name
+      - description
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the pattern
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440005
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+        examples:
+          - value: community-asset-mapping
+        required: true
+      name:
+        description: Name of the pattern
+        pattern: ^[\s\S]{1,200}$
+        examples:
+          - value: Community Asset Mapping
+        required: true
+      description:
+        description: Detailed description of the pattern
+        pattern: ^[\s\S]{0,5000}$
+        examples:
+          - value: A participatory process for identifying and mapping existing community strengths, resources,
+              and capacities.
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      category:
+        description: Category of the pattern
+        range: PatternCategoryEnum
+        examples:
+          - value: engagement
+        required: true
+      problem_statement:
+        description: The problem this pattern addresses
+        range: string
+        pattern: ^[\s\S]{0,2000}$
+        examples:
+          - value: Communities often lack awareness of their own strengths and resources, leading to dependency
+              on external support.
+      solution:
+        description: How the pattern solves the problem
+        range: string
+        pattern: ^[\s\S]{0,5000}$
+      context:
+        description: Contexts where this pattern is applicable
+        range: string
+        pattern: ^[\s\S]{0,2000}$
+      evidence:
+        description: Evidence of effectiveness
+        multivalued: true
+        inlined_as_list: true
+        range: PatternEvidence
+        inlined: true
+      prerequisites:
+        description: Prerequisites for applying this pattern
+        multivalued: true
+        range: string
+      steps:
+        description: Implementation steps
+        multivalued: true
+        inlined_as_list: true
+        range: PatternStep
+        inlined: true
+      related_patterns:
+        description: Related patterns
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_methods:
+        description: Related methodologies
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      related_tools:
+        description: Tools that support this pattern
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      projects_using:
+        description: Projects using this pattern
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      domains:
+        description: Domains where applicable
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      difficulty:
+        description: Difficulty level to implement
+        range: PatternDifficultyEnum
+        examples:
+          - value: intermediate
+      time_required:
+        description: Typical time required
+        range: string
+        examples:
+          - value: 2-4 weeks
+      type:
+        description: Classification of the pattern
+        range: PatternTypeEnum
+        required: true
+      solution_statement:
+        description: The solution approach this pattern provides
+        range: string
+      outcomes:
+        description: Expected outcomes from applying this pattern
+        multivalued: true
+        range: string
+      risks:
+        description: Potential risks or limitations
+        multivalued: true
+        range: string
+      example_ids:
+        description: Example implementations
+        multivalued: true
+        range: string
+      domain_ids:
+        description: RDG domains (D1-D5) this record belongs to
+        range: RdgDomainEnum
+        multivalued: true
+  PatternEvidence:
+    attributes:
+      type:
+        description: Type
+        range: PatternEvidenceTypeEnum
+      description:
+        description: Description
+        range: string
+        slot_uri: sdo:description
+      source:
+        description: Source
+        range: string
+        slot_uri: dct:source
+      url:
+        description: Url
+        range: uri
+        slot_uri: sdo:url
+  PatternStep:
+    attributes:
+      order:
+        description: Order
+        range: integer
+        minimum_value: 1
+        required: true
+      description:
+        description: Description
+        range: string
+        required: true
+        slot_uri: sdo:description
+      duration:
+        description: Duration
+        range: string
+      resources_needed:
+        description: Resources needed
+        multivalued: true
+        range: string
+enums:
+  PatternCategoryEnum:
+    permissible_values:
+      engagement: {}
+      governance: {}
+      communication: {}
+      resource_mobilization: {}
+      capacity_building: {}
+      advocacy: {}
+      monitoring: {}
+      collaboration: {}
+      decision_making: {}
+      implementation: {}
+      administrative_and_political_disobedience: {}
+      alternative_economies_and_mutual_aid: {}
+      art_public_space_and_urban_hacking: {}
+      constructive_programs_and_alternative_systems: {}
+      dialogue_education_and_community_weaving: {}
+      dual_power_and_systemic_transformation: {}
+      ecology_and_local_infrastructure: {}
+      everyday_defiance_and_protective_action: {}
+      grassroots_change: {}
+      nonviolent_intervention_and_disruption: {}
+      power_dynamics: {}
+      protest_persuasion_and_symbolic_action: {}
+      social_and_economic_noncooperation: {}
+  PatternEvidenceTypeEnum:
+    permissible_values:
+      case_study: {}
+      research: {}
+      testimonial: {}
+      data: {}
+  PatternDifficultyEnum:
+    permissible_values:
+      beginner: {}
+      intermediate: {}
+      advanced: {}
+      expert: {}
+  PatternTypeEnum:
+    permissible_values:
+      organizational: {}
+      process: {}
+      structural: {}
+      relational: {}
+      economic: {}
+      governance: {}
+      tactic: {}

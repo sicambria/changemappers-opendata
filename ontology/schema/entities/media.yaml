@@ -1,0 +1,291 @@
+# Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
+id: https://w3id.org/changemappers/schema/entities/media
+name: changemappers-entities-media
+title: Media entity
+imports:
+  - linkml:types
+  - ../core
+default_prefix: cm
+default_range: string
+classes:
+  Media:
+    is_a: Entity
+    description: A content asset including images, videos, audio, documents, and other media that documents or communicates
+      change work.
+    class_uri: cm:Media
+    exact_mappings:
+      - sdo:MediaObject
+    annotations:
+      category: content
+    slots:
+      - id
+      - slug
+      - title
+      - description
+      - url
+      - tags
+      - metadata
+      - created_at
+      - updated_at
+      - name
+      - source
+      - source_record_id
+      - extensions
+    slot_usage:
+      id:
+        description: Unique identifier for the media
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+        examples:
+          - value: 550e8400-e29b-41d4-a716-446655440033
+        required: true
+      slug:
+        description: URL-friendly identifier
+        pattern: ^[a-z0-9]+(?:-[a-z0-9]+)*$
+      title:
+        description: Title of the media
+        pattern: ^[\s\S]{0,300}$
+        examples:
+          - value: Community Garden Opening Day
+      description:
+        description: Description of the media
+        pattern: ^[\s\S]{0,2000}$
+      url:
+        description: URL to access the media
+        examples:
+          - value: https://storage.changemappers.org/media/community-garden.jpg
+        required: true
+      tags:
+        description: Freeform tags
+        multivalued: true
+        pattern: ^[\s\S]{0,50}$
+      metadata:
+        description: Additional metadata (EXIF, etc.)
+      created_at:
+        description: Creation timestamp
+        required: true
+      updated_at:
+        description: Last update timestamp
+        required: true
+      name:
+        description: Name or title of the media
+        required: true
+      source:
+        description: Data source
+      source_record_id:
+        description: Identifier of the record inside its source dataset
+      extensions:
+        description: Source fields not yet modelled by the ontology, kept verbatim
+    attributes:
+      type:
+        description: Type of media
+        range: MediaTypeEnum
+        examples:
+          - value: image
+        required: true
+      thumbnail_url:
+        description: Thumbnail URL
+        range: uri
+      download_url:
+        description: Download URL
+        range: uri
+      embed_url:
+        description: Embed URL for videos
+        range: uri
+      format:
+        description: File format
+        range: string
+        examples:
+          - value: jpg
+      mime_type:
+        description: MIME type
+        range: string
+        pattern: ^[a-z]+/[a-z0-9.+-]+$
+        examples:
+          - value: image/jpeg
+      size:
+        description: File size
+        range: MediaSize
+        inlined: true
+      dimensions:
+        description: Dimensions for images/videos
+        range: MediaDimensions
+        inlined: true
+      duration:
+        description: Duration in seconds for audio/video
+        range: integer
+        minimum_value: 0
+      resolution:
+        description: Resolution for video
+        range: string
+        examples:
+          - value: 1080p
+      fps:
+        description: Frames per second for video
+        range: float
+        minimum_value: 0
+      bitrate:
+        description: Bitrate in kbps
+        range: integer
+        minimum_value: 0
+      captions:
+        description: Captions/subtitles
+        multivalued: true
+        inlined_as_list: true
+        range: MediaCaption
+        inlined: true
+      transcript:
+        description: Transcript for audio/video
+        range: string
+      alt_text:
+        description: Alt text for accessibility
+        range: string
+        pattern: ^[\s\S]{0,500}$
+      credit:
+        description: Credit/attribution
+        range: string
+      creator:
+        description: Creator (actor)
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      license:
+        description: License
+        range: string
+        examples:
+          - value: CC-BY-4.0
+      copyright_holder:
+        description: Copyright holder
+        range: string
+      date_created:
+        description: Date the media was created
+        range: date
+      date_captured:
+        description: Date/time the media was captured
+        range: datetime
+      location:
+        description: Location where media was captured
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      coordinates:
+        description: GPS coordinates
+        range: MediaCoordinates
+        inlined: true
+      people_shown:
+        description: People shown in the media
+        multivalued: true
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      event:
+        description: Event documented
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      project:
+        description: Project associated
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      initiative:
+        description: Initiative associated
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      story:
+        description: Story associated
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      narrative:
+        description: Narrative associated
+        range: string
+        pattern: ^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$
+      visibility:
+        description: Visibility level
+        range: MediaVisibilityEnum
+        examples:
+          - value: public
+      featured:
+        description: Whether this is a featured media
+        range: boolean
+      creator_id:
+        description: Creator or photographer
+        range: string
+      event_id:
+        description: Event documented
+        range: string
+      project_id:
+        description: Related project
+        range: string
+      initiative_id:
+        description: Related initiative
+        range: string
+      story_ids:
+        description: Stories using this media
+        multivalued: true
+        range: string
+      location_id:
+        description: Location depicted
+        range: string
+      people_featured:
+        description: People featured in media
+        multivalued: true
+        range: string
+      rights:
+        description: Usage rights and credits
+        range: string
+      caption:
+        description: Caption or alt text
+        range: string
+  MediaSize:
+    attributes:
+      bytes:
+        description: Bytes
+        range: integer
+        minimum_value: 0
+      human_readable:
+        description: Human readable
+        range: string
+  MediaDimensions:
+    attributes:
+      width:
+        description: Width
+        range: integer
+        minimum_value: 1
+      height:
+        description: Height
+        range: integer
+        minimum_value: 1
+  MediaCaption:
+    attributes:
+      language:
+        description: Language
+        range: string
+        pattern: ^[a-z]{2}$
+      url:
+        description: Url
+        range: uri
+        slot_uri: sdo:url
+  MediaCoordinates:
+    attributes:
+      latitude:
+        description: Latitude
+        range: float
+        minimum_value: -90
+        maximum_value: 90
+      longitude:
+        description: Longitude
+        range: float
+        minimum_value: -180
+        maximum_value: 180
+enums:
+  MediaTypeEnum:
+    permissible_values:
+      image: {}
+      video: {}
+      audio: {}
+      document: {}
+      presentation: {}
+      infographic: {}
+      map: {}
+      interactive: {}
+  MediaVisibilityEnum:
+    permissible_values:
+      public: {}
+      private: {}
+      restricted: {}
+      unlisted: {}

@@ -1,11 +1,18 @@
 {
+  "@context": [
+    "https://w3id.org/changemappers/ontology/context.jsonld",
+    {
+      "records": "@graph",
+      "dataset_info": null
+    }
+  ],
   "dataset_info": {
     "entity_type": "skill",
-    "schema": "https://changemappers.org/schemas/entities/skill.schema.json",
+    "schema": "https://w3id.org/changemappers/schemas/entities/skill.schema.json",
     "sources": [
       "changemappers:docs/data/en/regenerative-skills.json"
     ],
-    "upstream_commit": "1f89afdca80ccdf5c87ec581751e761db4a3f779",
+    "upstream_commit": "f50bd0af6334c56eaa7dd86e71a055e800c0f932",
     "record_count": 300,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"
@@ -27,6 +34,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede regular las respuestas del sistema nervioso personal durante episodios de alta ansiedad climática o duelo ecológico.",
+          "sub_category": "Resiliencia Psicológica"
+        },
+        "hu": {
+          "name": "Képes szabályozni a saját idegrendszeri válaszait intenzív klímaszorongás vagy ökológiai gyász esetén.",
+          "sub_category": "Pszichológiai Rugalmasság"
+        }
       }
     },
     {
@@ -45,6 +62,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede sintetizar aspectos de la sombra personal detonados por el colapso sistémico en empatía accionable por los demás.",
+          "sub_category": "Trabajo de Sombra"
+        },
+        "hu": {
+          "name": "Képes a rendszerszintű összeomlás által kiváltott egyéni árnyék-aspektusokat cselekvő empátiává alakítani mások felé.",
+          "sub_category": "Árnyékmunka"
+        }
       }
     },
     {
@@ -63,6 +90,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede desvincular conscientemente la propia valía personal de las métricas capitalistas de productividad y crecimiento infinito.",
+          "sub_category": "Mentalidad Post-Capitalista"
+        },
+        "hu": {
+          "name": "Tudatosan képes leválasztani az önbecsülését a termelékenység és a végtelen növekedés kapitalista mérőszámairól.",
+          "sub_category": "Poszt-kapitalista Szemlélet"
+        }
       }
     },
     {
@@ -81,6 +118,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar y observar de manera segura los propios mecanismos defensivos cuando se confronta con el privilegio ecológico sistémico.",
+          "sub_category": "Trabajo de Sombra"
+        },
+        "hu": {
+          "name": "Képes azonosítani és biztonságosan megfigyelni saját védekező mechanizmusait, amikor szembesül a szisztematikus ökológiai kiváltságaival.",
+          "sub_category": "Árnyékmunka"
+        }
       }
     },
     {
@@ -99,6 +146,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mantener la presencia somática (enraizamiento) mientras procesa datos climáticos complejos y abrumadores.",
+          "sub_category": "Resiliencia Somática"
+        },
+        "hu": {
+          "name": "Képes fenntartani a szomatikus jelenlétet (leföldeltséget) összetett, megterhelő klímaadatok feldolgozása közben.",
+          "sub_category": "Szomatikus Rugalmasság"
+        }
       }
     },
     {
@@ -117,6 +174,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar y disolver rápidamente complejos de eco-mesianismo personal antes de que impacten la dinámica comunitaria.",
+          "sub_category": "Gestión del Ego"
+        },
+        "hu": {
+          "name": "Képes gyorsan azonosítani és feloldani az egyéni 'öko-megváltó' komplexusokat, mielőtt azok befolyásolnák a közösségi dinamikát.",
+          "sub_category": "Egó-menedzsment"
+        }
       }
     },
     {
@@ -135,6 +202,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mantener límites compasivos al interactuar con individuos que sufren de negación climática aguda.",
+          "sub_category": "Límites Emocionales"
+        },
+        "hu": {
+          "name": "Képes együttérző határokat tartani, amikor akut klíma-tagadásban szenvedő egyénekkel lép kapcsolatba.",
+          "sub_category": "Érzelmi Határok"
+        }
       }
     },
     {
@@ -153,6 +230,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede procesar el daño moral de participar en industrias extractivas mientras hace la transición a medios de vida regenerativos.",
+          "sub_category": "Reparación Moral"
+        },
+        "hu": {
+          "name": "Képes feldolgozni a kizsákmányoló iparágakban való részvétel okozta erkölcsi sérülést a regeneratív megélhetésre való áttérés során.",
+          "sub_category": "Morális Helyreállítás"
+        }
       }
     },
     {
@@ -171,6 +258,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede practicar el perdón radical hacia aquellos atrincherados en los sistemas destructivos H1 (heredados).",
+          "sub_category": "Resiliencia Psicológica"
+        },
+        "hu": {
+          "name": "Képes a radikális megbocsátás gyakorlására azokkal szemben, akik a pusztító H1 (örökölt) rendszerekben ragadtak.",
+          "sub_category": "Pszichológiai Rugalmasság"
+        }
       }
     },
     {
@@ -189,6 +286,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar las formas sutiles en que la lógica imperialista y colonial permea los propios patrones de pensamiento.",
+          "sub_category": "Mentalidad Decolonial"
+        },
+        "hu": {
+          "name": "Képes azonosítani azokat a finom módokat, ahogyan az imperialista és koloniális logika áthatja saját gondolkodási mintáit.",
+          "sub_category": "Dekoloniális Szemlélet"
+        }
       }
     },
     {
@@ -207,6 +314,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede autorregularse a través de la respiración o la meditación antes de entrar en negociaciones políticas de alto nivel.",
+          "sub_category": "Regulación Somática"
+        },
+        "hu": {
+          "name": "Képes az önszabályozásra légzésmunka vagy meditáció segítségével nagy tétű politikai tárgyalások előtt.",
+          "sub_category": "Szomatikus Szabályozás"
+        }
       }
     },
     {
@@ -225,6 +342,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar los propios detonantes centrales relacionados con la escasez y gestionarlos preventivamente en entornos comunitarios.",
+          "sub_category": "Gestión de Detonantes"
+        },
+        "hu": {
+          "name": "Képes azonosítani a hiánnyal kapcsolatos alapvető triggereit, és proaktívan kezelni azokat közösségi környezetben.",
+          "sub_category": "Trigger-menedzsment"
+        }
       }
     },
     {
@@ -243,6 +370,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede observar y documentar el propio síndrome de línea base cambiante respecto a la degradación ecológica local.",
+          "sub_category": "Memoria Ecológica"
+        },
+        "hu": {
+          "name": "Képes megfigyelni és dokumentálni saját szubjektív észlelésének változásait (shifting baseline syndrome) a helyi ökológiai pusztulással kapcsolatban.",
+          "sub_category": "Ökológiai Emlékezet"
+        }
       }
     },
     {
@@ -261,6 +398,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cultivar una mentalidad de 'suficiencia' para resistir activamente el condicionamiento hiperconsumista.",
+          "sub_category": "Post-consumismo"
+        },
+        "hu": {
+          "name": "Képes kialakítani az 'elég' szemléletét, hogy aktívan ellenálljon a hiper-fogyasztói kondicionálásnak.",
+          "sub_category": "Poszt-fogyasztói Szemlélet"
+        }
       }
     },
     {
@@ -279,6 +426,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar y desenredar la propia complicidad en la opresión sistémica sin caer en la parálisis.",
+          "sub_category": "Responsabilidad Sistémica"
+        },
+        "hu": {
+          "name": "Képes azonosítani és kibogozni saját szerepét a rendszerszintű elnyomásban anélkül, hogy bénultságba esne.",
+          "sub_category": "Rendszerszintű Elszámoltathatóság"
+        }
       }
     },
     {
@@ -297,6 +454,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede practicar el 'atestiguamiento': observar la destrucción ecológica nélkül sin saltar inmediatamente al solucionismo, para asimilar plenamente la escala.",
+          "sub_category": "Resiliencia Psicológica"
+        },
+        "hu": {
+          "name": "Képes a 'tanúskodás' gyakorlására – az ökológiai pusztítás megfigyelésére anélkül, hogy azonnal a megoldásokhoz ugrana, hogy teljes mértékben felfogja a léptéket.",
+          "sub_category": "Pszichológiai Rugalmasság"
+        }
       }
     },
     {
@@ -315,6 +482,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mapear los hábitos de consumo personal directamente a las zonas de sacrificio globales específicas de las que dependen.",
+          "sub_category": "Conciencia Sistémica"
+        },
+        "hu": {
+          "name": "Képes összekapcsolni egyéni fogyasztási szokásait azokkal a globális 'feláldozható zónákkal' (sacrifice zones), amelyektől azok függenek.",
+          "sub_category": "Rendszerszintű Tudatosság"
+        }
       }
     },
     {
@@ -333,6 +510,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mantener un estado de 'alerta relajada' durante bloqueos de acción directa largos y de alta tensión.",
+          "sub_category": "Somática de la Acción"
+        },
+        "hu": {
+          "name": "Képes fenntartani a 'nyugodt éberség' állapotát hosszú, nagy feszültségű közvetlen akciók és blokádok során.",
+          "sub_category": "Akció-szomatika"
+        }
       }
     },
     {
@@ -351,6 +538,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mantener una práctica diaria de gratitud dirigida específicamente a los trabajadores infraestructurales invisibles (saneamiento, red eléctrica).",
+          "sub_category": "Gratitud Sistémica"
+        },
+        "hu": {
+          "name": "Képes napi szinten gyakorolni a hálát, kifejezetten a láthatatlan infrastrukturális munkások (hulladékgazdálkodás, energiahálózat) felé.",
+          "sub_category": "Rendszerszintű Hála"
+        }
       }
     },
     {
@@ -369,6 +566,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede practicar el 'Minimalismo Digital', curando deliberadamente las dietas de información para preservar el ancho de banda cognitivo.",
+          "sub_category": "Higiene Cognitiva"
+        },
+        "hu": {
+          "name": "Képes a 'Digitális Minimalizmus' gyakorlására, tudatosan válogatva az információs diétát a kognitív sávszélesség megőrzése érdekében.",
+          "sub_category": "Kognitív Higiénia"
+        }
       }
     },
     {
@@ -387,6 +594,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cultivar y sostener la 'mente de principiante' al analizar sistemas heredados que fallan para evitar el sesgo cognitivo.",
+          "sub_category": "Agilidad Cognitiva"
+        },
+        "hu": {
+          "name": "Képes a 'kezdő elme' állapotának fenntartására a haldokló örökölt rendszerek elemzésekor, elkerülve a kognitív elfogultságot.",
+          "sub_category": "Kognitív Agilitás"
+        }
       }
     },
     {
@@ -405,6 +622,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mantener un estado de 'esperanza activa' sin caer en el positivismo tóxico o el fatalismo paralizante.",
+          "sub_category": "Resistencia Emocional"
+        },
+        "hu": {
+          "name": "Képes fenntartani az 'aktív remény' állapotát anélkül, hogy toxikus pozitivitásba vagy bénító világvége-hangulatba esne.",
+          "sub_category": "Érzelmi Állóképesség"
+        }
       }
     },
     {
@@ -423,6 +650,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede rastrear las entradas/salidas de energía personal para prevenir el agotamiento durante cambios de fase intensos en el desarrollo de proyectos.",
+          "sub_category": "Gestión de la Energía"
+        },
+        "hu": {
+          "name": "Képes nyomon követni egyéni energia-bevitelét és -felhasználását a kiégés megelőzése érdekében az intenzív projektfázisok során.",
+          "sub_category": "Energiamenedzsment"
+        }
       }
     },
     {
@@ -441,6 +678,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede transitar de una 'mentalidad de escasez' a una 'mentalidad de abundancia' al evaluar la biocapacidad local.",
+          "sub_category": "Cambio Cognitivo"
+        },
+        "hu": {
+          "name": "Képes átváltani a 'hiány-alapú' szemléletről a 'bőség-alapú' szemléletre a helyi biokapacitás értékelésekor.",
+          "sub_category": "Kognitív Váltás"
+        }
       }
     },
     {
@@ -459,6 +706,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede realizar una 'auditoría de energía' personal para alinear las tareas diarias con los ritmos circadianos y estacionales naturales de uno.",
+          "sub_category": "Estilo de Vida Biomimético"
+        },
+        "hu": {
+          "name": "Képes egyéni 'energia-auditot' végezni, hogy napi feladatait összehangolja saját cirkadián és szezonális ritmusával.",
+          "sub_category": "Biomimetikus Életmód"
+        }
       }
     },
     {
@@ -477,6 +734,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede permanecer en la incomodidad de 'no saber' sin apresurarse prematuramente a soluciones falsas y mecanicistas.",
+          "sub_category": "Tolerancia a la Complejidad"
+        },
+        "hu": {
+          "name": "Képes elviselni a 'nem-tudás' kényelmetlenségét anélkül, hogy túl korán hamis, mechanisztikus megoldásokhoz menekülne.",
+          "sub_category": "Összetettség-tűrés"
+        }
       }
     },
     {
@@ -495,6 +762,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede transmutar la ira por la injusticia ambiental en una acción estratégica, enfocada y sostenida.",
+          "sub_category": "Alquimia Emocional"
+        },
+        "hu": {
+          "name": "Képes a környezeti igazságtalanság miatti haragját tartós, fókuszált és stratégiai cselekvéssé alakítani.",
+          "sub_category": "Érzelmi Alkímia"
+        }
       }
     },
     {
@@ -513,6 +790,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede ciclar intencionalmente entre el pensamiento analítico enfocado y el pensamiento de sistemas difuso y divergente.",
+          "sub_category": "Flexibilidad Cognitiva"
+        },
+        "hu": {
+          "name": "Képes tudatosan váltani a fókuszált analitikus gondolkodás és a diffúz, divergens rendszerszemléletű gondolkodás között.",
+          "sub_category": "Kognitív Rugalmasság"
+        }
       }
     },
     {
@@ -531,6 +818,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mapear el propio 'ikigai' personal directamente sobre las necesidades de la biorregión local.",
+          "sub_category": "Alineación de Propósito"
+        },
+        "hu": {
+          "name": "Képes leképezni saját egyéni 'ikigai'-át a helyi bioregió szükségleteire.",
+          "sub_category": "Cél-összehangolás"
+        }
       }
     },
     {
@@ -549,6 +846,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede abrazar conscientemente el fracaso como un bucle de retroalimentación evolutiva necesario en lugar de un déficit personal.",
+          "sub_category": "Mentalidad Evolutiva"
+        },
+        "hu": {
+          "name": "Képes tudatosan elfogadni a kudarcot mint szükséges evolúciós visszacsatolási hurkot, nem pedig egyéni hiányosságként.",
+          "sub_category": "Evolúciós Szemlélet"
+        }
       }
     },
     {
@@ -567,6 +874,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede integrar el duelo como un compañero permanente y saludable en lugar de una emoción a ser 'curada'.",
+          "sub_category": "Alfabetización en Duelo"
+        },
+        "hu": {
+          "name": "Képes a gyászt állandó, egészséges társként integrálni, nem pedig 'gyógyítandó' érzelemként kezelni.",
+          "sub_category": "Gyászműveltség"
+        }
       }
     },
     {
@@ -585,6 +902,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede experimentar alegría y celebración sin culpa en medio de la policrisis global.",
+          "sub_category": "Resistencia Emocional"
+        },
+        "hu": {
+          "name": "Képes örömöt és ünneplést átélni bűntudat nélkül a globális polikrízis közepette is.",
+          "sub_category": "Érzelmi Állóképesség"
+        }
       }
     },
     {
@@ -603,6 +930,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede practicar la 'movilidad hacia adentro': encontrar profundidad y exploración sin viajes geográficos.",
+          "sub_category": "Mentalidad Basada en el Lugar"
+        },
+        "hu": {
+          "name": "Képes a 'befelé irányuló mobilitás' gyakorlására – mélységet és felfedezést találni fizikai utazás nélkül.",
+          "sub_category": "Hely-alapú Szemlélet"
+        }
       }
     },
     {
@@ -621,6 +958,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede desaprender rápidamente los paradigmas de eficiencia de la era industrial al evaluar el éxito de un bosque de alimentos.",
+          "sub_category": "Agilidad Cognitiva"
+        },
+        "hu": {
+          "name": "Képes gyorsan elfelejteni az ipari korszak hatékonysági paradigmáit egy ételerdő sikerének értékelésekor.",
+          "sub_category": "Kognitív Agilitás"
+        }
       }
     },
     {
@@ -639,6 +986,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede sostener la 'brecha trágica' entre la realidad del colapso climático y la visión de un futuro regenerativo sin agotarse.",
+          "sub_category": "Resistencia Emocional"
+        },
+        "hu": {
+          "name": "Képes elviselni a 'tragikus szakadékot' a klímaösszeomlás valósága és a regeneratív jövő víziója között anélkül, hogy kiégne.",
+          "sub_category": "Érzelmi Állóképesség"
+        }
       }
     },
     {
@@ -657,6 +1014,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar cuándo se opera desde una 'respuesta al trauma' frente a una 'respuesta estratégica' en la organización.",
+          "sub_category": "Conciencia del Trauma"
+        },
+        "hu": {
+          "name": "Képes felismerni, mikor cselekszik 'traumaválaszból' a 'stratégiai válasz' helyett a szervezőmunka során.",
+          "sub_category": "Traumatudatosság"
+        }
       }
     },
     {
@@ -675,6 +1042,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede soltar la necesidad de certeza absoluta antes de actuar en entornos complejos y caóticos.",
+          "sub_category": "Navegación de la Complejidad"
+        },
+        "hu": {
+          "name": "Képes elengedni az abszolút bizonyosság iránti igényt, mielőtt bonyolult, kaotikus környezetben cselekedne.",
+          "sub_category": "Navigáció az Összetettségben"
+        }
       }
     },
     {
@@ -693,6 +1070,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cultivar un sentido de profunda jovialidad y humor incluso cuando se discuten amenazas existenciales.",
+          "sub_category": "La Alegría como Resistencia"
+        },
+        "hu": {
+          "name": "Képes mély játékosságot és humort megőrizni még az egzisztenciális fenyegetések megvitatásakor is.",
+          "sub_category": "Az Öröm mint Ellenállás"
+        }
       }
     },
     {
@@ -711,6 +1098,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mantener una empatía radical por políticos o ejecutivos que están perpetuando activamente la crisis.",
+          "sub_category": "Empatía Radical"
+        },
+        "hu": {
+          "name": "Képes fenntartani a radikális empátiát olyan politikusok vagy vezetők felé, akik aktívan fenntartják a válságot.",
+          "sub_category": "Radikális Empátia"
+        }
       }
     },
     {
@@ -729,6 +1126,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mapear el propio linaje y traumas ancestrales para comprender los patrones de comportamiento heredados hacia la naturaleza.",
+          "sub_category": "Sanación Ancestral"
+        },
+        "hu": {
+          "name": "Képes feltérképezni saját családfáját és ősi traumáit, hogy megértse a természethez való viszonyának örökölt mintáit.",
+          "sub_category": "Ősi Gyógyítás"
+        }
       }
     },
     {
@@ -747,6 +1154,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede sostener conscientemente la tensión de ser un 'extraño' cuando se intenta apoyar movimientos locales liderados por indígenas.",
+          "sub_category": "Conciencia de Posicionalidad"
+        },
+        "hu": {
+          "name": "Tudatosan képes elviselni a feszültséget, hogy 'kívülállóként' támogatja a helyi őslakosok által vezetett mozgalmakat.",
+          "sub_category": "Pozicionalitás-tudatosság"
+        }
       }
     },
     {
@@ -765,6 +1182,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede practicar deliberadamente el 'no hacer nada' como una intervención radical contra los paradigmas de productividad capitalista.",
+          "sub_category": "Descanso Radical"
+        },
+        "hu": {
+          "name": "Képes tudatosan gyakorolni a 'nem-cselekvést' mint radikális beavatkozást a kapitalista termelékenységi paradigmákkal szemben.",
+          "sub_category": "Radikális Pihenés"
+        }
       }
     },
     {
@@ -783,6 +1210,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar y transmutar el 'complejo de salvador' en una postura de profunda solidaridad y apoyo mutuo.",
+          "sub_category": "Mentalidad de Solidaridad"
+        },
+        "hu": {
+          "name": "Képes azonosítani és átalakítani a 'megváltó-komplexust' a mély szolidaritás és kölcsönös segítségnyújtás attitűdjévé.",
+          "sub_category": "Szolidaritási Szemlélet"
+        }
       }
     },
     {
@@ -801,6 +1238,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede reconocer y eludir el 'efecto Dunning-Kruger' al aprender disciplinas ecológicas completamente nuevas.",
+          "sub_category": "Humildad Epistémica"
+        },
+        "hu": {
+          "name": "Képes felismerni és megkerülni a 'Dunning-Kruger hatást', amikor teljesen új ökológiai diszciplínákat tanul.",
+          "sub_category": "Episztemikus Alázat"
+        }
       }
     },
     {
@@ -819,6 +1266,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede sostener la disonancia cognitiva de desmantelar simultáneamente los sistemas viejos mientras se construyen otros radicalmente nuevos.",
+          "sub_category": "Puente de Paradigmas"
+        },
+        "hu": {
+          "name": "Képes elviselni a kognitív disszonanciát, mialatt egyszerre bontja le a régi rendszereket és épít radikálisan újakat.",
+          "sub_category": "Paradigma-áthidalás"
+        }
       }
     },
     {
@@ -837,6 +1294,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mapear cómo el trauma histórico y generacional influye en los comportamientos actuales de liderazgo organizacional.",
+          "sub_category": "Conciencia del Trauma"
+        },
+        "hu": {
+          "name": "Képes átlátni, hogyan befolyásolja a történelmi, generációs trauma a jelenlegi szervezeti vezetői viselkedést.",
+          "sub_category": "Traumatudatosság"
+        }
       }
     },
     {
@@ -855,6 +1322,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede reconocer la proyección y la transferencia al navegar las dinámicas de poder en la organización comunitaria.",
+          "sub_category": "Conciencia Psicosocial"
+        },
+        "hu": {
+          "name": "Képes felismerni a projekciót és transzferenciát az alulról építkező szerveződések hatalmi dinamikáiban.",
+          "sub_category": "Pszicho-szociális Tudatosság"
+        }
       }
     },
     {
@@ -873,6 +1350,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede salir intencionalmente del rol de 'rescatador' en el Triángulo Dramático de Karpman durante disputas comunitarias.",
+          "sub_category": "Psicología Relacional"
+        },
+        "hu": {
+          "name": "Képes tudatosan kilépni a 'megmentő' szerepből a Karpman-féle drámaháromszögben közösségi viták során.",
+          "sub_category": "Kapcsolati Pszichológia"
+        }
       }
     },
     {
@@ -891,6 +1378,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede desvincular la identidad personal del éxito de un proyecto específico para prevenir el síndrome del fundador.",
+          "sub_category": "Desapego del Ego"
+        },
+        "hu": {
+          "name": "Képes leválasztani személyes identitását egy konkrét projekt sikeréről, megelőzve az alapítói szindrómát.",
+          "sub_category": "Egó-mentesség"
+        }
       }
     },
     {
@@ -909,6 +1406,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cambiar de un arquetipo de liderazgo de 'héroe/salvador' a un arquetipo de 'anfitrión/tejedor' en entornos comunitarios.",
+          "sub_category": "Psicología del Liderazgo"
+        },
+        "hu": {
+          "name": "Képes a 'hős/megmentő' vezetői archetípusból a 'házigazda/összekötő' archetípusba váltani közösségi környezetben.",
+          "sub_category": "Vezetői Pszichológia"
+        }
       }
     },
     {
@@ -927,6 +1434,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede sostener una práctica diaria de escucha ecológica profunda y contemplación biomimética para guiar la toma de decisiones.",
+          "sub_category": "Conciencia Ecológica"
+        },
+        "hu": {
+          "name": "Képes fenntartani a mély ökológiai odafigyelés és biomimetikus szemlélődés napi gyakorlatát a döntéshozatal irányításához.",
+          "sub_category": "Ökológiai Tudatosság"
+        }
       }
     },
     {
@@ -945,6 +1462,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mapear conscientemente y actualizar continuamente la propia visión del mundo y los puntos ciegos epistemológicos.",
+          "sub_category": "Conciencia Epistemológica"
+        },
+        "hu": {
+          "name": "Képes tudatosan feltérképezni és folyamatosan frissíteni saját világképét és ismeretelméleti vakfoltjait.",
+          "sub_category": "Ismeretelméleti Tudatosság"
+        }
       }
     },
     {
@@ -963,6 +1490,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede practicar la conciencia del tiempo profundo, sosteniendo la perspectiva de los antepasados de 7 generaciones atrás y los descendientes de 7 generaciones en el futuro.",
+          "sub_category": "Navegación del Tiempo Profundo"
+        },
+        "hu": {
+          "name": "Képes a mélyidő-tudatosság gyakorlására, szem előtt tartva a 7 generációval ezelőtti ősök és a 7 generációval későbbi utódok perspektíváját.",
+          "sub_category": "Navigáció a Mélyidőben"
+        }
       }
     },
     {
@@ -981,6 +1518,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede integrar rutinariamente la intuición y el trabajo de sueños en procesos formales de planificación estratégica.",
+          "sub_category": "Epistemología Holística"
+        },
+        "hu": {
+          "name": "Képes rutinszerűen integrálni az intuíciót és az álommunkát a formális stratégiai tervezési folyamatokba.",
+          "sub_category": "Holisztikus Ismeretelmélet"
+        }
       }
     },
     {
@@ -999,6 +1546,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cambiar intencionalmente el estado básico de conciencia propio para percibir los paisajes como entidades vivas y animadas.",
+          "sub_category": "Percepción Animista"
+        },
+        "hu": {
+          "name": "Képes tudatosan váltani alapvető tudatállapotán, hogy a tájat élő, cselekvő entitásként érzékelje.",
+          "sub_category": "Animisztikus Érzékelés"
+        }
       }
     },
     {
@@ -1017,6 +1574,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede adoptar un autoconcepto 'micelial', viéndose a uno mismo estrictamente como un nodo en una red relacional más amplia.",
+          "sub_category": "Identidad Ecológica"
+        },
+        "hu": {
+          "name": "Képes 'micélium-szerű' önkép kialakítására, önmagára szigorúan egy nagyobb kapcsolati hálózat csomópontjaként tekintve.",
+          "sub_category": "Ökológiai Identitás"
+        }
       }
     },
     {
@@ -1035,6 +1602,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cultivar deliberadamente el asombro y la reverencia por los microecosistemas locales (p. ej., musgos, líquenes, vida del suelo).",
+          "sub_category": "Reverencia Ecológica"
+        },
+        "hu": {
+          "name": "Képes tudatosan ápolni a rácsodálkozást és a tiszteletet a helyi mikro-ökoszisztémák (pl. moha, zuzmó, talajélet) iránt.",
+          "sub_category": "Ökológiai Tisztelet"
+        }
       }
     },
     {
@@ -1053,6 +1630,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede sostener la motivación personal totalmente desvinculada de la validación externa o la recompensa financiera.",
+          "sub_category": "Motivación Intrínseca"
+        },
+        "hu": {
+          "name": "Képes fenntartani személyes motivációját teljesen függetlenül a külső elismeréstől vagy anyagi jutalomtól.",
+          "sub_category": "Belső Motiváció"
+        }
       }
     },
     {
@@ -1071,6 +1658,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede sostener la paradoja de la insignificancia individual y la absoluta necesidad individual en la transición global.",
+          "sub_category": "Navegación de Paradoxas"
+        },
+        "hu": {
+          "name": "Képes elviselni az egyéni jelentéktelenség és az abszolút egyéni szükségesség paradoxonát a globális átmenetben.",
+          "sub_category": "Navigáció a Paradoxonokban"
+        }
       }
     },
     {
@@ -1089,6 +1686,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mantener una profunda paciencia durante las fases de retraso de varios años de la restauración ecológica.",
+          "sub_category": "Resiliencia Temporal"
+        },
+        "hu": {
+          "name": "Képes mély türelemre az ökológiai helyreállítás több éves késleltetési fázisai alatt.",
+          "sub_category": "Időbeli Rugalmasság"
+        }
       }
     },
     {
@@ -1107,6 +1714,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede desmantelar sistemáticamente el antropocentrismo internalizado en la toma de decisiones diaria.",
+          "sub_category": "Post-antropocentrismo"
+        },
+        "hu": {
+          "name": "Képes szisztematikusan felszámolni a belsővé tett emberközpontúságot a napi döntéshozatalában.",
+          "sub_category": "Poszt-antropocentrizmus"
+        }
       }
     },
     {
@@ -1125,6 +1742,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede practicar la expansión sensorial para notar cambios sutiles en el viento, la humedad y el comportamiento animal.",
+          "sub_category": "Conciencia Sensorial"
+        },
+        "hu": {
+          "name": "Képes az érzékszervi tágítás gyakorlására, észrevéve a szél, a páratartalom és az állatok viselkedésének finom változásait.",
+          "sub_category": "Szenzoros Tudatosság"
+        }
       }
     },
     {
@@ -1143,6 +1770,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede alinear las creencias espirituales o filosóficas personales directamente con la gestión ecológica material.",
+          "sub_category": "Espiritualidad Aplicada"
+        },
+        "hu": {
+          "name": "Képes egyéni spirituális vagy filozófiai meggyőződéseit közvetlenül az anyagi ökológiai gondoskodáshoz igazítani.",
+          "sub_category": "Alkalmazott Spiritualitás"
+        }
       }
     },
     {
@@ -1161,6 +1798,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede rastrear cómo la dieta y el consumo de alimentos locales alteran el propio estado psicológico y el enraizamiento.",
+          "sub_category": "Ecología Mente-Cuerpo"
+        },
+        "hu": {
+          "name": "Képes nyomon követni, hogyan változtatja meg a táplálkozás és a helyi élelmiszerfogyasztás saját pszichológiai állapotát és leföldeltségét.",
+          "sub_category": "Test-Elme Ökológia"
+        }
       }
     },
     {
@@ -1179,6 +1826,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cultivar un sentido de seguridad profunda arraigado en redes comunitarias en lugar de en la acumulación financiera.",
+          "sub_category": "Economía Interior"
+        },
+        "hu": {
+          "name": "Képes a mély biztonságérzetet a közösségi hálózatokra alapozni az anyagi felhalmozás helyett.",
+          "sub_category": "Belső Gazdaságtan"
+        }
       }
     },
     {
@@ -1197,6 +1854,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede integrar estados psicodélicos o no ordinarios de conciencia en procesos formales de diseño ecológico.",
+          "sub_category": "Expansión Cognitiva"
+        },
+        "hu": {
+          "name": "Képes integrálni a pszichedelikus vagy nem-hétköznapi tudatállapotokat a formális ökológiai tervezési folyamatokba.",
+          "sub_category": "Kognitív Tágítás"
+        }
       }
     },
     {
@@ -1215,6 +1882,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede practicar el 'inter-ser': experimentar el yo como profundamente entrelazado con todas las demás formas de vida.",
+          "sub_category": "Cambio Ontológico"
+        },
+        "hu": {
+          "name": "Képes az 'együtt-lét' (interbeing) gyakorlására – önmaga megélésére mint aki mélyen össze van fonódva minden más életformával.",
+          "sub_category": "Ontológiai Váltás"
+        }
       }
     },
     {
@@ -1233,6 +1910,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede ayunar deliberadamente o alterar la dieta para la conexión espiritual con la tierra y la conciencia del privilegio.",
+          "sub_category": "Práctica Ascética"
+        },
+        "hu": {
+          "name": "Képes tudatosan böjtölni vagy változtatni az étrendjén a földdel való spirituális kapcsolódás és a kiváltságosság tudatosítása érdekében.",
+          "sub_category": "Aszketikus Gyakorlat"
+        }
       }
     },
     {
@@ -1251,6 +1938,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede observar conscientemente el flujo del agua durante una tormenta para comprender intuitivamente la hidrología local.",
+          "sub_category": "Observación Ecológica"
+        },
+        "hu": {
+          "name": "Képes tudatosan megfigyelni a víz áramlását egy vihar során, hogy intuitív módon megértse a helyi hidrológiát.",
+          "sub_category": "Ökológiai Megfigyelés"
+        }
       }
     },
     {
@@ -1269,6 +1966,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede desvincular conscientemente la seguridad personal del estado y vincularla a las redes locales de apoyo mutuo.",
+          "sub_category": "Identidad Post-Estado"
+        },
+        "hu": {
+          "name": "Képes tudatosan leválasztani egyéni biztonságát az államról, és a helyi kölcsönös segítségnyújtási hálózatokhoz kapcsolni.",
+          "sub_category": "Poszt-állami Identitás"
+        }
       }
     },
     {
@@ -1287,6 +1994,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede leer intuitivamente los patrones climáticos a partir de las formaciones de nubes y los cambios del viento.",
+          "sub_category": "Conciencia Atmosférica"
+        },
+        "hu": {
+          "name": "Képes intuitív módon olvasni az időjárási mintákat a felhőformációkból és a szél változásaiból.",
+          "sub_category": "Légköri Tudatosság"
+        }
       }
     },
     {
@@ -1305,6 +2022,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede sostener conscientemente el espacio para la 'Eutopía' (el buen lugar) en lugar de la 'Utopía' (el lugar que no existe).",
+          "sub_category": "Enraizamiento Visionario"
+        },
+        "hu": {
+          "name": "Képes tudatosan teret tartani az 'Eutópia' (a jó hely) számára az 'Utópia' (a sehol sincs hely) helyett.",
+          "sub_category": "Vizionárius Leföldelés"
+        }
       }
     },
     {
@@ -1323,6 +2050,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mapear y rastrear la experiencia fenomenológica cambiante del tiempo durante la inmersión profunda en la naturaleza.",
+          "sub_category": "Investigación Fenomenológica"
+        },
+        "hu": {
+          "name": "Képes feltérképezni és nyomon követni az időtapasztalat megváltozását a természetben való mély elmerülés során.",
+          "sub_category": "Fenomenológiai Kutatás"
+        }
       }
     },
     {
@@ -1341,6 +2078,16 @@
         "quadrant": "UL - Intentional",
         "horizon": "H3_Radical",
         "level": "Macro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cultivar un sentido de parentesco con entidades no humanas (p. ej., ríos, montañas) como sujetos iguales.",
+          "sub_category": "Ecología Profunda"
+        },
+        "hu": {
+          "name": "Képes rokonságérzetet kialakítani nem-emberi entitásokkal (pl. folyókkal, hegyekkel) mint egyenrangú alanyokkal.",
+          "sub_category": "Mélyökológia"
+        }
       }
     },
     {
@@ -1359,6 +2106,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede realizar una auditoría de energía básica de un hogar utilizando imágenes térmicas y pruebas de puerta soplante.",
+          "sub_category": "Eficiencia Energética"
+        },
+        "hu": {
+          "name": "Képes egy otthon alapvető energia-auditjának elvégzésére hőkamerás vizsgálattal és légtömörség-méréssel.",
+          "sub_category": "Energiahatékonyság"
+        }
       }
     },
     {
@@ -1377,6 +2134,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede reparar un pinchazo, centrar una rueda y reemplazar la transmisión en una bicicleta estándar.",
+          "sub_category": "Transporte Activo"
+        },
+        "hu": {
+          "name": "Képes defektet javítani, kereket centírozni és hajtásláncot cserélni egy szabványos kerékpáron.",
+          "sub_category": "Aktív Közlekedés"
+        }
       }
     },
     {
@@ -1395,6 +2162,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede realizar una prueba básica de textura del suelo al tacto y una prueba de composición del suelo en frasco de vidrio.",
+          "sub_category": "Ciencia del Suelo"
+        },
+        "hu": {
+          "name": "Képes alapvető talajtextúra-vizsgálatot végezni tapintással és befőttesüveges ülepítéses módszerrel.",
+          "sub_category": "Talajtan"
+        }
       }
     },
     {
@@ -1413,6 +2190,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede atar 5 nudos esenciales de carga y tensión para construcción y aparejo.",
+          "sub_category": "Mecánica Práctica"
+        },
+        "hu": {
+          "name": "Képes megkötni 5 alapvető teherbíró and feszítő csomót építkezéshez és rögzítéshez.",
+          "sub_category": "Gyakorlati Mechanika"
+        }
       }
     },
     {
@@ -1431,6 +2218,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede talar con seguridad un árbol de tamaño mediano utilizando técnicas adecuadas de muesca y bisagra.",
+          "sub_category": "Silvicultura"
+        },
+        "hu": {
+          "name": "Képes biztonságosan kivágni egy közepes méretű fát a megfelelő bevágási és döntési technikákkal.",
+          "sub_category": "Erdészet"
+        }
       }
     },
     {
@@ -1449,6 +2246,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede empalmar cables eléctricos y leer diagramas de circuitos básicos para reparar electrodomésticos.",
+          "sub_category": "Habilidades de Reparación"
+        },
+        "hu": {
+          "name": "Képes elektromos vezetékek toldására és alapvető kapcsolási rajzok olvasására háztartási gépek javításához.",
+          "sub_category": "Javítási Készségek"
+        }
       }
     },
     {
@@ -1467,6 +2274,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede configurar un sistema de riego por goteo con temporizadores y reguladores de presión para la conservación del agua.",
+          "sub_category": "Gestión del Agua"
+        },
+        "hu": {
+          "name": "Képes csepegtető öntözőrendszer kialakítására időzítőkkel és nyomásszabályozókkal a víztakarékosság érdekében.",
+          "sub_category": "Vízgazdálkodás"
+        }
       }
     },
     {
@@ -1485,6 +2302,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede realizar una prueba de percolación del suelo para determinar la viabilidad de un sitio para un sistema séptico o un jardín de lluvia.",
+          "sub_category": "Análisis del Sitio"
+        },
+        "hu": {
+          "name": "Képes talaj-áteresztőképességi vizsgálat elvégzésére szikkasztók vagy esőkertek alkalmasságának meghatározásához.",
+          "sub_category": "Helyszínelemzés"
+        }
       }
     },
     {
@@ -1503,6 +2330,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir y mantener una granja de lombrices (vermicompost) para procesar residuos de alimentos domésticos de interior.",
+          "sub_category": "Gestión de Residuos"
+        },
+        "hu": {
+          "name": "Képes gilisztakomposztáló (vermikomposzt) építésére és fenntartására beltéri konyhai hulladék feldolgozásához.",
+          "sub_category": "Hulladékgazdálkodás"
+        }
       }
     },
     {
@@ -1521,6 +2358,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede instalar una placa de inducción y desconectar una línea de gas residencial de forma segura para electrificar una cocina.",
+          "sub_category": "Electrificación"
+        },
+        "hu": {
+          "name": "Képes indukciós főzőlap beszerelésére és gázvezeték biztonságos lecsatlakoztatására a konyha elektrifikálásához.",
+          "sub_category": "Elektrifikáció"
+        }
       }
     },
     {
@@ -1539,6 +2386,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede probar fuentes de agua locales para determinar el pH, el oxígeno disuelto y contaminantes básicos utilizando kits de campo.",
+          "sub_category": "Calidad del Agua"
+        },
+        "hu": {
+          "name": "Képes helyi vízforrások pH-értékének, oldott oxigénszintjének és alapvető szennyezőanyagainak tesztelésére terepi készlettel.",
+          "sub_category": "Vízminőség"
+        }
       }
     },
     {
@@ -1557,6 +2414,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede diseñar una base de datos simple en SQL para rastrear el inventario de una cooperativa de alimentos local.",
+          "sub_category": "Gestión de Datos"
+        },
+        "hu": {
+          "name": "Képes egyszerű SQL adatbázis tervezésére egy helyi élelmiszer-szövetkezet készletének nyomon követéséhez.",
+          "sub_category": "Adatkezelés"
+        }
       }
     },
     {
@@ -1575,6 +2442,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede calcular el carbono embebido, la energía operativa y la huella ecológica del ciclo de vida de un edificio comunitario propuesto.",
+          "sub_category": "Contabilidad Ecológica"
+        },
+        "hu": {
+          "name": "Képes kiszámítani egy tervezett közösségi épület beépített karbon-lábnyomát, üzemeltetési energiáját és életciklus-hatását.",
+          "sub_category": "Ökológiai Könyvelés"
+        }
       }
     },
     {
@@ -1593,6 +2470,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H1_Hospicing",
         "level": "Macro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mapear y categorizar el dosel arbóreo urbano utilizando imágenes satelitales de código abierto y QGIS.",
+          "sub_category": "Ecología Urbana"
+        },
+        "hu": {
+          "name": "Képes feltérképezni és kategorizálni a városi lombkoronát nyílt forráskódú műholdképek és QGIS segítségével.",
+          "sub_category": "Városi Ökológia"
+        }
       }
     },
     {
@@ -1611,6 +2498,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede instalar, calibrar y mantener un sistema de filtración y riego de aguas grises a escala residencial.",
+          "sub_category": "Ecología Aplicada"
+        },
+        "hu": {
+          "name": "Képes lakossági léptékű szürkevíz-szűrő és öntözőrendszer telepítésére, kalibrálására és karbantartására.",
+          "sub_category": "Alkalmazott Ökológia"
+        }
       }
     },
     {
@@ -1629,6 +2526,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede podar e injertar especies fundamentales de árboles frutales para optimizar el rendimiento y la resistencia a enfermedades en un bosque de alimentos.",
+          "sub_category": "Agroforestería"
+        },
+        "hu": {
+          "name": "Képes alapvető gyümölcsfafajok metszésére és oltására a hozam és betegségellenállás optimalizálása érdekében.",
+          "sub_category": "Agrárerdészet"
+        }
       }
     },
     {
@@ -1647,6 +2554,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir y mantener un calentador de masa de cohete de masa térmica utilizando materiales de tierra de origen local.",
+          "sub_category": "Tecnología Apropiada"
+        },
+        "hu": {
+          "name": "Képes hőtárolós rakétakályha építésére és karbantartására helyi forrásból származó természetes anyagokból.",
+          "sub_category": "Megfelelő Technológia"
+        }
       }
     },
     {
@@ -1665,6 +2582,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir una retorta de biochar simple y de bajo costo e inocular adecuadamente el carbón resultante.",
+          "sub_category": "Ciencia del Suelo"
+        },
+        "hu": {
+          "name": "Képes egyszerű, alacsony költségű biotaszén-égető (retorta) építésére és a keletkező szén megfelelő beoltására.",
+          "sub_category": "Talajtan"
+        }
       }
     },
     {
@@ -1683,6 +2610,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede instalar y configurar un sistema solar fotovoltaico básico fuera de la red (paneles, controlador de carga, batería, inversor).",
+          "sub_category": "Energía Renovable"
+        },
+        "hu": {
+          "name": "Képes alapvető szigetüzemű napelemes rendszer telepítésére és konfigurálására (panelek, töltésvezérlő, akkumulátor, inverter).",
+          "sub_category": "Megújuló Energia"
+        }
       }
     },
     {
@@ -1701,6 +2638,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir una cama elevada hugelkultur utilizando madera en descomposición y materia orgánica de origen local.",
+          "sub_category": "Agroecología"
+        },
+        "hu": {
+          "name": "Képes domboságyás (hugelkultur) építésére helyi forrásból származó korhadó faanyag és szerves anyagok felhasználásával.",
+          "sub_category": "Agrárökológia"
+        }
       }
     },
     {
@@ -1719,6 +2666,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir un sistema de captación de agua de lluvia con desviadores de primer flujo y una gestión adecuada del desbordamiento.",
+          "sub_category": "Hidrología"
+        },
+        "hu": {
+          "name": "Képes esővízgyűjtő rendszer kialakítására az első literes mosóvíz-eltérítővel (first-flush) és megfelelő túlfolyó-kezeléssel.",
+          "sub_category": "Hidrológia"
+        }
       }
     },
     {
@@ -1737,6 +2694,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede soldar juntas estructurales básicas (MIG/TIG) para reparar equipos agrícolas o reciclados.",
+          "sub_category": "Habilidades de Reparación"
+        },
+        "hu": {
+          "name": "Képes alapvető szerkezeti hegesztésre (MIG/TIG) mezőgazdasági vagy újrahasznosított berendezések javításához.",
+          "sub_category": "Javítási Készségek"
+        }
       }
     },
     {
@@ -1755,6 +2722,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir un invernadero solar pasivo optimizado para los ángulos específicos del sol de invierno de la latitud.",
+          "sub_category": "Edificación Ecológica"
+        },
+        "hu": {
+          "name": "Képes passzív szoláris üvegház építésére, az adott szélességi kör téli napszögeire optimalizálva.",
+          "sub_category": "Ökológiai Építészet"
+        }
       }
     },
     {
@@ -1773,6 +2750,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir un sistema de ducha simple calentado por compost para la higiene fuera de la red.",
+          "sub_category": "Tecnología Apropiada"
+        },
+        "hu": {
+          "name": "Képes egyszerű, komposzthővel melegített zuhanyrendszer építésére szigetüzemű higiéniához.",
+          "sub_category": "Megfelelő Technológia"
+        }
       }
     },
     {
@@ -1791,6 +2778,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir un nivel en A para mapear con precisión las curvas de nivel en una ladera.",
+          "sub_category": "Movimiento de Tierras"
+        },
+        "hu": {
+          "name": "Képes A-vázas szintező készítésére a szintvonalak pontos feltérképezéséhez domboldalon.",
+          "sub_category": "Földmunka"
+        }
       }
     },
     {
@@ -1809,6 +2806,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede aislar adecuadamente un espacio de loft utilizando materiales naturales como lana de oveja o hempcrete (hormigón de cáñamo).",
+          "sub_category": "Construcción Natural"
+        },
+        "hu": {
+          "name": "Képes tetőtér megfelelő szigetelésére természetes anyagokkal, például birkagyapjúval vagy kenderbetonnal.",
+          "sub_category": "Természetes Építészet"
+        }
       }
     },
     {
@@ -1827,6 +2834,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir una pared de cob mezclando arcilla, arena y paja hasta obtener la consistencia estructural correcta.",
+          "sub_category": "Construcción Natural"
+        },
+        "hu": {
+          "name": "Képes vályogfal építésére agyag, homok és szalma megfelelő szerkezeti állagú keverékéből.",
+          "sub_category": "Természetes Építészet"
+        }
       }
     },
     {
@@ -1845,6 +2862,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede redactar un plano de sitio a escala preciso utilizando CAD o herramientas de dibujo a mano.",
+          "sub_category": "Redacción de Diseño"
+        },
+        "hu": {
+          "name": "Képes pontos, méretarányos helyszínrajz készítésére CAD szoftverrel vagy kézi rajzeszközökkel.",
+          "sub_category": "Tervezés és Rajzolás"
+        }
       }
     },
     {
@@ -1863,6 +2890,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede propagar plantas mediante esquejes de madera dura, semimadura y división de raíces.",
+          "sub_category": "Horticultura"
+        },
+        "hu": {
+          "name": "Képes növények szaporítására fás és félfás dugványokkal, valamint tőosztással.",
+          "sub_category": "Kertészet"
+        }
       }
     },
     {
@@ -1881,6 +2918,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede configurar una Raspberry Pi para que actúe como una estación meteorológica localizada y un controlador de riego automatizado.",
+          "sub_category": "Tecnología de Código Abierto"
+        },
+        "hu": {
+          "name": "Képes Raspberry Pi konfigurálására helyi időjárás-állomásként és automatizált öntözésvezérlőként.",
+          "sub_category": "Nyílt Forrású Technológia"
+        }
       }
     },
     {
@@ -1899,6 +2946,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir y mantener un sistema acuapónico equilibrando peces, bacterias de biofiltro y crecimiento de plantas.",
+          "sub_category": "Sistemas de Circuito Cerrado"
+        },
+        "hu": {
+          "name": "Képes akvapóniás rendszer építésére és fenntartására, egyensúlyban tartva a halakat, a biofilter baktériumokat és a növényeket.",
+          "sub_category": "Zárt Körfolyamatú Rendszerek"
+        }
       }
     },
     {
@@ -1917,6 +2974,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede leer el paisaje para identificar flujos de agua históricos, incluso en entornos altamente urbanizados.",
+          "sub_category": "Alfabetización del Paisaje"
+        },
+        "hu": {
+          "name": "Képes a táj olvasására a történelmi vízfolyások azonosítása érdekében, még erősen urbanizált környezetben is.",
+          "sub_category": "Tájműveltség"
+        }
       }
     },
     {
@@ -1935,6 +3002,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede enmarcar y construir una casa pequeña solar pasiva, altamente aislada, sobre un remolque móvil.",
+          "sub_category": "Vivienda Reducida"
+        },
+        "hu": {
+          "name": "Képes egy erősen szigetelt, passzív szoláris 'tiny home' vázszerkezetének megépítésére mozgatható utánfutón.",
+          "sub_category": "Kisléptékű Lakozás"
+        }
       }
     },
     {
@@ -1953,6 +3030,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir un deshidratador solar simple para preservar las cosechas locales de frutas y verduras.",
+          "sub_category": "Tecnología Apropiada"
+        },
+        "hu": {
+          "name": "Képes egyszerű napkollektoros aszaló építésére a helyi gyümölcs- és zöldségtermés tartósításához.",
+          "sub_category": "Megfelelő Technológia"
+        }
       }
     },
     {
@@ -1971,6 +3058,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede aplicar eficazmente un torniquete y realizar primeros auxilios en áreas silvestres en un entorno remoto y fuera de la red.",
+          "sub_category": "Medicina de Emergencia"
+        },
+        "hu": {
+          "name": "Képes érszorító szakszerű alkalmazására és vadonbeli elsősegélynyújtásra távoli, civilizációtól mentes környezetben.",
+          "sub_category": "Sürgősségi Orvoslás"
+        }
       }
     },
     {
@@ -1989,6 +3086,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede observar y analizar las 'malezas' en un área para diagnosticar deficiencias del suelo sin pruebas químicas.",
+          "sub_category": "Lectura de Bio-indicadores"
+        },
+        "hu": {
+          "name": "Képes a terület 'gyomnövényeinek' elemzésére a talajhiányosságok diagnosztizálásához vegyi vizsgálat nélkül.",
+          "sub_category": "Bioindikátor Olvasás"
+        }
       }
     },
     {
@@ -2007,6 +3114,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede construir una pila de compost de reacción rápida (Método Berkeley) que alcance 130-160°F en 4 días.",
+          "sub_category": "Compostaje Avanzado"
+        },
+        "hu": {
+          "name": "Képes gyorskomposztáló halom építésére (Berkeley-módszer), amely 4 napon belül eléri az 55-70°C-ot.",
+          "sub_category": "Haladó Komposztálás"
+        }
       }
     },
     {
@@ -2115,6 +3232,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede configurar y gestionar un sistema de compostaje termofílico de múltiples bahías para residuos de alimentos comunitarios.",
+          "sub_category": "Gestión de Residuos"
+        },
+        "hu": {
+          "name": "Képes többrekeszes termofil komposztáló rendszer kialakítására és kezelésére közösségi élelmiszerhulladékhoz.",
+          "sub_category": "Hulladékgazdálkodás"
+        }
       }
     },
     {
@@ -2133,6 +3260,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede escribir un script de Python para extraer y analizar datos abiertos ambientales municipales locales.",
+          "sub_category": "Ciencia de Datos"
+        },
+        "hu": {
+          "name": "Képes Python script írására a helyi önkormányzati környezetvédelmi nyílt adatok kinyeréséhez és elemzéséhez.",
+          "sub_category": "Adattudomány"
+        }
       }
     },
     {
@@ -2169,6 +3306,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede diseñar e implementar un plan de pastoreo rotativo para un rebaño pequeño para maximizar la absorción de carbono.",
+          "sub_category": "Gestión Holística"
+        },
+        "hu": {
+          "name": "Képes rotációs legeltetési terv készítésére és megvalósítására kis nyáj számára a szénmegkötés maximalizálása érdekében.",
+          "sub_category": "Holisztikus Menedzsment"
+        }
       }
     },
     {
@@ -2223,6 +3370,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede configurar un servidor Nextcloud de código abierto para proporcionar una alternativa al alojamiento de datos de las grandes empresas tecnológicas.",
+          "sub_category": "Soberanía Digital"
+        },
+        "hu": {
+          "name": "Képes nyílt forráskódú Nextcloud szerver beállítására, alternatívát nyújtva a nagy technológiai cégek adattárolásával szemben.",
+          "sub_category": "Digitális Szuverenitás"
+        }
       }
     },
     {
@@ -2277,6 +3434,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cultivar soluciones de Microorganismos Indígenas (IMO) para la remediación localizada del suelo y la mejora de la fertilidad.",
+          "sub_category": "Ciencia del Suelo"
+        },
+        "hu": {
+          "name": "Képes őshonos mikroorganizmus (IMO) oldatok készítésére a helyi talaj helyreállítása és termékenységének fokozása érdekében.",
+          "sub_category": "Talajtan"
+        }
       }
     },
     {
@@ -2295,6 +3462,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede recolectar y procesar más de 10 plantas silvestres comestibles locales de forma segura para el consumo comunitario.",
+          "sub_category": "Resiliencia Local"
+        },
+        "hu": {
+          "name": "Képes 10+ helyi vadon termő ehető növény biztonságos gyűjtésére és feldolgozására közösségi fogyasztásra.",
+          "sub_category": "Helyi Ellenállóképesség"
+        }
       }
     },
     {
@@ -2313,6 +3490,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar, cosechar y procesar 5 hierbas medicinales locales en tinturas o bálsamos.",
+          "sub_category": "Herboristería"
+        },
+        "hu": {
+          "name": "Képes 5 helyi gyógynövény azonosítására, betakarítására és feldolgozására tinktúrákká vagy kenőcsökké.",
+          "sub_category": "Gyógynövényismeret"
+        }
       }
     },
     {
@@ -2331,6 +3518,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede capturar, procesar y utilizar de forma segura el 'humanure' (abono humano) en un sistema de saneamiento de circuito cerrado.",
+          "sub_category": "Saneamiento Ecológico"
+        },
+        "hu": {
+          "name": "Képes az emberi ürülék biztonságos gyűjtésére, kezelésére és felhasználására zárt körfolyamatú rendszerben.",
+          "sub_category": "Ökológiai Higiénia"
+        }
       }
     },
     {
@@ -2349,6 +3546,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede inocular troncos con micelio de hongo shiitake o gírgola para la producción local de alimentos.",
+          "sub_category": "Micología"
+        },
+        "hu": {
+          "name": "Képes rönkök beoltására laska- vagy siitake gomba spórákkal a helyi élelmiszertermelés érdekében.",
+          "sub_category": "Mikológia"
+        }
       }
     },
     {
@@ -2367,6 +3574,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede procesar bellotas u otros básicos de forraje locales complejos para eliminar los taninos y crear harina.",
+          "sub_category": "Procesamiento de Alimentos Ancestrales"
+        },
+        "hu": {
+          "name": "Képes makk vagy más helyi összetett termések feldolgozására (tanninmentesítés) és liszt készítésére.",
+          "sub_category": "Ősi Élelmiszer-feldolgozás"
+        }
       }
     },
     {
@@ -2385,6 +3602,16 @@
         "quadrant": "UR - Behavioral",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede fermentar verduras (chucrut, kimchi) de forma segura para preservar la cosecha local sin refrigeración.",
+          "sub_category": "Preservación de Alimentos"
+        },
+        "hu": {
+          "name": "Képes zöldségek biztonságos fermentálására (savanyítás, kimchi) a helyi termés hűtés nélküli tartósításához.",
+          "sub_category": "Étel-tartósítás"
+        }
       }
     },
     {
@@ -2709,6 +3936,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H1_Hospicing",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede utilizar la Comunicación No Violenta (CNV) para desescalar la tensión durante la acción ambiental directa.",
+          "sub_category": "Desescalada"
+        },
+        "hu": {
+          "name": "Képes az Erőszakmentes Kommunikáció (NVC) használatára a feszültség enyhítésére közvetlen környezetvédelmi akciók során.",
+          "sub_category": "De-eszkaláció"
+        }
       }
     },
     {
@@ -2727,6 +3964,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H1_Hospicing",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede traducir eficazmente la ciencia ecológica compleja en narrativas culturalmente resonantes para los responsables de políticas locales.",
+          "sub_category": "Comunicación Intersectorial"
+        },
+        "hu": {
+          "name": "Képes az összetett ökológiai tudományt kulturálisan rezonáló történetmeséléssé alakítani a helyi döntéshozók számára.",
+          "sub_category": "Szektorok Közötti Kommunikáció"
+        }
       }
     },
     {
@@ -2745,6 +3992,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H1_Hospicing",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede facilitar un círculo de duelo para ayudar a una comunidad a procesar la pérdida de ecosistemas o especies locales.",
+          "sub_category": "Sanación Comunal"
+        },
+        "hu": {
+          "name": "Képes gyászkörök vezetésére, segítve a közösséget a helyi ökoszisztémák vagy fajok elvesztésének feldolgozásában.",
+          "sub_category": "Közösségi Gyógyulás"
+        }
       }
     },
     {
@@ -2763,6 +4020,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H1_Hospicing",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede cerrar con gracia un proyecto organizacional que está terminando mientras captura y transfiere sus aprendizajes centrales.",
+          "sub_category": "Acompañamiento a Sistemas Viejos"
+        },
+        "hu": {
+          "name": "Képes egy kifutó szervezeti projekt méltóságteljes lezárására, miközben rögzíti és átadja a legfontosabb tapasztalatokat.",
+          "sub_category": "Régi Rendszerek Búcsúztatása"
+        }
       }
     },
     {
@@ -3015,6 +4282,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede mediar en conflictos intergeneracionales con respecto a las transiciones de uso de la tierra utilizando prácticas de círculos de justicia restaurativa.",
+          "sub_category": "Transformación de Conflictos"
+        },
+        "hu": {
+          "name": "Képes közvetíteni generációk közötti konfliktusokban a földhasználat megváltoztatása kapcsán, helyreállító igazságszolgáltatási körök segítségével.",
+          "sub_category": "Konfliktus-átalakítás"
+        }
       }
     },
     {
@@ -3033,6 +4310,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede diseñar y facilitar procesos de incorporación participativos que construyan seguridad psicológica inmediata en equipos descentralizados.",
+          "sub_category": "Arquitectura Social"
+        },
+        "hu": {
+          "name": "Képes olyan részvételi alapú beléptetési folyamatok tervezésére és vezetésére, amelyek azonnali pszichológiai biztonságot építenek a decentralizált csapatokban.",
+          "sub_category": "Társadalmi Építészet"
+        }
       }
     },
     {
@@ -3051,6 +4338,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede organizar una sesión de 'El Arte de Liderar' (Art of Hosting) o 'World Cafe' para alinear a más de 50 miembros de la comunidad en una visión regenerativa compartida.",
+          "sub_category": "Facilitación de Grupos"
+        },
+        "hu": {
+          "name": "Képes 'Art of Hosting' vagy 'World Cafe' ülések lebonyolítására, hogy 50+ közösségi tagot hangoljon össze egy közös regeneratív vízió mentén.",
+          "sub_category": "Csoportos Facilitáció"
+        }
       }
     },
     {
@@ -3699,6 +4996,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H3_Radical",
         "level": "Micro"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede enseñar conceptos complejos de pensamiento sistémico a niños de escuela primaria utilizando juegos y caminatas por la naturaleza.",
+          "sub_category": "Pedagogía"
+        },
+        "hu": {
+          "name": "Képes összetett rendszerszemléletű fogalmakat tanítani általános iskolás gyerekeknek játékokon és természetjáráson keresztül.",
+          "sub_category": "Pedagógia"
+        }
       }
     },
     {
@@ -3717,6 +5024,16 @@
         "quadrant": "LL - Cultural",
         "horizon": "H3_Radical",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede diseñar y realizar una ceremonia estacional de rito de iniciación para jóvenes que entran en la gestión ecológica.",
+          "sub_category": "Ritual Cultural"
+        },
+        "hu": {
+          "name": "Képes szezonális beavatási szertartások tervezésére és levezetésére az ökológiai gondnokságba lépő fiatalok számára.",
+          "sub_category": "Kulturális Rítus"
+        }
       }
     },
     {
@@ -4041,6 +5358,16 @@
         "quadrant": "LR - Social/Systems",
         "horizon": "H1_Hospicing",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede identificar y solicitar subvenciones agrícolas específicas del USDA o de la UE que apoyen la transición a la agroforestería.",
+          "sub_category": "Redacción de Subvenciones"
+        },
+        "hu": {
+          "name": "Képes azonosítani és igényelni olyan mezőgazdasági támogatásokat, amelyek az agrárerdészetre való áttérést segítik.",
+          "sub_category": "Pályázatírás"
+        }
       }
     },
     {
@@ -4347,6 +5674,16 @@
         "quadrant": "LR - Social/Systems",
         "horizon": "H2_Bridging",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede redactar estatutos legales y protocolos de gobernanza para una cooperativa de plataforma de múltiples partes interesadas.",
+          "sub_category": "Gobernanza Alternativa"
+        },
+        "hu": {
+          "name": "Képes jogi alapszabályok és irányítási protokollok kidolgozására egy többérdekeltű platform-szövetkezet számára.",
+          "sub_category": "Alternatív Kormányzás"
+        }
       }
     },
     {
@@ -4977,6 +6314,16 @@
         "quadrant": "LR - Social/Systems",
         "horizon": "H3_Radical",
         "level": "Meso"
+      },
+      "translations": {
+        "es": {
+          "name": "Puede crear un plan de tierra integral para un área (p. ej., una ecoaldea) integrando sistemas de agua, energía, refugio y alimentación.",
+          "sub_category": "Diseño de Permacultura"
+        },
+        "hu": {
+          "name": "Képes átfogó területrendezési terv készítésére (pl. egy ökofalu számára), integrálva a víz-, energia-, lakhatási és élelmiszerrendszereket.",
+          "sub_category": "Permakultúra Tervezés"
+        }
       }
     },
     {

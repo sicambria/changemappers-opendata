@@ -172,20 +172,24 @@ All data must include sources:
 
 ### Validation
 
-All data is validated in CI against the JSON Schemas in `schemas/`, the relationship rules in `ontology/relationships/` and the RDG taxonomy.
+CI validates all data and examples against the JSON Schemas generated from the ontology, checks referential integrity and relationship domain and range, validates the RDF export against the SHACL shapes, and runs the competency questions.
 
-To validate locally:
+To validate locally (Python 3.10 to 3.13):
 ```bash
 pip install -r requirements.txt
 python scripts/validate.py
+python scripts/check_shacl.py
+python scripts/check_competency.py
 ```
 
 ### Where to make a change
 
 - **Content that comes from the Changemappers app** (anything under `data/upstream/changemappers/`, and the entities built from it): propose the change in the Changemappers application, then re-run `scripts/sync_upstream.py`. Files in the mirror must stay byte-identical to upstream; CI checks this.
 - **Datasets maintained here** (`data/sources/`): edit the source file, then run `python scripts/build_entities.py`.
-- **Ontology changes**: edit `ontology/entities/<type>.yml` and `schemas/entities/<type>.schema.json` together; CI fails when their fields, required fields or enums disagree. For relationships, edit the YAML and run `python scripts/generate_relationship_schemas.py --fix`.
-- Never edit generated files (`data/entities/`, `data/relationships/`, `catalog/`, `ontology/taxonomies/domains.yml`, `ontology/taxonomies/rdg.skos.jsonld`, `docs/taxonomies/domains.md`) by hand.
+- **Ontology changes**: edit the LinkML modules in `ontology/schema/` (`core.yaml` for shared slots, `entities/<type>.yaml`, `relationships.yaml`), then run `python scripts/generate_artifacts.py` and `python scripts/build_entities.py`. Reuse an existing slot or an established vocabulary term (schema.org, ORG, PROV, DCAT, SKOS) before minting a new one, and give every class and slot a description; `linkml-lint` runs in CI.
+- **Functions and scales**: edit `ontology/taxonomies/functions.yml` or `scales.yml`, then run `python scripts/generate_artifacts.py`.
+- **A new question the graph should answer**: add it to `ontology/competency/questions.yaml`. A question the data cannot answer yet is welcome too; mark it `gap` and say what would answer it.
+- Never edit generated files by hand: `schemas/`, `ontology/generated/`, `ontology/schema/rdg.yaml`, `ontology/schema/taxonomies.yaml`, `ontology/taxonomies/*.skos.jsonld`, `ontology/taxonomies/domains.yml`, `docs/ontology/`, `docs/taxonomies/domains.md`, `docs/COMPETENCY_QUESTIONS.md`, `data/entities/`, `data/relationships/`, `data/rdf/`, `catalog/` and `datapackage.json`. CI regenerates each one and fails if it differs.
 
 ---
 
