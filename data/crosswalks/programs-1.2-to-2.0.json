@@ -1,0 +1,13 @@
+{
+  "description": "Program identifiers that changed in 2.0.0. The program titled in Japanese had no Latin letters, so it was published with a placeholder slug and an id derived from an empty slug; it now has a romanized slug and a matching id.",
+  "from_release": "1.2.0",
+  "to_release": "2.0.0",
+  "mappings": [
+    {
+      "old_slug": "program-48",
+      "old_id": "4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e",
+      "new_slug": "saisei-nogyo-nyumon-kosu",
+      "new_id": "70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec"
+    }
+  ]
+}

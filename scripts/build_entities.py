@@ -149,12 +149,18 @@ def build_traditions():
     return out
 
 
+# Titles without Latin letters get a hand-checked romanized slug (Hepburn), so their slug and id are meaningful.
+ROMANIZED_SLUGS = {"再生農業入門コース": "saisei-nogyo-nyumon-kosu"}  # "Introductory course in regenerative agriculture"
+
+
 def build_programs():
     rows, src, ts = upstream("learning-programs.json")
     fmt = {"Online": "online", "Hybrid": "hybrid", "In-person": "in_person", "In Person": "in_person", "Self-paced": "self_paced"}
     out = []
     for r in rows:
-        slug = slugify(r["title"])
+        slug = ROMANIZED_SLUGS.get(r["title"]) or slugify(r["title"])
+        if not slug:
+            raise SystemExit(f"program {r['id']}: title has no Latin letters; add it to ROMANIZED_SLUGS")
         rec = base("program", slug, slug, r["title"], r.get("description"), src, ts, r["id"])
         rec.update({"type": "educational", "duration": r.get("duration"), "target_audience": r.get("entryCriteria")})
         if r.get("format") in fmt:
@@ -278,6 +284,8 @@ def build_events():
         rec.update({"type": "gathering", "location": r.get("location")})
         if start:
             rec["start_date"] = start
+        elif m := re.match(r"(\d{4})\. (\w{3})\.", r["date"]):  # only year and month known, e.g. "2026. Apr. (expected)"
+            rec["start_period"] = f"{m[1]}-{MONTHS[m[2]]:02d}"
         if end:
             rec["end_date"] = end
         rec.update(ext(r, ["date", "topic", "season"]))
@@ -289,8 +297,10 @@ def build_events():
         rec.update({"type": EVENT_TYPES[r["category"]], "location": r.get("location"), "virtual": r.get("isOnline")})
         if r.get("website"):
             rec["website"] = r["website"]
-        if r.get("dateConfidence") == "confirmed":  # estimated dates stay in extensions only
+        if r.get("dateConfidence") == "confirmed":
             rec.update({k: r[v] for k, v in (("start_date", "startDate"), ("end_date", "endDate")) if r.get(v)})
+        elif r.get("startDate"):  # estimated: keep only the month as known
+            rec["start_period"] = r["startDate"][:7]
         rec.update(ext(r, ["category", "latitude", "longitude", "startDate", "endDate", "dateConfidence"]))
         out.append(rec)
     return dedupe_slugs(out)

@@ -36,8 +36,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 38821,
-      "hash": "sha256:ac7ada14fb6b00223ad2b41b665e396b14586c5077538e5353410e1dd84f8aa8",
+      "bytes": 38986,
+      "hash": "sha256:6407bd557bf516c621aebdf430d49ea6094cec49623a597f4dff785224d38fc1",
       "title": "Event entities",
       "jsonSchema": "schemas/entities/event.schema.json"
     },
@@ -91,8 +91,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 93834,
-      "hash": "sha256:dd5490479e9f711df6dc45a89ca44e00e498f7e968fb701838923579bd8a7be4",
+      "bytes": 93848,
+      "hash": "sha256:b260dd2c2fb861eada90a5b702f7b8d600ae841d61f4d991cf700c9098c93bb9",
       "title": "Program entities",
       "jsonSchema": "schemas/entities/program.schema.json"
     },
@@ -146,8 +146,8 @@
       "format": "nt",
       "mediatype": "application/n-triples",
       "encoding": "utf-8",
-      "bytes": 2454283,
-      "hash": "sha256:0edc0ee36deb96a8a8841ff35a11bcf329d1b18ef265de1868ebf18ba9cadf41",
+      "bytes": 2454997,
+      "hash": "sha256:bfd201636b04aaddf5eefecc35e488ce809f2d8ffa321997bffb5e2c53d838c6",
       "title": "Knowledge graph (RDF)"
     },
     {

@@ -35,6 +35,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `linkml-lint` in CI; every class and slot has a description.
 
 ### Fixed
+- The program titled in Japanese gets the slug `saisei-nogyo-nyumon-kosu` instead of `program-48`; its id changed, see `data/crosswalks/programs-1.2-to-2.0.json`.
+- Events gain `start_period` (`YYYY` or `YYYY-MM`) for dates known only to the month; 5 events use it.
 - All `examples/` records validate: placeholder ids became UUIDs, required fields were filled, values outside the enums were mapped (originals kept in `extensions`), and each relationship type has at least one example. CI now validates examples on every run.
 - `docs/DATA_DICTIONARY.md` listed relationship types and enums that do not exist; it now explains how to read the records and links to the generated reference. `docs/taxonomies/functions.md` and `scales.md` described removed entity types and are now generated from the taxonomy files.
 

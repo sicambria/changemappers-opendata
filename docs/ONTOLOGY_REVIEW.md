@@ -81,7 +81,7 @@ These items need someone outside this repository; [docs/upstream/](upstream/READ
 - **RDG goal meanings (3.6)**: the app maintainers decide which description is authoritative for each id.
 - **Functions and scales**: maintained here until the app adopts them; the proposal says how.
 - **Populate the gap competency questions** with records from the app or contributors.
-- **Kept as they are, on purpose:** the learning program titled in Japanese keeps the slug `program-48` (from its source row), because a romanized slug would be a guess; a maintainer who reads Japanese can add one, with a crosswalk entry if the id changes. The event dated only "2026 April (expected)" has no `start_date`, because the schema needs a full date; the source text stays in `extensions`. Hungarian-catalog events with only estimated dates keep them in `extensions` for the same reason.
+- **Resolved in 2.0.0 as well:** the program titled in Japanese has the romanized slug `saisei-nogyo-nyumon-kosu` (old id in `data/crosswalks/programs-1.2-to-2.0.json`). Events whose day is unknown or estimated carry `start_period` (`YYYY-MM`) instead of a guessed `start_date`.
 
 ## References
 

@@ -23,6 +23,7 @@ An occurrence in time, including gatherings, trainings, actions, and milestones 
 | `type` | `EventTypeEnum` | yes |  | Type of event |
 | `status` | `EventStatusEnum` |  |  | Status of the event |
 | `start_date` | `date` |  |  | Start date |
+| `start_period` | `string` |  |  | Year (YYYY) or month (YYYY-MM) of the start, when the exact day is not known |
 | `end_date` | `date` |  |  | End date |
 | `start_time` | `string` |  |  | Start time (HH:MM format) |
 | `end_time` | `string` |  |  | End time (HH:MM format) |

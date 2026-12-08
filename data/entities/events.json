@@ -499,6 +499,7 @@
       "source_record_id": "20",
       "type": "gathering",
       "location": "National",
+      "start_period": "2026-04",
       "extensions": {
         "date": "2026. Apr. (expected)",
         "topic": "Ecology, climate protection",
@@ -620,6 +621,7 @@
       "location": "Tamera, Portugal",
       "virtual": false,
       "website": "https://www.tamera.org/event-calendar/",
+      "start_period": "2026-07",
       "extensions": {
         "category": "GATHERING",
         "latitude": 37.6167,
@@ -952,6 +954,7 @@
       "location": "Europe (host TBC)",
       "virtual": false,
       "website": "https://gen-europe.org/",
+      "start_period": "2027-07",
       "extensions": {
         "category": "GATHERING",
         "startDate": "2027-07-12",
@@ -972,6 +975,7 @@
       "location": "Host TBC",
       "virtual": false,
       "website": "https://internationalpermacultureconvergence.org/",
+      "start_period": "2027-10",
       "extensions": {
         "category": "CONVERGENCE",
         "startDate": "2027-10-01",
@@ -992,6 +996,7 @@
       "location": "Europe (host TBC)",
       "virtual": false,
       "website": "https://erua-eui.eu/",
+      "start_period": "2027-10",
       "extensions": {
         "category": "CONFERENCE",
         "startDate": "2027-10-20",

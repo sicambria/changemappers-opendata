@@ -136,6 +136,7 @@
 <https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/location> "Europe (host TBC)" .
 <https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/slug> "socin-2027-scientific-conference-on-social-innovation" .
 <https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/source_record_id> "20" .
+<https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/start_period> "2027-10" .
 <https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/type> "conference" .
 <https://w3id.org/changemappers/id/01d085df-1a48-5454-a305-472e652f6ec3> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/01f31172-2a96-5701-8a27-0f62c514281f> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
@@ -2710,6 +2711,7 @@
 <https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/location> "Tamera, Portugal" .
 <https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/slug> "tamera-summer-gathering-2026" .
 <https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/source_record_id> "4" .
+<https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/start_period> "2026-07" .
 <https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/type> "gathering" .
 <https://w3id.org/changemappers/id/301c8dfa-b17a-5d12-a0c4-e9ea33d70ab0> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/3042f950-67a9-5d7e-b839-d6534c8d43be> <http://purl.org/dc/terms/created> "2026-04-16T11:13:07+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
@@ -4229,23 +4231,6 @@
 <https://w3id.org/changemappers/id/4a96e06b-7316-5b51-8b0b-2871453cfaa4> <https://w3id.org/changemappers/ontology/slug> "alternative-media" .
 <https://w3id.org/changemappers/id/4a96e06b-7316-5b51-8b0b-2871453cfaa4> <https://w3id.org/changemappers/ontology/source_record_id> "54" .
 <https://w3id.org/changemappers/id/4a96e06b-7316-5b51-8b0b-2871453cfaa4> <https://w3id.org/changemappers/ontology/type> "tactic" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://purl.org/dc/terms/created> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://purl.org/dc/terms/modified> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/learning-programs.json" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://schema.org/description> "Introducción gratuita a la agricultura regenerativa inspirada en Rodale en japonés."@es .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://schema.org/description> "Rodale-inspired free intro to regenerative agriculture in Japanese." .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://schema.org/description> "Rodale-inspirálta ingyenes bevezetés a regeneratív mezőgazdaságba japán nyelven."@hu .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://schema.org/name> "Bevezetés a Regeneratív Mezőgazdaságba (Japánul)"@hu .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://schema.org/name> "Curso de Introducción a la Agricultura Regenerativa"@es .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://schema.org/name> "再生農業入門コース" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Program> .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <https://w3id.org/changemappers/ontology/cost> "free" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <https://w3id.org/changemappers/ontology/duration> "Self-paced" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <https://w3id.org/changemappers/ontology/format> "online" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <https://w3id.org/changemappers/ontology/slug> "program-48" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <https://w3id.org/changemappers/ontology/source_record_id> "48" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
-<https://w3id.org/changemappers/id/4a9ba1dc-dc98-5dda-aff7-cda0f44e7c5e> <https://w3id.org/changemappers/ontology/type> "educational" .
 <https://w3id.org/changemappers/id/4aff7716-29b1-5f17-8017-1dc2d64696fe> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
 <https://w3id.org/changemappers/id/4aff7716-29b1-5f17-8017-1dc2d64696fe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Uses> .
 <https://w3id.org/changemappers/id/4aff7716-29b1-5f17-8017-1dc2d64696fe> <https://w3id.org/changemappers/ontology/relationship_type> "uses" .
@@ -4643,6 +4628,7 @@
 <https://w3id.org/changemappers/id/50cf23e2-3a59-5364-a33a-f23789cdcd80> <https://w3id.org/changemappers/ontology/location> "National" .
 <https://w3id.org/changemappers/id/50cf23e2-3a59-5364-a33a-f23789cdcd80> <https://w3id.org/changemappers/ontology/slug> "sustainability-theme-week-2026" .
 <https://w3id.org/changemappers/id/50cf23e2-3a59-5364-a33a-f23789cdcd80> <https://w3id.org/changemappers/ontology/source_record_id> "20" .
+<https://w3id.org/changemappers/id/50cf23e2-3a59-5364-a33a-f23789cdcd80> <https://w3id.org/changemappers/ontology/start_period> "2026-04" .
 <https://w3id.org/changemappers/id/50cf23e2-3a59-5364-a33a-f23789cdcd80> <https://w3id.org/changemappers/ontology/type> "gathering" .
 <https://w3id.org/changemappers/id/50f2432d-3953-5469-b60c-228dce9dd5da> <http://purl.org/dc/terms/created> "2026-05-08T21:21:43+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/50f2432d-3953-5469-b60c-228dce9dd5da> <http://purl.org/dc/terms/modified> "2026-05-08T21:21:43+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
@@ -6157,6 +6143,7 @@
 <https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/location> "Host TBC" .
 <https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/slug> "ipc17-17th-international-permaculture-convergence-2027" .
 <https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/source_record_id> "19" .
+<https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/start_period> "2027-10" .
 <https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/type> "gathering" .
 <https://w3id.org/changemappers/id/6f33b41a-0956-5fc7-80bd-658e72b5a1dc> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/6f5cd112-a2fa-56b1-a1d7-d3264330eae5> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
@@ -6259,6 +6246,23 @@
 <https://w3id.org/changemappers/id/7086e754-925f-5379-aa9f-f7162ef4326a> <https://w3id.org/changemappers/ontology/slug> "manufactured-urgency" .
 <https://w3id.org/changemappers/id/7086e754-925f-5379-aa9f-f7162ef4326a> <https://w3id.org/changemappers/ontology/source_record_id> "IP-D-11" .
 <https://w3id.org/changemappers/id/7086e754-925f-5379-aa9f-f7162ef4326a> <https://w3id.org/changemappers/ontology/type> "structural" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://purl.org/dc/terms/created> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://purl.org/dc/terms/modified> "2026-03-16T15:36:23+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/learning-programs.json" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://schema.org/description> "Introducción gratuita a la agricultura regenerativa inspirada en Rodale en japonés."@es .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://schema.org/description> "Rodale-inspired free intro to regenerative agriculture in Japanese." .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://schema.org/description> "Rodale-inspirálta ingyenes bevezetés a regeneratív mezőgazdaságba japán nyelven."@hu .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://schema.org/name> "Bevezetés a Regeneratív Mezőgazdaságba (Japánul)"@hu .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://schema.org/name> "Curso de Introducción a la Agricultura Regenerativa"@es .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://schema.org/name> "再生農業入門コース" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://w3id.org/changemappers/ontology/Program> .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <https://w3id.org/changemappers/ontology/cost> "free" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <https://w3id.org/changemappers/ontology/duration> "Self-paced" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <https://w3id.org/changemappers/ontology/format> "online" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <https://w3id.org/changemappers/ontology/slug> "saisei-nogyo-nyumon-kosu" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <https://w3id.org/changemappers/ontology/source_record_id> "48" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <https://w3id.org/changemappers/ontology/target_audience> "Open to all" .
+<https://w3id.org/changemappers/id/70a1337e-ec5c-5e51-8c7d-a43d3ceeaeec> <https://w3id.org/changemappers/ontology/type> "educational" .
 <https://w3id.org/changemappers/id/70a52951-a43c-54bb-9b87-f2faa71d603c> <http://purl.org/dc/terms/created> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/70a52951-a43c-54bb-9b87-f2faa71d603c> <http://purl.org/dc/terms/modified> "2026-04-08T00:00:00+00:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://w3id.org/changemappers/id/70a52951-a43c-54bb-9b87-f2faa71d603c> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-patterns.json" .
@@ -7752,6 +7756,7 @@
 <https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/location> "Europe (host TBC)" .
 <https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/slug> "european-ecovillage-gathering-2027" .
 <https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/source_record_id> "18" .
+<https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/start_period> "2027-07" .
 <https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/type> "gathering" .
 <https://w3id.org/changemappers/id/8988a2d4-7893-531a-90bc-b1ba8b2bcbd5> <https://w3id.org/changemappers/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
 <https://w3id.org/changemappers/id/89c8b798-9d7f-5572-917d-af51145e4a69> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
