@@ -25,6 +25,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `scripts/sync_upstream.py`, `scripts/build_entities.py` (replaces `transform_legacy.py`; deterministic ids and timestamps), `scripts/validate.py` (replaces the three hand-written validators).
 - Validation of relationship domain and range, RDG references, and ontology/schema alignment. Common record fields: `source`, `source_record_id`, `extensions`.
 - `docs/ONTOLOGY_REVIEW.md`: review of the modelling approach against current practice.
+- `docs/DATA_DICTIONARY.md` documents which field values the build sets, as opposed to values taken from the source.
+- `html/grassroots-change-patterns.html` now loads its data from the upstream mirror instead of an inline copy.
 
 ### Fixed
 - CI could not fail: the schema step matched no files and ignored errors, and the JSON check never set a failing exit code. One workflow now runs the sync check, the build check, full validation and an API smoke test.

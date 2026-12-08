@@ -8,8 +8,8 @@ This data dictionary provides comprehensive documentation of all entities, field
 
 | Item | Value |
 |------|-------|
-| Version | 1.0.0 |
-| Last Updated | 2024-06-20 |
+| Version | 1.2.0 |
+| Last Updated | 2026-12-08 |
 | Schema Standard | JSON Schema Draft-07 |
 
 ## Entity Summary
@@ -208,6 +208,31 @@ This data dictionary provides comprehensive documentation of all entities, field
 | `coordination` | Coordination functions |
 | `monitoring` | Monitoring functions |
 | `financing` | Financing functions |
+
+## Values Set by the Build
+
+`scripts/build_entities.py` fills some required fields that the source datasets do not state. Read these as classification defaults, not as source facts. Every record's `source` names the dataset it came from, and the original field values are under `extensions`.
+
+| Entity | Field | Value | Derivation |
+|---|---|---|---|
+| cause | `type` | environmental / social / economic / political / systemic | From the RDG domain: D2, D1, D3, D4, D5 |
+| cause | `category` | rdg-goal / social-cause / topic | Upstream `taxonomyKind` |
+| event | `type` | `gathering` | Fixed; the source has only a free-text topic |
+| event | `start_date`, `end_date` | ISO date | Parsed from the source date text; absent when the day is not known |
+| framework | `type` | `conceptual` | Fixed |
+| framework | `description` | | Upstream `coreMechanism` |
+| initiative | `category` | snake_case | Upstream `type` (thematic, for example `csa`) |
+| pattern | `type` | `process` / `structural` / `tactic` | By source: grassroots patterns, power patterns, local tactics |
+| pattern | `category` | `grassroots_change` / `power_dynamics` / tactic group | By source; tactics keep their own group |
+| practice | `type`, `category` | `wellbeing`, `reflection` | Fixed for practice cards |
+| program | `type` | `educational` | Fixed |
+| program | `cost` | `free` / `fixed_fee` | From the numeric upstream cost (0 means free) |
+| skill | `type` | `competency` | Fixed |
+| skill | `category` | intentional / behavioral / cultural / social_systems | Integral quadrant the skill is listed under |
+| story | `type` | `case_study` | Fixed |
+| tool | `type` | `software` | Fixed |
+| all | `id` | UUIDv5 | Over a stable key (type and slug or source id) |
+| all | `created_at`, `updated_at` | | Last upstream commit that touched the source file. For `data/sources/`, the dataset release date |
 
 ## Relationship Types
 
