@@ -78,6 +78,7 @@ The app's own content catalog (`docs/data/*/causes.json`) still uses the older R
 - **Populate the gap competency questions.** They need real records for organizations, locations and initiatives' links to causes and tactics, ideally from upstream.
 - **Hungarian initiatives and events.** The Hungarian `initiatives.json` is a different catalog from the English one, so its records are not matched as translations. Matching them needs a shared key upstream.
 - **Decide the future of functions and scales**: move them upstream into the app's taxonomy, or keep them here.
+- **Kept as they are, on purpose:** the learning program titled in Japanese keeps the slug `program-48` (from its source row), because a romanized slug would be a guess; a maintainer who reads Japanese can add one, with a crosswalk entry if the id changes. The event dated only "2026 April (expected)" has no `start_date`, because the schema needs a full date; the source text stays in `extensions`.
 
 ## References
 

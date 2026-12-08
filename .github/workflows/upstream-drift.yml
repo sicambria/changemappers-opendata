@@ -36,6 +36,7 @@ jobs:
           repository: sicambria/changemappers
           token: ${{ secrets.UPSTREAM_TOKEN }}
           path: upstream-changemappers
+          fetch-depth: 0  # sync_upstream.py reads each file's last commit date
 
       - uses: actions/setup-python@v5
         if: steps.token.outputs.present == 'true'

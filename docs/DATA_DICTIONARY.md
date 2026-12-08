@@ -37,14 +37,18 @@ Classification fields hold concept ids rather than free text: `primary_rdg_id` a
 
 ## Using the records as linked data
 
-Every entity file starts with an `@context`, so a JSON-LD processor reads it as RDF without extra configuration:
+Every entity file starts with an `@context` that points at `https://w3id.org/changemappers/ontology/context.jsonld`. That address works once the w3id redirect is registered (see [`w3id/`](../w3id/README.md)). Until then, use the copy in the repository:
 
 ```python
+import json
 from rdflib import Graph
-g = Graph().parse("data/entities/causes.json", format="json-ld")
+
+doc = json.load(open("data/entities/causes.json"))
+doc["@context"][0] = json.load(open("ontology/generated/context.jsonld"))["@context"]
+g = Graph().parse(data=json.dumps(doc), format="json-ld")
 ```
 
-The same graph, already merged, is in `data/rdf/changemappers.nt`. [Competency questions](COMPETENCY_QUESTIONS.md) shows example SPARQL queries over it.
+The simplest route is the merged graph in `data/rdf/changemappers.nt`, which needs no context at all. [Competency questions](COMPETENCY_QUESTIONS.md) shows example SPARQL queries over it.
 
 ## Values Set by the Build
 
