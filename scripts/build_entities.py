@@ -34,8 +34,8 @@ UPSTREAM = ROOT / "data" / "upstream" / "changemappers"
 SOURCES = ROOT / "data" / "sources"
 ENTITIES = ROOT / "data" / "entities"
 RELATIONSHIPS = ROOT / "data" / "relationships"
-SCHEMA_BASE = "https://w3id.org/changemappers/schemas/entities/"
-CONTEXT = "https://w3id.org/changemappers/ontology/context.jsonld"
+SCHEMA_BASE = "https://changemappers.org/opendata/schemas/entities/"
+CONTEXT = "https://changemappers.org/opendata/ontology/context.jsonld"
 
 MANIFEST = json.loads((UPSTREAM / "MANIFEST.json").read_text(encoding="utf-8"))
 ONTOLOGY_VERSION = re.search(r"^version: (\S+)", (ROOT / "ontology" / "schema" / "changemappers.yaml")
@@ -526,7 +526,7 @@ def catalog(files: dict) -> str:
             datasets.append({
                 "@id": rel, "@type": "dcat:Dataset", "dct:title": "Knowledge graph (RDF)",
                 "dct:description": "All entities and relationships as N-Triples, typed with the Changemappers ontology.",
-                "dct:conformsTo": {"@id": "https://w3id.org/changemappers/schema"},
+                "dct:conformsTo": {"@id": "https://changemappers.org/opendata/schema"},
                 "prov:wasGeneratedBy": "scripts/build_entities.py",
                 "dcat:distribution": {"@type": "dcat:Distribution", "dcat:downloadURL": {"@id": RAW_BASE + rel},
                                       "dcat:mediaType": "application/n-triples"},

@@ -6,7 +6,7 @@ This page explains how to read the published records. The field-by-field definit
 |---|---|
 | Ontology version | 2.0.0 ([`ontology/schema/changemappers.yaml`](../ontology/schema/changemappers.yaml)) |
 | Schema language | LinkML; JSON Schema 2019-09, SHACL and OWL are generated |
-| Identifier base | `https://w3id.org/changemappers/` |
+| Identifier base | `https://changemappers.org/opendata/` |
 
 ## Files
 
@@ -23,7 +23,7 @@ This page explains how to read the published records. The field-by-field definit
 
 | Field | Meaning | RDF property |
 |---|---|---|
-| `id` | UUID; the record's IRI is `https://w3id.org/changemappers/id/<id>` | `schema:identifier` |
+| `id` | UUID; the record's IRI is `https://changemappers.org/opendata/id/<id>` | `schema:identifier` |
 | `slug` | readable identifier, unique within the type | `cm:slug` |
 | `name` or `title` | label in English | `schema:name`, `dct:title` |
 | `description` | English description | `schema:description` |
@@ -37,7 +37,7 @@ Classification fields hold concept ids rather than free text: `primary_rdg_id` a
 
 ## Using the records as linked data
 
-Every entity file starts with an `@context` that points at `https://w3id.org/changemappers/ontology/context.jsonld`. That address works once the w3id redirect is registered (see [`w3id/`](../w3id/README.md)). Until then, use the copy in the repository:
+Every entity file starts with an `@context` that points at `https://changemappers.org/opendata/ontology/context.jsonld`. That address works once the nginx rules in [`redirects/`](../redirects/README.md) are deployed. Until then, use the copy in the repository:
 
 ```python
 import json

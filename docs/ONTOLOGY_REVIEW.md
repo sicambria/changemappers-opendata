@@ -63,7 +63,7 @@ The app's own content catalog (`docs/data/*/causes.json`) still uses the older R
 | Gap | Resolution |
 |---|---|
 | 3.1 Parallel model descriptions | The model is a LinkML schema in `ontology/schema/`. `scripts/generate_artifacts.py` generates the JSON Schemas, JSON-LD context, SHACL shapes, OWL and class reference; CI fails on any stale output, and `linkml-lint` runs clean. `api/graph/schema.json` and `api/endpoints/` were removed. |
-| 3.2 Semantic layer | Every data file carries an `@context`. Classes and slots map to schema.org, ORG, PROV-O, DCAT, SKOS, Dublin Core, ESCO and SOSA. Each class keeps its own `cm:` IRI with an exact or close match, because the local definitions are narrower or broader than the external terms. All IRIs use `https://w3id.org/changemappers/`, and the redirect is ready to register (`w3id/`). The build exports the graph as N-Triples, and CI validates it against the SHACL shapes. |
+| 3.2 Semantic layer | Every data file carries an `@context`. Classes and slots map to schema.org, ORG, PROV-O, DCAT, SKOS, Dublin Core, ESCO and SOSA. Each class keeps its own `cm:` IRI with an exact or close match, because the local definitions are narrower or broader than the external terms. All IRIs use `https://changemappers.org/opendata/`; the nginx rules that resolve them are in `redirects/`. The project's own domain was chosen over w3id.org because the maintainers control its web server. The build exports the graph as N-Triples, and CI validates it against the SHACL shapes. |
 | 3.3 Classifications as types | The 7 concept-like entity types were removed. RDG goals and domains, functions and scales are SKOS concept schemes, referenced by id in JSON and by concept IRI in RDF. Functions and scales stay opendata-only for now; `function_ids` (Initiative, Organization) and `scale_id` (Initiative) can refer to them. |
 | 3.4 Competency questions | 14 questions in `ontology/competency/questions.yaml`, run in CI as SPARQL ([list](COMPETENCY_QUESTIONS.md)). Ten are answered today. Four are marked as gaps, which makes the next relationships to populate explicit: `addresses` and `implements` for initiatives, `scale_id`, organizations with `collaborates_with`, and `requires` from tactics to skills. |
 | 3.5 Multilingual records | Records keep English in their fields and other locales under `translations`. In RDF these become language-tagged literals, and the SHACL shapes allow one value per language. Coverage: causes and patterns (es, hu), skills (134 with es and hu), initiatives and events (es). |
@@ -76,7 +76,7 @@ The app's own content catalog (`docs/data/*/causes.json`) still uses the older R
 
 These items need someone outside this repository; [docs/upstream/](upstream/README.md) sets out the proposals for the app.
 
-- **Register the w3id redirect.** Submitting `w3id/.htaccess` to perma-id/w3id.org needs a maintainer's GitHub account. Until it is merged, the IRIs are stable but do not resolve.
+- **Deploy the identifier redirects.** Install `redirects/nginx-opendata.conf` on the changemappers.org VPS (steps in `redirects/README.md`). Until then, the IRIs are stable but do not resolve.
 - **Upstream drift check needs a token.** The app repository is private, so the weekly workflow needs an `UPSTREAM_TOKEN` secret with read access; without it the workflow skips.
 - **RDG goal meanings (3.6)**: the app maintainers decide which description is authoritative for each id.
 - **Functions and scales**: maintained here until the app adopts them; the proposal says how.

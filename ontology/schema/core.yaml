@@ -1,5 +1,5 @@
 # Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
-id: https://w3id.org/changemappers/schema/core
+id: https://changemappers.org/opendata/schema/core
 name: changemappers-core
 title: Core classes, shared slots and prefixes
 description: Base classes for entities and relationships, and the slots every entity type shares.
@@ -8,8 +8,8 @@ default_prefix: cm
 default_range: string
 prefixes:
   linkml: https://w3id.org/linkml/
-  cm: https://w3id.org/changemappers/ontology/
-  cmid: https://w3id.org/changemappers/id/
+  cm: https://changemappers.org/opendata/ontology/
+  cmid: https://changemappers.org/opendata/id/
   sdo: http://schema.org/
   dct: http://purl.org/dc/terms/
   prov: http://www.w3.org/ns/prov#
@@ -20,7 +20,7 @@ prefixes:
   bibo: http://purl.org/ontology/bibo/
   esco: http://data.europa.eu/esco/model#
   sosa: http://www.w3.org/ns/sosa/
-  rdg: https://w3id.org/changemappers/ontology/rdg/
+  rdg: https://changemappers.org/opendata/ontology/rdg/
 imports:
   - linkml:types
   - rdg

@@ -1,5 +1,5 @@
 # Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
-id: https://w3id.org/changemappers/schema/entities/tool
+id: https://changemappers.org/opendata/schema/entities/tool
 name: changemappers-entities-tool
 title: Tool entity
 imports:

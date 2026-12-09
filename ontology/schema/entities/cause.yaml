@@ -1,5 +1,5 @@
 # Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
-id: https://w3id.org/changemappers/schema/entities/cause
+id: https://changemappers.org/opendata/schema/entities/cause
 name: changemappers-entities-cause
 title: Cause entity
 imports:

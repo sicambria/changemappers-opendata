@@ -1,6 +1,6 @@
 {
   "@context": [
-    "https://w3id.org/changemappers/ontology/context.jsonld",
+    "https://changemappers.org/opendata/ontology/context.jsonld",
     {
       "records": "@graph",
       "dataset_info": null
@@ -8,11 +8,11 @@
   ],
   "dataset_info": {
     "entity_type": "skill",
-    "schema": "https://w3id.org/changemappers/schemas/entities/skill.schema.json",
+    "schema": "https://changemappers.org/opendata/schemas/entities/skill.schema.json",
     "sources": [
       "changemappers:docs/data/en/regenerative-skills.json"
     ],
-    "upstream_commit": "a570dc3b6e978bcc5e45b9471df6b8052d150b16",
+    "upstream_commit": "a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3",
     "record_count": 300,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"

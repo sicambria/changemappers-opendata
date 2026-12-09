@@ -1,7 +1,7 @@
 {
   "upstream": "changemappers",
-  "commit": "a570dc3b6e978bcc5e45b9471df6b8052d150b16",
-  "commit_date": "2026-12-09T00:00:25+01:00",
+  "commit": "a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3",
+  "commit_date": "2026-12-09T10:38:33+01:00",
   "license": "CC-BY-SA-4.0",
   "taxonomy_source": {
     "upstream_path": "src/lib/taxonomy/index.ts",

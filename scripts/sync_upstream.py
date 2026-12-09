@@ -41,7 +41,7 @@ RDG_LINKML = ROOT / "ontology" / "schema" / "rdg.yaml"
 DATA_PREFIX = "docs/data/"
 TAXONOMY_TS = "src/lib/taxonomy/index.ts"
 LOCALES = ("en", "es", "hu")
-BASE_IRI = "https://w3id.org/changemappers/ontology/"
+BASE_IRI = "https://changemappers.org/opendata/ontology/"
 
 
 def git(repo: Path, *args: str) -> str:
@@ -218,7 +218,7 @@ def build_domains_md(tax: dict) -> str:
 def build_rdg_linkml(tax: dict) -> str:
     """LinkML enums for RDG ids; each value's meaning is its SKOS concept, so JSON strings become concept IRIs in RDF."""
     doc = {
-        "id": "https://w3id.org/changemappers/schema/rdg",
+        "id": "https://changemappers.org/opendata/schema/rdg",
         "name": "changemappers-rdg",
         "title": "RDG taxonomy enums (generated)",
         "default_prefix": "cm",

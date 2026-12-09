@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed — breaking
 - **The ontology is now a LinkML schema** (`ontology/schema/`), the single source of truth. JSON Schemas (`schemas/`), a JSON-LD context, SHACL shapes, OWL and the class reference (`docs/ontology/`) are generated from it by `scripts/generate_artifacts.py`, and CI fails when any of them is stale. `ontology/entities/*.yml`, `ontology/relationships/*.yml`, `schemas/utilities/`, `scripts/generate_relationship_schemas.py` and the hand-written `docs/entities/*.md` were removed.
-- **Persistent identifiers**: schemas, context, ontology terms and records use `https://w3id.org/changemappers/` (records: `…/id/<uuid>`, terms: `…/ontology/<Term>`). Every data file carries an `@context`, so records are JSON-LD.
+- **Persistent identifiers**: schemas, context, ontology terms and records use `https://changemappers.org/opendata/` (records: `…/id/<uuid>`, terms: `…/ontology/<Term>`). Every data file carries an `@context`, so records are JSON-LD.
 - **Vocabulary reuse**: classes and slots map to schema.org, W3C ORG, PROV-O, DCAT, SKOS, Dublin Core, ESCO and SOSA. Each class keeps its own `cm:` IRI and declares the external term as an exact or close match.
 - **Classifications are SKOS concept schemes, not entity types**: Domain, Subdomain, Function, Scale, Sector, Topic and Phase were removed (35 → 28 entity types). RDG goals and domains, functions and scales are referenced by concept id (`RdgGoalEnum`, `RdgDomainEnum`, `FunctionEnum`, `ScaleEnum`). Functions and scales are published as SKOS in `ontology/taxonomies/`.
 - Relationship records require `source_type` and `target_type`; each type restricts them to its allowed classes.
@@ -31,7 +31,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `docs/upstream/`: proposals for the app, including a generated table of the RDG goals whose content describes a different goal than the canonical taxonomy (28 of 30), and the case for moving functions and scales upstream.
 - `datapackage.json`: Frictionless Data Package (v2) with sizes and sha256 hashes, validated in CI.
 - `.github/workflows/upstream-drift.yml`: weekly check that the mirror still matches the app repository (needs an `UPSTREAM_TOKEN` secret).
-- `w3id/`: redirect rules and instructions for registering `https://w3id.org/changemappers/`.
+- `redirects/`: nginx rules that make the `https://changemappers.org/opendata/` identifiers resolve, with the JSON-LD context served as `application/ld+json`.
 - `linkml-lint` in CI; every class and slot has a description.
 
 ### Fixed

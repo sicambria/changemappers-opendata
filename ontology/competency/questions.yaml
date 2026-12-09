@@ -8,9 +8,9 @@
 #                     The query must still run, and every term it uses must exist in the ontology.
 
 prefixes:
-  cm: https://w3id.org/changemappers/ontology/
-  rdg: https://w3id.org/changemappers/ontology/rdg/
-  scales: https://w3id.org/changemappers/ontology/scales/
+  cm: https://changemappers.org/opendata/ontology/
+  rdg: https://changemappers.org/opendata/ontology/rdg/
+  scales: https://changemappers.org/opendata/ontology/scales/
   sdo: http://schema.org/
   dct: http://purl.org/dc/terms/
   skos: http://www.w3.org/2004/02/skos/core#
@@ -56,7 +56,7 @@ questions:
     min: 0
     sparql: |
       SELECT ?goal ?label WHERE {
-        ?goal skos:inScheme <https://w3id.org/changemappers/ontology/rdg> ; skos:broader ?domain ; skos:prefLabel ?label .
+        ?goal skos:inScheme <https://changemappers.org/opendata/ontology/rdg> ; skos:broader ?domain ; skos:prefLabel ?label .
         FILTER NOT EXISTS { ?cause cm:primary_rdg_id ?goal }
       }
 

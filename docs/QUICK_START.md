@@ -87,7 +87,7 @@ The upstream datasets are mirrored per locale in `data/upstream/changemappers/{e
 from rdflib import Graph
 g = Graph().parse("data/rdf/changemappers.nt")
 q = """
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
 PREFIX sdo: <http://schema.org/>
 SELECT ?name (COUNT(?story) AS ?stories) WHERE {
   ?story cm:uses ?tactic . ?tactic sdo:name ?name . FILTER(lang(?name) = "")

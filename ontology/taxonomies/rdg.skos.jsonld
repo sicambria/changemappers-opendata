@@ -4,7 +4,7 @@
   },
   "@graph": [
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg",
+      "@id": "https://changemappers.org/opendata/ontology/rdg",
       "@type": "skos:ConceptScheme",
       "skos:prefLabel": {
         "@language": "en",
@@ -12,24 +12,24 @@
       },
       "skos:hasTopConcept": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/D1"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/D1"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/D2"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/D2"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/D3"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/D3"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/D4"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/D4"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/D5"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/D5"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes",
       "@type": "skos:ConceptScheme",
       "skos:prefLabel": {
         "@language": "en",
@@ -37,7 +37,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/D1",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/D1",
       "@type": "skos:Concept",
       "skos:notation": "D1",
       "skos:prefLabel": {
@@ -45,14 +45,14 @@
         "@value": "Human Development & Inner Capacity"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:topConceptOf": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/D2",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/D2",
       "@type": "skos:Concept",
       "skos:notation": "D2",
       "skos:prefLabel": {
@@ -60,14 +60,14 @@
         "@value": "Living Systems Regeneration"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:topConceptOf": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/D3",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/D3",
       "@type": "skos:Concept",
       "skos:notation": "D3",
       "skos:prefLabel": {
@@ -75,14 +75,14 @@
         "@value": "Regenerative Economy & Infrastructure"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:topConceptOf": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/D4",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/D4",
       "@type": "skos:Concept",
       "skos:notation": "D4",
       "skos:prefLabel": {
@@ -90,14 +90,14 @@
         "@value": "Governance & Collective Intelligence"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:topConceptOf": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/D5",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/D5",
       "@type": "skos:Concept",
       "skos:notation": "D5",
       "skos:prefLabel": {
@@ -105,14 +105,14 @@
         "@value": "Long-Term Stewardship & Civilizational Resilience"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:topConceptOf": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG01",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG01",
       "@type": "skos:Concept",
       "skos:notation": "RDG01",
       "skos:prefLabel": {
@@ -134,10 +134,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D1"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D1"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -145,7 +145,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG02",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG02",
       "@type": "skos:Concept",
       "skos:notation": "RDG02",
       "skos:prefLabel": {
@@ -167,10 +167,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D1"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D1"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -178,7 +178,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG03",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG03",
       "@type": "skos:Concept",
       "skos:notation": "RDG03",
       "skos:prefLabel": {
@@ -200,10 +200,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D1"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D1"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -211,7 +211,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG04",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG04",
       "@type": "skos:Concept",
       "skos:notation": "RDG04",
       "skos:prefLabel": {
@@ -233,10 +233,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D1"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D1"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -244,7 +244,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG05",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG05",
       "@type": "skos:Concept",
       "skos:notation": "RDG05",
       "skos:prefLabel": {
@@ -266,10 +266,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D1"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D1"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -277,7 +277,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG06",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG06",
       "@type": "skos:Concept",
       "skos:notation": "RDG06",
       "skos:prefLabel": {
@@ -299,10 +299,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D1"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D1"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -310,7 +310,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG07",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG07",
       "@type": "skos:Concept",
       "skos:notation": "RDG07",
       "skos:prefLabel": {
@@ -332,10 +332,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D2"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D2"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -343,7 +343,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG08",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG08",
       "@type": "skos:Concept",
       "skos:notation": "RDG08",
       "skos:prefLabel": {
@@ -365,10 +365,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D2"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D2"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -376,7 +376,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG09",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG09",
       "@type": "skos:Concept",
       "skos:notation": "RDG09",
       "skos:prefLabel": {
@@ -398,10 +398,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D2"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D2"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -409,7 +409,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG10",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG10",
       "@type": "skos:Concept",
       "skos:notation": "RDG10",
       "skos:prefLabel": {
@@ -431,10 +431,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D2"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D2"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -442,7 +442,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG11",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG11",
       "@type": "skos:Concept",
       "skos:notation": "RDG11",
       "skos:prefLabel": {
@@ -464,10 +464,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D2"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D2"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -475,7 +475,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG12",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG12",
       "@type": "skos:Concept",
       "skos:notation": "RDG12",
       "skos:prefLabel": {
@@ -497,10 +497,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D2"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D2"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -508,7 +508,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG13",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG13",
       "@type": "skos:Concept",
       "skos:notation": "RDG13",
       "skos:prefLabel": {
@@ -530,10 +530,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D3"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D3"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -541,7 +541,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG14",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG14",
       "@type": "skos:Concept",
       "skos:notation": "RDG14",
       "skos:prefLabel": {
@@ -563,10 +563,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D3"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D3"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -574,7 +574,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG15",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG15",
       "@type": "skos:Concept",
       "skos:notation": "RDG15",
       "skos:prefLabel": {
@@ -596,10 +596,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D3"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D3"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -607,7 +607,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG16",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG16",
       "@type": "skos:Concept",
       "skos:notation": "RDG16",
       "skos:prefLabel": {
@@ -629,10 +629,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D3"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D3"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -640,7 +640,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG17",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG17",
       "@type": "skos:Concept",
       "skos:notation": "RDG17",
       "skos:prefLabel": {
@@ -662,10 +662,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D3"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D3"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -673,7 +673,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG18",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG18",
       "@type": "skos:Concept",
       "skos:notation": "RDG18",
       "skos:prefLabel": {
@@ -695,10 +695,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D3"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D3"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -706,7 +706,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG19",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG19",
       "@type": "skos:Concept",
       "skos:notation": "RDG19",
       "skos:prefLabel": {
@@ -728,10 +728,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D4"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D4"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -739,7 +739,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG20",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG20",
       "@type": "skos:Concept",
       "skos:notation": "RDG20",
       "skos:prefLabel": {
@@ -761,10 +761,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D4"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D4"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -772,7 +772,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG21",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG21",
       "@type": "skos:Concept",
       "skos:notation": "RDG21",
       "skos:prefLabel": {
@@ -794,10 +794,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D4"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D4"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -805,7 +805,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG22",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG22",
       "@type": "skos:Concept",
       "skos:notation": "RDG22",
       "skos:prefLabel": {
@@ -827,10 +827,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D4"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D4"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -838,7 +838,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG23",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG23",
       "@type": "skos:Concept",
       "skos:notation": "RDG23",
       "skos:prefLabel": {
@@ -860,10 +860,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D4"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D4"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -871,7 +871,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG24",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG24",
       "@type": "skos:Concept",
       "skos:notation": "RDG24",
       "skos:prefLabel": {
@@ -893,10 +893,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D4"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D4"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -904,7 +904,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG25",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG25",
       "@type": "skos:Concept",
       "skos:notation": "RDG25",
       "skos:prefLabel": {
@@ -926,10 +926,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D5"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D5"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -937,7 +937,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG26",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG26",
       "@type": "skos:Concept",
       "skos:notation": "RDG26",
       "skos:prefLabel": {
@@ -959,10 +959,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D5"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D5"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -970,7 +970,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG27",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG27",
       "@type": "skos:Concept",
       "skos:notation": "RDG27",
       "skos:prefLabel": {
@@ -992,10 +992,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D5"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D5"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -1003,7 +1003,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG28",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG28",
       "@type": "skos:Concept",
       "skos:notation": "RDG28",
       "skos:prefLabel": {
@@ -1025,10 +1025,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D5"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D5"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -1036,7 +1036,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG29",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG29",
       "@type": "skos:Concept",
       "skos:notation": "RDG29",
       "skos:prefLabel": {
@@ -1058,10 +1058,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D5"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D5"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -1069,7 +1069,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/rdg/RDG30",
+      "@id": "https://changemappers.org/opendata/ontology/rdg/RDG30",
       "@type": "skos:Concept",
       "skos:notation": "RDG30",
       "skos:prefLabel": {
@@ -1091,10 +1091,10 @@
         }
       ],
       "skos:broader": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/D5"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/D5"
       },
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg"
+        "@id": "https://changemappers.org/opendata/ontology/rdg"
       },
       "skos:definition": {
         "@language": "en",
@@ -1102,7 +1102,7 @@
       }
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/topic-permaculture",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/topic-permaculture",
       "@type": "skos:Concept",
       "skos:notation": "topic-permaculture",
       "skos:prefLabel": [
@@ -1120,15 +1120,15 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG09"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG09"
       },
       "skos:relatedMatch": []
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/topic-eco-architecture",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/topic-eco-architecture",
       "@type": "skos:Concept",
       "skos:notation": "topic-eco-architecture",
       "skos:prefLabel": [
@@ -1146,15 +1146,15 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG16"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG16"
       },
       "skos:relatedMatch": []
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/topic-community-building",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/topic-community-building",
       "@type": "skos:Concept",
       "skos:notation": "topic-community-building",
       "skos:prefLabel": [
@@ -1172,15 +1172,15 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG20"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG20"
       },
       "skos:relatedMatch": []
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/topic-local-economy",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/topic-local-economy",
       "@type": "skos:Concept",
       "skos:notation": "topic-local-economy",
       "skos:prefLabel": [
@@ -1198,15 +1198,15 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG14"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG14"
       },
       "skos:relatedMatch": []
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/topic-education",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/topic-education",
       "@type": "skos:Concept",
       "skos:notation": "topic-education",
       "skos:prefLabel": [
@@ -1224,15 +1224,15 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG03"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG03"
       },
       "skos:relatedMatch": []
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/topic-health",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/topic-health",
       "@type": "skos:Concept",
       "skos:notation": "topic-health",
       "skos:prefLabel": [
@@ -1250,15 +1250,15 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG01"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG01"
       },
       "skos:relatedMatch": []
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/topic-spirituality",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/topic-spirituality",
       "@type": "skos:Concept",
       "skos:notation": "topic-spirituality",
       "skos:prefLabel": [
@@ -1276,15 +1276,15 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG30"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG30"
       },
       "skos:relatedMatch": []
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/topic-renewable-energy",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/topic-renewable-energy",
       "@type": "skos:Concept",
       "skos:notation": "topic-renewable-energy",
       "skos:prefLabel": [
@@ -1302,15 +1302,15 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG18"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG18"
       },
       "skos:relatedMatch": []
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/clean-water-access",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/clean-water-access",
       "@type": "skos:Concept",
       "skos:notation": "clean-water-access",
       "skos:prefLabel": [
@@ -1328,19 +1328,19 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG10"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG10"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG13"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG13"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/basic-sanitation",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/basic-sanitation",
       "@type": "skos:Concept",
       "skos:notation": "basic-sanitation",
       "skos:prefLabel": [
@@ -1358,19 +1358,19 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG13"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG13"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG09"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG09"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/mental-health",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/mental-health",
       "@type": "skos:Concept",
       "skos:notation": "mental-health",
       "skos:prefLabel": [
@@ -1388,22 +1388,22 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG02"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG02"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG01"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG01"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG03"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG03"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/childrens-rights",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/childrens-rights",
       "@type": "skos:Concept",
       "skos:notation": "childrens-rights",
       "skos:prefLabel": [
@@ -1421,22 +1421,22 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG01"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG01"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG02"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG02"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG26"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG26"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/dignity-in-old-age",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/dignity-in-old-age",
       "@type": "skos:Concept",
       "skos:notation": "dignity-in-old-age",
       "skos:prefLabel": [
@@ -1454,19 +1454,19 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG26"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG26"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG21"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG21"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/intergenerational-solidarity",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/intergenerational-solidarity",
       "@type": "skos:Concept",
       "skos:notation": "intergenerational-solidarity",
       "skos:prefLabel": [
@@ -1484,19 +1484,19 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG26"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG26"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG01"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG01"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/safe-housing",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/safe-housing",
       "@type": "skos:Concept",
       "skos:notation": "safe-housing",
       "skos:prefLabel": [
@@ -1514,19 +1514,19 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG13"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG13"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG16"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG16"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/animal-welfare",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/animal-welfare",
       "@type": "skos:Concept",
       "skos:notation": "animal-welfare",
       "skos:prefLabel": [
@@ -1544,22 +1544,22 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG08"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG08"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG09"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG09"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG06"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG06"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/cultural-heritage",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/cultural-heritage",
       "@type": "skos:Concept",
       "skos:notation": "cultural-heritage",
       "skos:prefLabel": [
@@ -1577,19 +1577,19 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG06"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG06"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG30"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG30"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/human-diversity",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/human-diversity",
       "@type": "skos:Concept",
       "skos:notation": "human-diversity",
       "skos:prefLabel": [
@@ -1607,19 +1607,19 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG21"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG21"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG22"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG22"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/disaster-preparedness",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/disaster-preparedness",
       "@type": "skos:Concept",
       "skos:notation": "disaster-preparedness",
       "skos:prefLabel": [
@@ -1637,22 +1637,22 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG27"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG27"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG07"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG07"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG25"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG25"
         }
       ]
     },
     {
-      "@id": "https://w3id.org/changemappers/ontology/social-causes/community-resilience",
+      "@id": "https://changemappers.org/opendata/ontology/social-causes/community-resilience",
       "@type": "skos:Concept",
       "skos:notation": "community-resilience",
       "skos:prefLabel": [
@@ -1670,17 +1670,17 @@
         }
       ],
       "skos:inScheme": {
-        "@id": "https://w3id.org/changemappers/ontology/social-causes"
+        "@id": "https://changemappers.org/opendata/ontology/social-causes"
       },
       "skos:broadMatch": {
-        "@id": "https://w3id.org/changemappers/ontology/rdg/RDG20"
+        "@id": "https://changemappers.org/opendata/ontology/rdg/RDG20"
       },
       "skos:relatedMatch": [
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG22"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG22"
         },
         {
-          "@id": "https://w3id.org/changemappers/ontology/rdg/RDG13"
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG13"
         }
       ]
     }

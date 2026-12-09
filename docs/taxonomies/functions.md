@@ -3,7 +3,7 @@
 
 The functions taxonomy defines nine core organizational functions that support regenerative development. Organizations may perform one or more functions, and effective systemic change requires coordination across all functions.
 
-Concept scheme `https://w3id.org/changemappers/ontology/functions`, published as SKOS in [`ontology/taxonomies/functions.skos.jsonld`](../../ontology/taxonomies/functions.skos.jsonld). Records refer to a concept by its id (LinkML enum `FunctionEnum`); in RDF the id becomes the concept IRI.
+Concept scheme `https://changemappers.org/opendata/ontology/functions`, published as SKOS in [`ontology/taxonomies/functions.skos.jsonld`](../../ontology/taxonomies/functions.skos.jsonld). Records refer to a concept by its id (LinkML enum `FunctionEnum`); in RDF the id becomes the concept IRI.
 
 | Id | Name | Description |
 |---|---|---|

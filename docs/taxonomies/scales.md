@@ -3,7 +3,7 @@
 
 The scale taxonomy defines five interconnected levels at which regenerative development interventions operate. Each scale builds upon and reinforces the others, creating nested systems of transformation from individual to planetary.
 
-Concept scheme `https://w3id.org/changemappers/ontology/scales`, published as SKOS in [`ontology/taxonomies/scales.skos.jsonld`](../../ontology/taxonomies/scales.skos.jsonld). Records refer to a concept by its id (LinkML enum `ScaleEnum`); in RDF the id becomes the concept IRI.
+Concept scheme `https://changemappers.org/opendata/ontology/scales`, published as SKOS in [`ontology/taxonomies/scales.skos.jsonld`](../../ontology/taxonomies/scales.skos.jsonld). Records refer to a concept by its id (LinkML enum `ScaleEnum`); in RDF the id becomes the concept IRI.
 
 | Id | Name | Description |
 |---|---|---|

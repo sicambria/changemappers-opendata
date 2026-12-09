@@ -28,9 +28,9 @@ A question marked *gap* can be expressed in the ontology but has no data yet. It
 ### CQ01. Which tactics did each systemic-change story use, and where did it take place?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -45,9 +45,9 @@ SELECT ?story ?title ?location ?tactic ?tacticName WHERE {
 ### CQ02. Which tactics are used by the most stories?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -62,9 +62,9 @@ SELECT ?tactic ?name (COUNT(DISTINCT ?story) AS ?stories) WHERE {
 ### CQ03. Which causes belong to each RDG domain, through their primary goal?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -79,15 +79,15 @@ SELECT ?domain ?domainLabel ?goal ?cause WHERE {
 ### CQ04. Which RDG goals have no cause in the catalog yet?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
 SELECT ?goal ?label WHERE {
-  ?goal skos:inScheme <https://w3id.org/changemappers/ontology/rdg> ; skos:broader ?domain ; skos:prefLabel ?label .
+  ?goal skos:inScheme <https://changemappers.org/opendata/ontology/rdg> ; skos:broader ?domain ; skos:prefLabel ?label .
   FILTER NOT EXISTS { ?cause cm:primary_rdg_id ?goal }
 }
 ```
@@ -95,9 +95,9 @@ SELECT ?goal ?label WHERE {
 ### CQ05. Which skills can be shown in Hungarian, and under which name?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -111,9 +111,9 @@ SELECT ?skill ?en ?hu WHERE {
 ### CQ06. Which records still lack a Spanish name?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -127,9 +127,9 @@ SELECT ?record ?class WHERE {
 ### CQ07. Is there any record whose source dataset is unknown?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -143,9 +143,9 @@ SELECT ?record WHERE {
 ### CQ08. Which patterns in different source datasets describe the same practice?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -160,9 +160,9 @@ SELECT ?a ?aSource ?b ?bSource WHERE {
 ### CQ09. Which gatherings start on or after 1 January 2026?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -176,9 +176,9 @@ SELECT ?event ?name ?start WHERE {
 ### CQ10. Which practices give step-by-step guidance, and in what order?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -193,9 +193,9 @@ SELECT ?practice ?order ?stepName WHERE {
 ### CQ11. Which tactics did initiatives addressing a given RDG goal (here RDG22) implement?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -209,9 +209,9 @@ SELECT ?initiative ?tactic WHERE {
 ### CQ12. Which initiatives work at the community scale?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -222,9 +222,9 @@ SELECT ?initiative WHERE { ?initiative a cm:Initiative ; cm:scale_id scales:scal
 ### CQ13. Which organizations collaborate with each other?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -235,9 +235,9 @@ SELECT ?a ?b WHERE { ?a a cm:Organization ; cm:collaborates_with ?b . }
 ### CQ14. Which skills does each tactic require, so a learner can prepare for it?
 
 ```sparql
-PREFIX cm: <https://w3id.org/changemappers/ontology/>
-PREFIX rdg: <https://w3id.org/changemappers/ontology/rdg/>
-PREFIX scales: <https://w3id.org/changemappers/ontology/scales/>
+PREFIX cm: <https://changemappers.org/opendata/ontology/>
+PREFIX rdg: <https://changemappers.org/opendata/ontology/rdg/>
+PREFIX scales: <https://changemappers.org/opendata/ontology/scales/>
 PREFIX sdo: <http://schema.org/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>

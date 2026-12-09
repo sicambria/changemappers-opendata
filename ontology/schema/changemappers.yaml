@@ -1,5 +1,5 @@
 # Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
-id: https://w3id.org/changemappers/schema
+id: https://changemappers.org/opendata/schema
 name: changemappers
 title: Changemappers ontology
 description: >-
@@ -13,7 +13,7 @@ default_prefix: cm
 default_range: string
 prefixes:
   linkml: https://w3id.org/linkml/
-  cm: https://w3id.org/changemappers/ontology/
+  cm: https://changemappers.org/opendata/ontology/
 imports:
   - linkml:types
   - core

@@ -1,5 +1,5 @@
 # Source of truth for the Changemappers ontology. Edit here; run scripts/generate_artifacts.py.
-id: https://w3id.org/changemappers/schema/entities/actor
+id: https://changemappers.org/opendata/schema/entities/actor
 name: changemappers-entities-actor
 title: Actor entity
 imports:

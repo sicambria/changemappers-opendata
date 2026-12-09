@@ -24,7 +24,7 @@ The repository contains:
 
 Some issues can only be fixed in the Changemappers app; [docs/upstream/](docs/upstream/README.md) collects them as proposals.
 
-Identifiers are persistent IRIs under `https://w3id.org/changemappers/` (registration is prepared in [`w3id/`](w3id/README.md)).
+Identifiers are persistent IRIs under `https://changemappers.org/opendata/`; the nginx rules that make them resolve are in [`redirects/`](redirects/README.md).
 
 ---
 
@@ -89,7 +89,7 @@ changemappers-opendata/
 ├── schemas/                # JSON Schemas (generated)
 ├── scripts/                # sync, generation, build, validation and export tooling
 ├── visualizer/             # browser visualizations
-└── w3id/                   # persistent identifier redirects, ready to submit to w3id.org
+└── redirects/              # nginx rules that make the changemappers.org/opendata/ identifiers resolve
 ```
 
 ---
@@ -116,7 +116,7 @@ Records carry `source` (provenance), `source_record_id`, and `extensions` holdin
 
 ### Ontology
 
-The model lives in [`ontology/schema/`](ontology/schema/) as LinkML and reuses established vocabularies: schema.org, W3C ORG, PROV-O, DCAT, SKOS, Dublin Core, ESCO and SOSA. Each class has its own IRI under `https://w3id.org/changemappers/ontology/` and declares its exact or close match in those vocabularies. Every data file carries an `@context`, so each record is also JSON-LD.
+The model lives in [`ontology/schema/`](ontology/schema/) as LinkML and reuses established vocabularies: schema.org, W3C ORG, PROV-O, DCAT, SKOS, Dublin Core, ESCO and SOSA. Each class has its own IRI under `https://changemappers.org/opendata/ontology/` and declares its exact or close match in those vocabularies. Every data file carries an `@context`, so each record is also JSON-LD.
 
 **Entity types (28):** Actor, Cause, Citation, Dataset, Event, Framework, Impact, Indicator, Initiative, Location, Media, Metamodel, Methodology, Metric, Narrative, Organization, Outcome, Pattern, Practice, Program, Project, Resource, Skill, Story, Timeline, Tool, Tradition, Transition. Types without records yet are modelled so contributions have a target; [`examples/`](examples/) shows what such records look like. Generated reference pages: [docs/ontology/](docs/ontology/README.md).
 

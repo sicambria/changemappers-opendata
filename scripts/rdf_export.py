@@ -13,8 +13,8 @@ from rdflib import RDF, Graph, Literal, URIRef
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTEXT = json.loads((ROOT / "ontology" / "generated" / "context.jsonld").read_text(encoding="utf-8"))["@context"]
-CM = "https://w3id.org/changemappers/ontology/"
-ID = "https://w3id.org/changemappers/id/"
+CM = "https://changemappers.org/opendata/ontology/"
+ID = "https://changemappers.org/opendata/id/"
 NOT_RDF = ("extensions", "translations")  # verbatim source fields stay JSON-only
 
 
