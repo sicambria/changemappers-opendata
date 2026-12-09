@@ -39,85 +39,85 @@ enums:
         description: Trauma-Informed Societies
         meaning: rdg:RDG02
       RDG03:
-        description: Psychological Sovereignty
+        description: Inner and Relational Maturation
         meaning: rdg:RDG03
       RDG04:
-        description: Meaning & Purpose Infrastructure
+        description: Developmental and Distributed Leadership
         meaning: rdg:RDG04
       RDG05:
-        description: Relational Competence
+        description: Epistemic Integrity and Sensemaking
         meaning: rdg:RDG05
       RDG06:
-        description: Developmental Leadership
+        description: Cultural Narratives for Regeneration
         meaning: rdg:RDG06
       RDG07:
-        description: Soil & Land Regeneration
+        description: Climate Stabilization and Adaptation
         meaning: rdg:RDG07
       RDG08:
-        description: Water Cycle Restoration
+        description: Biodiversity and Habitat Restoration
         meaning: rdg:RDG08
       RDG09:
-        description: Biodiversity & Ecosystem Function
+        description: Regenerative Food and Soil Systems
         meaning: rdg:RDG09
       RDG10:
-        description: Atmospheric & Climate Stability
+        description: Water Cycle and Watershed Integrity
         meaning: rdg:RDG10
       RDG11:
-        description: Urban-Ecological Integration
+        description: Bioregional Governance
         meaning: rdg:RDG11
       RDG12:
-        description: Food System Regeneration
+        description: Urban-Rural Ecological Integration
         meaning: rdg:RDG12
       RDG13:
-        description: Regenerative Enterprise
+        description: Universal Basic Needs Security
         meaning: rdg:RDG13
       RDG14:
-        description: Commons & Shared Wealth
+        description: Regenerative and Circular Economy
         meaning: rdg:RDG14
       RDG15:
-        description: Circular Material Flows
+        description: Inclusive Livelihoods and Meaningful Work
         meaning: rdg:RDG15
       RDG16:
-        description: Distributed Energy Systems
+        description: Resilient Infrastructure and Engineering
         meaning: rdg:RDG16
       RDG17:
-        description: Regenerative Finance
+        description: Responsible Technology Governance
         meaning: rdg:RDG17
       RDG18:
-        description: Place-Based Infrastructure
+        description: Distributed Renewable Energy Systems
         meaning: rdg:RDG18
       RDG19:
-        description: Participatory Governance
+        description: Transparent and Accountable Institutions
         meaning: rdg:RDG19
       RDG20:
-        description: Collective Intelligence
+        description: Polycentric and Participatory Governance
         meaning: rdg:RDG20
       RDG21:
-        description: Systems Literacy & Civic Sense-Making
+        description: Equality and Structural Inclusion
         meaning: rdg:RDG21
       RDG22:
-        description: Conflict Transformation
+        description: Peacebuilding and Conflict Transformation
         meaning: rdg:RDG22
       RDG23:
-        description: Distributed Power & Anti-Capture
+        description: Open Science and Knowledge Commons
         meaning: rdg:RDG23
       RDG24:
-        description: Intercultural & Interspiritual Governance
+        description: Feedback-Driven Policy Learning
         meaning: rdg:RDG24
       RDG25:
-        description: Intergenerational Thinking
+        description: Existential Risk Mitigation
         meaning: rdg:RDG25
       RDG26:
-        description: Cultural Memory & Living Heritage
+        description: Intergenerational Representation
         meaning: rdg:RDG26
       RDG27:
-        description: Epistemic Diversity
+        description: Global Early-Warning and Foresight Systems
         meaning: rdg:RDG27
       RDG28:
-        description: Technology Stewardship
+        description: Integrated Inner-Outer Metrics
         meaning: rdg:RDG28
       RDG29:
-        description: Civilizational Resilience
+        description: Civilization-Scale Transition Strategy
         meaning: rdg:RDG29
       RDG30:
         description: Planetary Stewardship Identity

@@ -122,7 +122,7 @@
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 1: Foundations of Human Development"
+          "@value": "RDG 1: Universal Developmental Foundations"
         },
         {
           "@language": "es",
@@ -183,20 +183,20 @@
       "skos:notation": "RDG03",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Psychological Sovereignty"
+        "@value": "Inner and Relational Maturation"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 3: Inner Development Competencies"
+          "@value": "RDG 3: Inner and Relational Maturation"
         },
         {
           "@language": "es",
-          "@value": "RDG 3: Competencias de Desarrollo Interior"
+          "@value": "RDG 3: Maduración Interior y Relacional"
         },
         {
           "@language": "hu",
-          "@value": "RDG 3: Belső fejlődési kompetenciák"
+          "@value": "RDG 3: Belső és kapcsolati érés"
         }
       ],
       "skos:broader": {
@@ -207,7 +207,7 @@
       },
       "skos:definition": {
         "@language": "en",
-        "@value": "The IDG framework institutionalises 23 core skills into global education and corporate training systems: Being, Thinking, Relating, Collaborating, Acting."
+        "@value": "Growth in the inner and relational capacities that let people and groups meet complexity, conflict and uncertainty with care, honesty and shared responsibility, understood through several traditions of human development rather than one. The Inner Development Goals (IDG) framework is one welcome lens among several, alongside contemplative and Indigenous traditions held by their own communities."
       }
     },
     {
@@ -216,20 +216,20 @@
       "skos:notation": "RDG04",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Meaning & Purpose Infrastructure"
+        "@value": "Developmental and Distributed Leadership"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 4: Leadership Maturity Standards"
+          "@value": "RDG 4: Developmental and Distributed Leadership"
         },
         {
           "@language": "es",
-          "@value": "RDG 4: Estándares de Madurez en el Liderazgo"
+          "@value": "RDG 4: Liderazgo Evolutivo y Distribuido"
         },
         {
           "@language": "hu",
-          "@value": "RDG 4: Vezetői érettségi sztenderdek"
+          "@value": "RDG 4: Fejlődésközpontú és megosztott vezetés"
         }
       ],
       "skos:broader": {
@@ -240,7 +240,7 @@
       },
       "skos:definition": {
         "@language": "en",
-        "@value": "Public-sector and corporate leadership must be evaluated based on vertical development, cultivating leaders who operate from post-conventional, regenerative action logics."
+        "@value": "Leadership understood as a developmental capacity that is shared across a community, with elders, stewards and emerging leaders holding it together, rather than a credential held by a few."
       }
     },
     {
@@ -249,7 +249,7 @@
       "skos:notation": "RDG05",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Relational Competence"
+        "@value": "Epistemic Integrity and Sensemaking"
       },
       "skos:altLabel": [
         {
@@ -282,12 +282,12 @@
       "skos:notation": "RDG06",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Developmental Leadership"
+        "@value": "Cultural Narratives for Regeneration"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 6: Regenerative Cultural Narratives"
+          "@value": "RDG 6: Cultural Narratives for Regeneration"
         },
         {
           "@language": "es",
@@ -315,12 +315,12 @@
       "skos:notation": "RDG07",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Soil & Land Regeneration"
+        "@value": "Climate Stabilization and Adaptation"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 7: Climate Stabilisation and Adaptation"
+          "@value": "RDG 7: Climate Stabilization and Adaptation"
         },
         {
           "@language": "es",
@@ -348,7 +348,7 @@
       "skos:notation": "RDG08",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Water Cycle Restoration"
+        "@value": "Biodiversity and Habitat Restoration"
       },
       "skos:altLabel": [
         {
@@ -381,7 +381,7 @@
       "skos:notation": "RDG09",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Biodiversity & Ecosystem Function"
+        "@value": "Regenerative Food and Soil Systems"
       },
       "skos:altLabel": [
         {
@@ -414,7 +414,7 @@
       "skos:notation": "RDG10",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Atmospheric & Climate Stability"
+        "@value": "Water Cycle and Watershed Integrity"
       },
       "skos:altLabel": [
         {
@@ -447,7 +447,7 @@
       "skos:notation": "RDG11",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Urban-Ecological Integration"
+        "@value": "Bioregional Governance"
       },
       "skos:altLabel": [
         {
@@ -480,7 +480,7 @@
       "skos:notation": "RDG12",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Food System Regeneration"
+        "@value": "Urban-Rural Ecological Integration"
       },
       "skos:altLabel": [
         {
@@ -513,12 +513,12 @@
       "skos:notation": "RDG13",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Regenerative Enterprise"
+        "@value": "Universal Basic Needs Security"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 13: Basic Needs Security"
+          "@value": "RDG 13: Universal Basic Needs Security"
         },
         {
           "@language": "es",
@@ -546,7 +546,7 @@
       "skos:notation": "RDG14",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Commons & Shared Wealth"
+        "@value": "Regenerative and Circular Economy"
       },
       "skos:altLabel": [
         {
@@ -579,7 +579,7 @@
       "skos:notation": "RDG15",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Circular Material Flows"
+        "@value": "Inclusive Livelihoods and Meaningful Work"
       },
       "skos:altLabel": [
         {
@@ -612,7 +612,7 @@
       "skos:notation": "RDG16",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Distributed Energy Systems"
+        "@value": "Resilient Infrastructure and Engineering"
       },
       "skos:altLabel": [
         {
@@ -645,7 +645,7 @@
       "skos:notation": "RDG17",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Regenerative Finance"
+        "@value": "Responsible Technology Governance"
       },
       "skos:altLabel": [
         {
@@ -678,7 +678,7 @@
       "skos:notation": "RDG18",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Place-Based Infrastructure"
+        "@value": "Distributed Renewable Energy Systems"
       },
       "skos:altLabel": [
         {
@@ -711,7 +711,7 @@
       "skos:notation": "RDG19",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Participatory Governance"
+        "@value": "Transparent and Accountable Institutions"
       },
       "skos:altLabel": [
         {
@@ -744,7 +744,7 @@
       "skos:notation": "RDG20",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Collective Intelligence"
+        "@value": "Polycentric and Participatory Governance"
       },
       "skos:altLabel": [
         {
@@ -777,12 +777,12 @@
       "skos:notation": "RDG21",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Systems Literacy & Civic Sense-Making"
+        "@value": "Equality and Structural Inclusion"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 21: Equity and Structural Inclusion"
+          "@value": "RDG 21: Equality and Structural Inclusion"
         },
         {
           "@language": "es",
@@ -810,7 +810,7 @@
       "skos:notation": "RDG22",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Conflict Transformation"
+        "@value": "Peacebuilding and Conflict Transformation"
       },
       "skos:altLabel": [
         {
@@ -843,12 +843,12 @@
       "skos:notation": "RDG23",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Distributed Power & Anti-Capture"
+        "@value": "Open Science and Knowledge Commons"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 23: Open Science and the Knowledge Commons"
+          "@value": "RDG 23: Open Science and Knowledge Commons"
         },
         {
           "@language": "es",
@@ -876,12 +876,12 @@
       "skos:notation": "RDG24",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Intercultural & Interspiritual Governance"
+        "@value": "Feedback-Driven Policy Learning"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 24: Feedback-Based Policy Learning"
+          "@value": "RDG 24: Feedback-Driven Policy Learning"
         },
         {
           "@language": "es",
@@ -909,12 +909,12 @@
       "skos:notation": "RDG25",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Intergenerational Thinking"
+        "@value": "Existential Risk Mitigation"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 25: Existential Risk Reduction"
+          "@value": "RDG 25: Existential Risk Mitigation"
         },
         {
           "@language": "es",
@@ -942,7 +942,7 @@
       "skos:notation": "RDG26",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Cultural Memory & Living Heritage"
+        "@value": "Intergenerational Representation"
       },
       "skos:altLabel": [
         {
@@ -975,12 +975,12 @@
       "skos:notation": "RDG27",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Epistemic Diversity"
+        "@value": "Global Early-Warning and Foresight Systems"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 27: Global Early Warning and Foresight Systems"
+          "@value": "RDG 27: Global Early-Warning and Foresight Systems"
         },
         {
           "@language": "es",
@@ -1008,7 +1008,7 @@
       "skos:notation": "RDG28",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Technology Stewardship"
+        "@value": "Integrated Inner-Outer Metrics"
       },
       "skos:altLabel": [
         {
@@ -1041,12 +1041,12 @@
       "skos:notation": "RDG29",
       "skos:prefLabel": {
         "@language": "en",
-        "@value": "Civilizational Resilience"
+        "@value": "Civilization-Scale Transition Strategy"
       },
       "skos:altLabel": [
         {
           "@language": "en",
-          "@value": "RDG 29: Civilisational-Scale Transition Strategy"
+          "@value": "RDG 29: Civilization-Scale Transition Strategy"
         },
         {
           "@language": "es",
@@ -1099,6 +1099,237 @@
       "skos:definition": {
         "@language": "en",
         "@value": "The ultimate north star of the RDG framework: humanity's shift from dominance and separateness toward interconnectedness and symbiosis."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates",
+      "@type": "skos:ConceptScheme",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "RDG v0.4 candidate concepts"
+      },
+      "skos:definition": {
+        "@language": "en",
+        "@value": "Concepts proposed for a future version of the Regenerative Developmental Goals. They are not goals; each is a sub-theme of one or more published goals until the community decides otherwise."
+      }
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/psychological-sovereignty",
+      "@type": "skos:Concept",
+      "skos:notation": "psychological-sovereignty",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Psychological Sovereignty"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG05"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG17"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/meaning-purpose-infrastructure",
+      "@type": "skos:Concept",
+      "skos:notation": "meaning-purpose-infrastructure",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Meaning & Purpose Infrastructure"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG06"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG15"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/relational-competence",
+      "@type": "skos:Concept",
+      "skos:notation": "relational-competence",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Relational Competence"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG03"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/commons-shared-wealth",
+      "@type": "skos:Concept",
+      "skos:notation": "commons-shared-wealth",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Commons & Shared Wealth"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG14"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG15"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG23"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/distributed-power-anti-capture",
+      "@type": "skos:Concept",
+      "skos:notation": "distributed-power-anti-capture",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Distributed Power & Anti-Capture"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG19"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG20"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/intercultural-interspiritual-governance",
+      "@type": "skos:Concept",
+      "skos:notation": "intercultural-interspiritual-governance",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Intercultural & Interspiritual Governance"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG20"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG22"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG06"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/cultural-memory-living-heritage",
+      "@type": "skos:Concept",
+      "skos:notation": "cultural-memory-living-heritage",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Cultural Memory & Living Heritage"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG06"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG26"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG30"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/epistemic-diversity",
+      "@type": "skos:Concept",
+      "skos:notation": "epistemic-diversity",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Epistemic Diversity"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG05"
+        },
+        {
+          "@id": "https://changemappers.org/opendata/ontology/rdg/RDG23"
+        }
+      ],
+      "skos:related": []
+    },
+    {
+      "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates/regenerative-finance",
+      "@type": "skos:Concept",
+      "skos:notation": "regenerative-finance",
+      "skos:prefLabel": {
+        "@language": "en",
+        "@value": "Regenerative Finance"
+      },
+      "skos:inScheme": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:topConceptOf": {
+        "@id": "https://changemappers.org/opendata/ontology/rdg-v04-candidates"
+      },
+      "skos:broader": [],
+      "skos:related": [],
+      "skos:scopeNote": {
+        "@language": "en",
+        "@value": "Not a goal. Regenerative finance is the cross-cutting financing architecture described in Part V of the RDG Framework v0.3, serving all thirty goals."
       }
     },
     {

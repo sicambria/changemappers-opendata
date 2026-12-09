@@ -1,6 +1,6 @@
 [
   {
-    "title": "RDG 1: Foundations of Human Development",
+    "title": "RDG 1: Universal Developmental Foundations",
     "slug": "rdg-1-foundations-of-human-development",
     "description": "Long-term societal resilience requires guaranteeing conditions for optimal physical, emotional, cognitive and relational maturation. Holistic psychological development, secure attachment, healthy neurological conditions.",
     "coverImage": null,
@@ -34,12 +34,12 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 3: Inner Development Competencies",
+    "title": "RDG 3: Inner and Relational Maturation",
     "slug": "rdg-3-inner-development-competencies",
-    "description": "The IDG framework institutionalises 23 core skills into global education and corporate training systems: Being, Thinking, Relating, Collaborating, Acting.",
+    "description": "Growth in the inner and relational capacities that let people and groups meet complexity, conflict and uncertainty with care, honesty and shared responsibility, understood through several traditions of human development rather than one. The Inner Development Goals (IDG) framework is one welcome lens among several, alongside contemplative and Indigenous traditions held by their own communities.",
     "coverImage": null,
-    "problems": "Education neglects inner development skills, leading to tribal polarisation.",
-    "solutions": "IDG framework institutionalisation; competency-based assessment; self-awareness and collaboration skills in curricula.",
+    "problems": "Education and work seldom make room for inner and relational growth, and when they do, it is often reduced to a checklist of individual skills, which leaves polarisation and the risk of inner-washing unaddressed.",
+    "solutions": "Learning settings that join inner growth with relational practice; several developmental lenses used side by side (for example IDG, Buddhist contemplative practice, Buen Vivir and Ubuntu), with a community's own tradition leading where it has one; support for reflection, dialogue and repair in groups.",
     "websites": "domain:1|rdg:3",
     "rdgDomains": [
       "D1"
@@ -51,12 +51,12 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 4: Leadership Maturity Standards",
+    "title": "RDG 4: Developmental and Distributed Leadership",
     "slug": "rdg-4-leadership-maturity-standards",
-    "description": "Public-sector and corporate leadership must be evaluated based on vertical development, cultivating leaders who operate from post-conventional, regenerative action logics.",
+    "description": "Leadership understood as a developmental capacity that is shared across a community, with elders, stewards and emerging leaders holding it together, rather than a credential held by a few.",
     "coverImage": null,
-    "problems": "Current leaders act from short-term thinking, unable to dissolve their own immunity to change.",
-    "solutions": "Vertically-developmental leadership programmes; maturity assessments; post-conventional logic development.",
+    "problems": "Leadership is often concentrated in a few people and rewarded for short-term results, which keeps communities dependent and leaves leaders unable to grow beyond their own blind spots.",
+    "solutions": "Developmental leadership learning paths; distributed and rotating leadership roles; mentoring between elders and emerging leaders; accountability practices that keep leadership in service of the community.",
     "websites": "domain:1|rdg:4",
     "rdgDomains": [
       "D1"
@@ -85,7 +85,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 6: Regenerative Cultural Narratives",
+    "title": "RDG 6: Cultural Narratives for Regeneration",
     "slug": "rdg-6-regenerative-cultural-narratives",
     "description": "Systemic transformation is preceded by cultural transformation. Active movement away from extractive consumption and hyperindividualism toward responsibility and pluriversal worldviews.",
     "coverImage": null,
@@ -102,7 +102,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 7: Climate Stabilisation and Adaptation",
+    "title": "RDG 7: Climate Stabilization and Adaptation",
     "slug": "rdg-7-climate-stabilisation-and-adaptation",
     "description": "Going beyond simple emissions reduction: massive atmospheric carbon drawdown and radical adaptive capacity. Deep climate variability is already locked into the Earth system.",
     "coverImage": null,
@@ -204,7 +204,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 13: Basic Needs Security",
+    "title": "RDG 13: Universal Basic Needs Security",
     "slug": "rdg-13-basic-needs-security",
     "description": "Guaranteeing absolute baseline security — access to clean water, housing, healthcare, energy and education — as an unconditional human right.",
     "coverImage": null,
@@ -340,7 +340,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 21: Equity and Structural Inclusion",
+    "title": "RDG 21: Equality and Structural Inclusion",
     "slug": "rdg-21-equity-and-structural-inclusion",
     "description": "Addressing the deeper causes of social marginalisation by dismantling systemic inequalities along lines of gender, race, geography and social origin.",
     "coverImage": null,
@@ -374,7 +374,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 23: Open Science and the Knowledge Commons",
+    "title": "RDG 23: Open Science and Knowledge Commons",
     "slug": "rdg-23-open-science-and-the-knowledge-commons",
     "description": "Defining critical scientific knowledge, environmental data and technological innovations as non-exclusive public goods.",
     "coverImage": null,
@@ -391,7 +391,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 24: Feedback-Based Policy Learning",
+    "title": "RDG 24: Feedback-Driven Policy Learning",
     "slug": "rdg-24-feedback-based-policy-learning",
     "description": "Introducing robust \"anticipatory governance\" models across all levels of the public sector. Requiring institutions to shift toward flexible, adaptive policy pathways.",
     "coverImage": null,
@@ -408,7 +408,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 25: Existential Risk Reduction",
+    "title": "RDG 25: Existential Risk Mitigation",
     "slug": "rdg-25-existential-risk-reduction",
     "description": "Integrating global catastrophic risk (GCR) reduction into development frameworks. Coordinated global protocols for risks from AI, synthetic bioweapons and nuclear proliferation.",
     "coverImage": null,
@@ -442,7 +442,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 27: Global Early Warning and Foresight Systems",
+    "title": "RDG 27: Global Early-Warning and Foresight Systems",
     "slug": "rdg-27-global-early-warning-and-foresight-systems",
     "description": "Integrated satellite and field monitoring networks capable of identifying non-linear tipping points in both Earth systems and social systems.",
     "coverImage": null,
@@ -476,7 +476,7 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 29: Civilisational-Scale Transition Strategy",
+    "title": "RDG 29: Civilization-Scale Transition Strategy",
     "slug": "rdg-29-civilisational-scale-transition-strategy",
     "description": "Exiting the fossil, hyper-extractive era requires coordinated, gradual and conscious macroeconomic and cultural descent.",
     "coverImage": null,

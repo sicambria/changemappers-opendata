@@ -9,6 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Changed
+- **RDG goal titles follow the published framework.** The 30 goals keep their ids (`RDG01`–`RDG30`) but now carry the published titles and slugs, with two renames: RDG 3 is "Inner and Relational Maturation" and RDG 4 is "Developmental and Distributed Leadership". The previous titles came from an alternative set in the Goals Explorer's hidden metadata. Re-synced from the Changemappers application; the title-drift report is now empty. See `docs/rdg/DECISIONS-2026-12-harmonization.md`.
+
+### Added
+- **RDG v0.4 candidate concepts**: nine concepts from the alternative title set, kept as sub-themes of published goals and published as the SKOS scheme `rdg-v04-candidates` (source: `ontology/taxonomies/rdg-v04-candidates.yml`).
+- **RDG AI Analysis Master Specification 1.1.0** in `docs/rdg/`, which is now its primary home, with the harmonization decision record.
+
 ## [2.0.0] - 2026-12-09
 
 ### Changed — breaking

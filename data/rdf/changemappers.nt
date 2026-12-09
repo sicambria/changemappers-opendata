@@ -222,13 +222,13 @@
 <https://changemappers.org/opendata/id/03162e07-e46c-5e1d-92e2-626b6b8ca118> <https://changemappers.org/opendata/ontology/source_type> <https://changemappers.org/opendata/ontology/Story> .
 <https://changemappers.org/opendata/id/03162e07-e46c-5e1d-92e2-626b6b8ca118> <https://changemappers.org/opendata/ontology/target_id> "9b3ae011-2076-5015-9f30-5e8bca56da5e" .
 <https://changemappers.org/opendata/id/03162e07-e46c-5e1d-92e2-626b6b8ca118> <https://changemappers.org/opendata/ontology/target_type> <https://changemappers.org/opendata/ontology/Pattern> .
-<https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://schema.org/description> "Going beyond simple emissions reduction: massive atmospheric carbon drawdown and radical adaptive capacity. Deep climate variability is already locked into the Earth system." .
 <https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://schema.org/description> "Túlmutatva az egyszerű kibocsátáscsökkentésen: tömeges légköri szén-dioxid kivonás és radikális alkalmazkodóképesség. A mély éghajlati variabilitás már rögzült a Föld rendszerében."@hu .
 <https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://schema.org/description> "Yendo más allá de la simple reducción de emisiones: captura masiva de carbono atmosférico y capacidad adaptativa radical. La variabilidad climática profunda ya está fijada en el sistema terrestre."@es .
-<https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://schema.org/name> "RDG 7: Climate Stabilisation and Adaptation" .
+<https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://schema.org/name> "RDG 7: Climate Stabilization and Adaptation" .
 <https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://schema.org/name> "RDG 7: Estabilización y Adaptación Climática"@es .
 <https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://schema.org/name> "RDG 7: Klímastabilizáció és alkalmazkodás"@hu .
 <https://changemappers.org/opendata/id/03a2f79a-153e-50e4-81d9-75f1beb1d4e4> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
@@ -342,8 +342,8 @@
 <https://changemappers.org/opendata/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://changemappers.org/opendata/ontology/start_date> "2026-07-13"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://changemappers.org/opendata/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://changemappers.org/opendata/ontology/type> "gathering" .
 <https://changemappers.org/opendata/id/04ef8d87-3ff4-5aba-b251-a80cc01afdbf> <https://changemappers.org/opendata/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
-<https://changemappers.org/opendata/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://schema.org/description> "Elinor Ostrom Nobel-díjas közgazdász elveinek gyakorlatba ültetése a közjavak kezelésében. A hatalom decentralizálása a szubszidiaritás révén."@hu .
 <https://changemappers.org/opendata/id/04f7c480-d6d3-5b1a-a47c-d71616347160> <http://schema.org/description> "Operationalising Nobel laureate Elinor Ostrom's principles for managing the commons. Decentralising power through subsidiarity." .
@@ -640,8 +640,8 @@
 <https://changemappers.org/opendata/id/099d0cd8-bb1f-5c2a-aa12-f746f078576d> <https://changemappers.org/opendata/ontology/source_record_id> "298" .
 <https://changemappers.org/opendata/id/099d0cd8-bb1f-5c2a-aa12-f746f078576d> <https://changemappers.org/opendata/ontology/sub_category> "Ecological Engineering" .
 <https://changemappers.org/opendata/id/099d0cd8-bb1f-5c2a-aa12-f746f078576d> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/09c7151f-0ae0-5873-b019-00453257c123> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/09c7151f-0ae0-5873-b019-00453257c123> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/09c7151f-0ae0-5873-b019-00453257c123> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/09c7151f-0ae0-5873-b019-00453257c123> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/09c7151f-0ae0-5873-b019-00453257c123> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/09c7151f-0ae0-5873-b019-00453257c123> <http://schema.org/description> "Design and implementation of energy-efficient, ecosystem-friendly built environments." .
 <https://changemappers.org/opendata/id/09c7151f-0ae0-5873-b019-00453257c123> <http://schema.org/description> "Diseño e implementación de entornos construidos energéticamente eficientes y respetuosos con el ecosistema."@es .
@@ -973,8 +973,8 @@
 <https://changemappers.org/opendata/id/103650d9-8e25-55e6-b6a3-0e2627d38196> <https://changemappers.org/opendata/ontology/sub_category> "Episztemikus Alázat"@hu .
 <https://changemappers.org/opendata/id/103650d9-8e25-55e6-b6a3-0e2627d38196> <https://changemappers.org/opendata/ontology/sub_category> "Humildad Epistémica"@es .
 <https://changemappers.org/opendata/id/103650d9-8e25-55e6-b6a3-0e2627d38196> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/1136fb3b-9ee1-5169-ae0c-9d1a4cc4398e> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/1136fb3b-9ee1-5169-ae0c-9d1a4cc4398e> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/1136fb3b-9ee1-5169-ae0c-9d1a4cc4398e> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/1136fb3b-9ee1-5169-ae0c-9d1a4cc4398e> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/1136fb3b-9ee1-5169-ae0c-9d1a4cc4398e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/1136fb3b-9ee1-5169-ae0c-9d1a4cc4398e> <http://schema.org/description> "A világ sokszínű nyelveinek, bölcsességi hagyományainak és kulturális kifejezéseinek védelme mint az emberiség pótolhatatlan közös öröksége."@hu .
 <https://changemappers.org/opendata/id/1136fb3b-9ee1-5169-ae0c-9d1a4cc4398e> <http://schema.org/description> "Protecting the world's diverse languages, wisdom traditions and cultural expressions as humanity's irreplaceable shared legacy." .
@@ -1007,8 +1007,8 @@
 <https://changemappers.org/opendata/id/113c0757-6d9c-5804-b488-e43e843ffb1a> <https://changemappers.org/opendata/ontology/slug> "status-rigidity" .
 <https://changemappers.org/opendata/id/113c0757-6d9c-5804-b488-e43e843ffb1a> <https://changemappers.org/opendata/ontology/source_record_id> "IP-D-07" .
 <https://changemappers.org/opendata/id/113c0757-6d9c-5804-b488-e43e843ffb1a> <https://changemappers.org/opendata/ontology/type> "structural" .
-<https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <http://schema.org/description> "A helyi közösségek szöveti erejének és alkalmazkodóképességének erősítése a kollektív jóllét fenntartásához zavaró körülmények között is."@hu .
 <https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <http://schema.org/description> "Fortalecer el tejido social y la capacidad adaptativa de las comunidades locales para sostener el bienestar colectivo ante las disrupciones."@es .
@@ -1025,26 +1025,26 @@
 <https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <https://changemappers.org/opendata/ontology/slug> "community-resilience" .
 <https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <https://changemappers.org/opendata/ontology/source_record_id> "community-resilience" .
 <https://changemappers.org/opendata/id/117cbc1c-c1f3-50d6-9e2b-05d6d64b68df> <https://changemappers.org/opendata/ontology/type> "political" .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/description> "Az IDG keretrendszer 23 alapvető készséget intézményesít a globális oktatási és vállalati képzési rendszerekben: Létezés, Gondolkodás, Kapcsolódás, Együttműködés, Cselekvés."@hu .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/description> "El marco IDG institucionaliza 23 habilidades básicas en la educación global y los sistemas de formación corporativa: Ser, Pensar, Relacionarse, Colaborar, Actuar."@es .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/description> "The IDG framework institutionalises 23 core skills into global education and corporate training systems: Being, Thinking, Relating, Collaborating, Acting." .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/name> "RDG 3: Belső fejlődési kompetenciák"@hu .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/name> "RDG 3: Competencias de Desarrollo Interior"@es .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/name> "RDG 3: Inner Development Competencies" .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/description> "Azoknak a belső és kapcsolati képességeknek a növekedése, amelyek révén emberek és közösségek gondoskodással, őszinteséggel és közös felelősségvállalással tudnak szembenézni az összetettséggel, a konfliktusokkal és a bizonytalansággal, az emberi fejlődés több hagyományán keresztül értelmezve, nem pedig egyetlen hagyomány szerint. A Belső Fejlődési Célok (IDG) keretrendszere szívesen látott nézőpont a sok közül, a saját közösségeik által őrzött kontemplatív és őslakos hagyományok mellett."@hu .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/description> "Crecimiento de las capacidades interiores y relacionales que permiten a las personas y a los grupos afrontar la complejidad, el conflicto y la incertidumbre con cuidado, honestidad y responsabilidad compartida, comprendido a través de varias tradiciones de desarrollo humano y no de una sola. El marco de los Objetivos de Desarrollo Interior (IDG) es una lente bienvenida entre varias, junto a tradiciones contemplativas e indígenas sostenidas por sus propias comunidades."@es .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/description> "Growth in the inner and relational capacities that let people and groups meet complexity, conflict and uncertainty with care, honesty and shared responsibility, understood through several traditions of human development rather than one. The Inner Development Goals (IDG) framework is one welcome lens among several, alongside contemplative and Indigenous traditions held by their own communities." .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/name> "RDG 3: Belső és kapcsolati érés"@hu .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/name> "RDG 3: Inner and Relational Maturation" .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://schema.org/name> "RDG 3: Maduración Interior y Relacional"@es .
 <https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
 <https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/domain_ids> <https://changemappers.org/opendata/ontology/rdg/D1> .
 <https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/primary_rdg_id> <https://changemappers.org/opendata/ontology/rdg/RDG03> .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/problems> "Az oktatás elhanyagolja a belső fejlődési készségeket, ami törzsi polarizációhoz vezet."@hu .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/problems> "Education neglects inner development skills, leading to tribal polarisation." .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/problems> "La educación descuida las habilidades de desarrollo interior, lo que lleva a la polarización tribal."@es .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/problems> "Az oktatás és a munka világa ritkán ad teret a belső és kapcsolati fejlődésnek, és ha mégis, gyakran egyéni készségek listájára szűkíti, így a polarizáció és az „inner-washing” (a belső fejlődéssel való látszatkeltés) kockázata kezeletlen marad."@hu .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/problems> "Education and work seldom make room for inner and relational growth, and when they do, it is often reduced to a checklist of individual skills, which leaves polarisation and the risk of inner-washing unaddressed." .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/problems> "La educación y el trabajo rara vez dan espacio al crecimiento interior y relacional y, cuando lo hacen, suelen reducirlo a una lista de habilidades individuales, lo que deja sin atender la polarización y el riesgo de «inner-washing» (lavado de imagen interior)."@es .
 <https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/slug> "rdg-3-inner-development-competencies" .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/solutions> "Az IDG keretrendszer intézményesítése; kompetencia-alapú értékelés; önismereti és együttműködési készségek a tantervekben."@hu .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/solutions> "IDG framework institutionalisation; competency-based assessment; self-awareness and collaboration skills in curricula." .
-<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/solutions> "Institucionalización del marco IDG; evaluación basada en competencias; habilidades de autoconocimiento y colaboración en los currículos."@es .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/solutions> "A belső fejlődést kapcsolati gyakorlattal összekötő tanulási terek; több fejlődési nézőpont egymás mellett (például IDG, buddhista kontemplatív gyakorlat, Buen Vivir és Ubuntu), és ahol a közösségnek saját hagyománya van, ott az vezet; a csoportos reflexió, párbeszéd és helyreállítás támogatása."@hu .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/solutions> "Espacios de aprendizaje que unen el crecimiento interior con la práctica relacional; varias lentes de desarrollo usadas en paralelo (por ejemplo IDG, la práctica contemplativa budista, el Buen Vivir y Ubuntu), con la tradición propia de cada comunidad al frente cuando la tiene; apoyo a la reflexión, el diálogo y la reparación en grupo."@es .
+<https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/solutions> "Learning settings that join inner growth with relational practice; several developmental lenses used side by side (for example IDG, Buddhist contemplative practice, Buen Vivir and Ubuntu), with a community's own tradition leading where it has one; support for reflection, dialogue and repair in groups." .
 <https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/source_record_id> "rdg-3-inner-development-competencies" .
 <https://changemappers.org/opendata/id/12469c6a-2533-5daa-9e99-71178e1a6754> <https://changemappers.org/opendata/ontology/type> "social" .
 <https://changemappers.org/opendata/id/125dd0c5-9a2c-578f-a82c-456d7c61fc73> <http://purl.org/dc/terms/created> "2026-04-28T03:06:14+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
@@ -2177,26 +2177,26 @@
 <https://changemappers.org/opendata/id/272ace4b-322e-5e85-ab93-11de9e9b146b> <https://changemappers.org/opendata/ontology/sub_category> "Vízminőség"@hu .
 <https://changemappers.org/opendata/id/272ace4b-322e-5e85-ab93-11de9e9b146b> <https://changemappers.org/opendata/ontology/sub_category> "Water Quality" .
 <https://changemappers.org/opendata/id/272ace4b-322e-5e85-ab93-11de9e9b146b> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/description> "A közszféra és a vállalati vezetés értékelését a vertikális fejlődésre kell alapozni, olyan vezetőket nevelve, akik poszt-konvencionális, regeneratív cselekvési logikák szerint működnek."@hu .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/description> "El liderazgo del sector público y corporativo debe ser evaluado en función del desarrollo vertical, cultivando líderes que operen desde lógicas de acción posconvencionales y regenerativas."@es .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/description> "Public-sector and corporate leadership must be evaluated based on vertical development, cultivating leaders who operate from post-conventional, regenerative action logics." .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/name> "RDG 4: Estándares de Madurez en el Liderazgo"@es .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/name> "RDG 4: Leadership Maturity Standards" .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/name> "RDG 4: Vezetői érettségi sztenderdek"@hu .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/description> "A vezetés mint fejlődő képesség, amely megoszlik a közösségben, és amelyet a közösség bölcs idősei, gondnokai és feltörekvő vezetői együtt hordoznak, nem pedig kevesek kezében lévő képesítés."@hu .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/description> "El liderazgo entendido como una capacidad en desarrollo que se comparte en la comunidad y que sostienen juntos sus mayores, sus guardianes y los líderes emergentes, y no como una credencial en manos de unos pocos."@es .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/description> "Leadership understood as a developmental capacity that is shared across a community, with elders, stewards and emerging leaders holding it together, rather than a credential held by a few." .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/name> "RDG 4: Developmental and Distributed Leadership" .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/name> "RDG 4: Fejlődésközpontú és megosztott vezetés"@hu .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://schema.org/name> "RDG 4: Liderazgo Evolutivo y Distribuido"@es .
 <https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
 <https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/domain_ids> <https://changemappers.org/opendata/ontology/rdg/D1> .
 <https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/primary_rdg_id> <https://changemappers.org/opendata/ontology/rdg/RDG04> .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/problems> "A jelenlegi vezetők rövid távú gondolkodás szerint cselekszenek, képtelenek feloldani saját változással szembeni immunitásukat."@hu .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/problems> "Current leaders act from short-term thinking, unable to dissolve their own immunity to change." .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/problems> "Los líderes actuales actúan desde un pensamiento a corto plazo, incapaces de disolver su propia inmunidad al cambio."@es .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/problems> "A vezetés gyakran kevesek kezében összpontosul, és a rövid távú eredményeket jutalmazza, ami függőségben tartja a közösségeket, a vezetőket pedig megakadályozza abban, hogy túlnőjenek saját vakfoltjaikon."@hu .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/problems> "El liderazgo suele concentrarse en pocas personas y se recompensa por resultados a corto plazo, lo que mantiene a las comunidades en la dependencia e impide a los líderes crecer más allá de sus propios puntos ciegos."@es .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/problems> "Leadership is often concentrated in a few people and rewarded for short-term results, which keeps communities dependent and leaves leaders unable to grow beyond their own blind spots." .
 <https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/slug> "rdg-4-leadership-maturity-standards" .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/solutions> "Programas de liderazgo de desarrollo vertical; evaluaciones de madurez; desarrollo de la lógica posconvencional."@es .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/solutions> "Vertically-developmental leadership programmes; maturity assessments; post-conventional logic development." .
-<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/solutions> "Vertikálisan fejlesztő vezetői programok; érettségi felmérések; poszt-konvencionális logika fejlesztése."@hu .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/solutions> "Developmental leadership learning paths; distributed and rotating leadership roles; mentoring between elders and emerging leaders; accountability practices that keep leadership in service of the community." .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/solutions> "Fejlődésközpontú vezetői tanulási utak; megosztott és rotáló vezetői szerepek; mentorálás a közösség bölcs idősei és a feltörekvő vezetők között; elszámoltathatósági gyakorlatok, amelyek a vezetést a közösség szolgálatában tartják."@hu .
+<https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/solutions> "Itinerarios de aprendizaje para un liderazgo evolutivo; roles de liderazgo distribuidos y rotativos; mentoría entre las y los mayores de la comunidad y los líderes emergentes; prácticas de rendición de cuentas que mantienen el liderazgo al servicio de la comunidad."@es .
 <https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/source_record_id> "rdg-4-leadership-maturity-standards" .
 <https://changemappers.org/opendata/id/27b01cce-33bd-5395-b828-b31b7ba8686d> <https://changemappers.org/opendata/ontology/type> "social" .
 <https://changemappers.org/opendata/id/27d276cd-9abc-5dd4-995e-feb731c994e0> <http://purl.org/dc/terms/source> "opendata:data/sources/systemic-change-stories.json" .
@@ -2222,8 +2222,8 @@
 <https://changemappers.org/opendata/id/2813aedc-91be-5243-8a9b-b0b1dbff5cf7> <https://changemappers.org/opendata/ontology/uses> <https://changemappers.org/opendata/id/43512030-4c7a-5536-a7da-3388713796d2> .
 <https://changemappers.org/opendata/id/2813aedc-91be-5243-8a9b-b0b1dbff5cf7> <https://changemappers.org/opendata/ontology/uses> <https://changemappers.org/opendata/id/5742ebae-dbed-52b3-ada3-c996b829b96d> .
 <https://changemappers.org/opendata/id/2813aedc-91be-5243-8a9b-b0b1dbff5cf7> <https://changemappers.org/opendata/ontology/uses> <https://changemappers.org/opendata/id/8522e7c2-61f4-5b3e-8988-9f849f0203b2> .
-<https://changemappers.org/opendata/id/28478f3a-6777-5ad2-b705-f0da6e20b95d> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/28478f3a-6777-5ad2-b705-f0da6e20b95d> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/28478f3a-6777-5ad2-b705-f0da6e20b95d> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/28478f3a-6777-5ad2-b705-f0da6e20b95d> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/28478f3a-6777-5ad2-b705-f0da6e20b95d> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/28478f3a-6777-5ad2-b705-f0da6e20b95d> <http://schema.org/description> "A fejlett technológia kormányzása mint a társadalmi közjavak kritikus része. A biotechnológia, a mesterséges intelligencia és a digitális infrastruktúra összehangolása az emberi méltósággal."@hu .
 <https://changemappers.org/opendata/id/28478f3a-6777-5ad2-b705-f0da6e20b95d> <http://schema.org/description> "Advanced technology governed as a critical part of the social commons. Aligning biotechnology, artificial intelligence and digital infrastructure with human dignity." .
@@ -2322,8 +2322,8 @@
 <https://changemappers.org/opendata/id/2a1fee74-35bb-59ad-b672-af06afc99fb9> <https://changemappers.org/opendata/ontology/sub_category> "Expansión Cognitiva"@es .
 <https://changemappers.org/opendata/id/2a1fee74-35bb-59ad-b672-af06afc99fb9> <https://changemappers.org/opendata/ontology/sub_category> "Kognitív Tágítás"@hu .
 <https://changemappers.org/opendata/id/2a1fee74-35bb-59ad-b672-af06afc99fb9> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/2a62b103-1f33-548f-b2aa-6116d98c9445> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/2a62b103-1f33-548f-b2aa-6116d98c9445> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/2a62b103-1f33-548f-b2aa-6116d98c9445> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/2a62b103-1f33-548f-b2aa-6116d98c9445> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/2a62b103-1f33-548f-b2aa-6116d98c9445> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/2a62b103-1f33-548f-b2aa-6116d98c9445> <http://schema.org/description> "A pszichológiai szenvedés destigmatizálása és a professzionális mentális egészségügyi támogatás széles körű hozzáférhetővé tétele."@hu .
 <https://changemappers.org/opendata/id/2a62b103-1f33-548f-b2aa-6116d98c9445> <http://schema.org/description> "Desestigmatizar el sufrimiento psicológico y hacer que el apoyo profesional a la salud mental sea ampliamente accesible."@es .
@@ -2396,8 +2396,8 @@
 <https://changemappers.org/opendata/id/2adb2aa6-d7b4-53f3-9797-2f1bc2a92f0d> <https://changemappers.org/opendata/ontology/slug> "cultural-gatekeeping" .
 <https://changemappers.org/opendata/id/2adb2aa6-d7b4-53f3-9797-2f1bc2a92f0d> <https://changemappers.org/opendata/ontology/source_record_id> "IP-D-01" .
 <https://changemappers.org/opendata/id/2adb2aa6-d7b4-53f3-9797-2f1bc2a92f0d> <https://changemappers.org/opendata/ontology/type> "structural" .
-<https://changemappers.org/opendata/id/2b094f8a-82d1-58d1-9dbe-810435db5a46> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/2b094f8a-82d1-58d1-9dbe-810435db5a46> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/2b094f8a-82d1-58d1-9dbe-810435db5a46> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/2b094f8a-82d1-58d1-9dbe-810435db5a46> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/2b094f8a-82d1-58d1-9dbe-810435db5a46> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/2b094f8a-82d1-58d1-9dbe-810435db5a46> <http://schema.org/description> "A jövő generációk jogainak és rendszerszintű képviseletének jogi intézményesítése. Évtizedes hatásvizsgálatok minden közintézményi döntéshez."@hu .
 <https://changemappers.org/opendata/id/2b094f8a-82d1-58d1-9dbe-810435db5a46> <http://schema.org/description> "Institucionalización legal de los derechos y representación sistémica de las generaciones futuras. Evaluaciones de impacto a lo largo de décadas para todas las decisiones de las instituciones públicas."@es .
@@ -2497,8 +2497,8 @@
 <https://changemappers.org/opendata/id/2c673f6a-42b2-562a-93cf-a43d8043f6e0> <https://changemappers.org/opendata/ontology/category> "knowledge_research" .
 <https://changemappers.org/opendata/id/2c673f6a-42b2-562a-93cf-a43d8043f6e0> <https://changemappers.org/opendata/ontology/slug> "foam" .
 <https://changemappers.org/opendata/id/2c673f6a-42b2-562a-93cf-a43d8043f6e0> <https://changemappers.org/opendata/ontology/type> "software" .
-<https://changemappers.org/opendata/id/2cc51283-01f1-5f0a-b0cb-6c3e45d8a748> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/2cc51283-01f1-5f0a-b0cb-6c3e45d8a748> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/2cc51283-01f1-5f0a-b0cb-6c3e45d8a748> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/2cc51283-01f1-5f0a-b0cb-6c3e45d8a748> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/2cc51283-01f1-5f0a-b0cb-6c3e45d8a748> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/2cc51283-01f1-5f0a-b0cb-6c3e45d8a748> <http://schema.org/description> "Ensuring adequate sanitation facilities for all people — essential for preventing disease and protecting human dignity." .
 <https://changemappers.org/opendata/id/2cc51283-01f1-5f0a-b0cb-6c3e45d8a748> <http://schema.org/description> "Garantizar instalaciones sanitarias adecuadas para todas las personas — esencial para prevenir enfermedades y proteger la dignidad humana."@es .
@@ -2574,8 +2574,8 @@
 <https://changemappers.org/opendata/id/2db542e6-87fb-5918-95ca-2990579c1f10> <https://changemappers.org/opendata/ontology/source_record_id> "131" .
 <https://changemappers.org/opendata/id/2db542e6-87fb-5918-95ca-2990579c1f10> <https://changemappers.org/opendata/ontology/sub_category> "Restorative Justice" .
 <https://changemappers.org/opendata/id/2db542e6-87fb-5918-95ca-2990579c1f10> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <http://schema.org/description> "Apoyo al aprendizaje permanente que desarrolla el pensamiento crítico y la creatividad."@es .
 <https://changemappers.org/opendata/id/2e2a5140-fbe5-5876-9317-9f1f11ef6ec5> <http://schema.org/description> "Az élethosszig tartó tanulás támogatása, amely fejleszti a kritikai gondolkodást és a kreativitást."@hu .
@@ -2833,15 +2833,15 @@
 <https://changemappers.org/opendata/id/32e3f1b1-428d-5726-bd67-5302a7e11454> <https://changemappers.org/opendata/ontology/solution_statement> "Kihasználja a meglepetés elemet virális médiafelvételhez."@hu .
 <https://changemappers.org/opendata/id/32e3f1b1-428d-5726-bd67-5302a7e11454> <https://changemappers.org/opendata/ontology/source_record_id> "tech-fm" .
 <https://changemappers.org/opendata/id/32e3f1b1-428d-5726-bd67-5302a7e11454> <https://changemappers.org/opendata/ontology/type> "process" .
-<https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://schema.org/description> "A hosszú távú társadalmi rugalmasság megköveteli az optimális fizikai, érzelmi, kognitív és kapcsolati érés feltételeinek biztosítását. Holisztikus pszichológiai fejlődés, biztonságos kötődés, egészséges neurológiai feltételek."@hu .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://schema.org/description> "La resiliencia societal a largo plazo requiere garantizar las condiciones para una maduración física, emocional, cognitiva y relacional óptima. Desarrollo psicológico holístico, apego seguro, condiciones neurológicas saludables."@es .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://schema.org/description> "Long-term societal resilience requires guaranteeing conditions for optimal physical, emotional, cognitive and relational maturation. Holistic psychological development, secure attachment, healthy neurological conditions." .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://schema.org/name> "RDG 1: Az emberi fejlődés alapjai"@hu .
-<https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://schema.org/name> "RDG 1: Foundations of Human Development" .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://schema.org/name> "RDG 1: Fundamentos del Desarrollo Humano"@es .
+<https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://schema.org/name> "RDG 1: Universal Developmental Foundations" .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
 <https://changemappers.org/opendata/id/330082b4-2761-5136-99a0-09b155ac4601> <https://changemappers.org/opendata/ontology/domain_ids> <https://changemappers.org/opendata/ontology/rdg/D1> .
@@ -3064,8 +3064,8 @@
 <https://changemappers.org/opendata/id/39301de1-506a-57dd-bd73-ce8d8698d26f> <https://changemappers.org/opendata/ontology/category> "privacy_security" .
 <https://changemappers.org/opendata/id/39301de1-506a-57dd-bd73-ce8d8698d26f> <https://changemappers.org/opendata/ontology/slug> "keepassxc" .
 <https://changemappers.org/opendata/id/39301de1-506a-57dd-bd73-ce8d8698d26f> <https://changemappers.org/opendata/ontology/type> "software" .
-<https://changemappers.org/opendata/id/39366958-e5a4-5d52-b5a1-b5079b67859e> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/39366958-e5a4-5d52-b5a1-b5079b67859e> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/39366958-e5a4-5d52-b5a1-b5079b67859e> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/39366958-e5a4-5d52-b5a1-b5079b67859e> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/39366958-e5a4-5d52-b5a1-b5079b67859e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/39366958-e5a4-5d52-b5a1-b5079b67859e> <http://schema.org/description> "A zéró karbonemissziós energiára való átállás felgyorsítása a decentralizált mikrohálózatok és a közösségi tulajdonú megújuló hálózatok kötelező bővítése révén."@hu .
 <https://changemappers.org/opendata/id/39366958-e5a4-5d52-b5a1-b5079b67859e> <http://schema.org/description> "Accelerating the transition to zero-carbon energy through mandatory expansion of decentralised microgrids and community-owned renewable networks." .
@@ -3118,14 +3118,14 @@
 <https://changemappers.org/opendata/id/39f9a4e4-3525-52c1-bcb9-02f25714e995> <https://changemappers.org/opendata/ontology/category> "energy_communities" .
 <https://changemappers.org/opendata/id/39f9a4e4-3525-52c1-bcb9-02f25714e995> <https://changemappers.org/opendata/ontology/slug> "community-energy-service-nonprofit-kft-kesz" .
 <https://changemappers.org/opendata/id/39f9a4e4-3525-52c1-bcb9-02f25714e995> <https://changemappers.org/opendata/ontology/source_record_id> "62" .
-<https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://schema.org/description> "A globális katasztrofális kockázatok (GCR) csökkentésének integrálása a fejlesztési keretrendszerekbe. Koordinált globális protokollok az AI, a szintetikus biofegyverek és a nukleáris proliferáció kockázataira."@hu .
 <https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://schema.org/description> "Integrar la reducción del riesgo catastrófico global (GCR) en los marcos de desarrollo. Protocolos globales coordinados para riesgos de IA, armas biológicas sintéticas y proliferación nuclear."@es .
 <https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://schema.org/description> "Integrating global catastrophic risk (GCR) reduction into development frameworks. Coordinated global protocols for risks from AI, synthetic bioweapons and nuclear proliferation." .
 <https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://schema.org/name> "RDG 25: Egzisztenciális kockázatok csökkentése"@hu .
-<https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://schema.org/name> "RDG 25: Existential Risk Reduction" .
+<https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://schema.org/name> "RDG 25: Existential Risk Mitigation" .
 <https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://schema.org/name> "RDG 25: Reducción del Riesgo Existencial"@es .
 <https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/3a064676-5e5b-553a-b7b5-4b20d36ec81a> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
@@ -3507,8 +3507,8 @@
 <https://changemappers.org/opendata/id/403f11d3-9407-5c8e-ad4b-83a35bd8fd78> <https://changemappers.org/opendata/ontology/source_type> <https://changemappers.org/opendata/ontology/Story> .
 <https://changemappers.org/opendata/id/403f11d3-9407-5c8e-ad4b-83a35bd8fd78> <https://changemappers.org/opendata/ontology/target_id> "b10c0e3e-1c30-5796-aa43-f64ed0657816" .
 <https://changemappers.org/opendata/id/403f11d3-9407-5c8e-ad4b-83a35bd8fd78> <https://changemappers.org/opendata/ontology/target_type> <https://changemappers.org/opendata/ontology/Pattern> .
-<https://changemappers.org/opendata/id/407d70c9-bd86-5c3f-8896-9a14ab2d27b2> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/407d70c9-bd86-5c3f-8896-9a14ab2d27b2> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/407d70c9-bd86-5c3f-8896-9a14ab2d27b2> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/407d70c9-bd86-5c3f-8896-9a14ab2d27b2> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/407d70c9-bd86-5c3f-8896-9a14ab2d27b2> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/407d70c9-bd86-5c3f-8896-9a14ab2d27b2> <http://schema.org/description> "A munkahelyteremtés egyszerű mérőszámának felváltása a megélhetés minőségére, méltóságára és céljára való összpontosítással. Gazdasági demokrácia és igazságos jövedelemelosztás."@hu .
 <https://changemappers.org/opendata/id/407d70c9-bd86-5c3f-8896-9a14ab2d27b2> <http://schema.org/description> "Reemplazar la métrica simple de creación de empleo agregado con un enfoque en la calidad, la dignidad y el propósito de los medios de vida. Democracia económica y distribución justa del ingreso."@es .
@@ -3863,8 +3863,8 @@
 <https://changemappers.org/opendata/id/449731d9-cd1e-5516-a2ba-99a92285c045> <https://changemappers.org/opendata/ontology/source_record_id> "140" .
 <https://changemappers.org/opendata/id/449731d9-cd1e-5516-a2ba-99a92285c045> <https://changemappers.org/opendata/ontology/sub_category> "Inclusive Facilitation" .
 <https://changemappers.org/opendata/id/449731d9-cd1e-5516-a2ba-99a92285c045> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/44b9d3ab-12a6-57e7-9d27-b317a803cc7c> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/44b9d3ab-12a6-57e7-9d27-b317a803cc7c> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/44b9d3ab-12a6-57e7-9d27-b317a803cc7c> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/44b9d3ab-12a6-57e7-9d27-b317a803cc7c> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/44b9d3ab-12a6-57e7-9d27-b317a803cc7c> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/44b9d3ab-12a6-57e7-9d27-b317a803cc7c> <http://schema.org/description> "Building meaningful bonds and mutual support between younger and older generations for a cohesive, forward-looking society." .
 <https://changemappers.org/opendata/id/44b9d3ab-12a6-57e7-9d27-b317a803cc7c> <http://schema.org/description> "Construir vínculos significativos y apoyo mutuo entre generaciones jóvenes y mayores para una sociedad cohesionada y orientada al futuro."@es .
@@ -4670,8 +4670,8 @@
 <https://changemappers.org/opendata/id/514af1bf-c1dc-5d8c-8093-3100e3ae46f8> <https://changemappers.org/opendata/ontology/uses> <https://changemappers.org/opendata/id/1895b239-bc4d-5c38-a334-c15cc62836a9> .
 <https://changemappers.org/opendata/id/514af1bf-c1dc-5d8c-8093-3100e3ae46f8> <https://changemappers.org/opendata/ontology/uses> <https://changemappers.org/opendata/id/1a8ccc76-c281-593b-85d8-67e943032eb6> .
 <https://changemappers.org/opendata/id/514af1bf-c1dc-5d8c-8093-3100e3ae46f8> <https://changemappers.org/opendata/ontology/uses> <https://changemappers.org/opendata/id/39156007-382c-5f02-b319-ffcb7cf67289> .
-<https://changemappers.org/opendata/id/518033e2-929c-505f-8ae5-cf86f132154b> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/518033e2-929c-505f-8ae5-cf86f132154b> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/518033e2-929c-505f-8ae5-cf86f132154b> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/518033e2-929c-505f-8ae5-cf86f132154b> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/518033e2-929c-505f-8ae5-cf86f132154b> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/518033e2-929c-505f-8ae5-cf86f132154b> <http://schema.org/description> "A gazdasági és politikai döntéshozatal összehangolása a természetes bioregiókkal (vízgyűjtők, hegyláncok), nem pedig mesterséges politikai határokkal."@hu .
 <https://changemappers.org/opendata/id/518033e2-929c-505f-8ae5-cf86f132154b> <http://schema.org/description> "Economic and political decision-making aligned with natural bioregions (watersheds, mountain ranges) rather than artificial political boundaries." .
@@ -4759,8 +4759,8 @@
 <https://changemappers.org/opendata/id/527200bd-714e-5904-bb58-40ac5b45b2b9> <https://changemappers.org/opendata/ontology/category> "animal_protection" .
 <https://changemappers.org/opendata/id/527200bd-714e-5904-bb58-40ac5b45b2b9> <https://changemappers.org/opendata/ontology/slug> "mentsvr-for-animals" .
 <https://changemappers.org/opendata/id/527200bd-714e-5904-bb58-40ac5b45b2b9> <https://changemappers.org/opendata/ontology/source_record_id> "49" .
-<https://changemappers.org/opendata/id/52e0e7e9-ca9e-5c1c-aa3e-f56693921f26> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/52e0e7e9-ca9e-5c1c-aa3e-f56693921f26> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/52e0e7e9-ca9e-5c1c-aa3e-f56693921f26> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/52e0e7e9-ca9e-5c1c-aa3e-f56693921f26> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/52e0e7e9-ca9e-5c1c-aa3e-f56693921f26> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/52e0e7e9-ca9e-5c1c-aa3e-f56693921f26> <http://schema.org/description> "A \"regeneratív mérnöki\" elvek alkalmazása minden polgári, szerkezeti és digitális projektben. Az infrastruktúrának nettó pozitív hatást kell elérnie."@hu .
 <https://changemappers.org/opendata/id/52e0e7e9-ca9e-5c1c-aa3e-f56693921f26> <http://schema.org/description> "Adoptar principios de \"ingeniería regenerativa\" para cada proyecto civil, estructural y digital. La infraestructura debe lograr un impacto neto positivo."@es .
@@ -5084,8 +5084,8 @@
 <https://changemappers.org/opendata/id/5ab24b21-4135-5719-9d69-9650d90ea115> <https://changemappers.org/opendata/ontology/slug> "nonobedience-without-supervision" .
 <https://changemappers.org/opendata/id/5ab24b21-4135-5719-9d69-9650d90ea115> <https://changemappers.org/opendata/ontology/source_record_id> "34" .
 <https://changemappers.org/opendata/id/5ab24b21-4135-5719-9d69-9650d90ea115> <https://changemappers.org/opendata/ontology/type> "tactic" .
-<https://changemappers.org/opendata/id/5b102aa0-eac4-5b69-bdc1-5c77282010fa> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/5b102aa0-eac4-5b69-bdc1-5c77282010fa> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/5b102aa0-eac4-5b69-bdc1-5c77282010fa> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/5b102aa0-eac4-5b69-bdc1-5c77282010fa> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/5b102aa0-eac4-5b69-bdc1-5c77282010fa> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/5b102aa0-eac4-5b69-bdc1-5c77282010fa> <http://schema.org/description> "A nap-, szél-, víz- és egyéb megújuló energiaforrásokra való átállás felgyorsítása."@hu .
 <https://changemappers.org/opendata/id/5b102aa0-eac4-5b69-bdc1-5c77282010fa> <http://schema.org/description> "Accelerating the transition to solar, wind, hydro and other renewable energy sources." .
@@ -6086,8 +6086,8 @@
 <https://changemappers.org/opendata/id/6de6576d-3bf8-57ff-9154-e8d441d305f1> <https://changemappers.org/opendata/ontology/category> "privacy_security" .
 <https://changemappers.org/opendata/id/6de6576d-3bf8-57ff-9154-e8d441d305f1> <https://changemappers.org/opendata/ontology/slug> "droidstealth" .
 <https://changemappers.org/opendata/id/6de6576d-3bf8-57ff-9154-e8d441d305f1> <https://changemappers.org/opendata/ontology/type> "software" .
-<https://changemappers.org/opendata/id/6e493503-7dac-54e3-a108-55f3f2968ccc> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/6e493503-7dac-54e3-a108-55f3f2968ccc> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/6e493503-7dac-54e3-a108-55f3f2968ccc> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/6e493503-7dac-54e3-a108-55f3f2968ccc> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/6e493503-7dac-54e3-a108-55f3f2968ccc> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/6e493503-7dac-54e3-a108-55f3f2968ccc> <http://schema.org/description> "A jogállamiság megerősítése és a megromlott közintézményi bizalom helyreállítása radikális átláthatóság és korrupcióellenes garanciák révén."@hu .
 <https://changemappers.org/opendata/id/6e493503-7dac-54e3-a108-55f3f2968ccc> <http://schema.org/description> "Fortalecer el estado de derecho y restaurar la confianza rota en las instituciones públicas a través de la transparencia radical y las garantías anticorrupción."@es .
@@ -6181,8 +6181,8 @@
 <https://changemappers.org/opendata/id/6fe1a590-7d24-5345-a513-c4035140ab26> <https://changemappers.org/opendata/ontology/source_type> <https://changemappers.org/opendata/ontology/Story> .
 <https://changemappers.org/opendata/id/6fe1a590-7d24-5345-a513-c4035140ab26> <https://changemappers.org/opendata/ontology/target_id> "70a52951-a43c-54bb-9b87-f2faa71d603c" .
 <https://changemappers.org/opendata/id/6fe1a590-7d24-5345-a513-c4035140ab26> <https://changemappers.org/opendata/ontology/target_type> <https://changemappers.org/opendata/ontology/Pattern> .
-<https://changemappers.org/opendata/id/6fe54305-abb6-5404-8159-c1b59fa6e54e> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/6fe54305-abb6-5404-8159-c1b59fa6e54e> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/6fe54305-abb6-5404-8159-c1b59fa6e54e> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/6fe54305-abb6-5404-8159-c1b59fa6e54e> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/6fe54305-abb6-5404-8159-c1b59fa6e54e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/6fe54305-abb6-5404-8159-c1b59fa6e54e> <http://schema.org/description> "Az algoritmikus elfogultság, az automatizált dezinformáció és a szintetikus média terjedése veszélyezteti a kollektív intelligenciát és a demokratikus életképességet."@hu .
 <https://changemappers.org/opendata/id/6fe54305-abb6-5404-8159-c1b59fa6e54e> <http://schema.org/description> "La difusión del sesgo algorítmico, la desinformación automatizada y los medios sintéticos representan una amenaza para la inteligencia colectiva y la viabilidad democrática."@es .
@@ -6334,13 +6334,13 @@
 <https://changemappers.org/opendata/id/722fb1bf-f051-5c39-a6e3-84a7f9603be8> <https://changemappers.org/opendata/ontology/sub_category> "Ecological Accounting" .
 <https://changemappers.org/opendata/id/722fb1bf-f051-5c39-a6e3-84a7f9603be8> <https://changemappers.org/opendata/ontology/sub_category> "Ökológiai Könyvelés"@hu .
 <https://changemappers.org/opendata/id/722fb1bf-f051-5c39-a6e3-84a7f9603be8> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://schema.org/description> "Integrated satellite and field monitoring networks capable of identifying non-linear tipping points in both Earth systems and social systems." .
 <https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://schema.org/description> "Integrált műholdas és terepi figyelőhálózatok, amelyek képesek azonosítani a nem-lineáris billenőpontokat mind a földi rendszerekben, mind a társadalmi rendszerekben."@hu .
 <https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://schema.org/description> "Redes integradas de monitoreo satelital y de campo capaces de identificar puntos de inflexión no lineales tanto en los sistemas terrestres como en los sociales."@es .
-<https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://schema.org/name> "RDG 27: Global Early Warning and Foresight Systems" .
+<https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://schema.org/name> "RDG 27: Global Early-Warning and Foresight Systems" .
 <https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://schema.org/name> "RDG 27: Globális korai riasztási és előrejelző rendszerek"@hu .
 <https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://schema.org/name> "RDG 27: Sistemas Globales de Alerta Temprana y Prospectiva"@es .
 <https://changemappers.org/opendata/id/723b3d07-6000-5ac7-be62-accf6233383f> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
@@ -6464,8 +6464,8 @@
 <https://changemappers.org/opendata/id/7429dbf3-6a77-5bca-89d8-6931330a81bc> <https://changemappers.org/opendata/ontology/source_record_id> "294" .
 <https://changemappers.org/opendata/id/7429dbf3-6a77-5bca-89d8-6931330a81bc> <https://changemappers.org/opendata/ontology/sub_category> "Slow Fashion" .
 <https://changemappers.org/opendata/id/7429dbf3-6a77-5bca-89d8-6931330a81bc> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/74435e9f-14e1-5552-b085-0fc2fc1df447> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/74435e9f-14e1-5552-b085-0fc2fc1df447> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/74435e9f-14e1-5552-b085-0fc2fc1df447> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/74435e9f-14e1-5552-b085-0fc2fc1df447> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/74435e9f-14e1-5552-b085-0fc2fc1df447> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/74435e9f-14e1-5552-b085-0fc2fc1df447> <http://schema.org/description> "An integrated approach to holistic health — physical, mental, spiritual and community wellbeing. Prevention-focused, nature-centred and accessible healthcare." .
 <https://changemappers.org/opendata/id/74435e9f-14e1-5552-b085-0fc2fc1df447> <http://schema.org/description> "Integrált megközelítés a holisztikus egészséghez — fizikai, mentális, szakrális és közösségi jólét."@hu .
@@ -7103,8 +7103,8 @@
 <https://changemappers.org/opendata/id/7e381a14-4346-5d4a-a5e4-b7d58988fa56> <https://changemappers.org/opendata/ontology/source_record_id> "3" .
 <https://changemappers.org/opendata/id/7e381a14-4346-5d4a-a5e4-b7d58988fa56> <https://changemappers.org/opendata/ontology/target_audience> "Open to all" .
 <https://changemappers.org/opendata/id/7e381a14-4346-5d4a-a5e4-b7d58988fa56> <https://changemappers.org/opendata/ontology/type> "educational" .
-<https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <http://schema.org/description> "Full transition from industrial, chemical-intensive agriculture to agroecological, perennial and soil-regenerating food systems." .
 <https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <http://schema.org/description> "Teljes átmenet az ipari, vegyszerintenzív mezőgazdaságról az agroökológiai, évelő és talajregeneráló élelmiszerrendszerekre."@hu .
@@ -7125,8 +7125,8 @@
 <https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <https://changemappers.org/opendata/ontology/solutions> "Regeneratív mezőgazdaság (a globális termőföldek legalább 40%-án); agrárerdészet; talajszén-mérési rendszerek."@hu .
 <https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <https://changemappers.org/opendata/ontology/source_record_id> "rdg-9-regenerative-food-and-soil-systems" .
 <https://changemappers.org/opendata/id/7e3f9efe-a301-5463-97c3-5db1bd6eaae7> <https://changemappers.org/opendata/ontology/type> "environmental" .
-<https://changemappers.org/opendata/id/7e5fde5d-045e-5f0d-bb1d-f10eb769296e> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/7e5fde5d-045e-5f0d-bb1d-f10eb769296e> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/7e5fde5d-045e-5f0d-bb1d-f10eb769296e> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/7e5fde5d-045e-5f0d-bb1d-f10eb769296e> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/7e5fde5d-045e-5f0d-bb1d-f10eb769296e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/7e5fde5d-045e-5f0d-bb1d-f10eb769296e> <http://schema.org/description> "Az emberi identitások, hátterek és életformák sokféleségének ünneplése mint a kollektív rugalmasság és kreativitás forrása."@hu .
 <https://changemappers.org/opendata/id/7e5fde5d-045e-5f0d-bb1d-f10eb769296e> <http://schema.org/description> "Celebrar la pluralidad de identidades, orígenes y formas de vida humanas como fuente de resiliencia y creatividad colectiva."@es .
@@ -7869,14 +7869,14 @@
 <https://changemappers.org/opendata/id/8b851e32-931b-5357-8fa2-54f371f7b1f9> <https://changemappers.org/opendata/ontology/category> "basket_community" .
 <https://changemappers.org/opendata/id/8b851e32-931b-5357-8fa2-54f371f7b1f9> <https://changemappers.org/opendata/ontology/slug> "somogy-basket" .
 <https://changemappers.org/opendata/id/8b851e32-931b-5357-8fa2-54f371f7b1f9> <https://changemappers.org/opendata/ontology/source_record_id> "24" .
-<https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://schema.org/description> "Introducing robust \"anticipatory governance\" models across all levels of the public sector. Requiring institutions to shift toward flexible, adaptive policy pathways." .
 <https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://schema.org/description> "Introducir modelos robustos de \"gobernanza anticipatoria\" en todos los niveles del sector público. Exigir que las instituciones cambien hacia vías de política flexibles y adaptativas."@es .
 <https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://schema.org/description> "Robusztus \"anticipatív kormányzási\" modellek bevezetése a közszféra minden szintjén. Az intézményektől rugalmas, adaptív szakpolitikai utak megkövetelése."@hu .
 <https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://schema.org/name> "RDG 24: Aprendizaje de Políticas Basado en la Retroalimentación"@es .
-<https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://schema.org/name> "RDG 24: Feedback-Based Policy Learning" .
+<https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://schema.org/name> "RDG 24: Feedback-Driven Policy Learning" .
 <https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://schema.org/name> "RDG 24: Visszacsatolás-alapú szakpolitikai tanulás"@hu .
 <https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/8c07afb4-0f6e-5416-ad2a-b9955688f3e5> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
@@ -8031,8 +8031,8 @@
 <https://changemappers.org/opendata/id/8ff28296-7e62-5339-b2a3-5933280422de> <https://changemappers.org/opendata/ontology/source_record_id> "221" .
 <https://changemappers.org/opendata/id/8ff28296-7e62-5339-b2a3-5933280422de> <https://changemappers.org/opendata/ontology/sub_category> "Genetic Commons" .
 <https://changemappers.org/opendata/id/8ff28296-7e62-5339-b2a3-5933280422de> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/8ffc5f17-b065-570a-b95b-a0f16ea75835> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/8ffc5f17-b065-570a-b95b-a0f16ea75835> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/8ffc5f17-b065-570a-b95b-a0f16ea75835> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/8ffc5f17-b065-570a-b95b-a0f16ea75835> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/8ffc5f17-b065-570a-b95b-a0f16ea75835> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/8ffc5f17-b065-570a-b95b-a0f16ea75835> <http://schema.org/description> "A helyi gazdasági aktivitás és pénzforgalom erősítése, a közösségi önellátás fokozása."@hu .
 <https://changemappers.org/opendata/id/8ffc5f17-b065-570a-b95b-a0f16ea75835> <http://schema.org/description> "Fortalecimiento de la actividad económica local y la circulación de dinero, aumentando la autosuficiencia de la comunidad."@es .
@@ -8159,15 +8159,15 @@
 <https://changemappers.org/opendata/id/918c0cbb-29b4-5cbf-a384-1f074e03fbbe> <https://changemappers.org/opendata/ontology/solution_statement> "Leverages state's legal architecture." .
 <https://changemappers.org/opendata/id/918c0cbb-29b4-5cbf-a384-1f074e03fbbe> <https://changemappers.org/opendata/ontology/source_record_id> "tech-sl" .
 <https://changemappers.org/opendata/id/918c0cbb-29b4-5cbf-a384-1f074e03fbbe> <https://changemappers.org/opendata/ontology/type> "process" .
-<https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://schema.org/description> "Az abszolút alapvető biztonság — tiszta vízhez, lakhatáshoz, egészségügyhöz, energiához és oktatáshoz való hozzáférés — garantálása feltétel nélküli emberi jogként."@hu .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://schema.org/description> "Garantizar la seguridad de base absoluta — acceso a agua limpia, vivienda, salud, energía y educación — como un derecho humano incondicional."@es .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://schema.org/description> "Guaranteeing absolute baseline security — access to clean water, housing, healthcare, energy and education — as an unconditional human right." .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://schema.org/name> "RDG 13: Alapvető szükségletek biztonsága"@hu .
-<https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://schema.org/name> "RDG 13: Basic Needs Security" .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://schema.org/name> "RDG 13: Seguridad de las Necesidades Básicas"@es .
+<https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://schema.org/name> "RDG 13: Universal Basic Needs Security" .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
 <https://changemappers.org/opendata/id/91cd68b6-d272-5259-9e26-0de212218e71> <https://changemappers.org/opendata/ontology/domain_ids> <https://changemappers.org/opendata/ontology/rdg/D3> .
@@ -8793,8 +8793,8 @@
 <https://changemappers.org/opendata/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://changemappers.org/opendata/ontology/start_date> "2026-08-31"^^<http://www.w3.org/2001/XMLSchema#date> .
 <https://changemappers.org/opendata/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://changemappers.org/opendata/ontology/type> "conference" .
 <https://changemappers.org/opendata/id/9bd985da-0814-5771-94af-fd60752f41cf> <https://changemappers.org/opendata/ontology/virtual> "false"^^<http://www.w3.org/2001/XMLSchema#boolean> .
-<https://changemappers.org/opendata/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://schema.org/description> "Az RDG keretrendszer végső célja: az emberiség elmozdulása a dominanciától és a különállóságtól az összekapcsoltság és a szimbiózis felé."@hu .
 <https://changemappers.org/opendata/id/9c08d264-24bb-52c3-8110-f6ef1f311e1c> <http://schema.org/description> "La estrella del norte definitiva del marco RDG: el cambio de la humanidad de la dominancia y la separación hacia la interconexión y la simbiosis."@es .
@@ -9021,14 +9021,14 @@
 <https://changemappers.org/opendata/id/a09a9f24-3c98-53fe-9d60-43afab4357a3> <https://changemappers.org/opendata/ontology/slug> "disruption-of-evictions" .
 <https://changemappers.org/opendata/id/a09a9f24-3c98-53fe-9d60-43afab4357a3> <https://changemappers.org/opendata/ontology/source_record_id> "146" .
 <https://changemappers.org/opendata/id/a09a9f24-3c98-53fe-9d60-43afab4357a3> <https://changemappers.org/opendata/ontology/type> "tactic" .
-<https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://schema.org/description> "A rendszerszintű átalakulást kulturális átalakulás előzi meg. Aktív elmozdulás a kizsákmányoló fogyasztástól és a hiper-individualizmustól a felelősségvállalás és a pluriverzális világképek felé."@hu .
 <https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://schema.org/description> "La transformación sistémica es precedida por la transformación cultural. Movimiento activo desde el consumo extractivo y el hiperindividualismo hacia la responsabilidad y las visiones del mundo pluriversales."@es .
 <https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://schema.org/description> "Systemic transformation is preceded by cultural transformation. Active movement away from extractive consumption and hyperindividualism toward responsibility and pluriversal worldviews." .
+<https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://schema.org/name> "RDG 6: Cultural Narratives for Regeneration" .
 <https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://schema.org/name> "RDG 6: Narrativas Culturales Regenerativas"@es .
-<https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://schema.org/name> "RDG 6: Regenerative Cultural Narratives" .
 <https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://schema.org/name> "RDG 6: Regeneratív kulturális narratívák"@hu .
 <https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/a0c35e66-0463-5a3a-a3da-7232fe9d823e> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
@@ -9705,8 +9705,8 @@
 <https://changemappers.org/opendata/id/ad6f8209-8e29-50d8-87e6-a3818c55dd92> <https://changemappers.org/opendata/ontology/sub_category> "Agroforestry" .
 <https://changemappers.org/opendata/id/ad6f8209-8e29-50d8-87e6-a3818c55dd92> <https://changemappers.org/opendata/ontology/sub_category> "Agrárerdészet"@hu .
 <https://changemappers.org/opendata/id/ad6f8209-8e29-50d8-87e6-a3818c55dd92> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/adb06687-53ef-5ea4-8388-a55946782a98> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/adb06687-53ef-5ea4-8388-a55946782a98> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/adb06687-53ef-5ea4-8388-a55946782a98> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/adb06687-53ef-5ea4-8388-a55946782a98> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/adb06687-53ef-5ea4-8388-a55946782a98> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/adb06687-53ef-5ea4-8388-a55946782a98> <http://schema.org/description> "A közösségek kapacitásának kiépítése a természeti és emberi okozású válságok anticipálására, kezelésére és az azokból való felépülésre."@hu .
 <https://changemappers.org/opendata/id/adb06687-53ef-5ea4-8388-a55946782a98> <http://schema.org/description> "Building the capacity of communities to anticipate, respond to and recover from natural and human-caused crises." .
@@ -9776,8 +9776,8 @@
 <https://changemappers.org/opendata/id/ae461bdf-174d-5a5d-8741-a83d5c1378e1> <https://changemappers.org/opendata/ontology/sub_category> "Data Management" .
 <https://changemappers.org/opendata/id/ae461bdf-174d-5a5d-8741-a83d5c1378e1> <https://changemappers.org/opendata/ontology/sub_category> "Gestión de Datos"@es .
 <https://changemappers.org/opendata/id/ae461bdf-174d-5a5d-8741-a83d5c1378e1> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/af19f09d-95f0-59e9-b6c6-7487097a8e9a> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/af19f09d-95f0-59e9-b6c6-7487097a8e9a> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/af19f09d-95f0-59e9-b6c6-7487097a8e9a> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/af19f09d-95f0-59e9-b6c6-7487097a8e9a> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/af19f09d-95f0-59e9-b6c6-7487097a8e9a> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/af19f09d-95f0-59e9-b6c6-7487097a8e9a> <http://schema.org/description> "A kommunikációs kultúra mélyítése és az emberi kapcsolódás helyi és globális szinten."@hu .
 <https://changemappers.org/opendata/id/af19f09d-95f0-59e9-b6c6-7487097a8e9a> <http://schema.org/description> "Communication culture deepening and human connection at local and global levels." .
@@ -10048,8 +10048,8 @@
 <https://changemappers.org/opendata/id/b3fcf433-d133-5ab2-a4b5-99395ed1602e> <https://changemappers.org/opendata/ontology/source_record_id> "284" .
 <https://changemappers.org/opendata/id/b3fcf433-d133-5ab2-a4b5-99395ed1602e> <https://changemappers.org/opendata/ontology/sub_category> "Macro Social Policy" .
 <https://changemappers.org/opendata/id/b3fcf433-d133-5ab2-a4b5-99395ed1602e> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/b40a1f07-2e62-568b-adf7-67d0c91c2fc6> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/b40a1f07-2e62-568b-adf7-67d0c91c2fc6> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/b40a1f07-2e62-568b-adf7-67d0c91c2fc6> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/b40a1f07-2e62-568b-adf7-67d0c91c2fc6> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/b40a1f07-2e62-568b-adf7-67d0c91c2fc6> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/b40a1f07-2e62-568b-adf7-67d0c91c2fc6> <http://schema.org/description> "A biztonságos ivóvízhez való egyetemes hozzáférés biztosítása — az egészség, a méltóság és az emberi biztonság alapfeltétele."@hu .
 <https://changemappers.org/opendata/id/b40a1f07-2e62-568b-adf7-67d0c91c2fc6> <http://schema.org/description> "Ensuring universal access to safe drinking water — a prerequisite for health, dignity and human security." .
@@ -10372,8 +10372,8 @@
 <https://changemappers.org/opendata/id/b9b7fee3-bb97-5b7f-a2b0-db958251dc45> <https://changemappers.org/opendata/ontology/slug> "sami-noaidi-drums" .
 <https://changemappers.org/opendata/id/b9b7fee3-bb97-5b7f-a2b0-db958251dc45> <https://changemappers.org/opendata/ontology/source_record_id> "28" .
 <https://changemappers.org/opendata/id/b9b7fee3-bb97-5b7f-a2b0-db958251dc45> <https://changemappers.org/opendata/ontology/type> "energy" .
-<https://changemappers.org/opendata/id/b9fb2c3e-ece1-5e30-b41d-af8005bcd013> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/b9fb2c3e-ece1-5e30-b41d-af8005bcd013> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/b9fb2c3e-ece1-5e30-b41d-af8005bcd013> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/b9fb2c3e-ece1-5e30-b41d-af8005bcd013> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/b9fb2c3e-ece1-5e30-b41d-af8005bcd013> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/b9fb2c3e-ece1-5e30-b41d-af8005bcd013> <http://schema.org/description> "A vízgazdálkodás elmozdulása a széttagolt városi közműszabályozástól a holisztikus vízgyűjtő-gondnokság felé."@hu .
 <https://changemappers.org/opendata/id/b9fb2c3e-ece1-5e30-b41d-af8005bcd013> <http://schema.org/description> "Cambiar la gestión del agua de la regulación de servicios urbanos aislados hacia una gestión integral de las cuencas hidrográficas."@es .
@@ -10716,8 +10716,8 @@
 <https://changemappers.org/opendata/id/bee13aa1-c1c0-5d6e-a314-33e651e7b1c5> <https://changemappers.org/opendata/ontology/steps> <https://changemappers.org/opendata/id/bee13aa1-c1c0-5d6e-a314-33e651e7b1c5/steps/2> .
 <https://changemappers.org/opendata/id/bee13aa1-c1c0-5d6e-a314-33e651e7b1c5> <https://changemappers.org/opendata/ontology/steps> <https://changemappers.org/opendata/id/bee13aa1-c1c0-5d6e-a314-33e651e7b1c5/steps/3> .
 <https://changemappers.org/opendata/id/bee13aa1-c1c0-5d6e-a314-33e651e7b1c5> <https://changemappers.org/opendata/ontology/type> "wellbeing" .
-<https://changemappers.org/opendata/id/bf0afa28-12d0-57ae-aed5-142a6a239d3a> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/bf0afa28-12d0-57ae-aed5-142a6a239d3a> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/bf0afa28-12d0-57ae-aed5-142a6a239d3a> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/bf0afa28-12d0-57ae-aed5-142a6a239d3a> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/bf0afa28-12d0-57ae-aed5-142a6a239d3a> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/bf0afa28-12d0-57ae-aed5-142a6a239d3a> <http://schema.org/description> "Cambio del modelo industrial lineal de \"extraer-fabricar-desechar\" a la circularidad sistémica obligatoria. Internalización total de todos los costos ecológicos y sociales en los precios de mercado."@es .
 <https://changemappers.org/opendata/id/bf0afa28-12d0-57ae-aed5-142a6a239d3a> <http://schema.org/description> "Elmozdulás az ipari lineáris \"kitermel-gyárt-eldob\" modellről a kötelező, rendszerszintű körforgásra. Minden ökológiai és társadalmi költség teljes beépítése a piaci árakba."@hu .
@@ -10791,8 +10791,8 @@
 <https://changemappers.org/opendata/id/bf58df4e-6176-53cc-b4fc-06b23a96fe7f> <https://changemappers.org/opendata/ontology/source_type> <https://changemappers.org/opendata/ontology/Story> .
 <https://changemappers.org/opendata/id/bf58df4e-6176-53cc-b4fc-06b23a96fe7f> <https://changemappers.org/opendata/ontology/target_id> "4e53a10b-523c-51ef-a4ed-4050b20f70e7" .
 <https://changemappers.org/opendata/id/bf58df4e-6176-53cc-b4fc-06b23a96fe7f> <https://changemappers.org/opendata/ontology/target_type> <https://changemappers.org/opendata/ontology/Pattern> .
-<https://changemappers.org/opendata/id/bfbe41b3-2580-598b-a78c-1e1c0f9b00e3> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/bfbe41b3-2580-598b-a78c-1e1c0f9b00e3> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/bfbe41b3-2580-598b-a78c-1e1c0f9b00e3> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/bfbe41b3-2580-598b-a78c-1e1c0f9b00e3> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/bfbe41b3-2580-598b-a78c-1e1c0f9b00e3> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/bfbe41b3-2580-598b-a78c-1e1c0f9b00e3> <http://schema.org/description> "Az emberi települések értelmezése a tágabb ökoszisztéma aktív, funkcionális elemeiként. A városokat úgy kell megtervezni, hogy helyreállítsák hátországuk természeti környezetét."@hu .
 <https://changemappers.org/opendata/id/bfbe41b3-2580-598b-a78c-1e1c0f9b00e3> <http://schema.org/description> "Entender los asentamientos humanos como componentes activos y funcionales dentro del ecosistema más amplio. Las ciudades deben diseñarse para restaurar el entorno natural de sus zonas de influencia."@es .
@@ -10846,8 +10846,8 @@
 <https://changemappers.org/opendata/id/c031ba28-ca96-5cda-9148-726a81b4274a> <https://changemappers.org/opendata/ontology/solution_statement> "Rompe la asimetría de información."@es .
 <https://changemappers.org/opendata/id/c031ba28-ca96-5cda-9148-726a81b4274a> <https://changemappers.org/opendata/ontology/source_record_id> "tech-wil" .
 <https://changemappers.org/opendata/id/c031ba28-ca96-5cda-9148-726a81b4274a> <https://changemappers.org/opendata/ontology/type> "process" .
-<https://changemappers.org/opendata/id/c03295df-82c1-5c03-9bc8-99cb4b8682fa> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/c03295df-82c1-5c03-9bc8-99cb4b8682fa> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/c03295df-82c1-5c03-9bc8-99cb4b8682fa> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/c03295df-82c1-5c03-9bc8-99cb4b8682fa> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/c03295df-82c1-5c03-9bc8-99cb4b8682fa> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/c03295df-82c1-5c03-9bc8-99cb4b8682fa> <http://schema.org/description> "Egészséges és megfizethető otthon biztosítása mindenki számára — a stabilitás és az emberi méltóság alapköve."@hu .
 <https://changemappers.org/opendata/id/c03295df-82c1-5c03-9bc8-99cb4b8682fa> <http://schema.org/description> "Ensuring healthy and affordable homes for everyone — the foundation of stability and human dignity." .
@@ -11060,8 +11060,8 @@
 <https://changemappers.org/opendata/id/c5b7013b-882d-58c6-bb2c-7f5356c999b3> <https://changemappers.org/opendata/ontology/source_record_id> "138" .
 <https://changemappers.org/opendata/id/c5b7013b-882d-58c6-bb2c-7f5356c999b3> <https://changemappers.org/opendata/ontology/sub_category> "Gift Economy Building" .
 <https://changemappers.org/opendata/id/c5b7013b-882d-58c6-bb2c-7f5356c999b3> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <http://schema.org/description> "A GDP kategorikus felváltása az országos siker elsődleges mutatójaként átfogó műszerfalakkal, amelyek a strukturális sebezhetőséget, az ökológiai integritást és az emberi fejlődési érettséget mérik."@hu .
 <https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <http://schema.org/description> "Categorically replacing GDP as the primary indicator of national success with comprehensive dashboards measuring structural vulnerability, ecological integrity and human developmental maturity." .
@@ -11082,8 +11082,8 @@
 <https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <https://changemappers.org/opendata/ontology/solutions> "WISE keretrendszer és Valódi Fejlődés Mutatók (GPI); ökológiai integritás mérőszámok; összetett jóléti műszerfalak."@hu .
 <https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <https://changemappers.org/opendata/ontology/source_record_id> "rdg-28-integrated-inner-outer-metrics" .
 <https://changemappers.org/opendata/id/c5bcbf24-9fc6-5d7b-9f3d-3613bfccdc30> <https://changemappers.org/opendata/ontology/type> "systemic" .
-<https://changemappers.org/opendata/id/c613d730-bdd0-5965-ad96-d28d3ce50456> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/c613d730-bdd0-5965-ad96-d28d3ce50456> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/c613d730-bdd0-5965-ad96-d28d3ce50456> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/c613d730-bdd0-5965-ad96-d28d3ce50456> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/c613d730-bdd0-5965-ad96-d28d3ce50456> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/c613d730-bdd0-5965-ad96-d28d3ce50456> <http://schema.org/description> "A militarizált biztonsági modellek meghaladása a helyreállító igazságszolgáltatás, a közösségi mediáció és a rendszerszintű de-eszkaláció előtérbe helyezésével."@hu .
 <https://changemappers.org/opendata/id/c613d730-bdd0-5965-ad96-d28d3ce50456> <http://schema.org/description> "Transcending militarised security models by foregrounding restorative justice, community mediation and systemic de-escalation." .
@@ -11545,8 +11545,8 @@
 <https://changemappers.org/opendata/id/cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e> <https://changemappers.org/opendata/ontology/slug> "community-assemblies" .
 <https://changemappers.org/opendata/id/cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e> <https://changemappers.org/opendata/ontology/source_record_id> "51" .
 <https://changemappers.org/opendata/id/cd1ed62f-839d-5d9e-a35b-2fa7d35e4f4e> <https://changemappers.org/opendata/ontology/type> "tactic" .
-<https://changemappers.org/opendata/id/cd28aafa-1cd7-5f33-8d3c-6e13377f0631> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/cd28aafa-1cd7-5f33-8d3c-6e13377f0631> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/cd28aafa-1cd7-5f33-8d3c-6e13377f0631> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/cd28aafa-1cd7-5f33-8d3c-6e13377f0631> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/cd28aafa-1cd7-5f33-8d3c-6e13377f0631> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/cd28aafa-1cd7-5f33-8d3c-6e13377f0631> <http://schema.org/description> "Az élet mély értelmének keresése és az összekapcsoltság tapasztalata."@hu .
 <https://changemappers.org/opendata/id/cd28aafa-1cd7-5f33-8d3c-6e13377f0631> <http://schema.org/description> "Búsqueda de un significado profundo en la vida y la experiencia de interconexión."@es .
@@ -11685,8 +11685,8 @@
 <https://changemappers.org/opendata/id/cf0cbef2-7cf7-5747-981d-b0af3c9f2b8b> <https://changemappers.org/opendata/ontology/solution_statement> "Strips the institution of its operational brain trust." .
 <https://changemappers.org/opendata/id/cf0cbef2-7cf7-5747-981d-b0af3c9f2b8b> <https://changemappers.org/opendata/ontology/source_record_id> "tech-cmr" .
 <https://changemappers.org/opendata/id/cf0cbef2-7cf7-5747-981d-b0af3c9f2b8b> <https://changemappers.org/opendata/ontology/type> "process" .
-<https://changemappers.org/opendata/id/cf22058e-53a3-589e-938b-6cc4147d7d36> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/cf22058e-53a3-589e-938b-6cc4147d7d36> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/cf22058e-53a3-589e-938b-6cc4147d7d36> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/cf22058e-53a3-589e-938b-6cc4147d7d36> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/cf22058e-53a3-589e-938b-6cc4147d7d36> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/cf22058e-53a3-589e-938b-6cc4147d7d36> <http://schema.org/description> "A szárazföldi, édesvízi és tengeri ökoszisztémák léptékváltó, nettó pozitív regenerációja. Kontinentális léptékű ökológiai folyosók létrehozása."@hu .
 <https://changemappers.org/opendata/id/cf22058e-53a3-589e-938b-6cc4147d7d36> <http://schema.org/description> "Regeneración neta positiva a escala de los ecosistemas terrestres, de agua dulce y marinos. Creación de corredores ecológicos a escala continental."@es .
@@ -11792,8 +11792,8 @@
 <https://changemappers.org/opendata/id/d0626ae1-eef5-5e91-b016-35a072ed5cf7> <https://changemappers.org/opendata/ontology/slug> "synchronized-lighting" .
 <https://changemappers.org/opendata/id/d0626ae1-eef5-5e91-b016-35a072ed5cf7> <https://changemappers.org/opendata/ontology/source_record_id> "10" .
 <https://changemappers.org/opendata/id/d0626ae1-eef5-5e91-b016-35a072ed5cf7> <https://changemappers.org/opendata/ontology/type> "tactic" .
-<https://changemappers.org/opendata/id/d07e59af-dbd5-5c16-a495-ab92c8392738> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/d07e59af-dbd5-5c16-a495-ab92c8392738> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/d07e59af-dbd5-5c16-a495-ab92c8392738> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/d07e59af-dbd5-5c16-a495-ab92c8392738> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/d07e59af-dbd5-5c16-a495-ab92c8392738> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/d07e59af-dbd5-5c16-a495-ab92c8392738> <http://schema.org/description> "Design and implementation of sustainable agricultural and lifestyle systems." .
 <https://changemappers.org/opendata/id/d07e59af-dbd5-5c16-a495-ab92c8392738> <http://schema.org/description> "Diseño e implementación de sistemas de agricultura y estilos de vida sostenibles."@es .
@@ -11951,15 +11951,15 @@
 <https://changemappers.org/opendata/id/d3e14d65-a968-5636-a109-14955506a9f6> <https://changemappers.org/opendata/ontology/source_type> <https://changemappers.org/opendata/ontology/Story> .
 <https://changemappers.org/opendata/id/d3e14d65-a968-5636-a109-14955506a9f6> <https://changemappers.org/opendata/ontology/target_id> "1cda1723-e3d5-5d23-adcd-6ef342da9e25" .
 <https://changemappers.org/opendata/id/d3e14d65-a968-5636-a109-14955506a9f6> <https://changemappers.org/opendata/ontology/target_type> <https://changemappers.org/opendata/ontology/Pattern> .
-<https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://schema.org/description> "A kritikus tudományos ismeretek, környezetvédelmi adatok és technológiai innovációk közjavakká nyilvánítása."@hu .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://schema.org/description> "Defining critical scientific knowledge, environmental data and technological innovations as non-exclusive public goods." .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://schema.org/description> "Definir el conocimiento científico crítico, los datos ambientales y las innovaciones tecnológicas como bienes públicos no exclusivos."@es .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://schema.org/name> "RDG 23: Ciencia Abierta y el Pro-común del Conocimiento"@es .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://schema.org/name> "RDG 23: Nyílt tudomány és a közös tudáskincs"@hu .
-<https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://schema.org/name> "RDG 23: Open Science and the Knowledge Commons" .
+<https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://schema.org/name> "RDG 23: Open Science and Knowledge Commons" .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
 <https://changemappers.org/opendata/id/d3eaa72c-f11b-54b5-abc1-00627f8e86fe> <https://changemappers.org/opendata/ontology/domain_ids> <https://changemappers.org/opendata/ontology/rdg/D4> .
@@ -12582,8 +12582,8 @@
 <https://changemappers.org/opendata/id/de8778ed-04fc-5b92-aee3-8f1e7ee7b8b1> <https://changemappers.org/opendata/ontology/slug> "rent-strikes" .
 <https://changemappers.org/opendata/id/de8778ed-04fc-5b92-aee3-8f1e7ee7b8b1> <https://changemappers.org/opendata/ontology/source_record_id> "21" .
 <https://changemappers.org/opendata/id/de8778ed-04fc-5b92-aee3-8f1e7ee7b8b1> <https://changemappers.org/opendata/ontology/type> "tactic" .
-<https://changemappers.org/opendata/id/debf3a30-9698-5f19-9f3d-02a71875a2ec> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/debf3a30-9698-5f19-9f3d-02a71875a2ec> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/debf3a30-9698-5f19-9f3d-02a71875a2ec> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/debf3a30-9698-5f19-9f3d-02a71875a2ec> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/debf3a30-9698-5f19-9f3d-02a71875a2ec> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/debf3a30-9698-5f19-9f3d-02a71875a2ec> <http://schema.org/description> "Erőszakmentes, biztonságos és gondoskodó környezet garantálása minden gyermek számára, amely lehetővé teszi teljes potenciáljuk kibontakozását."@hu .
 <https://changemappers.org/opendata/id/debf3a30-9698-5f19-9f3d-02a71875a2ec> <http://schema.org/description> "Garantizar un entorno no violento, seguro y de apoyo para cada niño que permita el despliegue de todo su potencial."@es .
@@ -12625,8 +12625,8 @@
 <https://changemappers.org/opendata/id/df9976e0-ae5b-5035-9020-8d0f5f79bb9c> <https://changemappers.org/opendata/ontology/source_type> <https://changemappers.org/opendata/ontology/Story> .
 <https://changemappers.org/opendata/id/df9976e0-ae5b-5035-9020-8d0f5f79bb9c> <https://changemappers.org/opendata/ontology/target_id> "1cda1723-e3d5-5d23-adcd-6ef342da9e25" .
 <https://changemappers.org/opendata/id/df9976e0-ae5b-5035-9020-8d0f5f79bb9c> <https://changemappers.org/opendata/ontology/target_type> <https://changemappers.org/opendata/ontology/Pattern> .
-<https://changemappers.org/opendata/id/dfa2f8ec-da23-5acf-b69f-1da843b1c11a> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/dfa2f8ec-da23-5acf-b69f-1da843b1c11a> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/dfa2f8ec-da23-5acf-b69f-1da843b1c11a> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/dfa2f8ec-da23-5acf-b69f-1da843b1c11a> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/dfa2f8ec-da23-5acf-b69f-1da843b1c11a> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/dfa2f8ec-da23-5acf-b69f-1da843b1c11a> <http://schema.org/description> "Minden érző lény életének és méltóságának tiszteletben tartása, a felesleges szenvedés megszüntetése az ember-állat kapcsolatokban."@hu .
 <https://changemappers.org/opendata/id/dfa2f8ec-da23-5acf-b69f-1da843b1c11a> <http://schema.org/description> "Respecting the life and dignity of all sentient beings and eliminating unnecessary suffering in human-animal relations." .
@@ -12793,14 +12793,14 @@
 <https://changemappers.org/opendata/id/e2908032-ac38-5aea-9baa-beef00f3dbfe> <https://changemappers.org/opendata/ontology/slug> "refusing-local-agencies" .
 <https://changemappers.org/opendata/id/e2908032-ac38-5aea-9baa-beef00f3dbfe> <https://changemappers.org/opendata/ontology/source_record_id> "31" .
 <https://changemappers.org/opendata/id/e2908032-ac38-5aea-9baa-beef00f3dbfe> <https://changemappers.org/opendata/ontology/type> "tactic" .
-<https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://schema.org/description> "A társadalmi marginalizáció mélyebb okainak kezelése a nemi, faji, földrajzi és társadalmi származás mentén kialakult rendszerszintű egyenlőtlenségek lebontásával."@hu .
 <https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://schema.org/description> "Abordar las causas más profundas de la marginación social mediante el desmantelamiento de las desigualdades sistémicas por motivos de género, raza, geografía y origen social."@es .
 <https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://schema.org/description> "Addressing the deeper causes of social marginalisation by dismantling systemic inequalities along lines of gender, race, geography and social origin." .
+<https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://schema.org/name> "RDG 21: Equality and Structural Inclusion" .
 <https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://schema.org/name> "RDG 21: Equidad e Inclusión Estructural"@es .
-<https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://schema.org/name> "RDG 21: Equity and Structural Inclusion" .
 <https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://schema.org/name> "RDG 21: Méltányosság és strukturális befogadás"@hu .
 <https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
 <https://changemappers.org/opendata/id/e29d8f23-afdb-5e3f-b7f5-51e32d9a2e89> <https://changemappers.org/opendata/ontology/category> "rdg-goal" .
@@ -13261,8 +13261,8 @@
 <https://changemappers.org/opendata/id/eb7dd9c6-c653-51d5-b559-4d5d63184715> <https://changemappers.org/opendata/ontology/slug> "rigid-centralization" .
 <https://changemappers.org/opendata/id/eb7dd9c6-c653-51d5-b559-4d5d63184715> <https://changemappers.org/opendata/ontology/source_record_id> "FP-D-04" .
 <https://changemappers.org/opendata/id/eb7dd9c6-c653-51d5-b559-4d5d63184715> <https://changemappers.org/opendata/ontology/type> "structural" .
-<https://changemappers.org/opendata/id/eba6eaf6-b5bf-5fa3-949d-8426c1269c8a> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/eba6eaf6-b5bf-5fa3-949d-8426c1269c8a> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/eba6eaf6-b5bf-5fa3-949d-8426c1269c8a> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/eba6eaf6-b5bf-5fa3-949d-8426c1269c8a> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/eba6eaf6-b5bf-5fa3-949d-8426c1269c8a> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/eba6eaf6-b5bf-5fa3-949d-8426c1269c8a> <http://schema.org/description> "A strukturális erőszak és a generációkon átívelő sebek aktívan szabotálják a béképítést. A trauma-tudatosság integrálása a közpolitikába, az egészségügybe és az igazságszolgáltatási rendszerekbe."@hu .
 <https://changemappers.org/opendata/id/eba6eaf6-b5bf-5fa3-949d-8426c1269c8a> <http://schema.org/description> "La violencia estructural y las heridas intergeneracionales sabotean activamente la construcción de la paz. Integrar la conciencia del trauma en las políticas públicas, la salud y los sistemas de justicia."@es .
@@ -13708,13 +13708,13 @@
 <https://changemappers.org/opendata/id/f0cda666-55e2-5b09-926c-ee266acd1301> <https://changemappers.org/opendata/ontology/sub_category> "Local Resiliency" .
 <https://changemappers.org/opendata/id/f0cda666-55e2-5b09-926c-ee266acd1301> <https://changemappers.org/opendata/ontology/sub_category> "Resiliencia Local"@es .
 <https://changemappers.org/opendata/id/f0cda666-55e2-5b09-926c-ee266acd1301> <https://changemappers.org/opendata/ontology/type> "competency" .
-<https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://schema.org/description> "A fosszilis, hiper-extraktív korszakból való kilépés koordinált, fokozatos és tudatos makrogazdasági és kulturális ereszkedést igényel."@hu .
 <https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://schema.org/description> "Exiting the fossil, hyper-extractive era requires coordinated, gradual and conscious macroeconomic and cultural descent." .
 <https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://schema.org/description> "Salir de la era fósil e hiperextractiva requiere un descenso macroeconómico y cultural coordinado, gradual y consciente."@es .
-<https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://schema.org/name> "RDG 29: Civilisational-Scale Transition Strategy" .
+<https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://schema.org/name> "RDG 29: Civilization-Scale Transition Strategy" .
 <https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://schema.org/name> "RDG 29: Civilizációs léptékű átmeneti stratégia"@hu .
 <https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://schema.org/name> "RDG 29: Estrategia de Transición a Escala Civilizatoria"@es .
 <https://changemappers.org/opendata/id/f0d83332-b603-5afa-9d09-02f206358a2b> <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <https://changemappers.org/opendata/ontology/Cause> .
@@ -14155,8 +14155,8 @@
 <https://changemappers.org/opendata/id/f9cbc1fb-c8ea-5184-9a5f-52f93533b29a> <https://changemappers.org/opendata/ontology/slug> "distributed-wi-fi" .
 <https://changemappers.org/opendata/id/f9cbc1fb-c8ea-5184-9a5f-52f93533b29a> <https://changemappers.org/opendata/ontology/source_record_id> "156" .
 <https://changemappers.org/opendata/id/f9cbc1fb-c8ea-5184-9a5f-52f93533b29a> <https://changemappers.org/opendata/ontology/type> "tactic" .
-<https://changemappers.org/opendata/id/f9f0c878-9ecb-5470-a2a4-4289494e0619> <http://purl.org/dc/terms/created> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
-<https://changemappers.org/opendata/id/f9f0c878-9ecb-5470-a2a4-4289494e0619> <http://purl.org/dc/terms/modified> "2026-05-29T00:40:28+02:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/f9f0c878-9ecb-5470-a2a4-4289494e0619> <http://purl.org/dc/terms/created> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://changemappers.org/opendata/id/f9f0c878-9ecb-5470-a2a4-4289494e0619> <http://purl.org/dc/terms/modified> "2026-12-09T18:30:17+01:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
 <https://changemappers.org/opendata/id/f9f0c878-9ecb-5470-a2a4-4289494e0619> <http://purl.org/dc/terms/source> "changemappers:docs/data/en/causes.json" .
 <https://changemappers.org/opendata/id/f9f0c878-9ecb-5470-a2a4-4289494e0619> <http://schema.org/description> "Az idősebb emberek fizikai és érzelmi szükségleteinek tiszteletben tartása és aktív társadalmi részvételük támogatása."@hu .
 <https://changemappers.org/opendata/id/f9f0c878-9ecb-5470-a2a4-4289494e0619> <http://schema.org/description> "Respecting the physical and emotional needs of older people and supporting their active participation in society." .

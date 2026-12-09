@@ -34,12 +34,12 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 3: Competencias de Desarrollo Interior",
+    "title": "RDG 3: Maduración Interior y Relacional",
     "slug": "rdg-3-inner-development-competencies",
-    "description": "El marco IDG institucionaliza 23 habilidades básicas en la educación global y los sistemas de formación corporativa: Ser, Pensar, Relacionarse, Colaborar, Actuar.",
+    "description": "Crecimiento de las capacidades interiores y relacionales que permiten a las personas y a los grupos afrontar la complejidad, el conflicto y la incertidumbre con cuidado, honestidad y responsabilidad compartida, comprendido a través de varias tradiciones de desarrollo humano y no de una sola. El marco de los Objetivos de Desarrollo Interior (IDG) es una lente bienvenida entre varias, junto a tradiciones contemplativas e indígenas sostenidas por sus propias comunidades.",
     "coverImage": null,
-    "problems": "La educación descuida las habilidades de desarrollo interior, lo que lleva a la polarización tribal.",
-    "solutions": "Institucionalización del marco IDG; evaluación basada en competencias; habilidades de autoconocimiento y colaboración en los currículos.",
+    "problems": "La educación y el trabajo rara vez dan espacio al crecimiento interior y relacional y, cuando lo hacen, suelen reducirlo a una lista de habilidades individuales, lo que deja sin atender la polarización y el riesgo de «inner-washing» (lavado de imagen interior).",
+    "solutions": "Espacios de aprendizaje que unen el crecimiento interior con la práctica relacional; varias lentes de desarrollo usadas en paralelo (por ejemplo IDG, la práctica contemplativa budista, el Buen Vivir y Ubuntu), con la tradición propia de cada comunidad al frente cuando la tiene; apoyo a la reflexión, el diálogo y la reparación en grupo.",
     "websites": "domain:1|rdg:3",
     "rdgDomains": [
       "D1"
@@ -51,12 +51,12 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 4: Estándares de Madurez en el Liderazgo",
+    "title": "RDG 4: Liderazgo Evolutivo y Distribuido",
     "slug": "rdg-4-leadership-maturity-standards",
-    "description": "El liderazgo del sector público y corporativo debe ser evaluado en función del desarrollo vertical, cultivando líderes que operen desde lógicas de acción posconvencionales y regenerativas.",
+    "description": "El liderazgo entendido como una capacidad en desarrollo que se comparte en la comunidad y que sostienen juntos sus mayores, sus guardianes y los líderes emergentes, y no como una credencial en manos de unos pocos.",
     "coverImage": null,
-    "problems": "Los líderes actuales actúan desde un pensamiento a corto plazo, incapaces de disolver su propia inmunidad al cambio.",
-    "solutions": "Programas de liderazgo de desarrollo vertical; evaluaciones de madurez; desarrollo de la lógica posconvencional.",
+    "problems": "El liderazgo suele concentrarse en pocas personas y se recompensa por resultados a corto plazo, lo que mantiene a las comunidades en la dependencia e impide a los líderes crecer más allá de sus propios puntos ciegos.",
+    "solutions": "Itinerarios de aprendizaje para un liderazgo evolutivo; roles de liderazgo distribuidos y rotativos; mentoría entre las y los mayores de la comunidad y los líderes emergentes; prácticas de rendición de cuentas que mantienen el liderazgo al servicio de la comunidad.",
     "websites": "domain:1|rdg:4",
     "rdgDomains": [
       "D1"

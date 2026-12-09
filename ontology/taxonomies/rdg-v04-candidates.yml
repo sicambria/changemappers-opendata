@@ -1,0 +1,46 @@
+# Hand-maintained source. scripts/sync_upstream.py reads it and publishes these concepts in
+# ontology/taxonomies/rdg.skos.jsonld as the "rdg-v04-candidates" concept scheme.
+#
+# Nine concepts from an alternative RDG title set that has no published counterpart. They are kept
+# as sub-themes of published goals and are open to community deliberation toward a future RDG v0.4.
+# Decision record: docs/rdg/DECISIONS-2026-12-harmonization.md (decision 2).
+#
+# narrower: the concept is a sub-theme of these goals (skos:broader on the concept).
+# related:  the concept is associated with these goals without being part of them (skos:related).
+scheme:
+  id: rdg-v04-candidates
+  label: RDG v0.4 candidate concepts
+  definition: >-
+    Concepts proposed for a future version of the Regenerative Developmental Goals. They are not goals;
+    each is a sub-theme of one or more published goals until the community decides otherwise.
+concepts:
+  - slug: psychological-sovereignty
+    label: Psychological Sovereignty
+    narrower: [RDG05, RDG17]
+  - slug: meaning-purpose-infrastructure
+    label: Meaning & Purpose Infrastructure
+    narrower: [RDG06, RDG15]
+  - slug: relational-competence
+    label: Relational Competence
+    narrower: [RDG03]
+  - slug: commons-shared-wealth
+    label: Commons & Shared Wealth
+    narrower: [RDG14, RDG15, RDG23]
+  - slug: distributed-power-anti-capture
+    label: Distributed Power & Anti-Capture
+    narrower: [RDG19, RDG20]
+  - slug: intercultural-interspiritual-governance
+    label: Intercultural & Interspiritual Governance
+    narrower: [RDG20, RDG22, RDG06]
+  - slug: cultural-memory-living-heritage
+    label: Cultural Memory & Living Heritage
+    narrower: [RDG06, RDG26, RDG30]
+  - slug: epistemic-diversity
+    label: Epistemic Diversity
+    narrower: [RDG05, RDG23]
+  - slug: regenerative-finance
+    label: Regenerative Finance
+    related: []
+    scope_note: >-
+      Not a goal. Regenerative finance is the cross-cutting financing architecture described in Part V of the
+      RDG Framework v0.3, serving all thirty goals.

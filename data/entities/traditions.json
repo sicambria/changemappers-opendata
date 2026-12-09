@@ -12,7 +12,7 @@
     "sources": [
       "changemappers:docs/data/en/traditions.json"
     ],
-    "upstream_commit": "a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3",
+    "upstream_commit": "700c91acbb2033886454c4fc876f6f2a3325fb9e",
     "record_count": 35,
     "license": "CC-BY-SA-4.0",
     "generated_by": "scripts/build_entities.py"

@@ -4533,111 +4533,111 @@ cm:rdg\/RDG02 a owl:Class , cm:RdgGoalEnum ;
 cm:rdg\/RDG03 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG03" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Psychological Sovereignty" .
+	skos:definition "Inner and Relational Maturation" .
 cm:rdg\/RDG04 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG04" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Meaning & Purpose Infrastructure" .
+	skos:definition "Developmental and Distributed Leadership" .
 cm:rdg\/RDG05 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG05" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Relational Competence" .
+	skos:definition "Epistemic Integrity and Sensemaking" .
 cm:rdg\/RDG06 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG06" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Developmental Leadership" .
+	skos:definition "Cultural Narratives for Regeneration" .
 cm:rdg\/RDG07 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG07" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Soil & Land Regeneration" .
+	skos:definition "Climate Stabilization and Adaptation" .
 cm:rdg\/RDG08 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG08" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Water Cycle Restoration" .
+	skos:definition "Biodiversity and Habitat Restoration" .
 cm:rdg\/RDG09 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG09" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Biodiversity & Ecosystem Function" .
+	skos:definition "Regenerative Food and Soil Systems" .
 cm:rdg\/RDG10 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG10" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Atmospheric & Climate Stability" .
+	skos:definition "Water Cycle and Watershed Integrity" .
 cm:rdg\/RDG11 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG11" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Urban-Ecological Integration" .
+	skos:definition "Bioregional Governance" .
 cm:rdg\/RDG12 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG12" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Food System Regeneration" .
+	skos:definition "Urban-Rural Ecological Integration" .
 cm:rdg\/RDG13 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG13" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Regenerative Enterprise" .
+	skos:definition "Universal Basic Needs Security" .
 cm:rdg\/RDG14 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG14" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Commons & Shared Wealth" .
+	skos:definition "Regenerative and Circular Economy" .
 cm:rdg\/RDG15 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG15" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Circular Material Flows" .
+	skos:definition "Inclusive Livelihoods and Meaningful Work" .
 cm:rdg\/RDG16 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG16" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Distributed Energy Systems" .
+	skos:definition "Resilient Infrastructure and Engineering" .
 cm:rdg\/RDG17 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG17" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Regenerative Finance" .
+	skos:definition "Responsible Technology Governance" .
 cm:rdg\/RDG18 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG18" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Place-Based Infrastructure" .
+	skos:definition "Distributed Renewable Energy Systems" .
 cm:rdg\/RDG19 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG19" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Participatory Governance" .
+	skos:definition "Transparent and Accountable Institutions" .
 cm:rdg\/RDG20 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG20" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Collective Intelligence" .
+	skos:definition "Polycentric and Participatory Governance" .
 cm:rdg\/RDG21 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG21" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Systems Literacy & Civic Sense-Making" .
+	skos:definition "Equality and Structural Inclusion" .
 cm:rdg\/RDG22 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG22" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Conflict Transformation" .
+	skos:definition "Peacebuilding and Conflict Transformation" .
 cm:rdg\/RDG23 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG23" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Distributed Power & Anti-Capture" .
+	skos:definition "Open Science and Knowledge Commons" .
 cm:rdg\/RDG24 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG24" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Intercultural & Interspiritual Governance" .
+	skos:definition "Feedback-Driven Policy Learning" .
 cm:rdg\/RDG25 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG25" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Intergenerational Thinking" .
+	skos:definition "Existential Risk Mitigation" .
 cm:rdg\/RDG26 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG26" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Cultural Memory & Living Heritage" .
+	skos:definition "Intergenerational Representation" .
 cm:rdg\/RDG27 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG27" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Epistemic Diversity" .
+	skos:definition "Global Early-Warning and Foresight Systems" .
 cm:rdg\/RDG28 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG28" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Technology Stewardship" .
+	skos:definition "Integrated Inner-Outer Metrics" .
 cm:rdg\/RDG29 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG29" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;
-	skos:definition "Civilizational Resilience" .
+	skos:definition "Civilization-Scale Transition Strategy" .
 cm:rdg\/RDG30 a owl:Class , cm:RdgGoalEnum ;
 	rdfs:label "RDG30" ;
 	rdfs:subClassOf cm:RdgGoalEnum ;

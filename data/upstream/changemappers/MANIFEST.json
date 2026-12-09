@@ -1,18 +1,18 @@
 {
   "upstream": "changemappers",
-  "commit": "a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3",
-  "commit_date": "2026-12-09T10:38:33+01:00",
+  "commit": "700c91acbb2033886454c4fc876f6f2a3325fb9e",
+  "commit_date": "2026-12-09T18:30:22+01:00",
   "license": "CC-BY-SA-4.0",
   "taxonomy_source": {
     "upstream_path": "src/lib/taxonomy/index.ts",
-    "sha256": "e2509f7aa2ed6eb4f73a2ac20017650f44ad412369db7e2b2dc903dc86c34199",
-    "last_modified": "2026-11-16T00:37:08+01:00"
+    "sha256": "8e13852831a59d46cacdeb40952a0ee6bc5d2397fbe207e21233cda283704c6a",
+    "last_modified": "2026-12-09T18:30:17+01:00"
   },
   "files": {
     "en/causes.json": {
       "upstream_path": "docs/data/en/causes.json",
-      "sha256": "6d495c3bea35fa64ff7880611a0f7bb1f5757ee3dccaf4f1a37beaf9062e53d4",
-      "last_modified": "2026-05-29T00:40:28+02:00"
+      "sha256": "82b63c14b0e507ca28687b02202dc19dce555d745d1f12263f39d3a24aacf776",
+      "last_modified": "2026-12-09T18:30:17+01:00"
     },
     "en/connection-guide.json": {
       "upstream_path": "docs/data/en/connection-guide.json",
@@ -66,8 +66,8 @@
     },
     "es/causes.json": {
       "upstream_path": "docs/data/es/causes.json",
-      "sha256": "c9dd42f17f058d1208a352337e62699e24947dc56b0178865abf1379060f5c61",
-      "last_modified": "2026-05-29T00:40:28+02:00"
+      "sha256": "afb106f27b368bc6f18431fa57745845ac844fd301ca1732cc1084b79a078c40",
+      "last_modified": "2026-12-09T18:30:22+01:00"
     },
     "es/connection-guide.json": {
       "upstream_path": "docs/data/es/connection-guide.json",
@@ -121,8 +121,8 @@
     },
     "hu/causes.json": {
       "upstream_path": "docs/data/hu/causes.json",
-      "sha256": "b9a58950a54d56aad438267b22012dfbdba41b6d8d43274c0611ad9a477b9833",
-      "last_modified": "2026-05-29T00:40:28+02:00"
+      "sha256": "a605cbaf49a6db0ec1bfa1345f8e47e56907ef53dc5402197869c4f7cf742b7f",
+      "last_modified": "2026-12-09T18:30:22+01:00"
     },
     "hu/connection-guide.json": {
       "upstream_path": "docs/data/hu/connection-guide.json",

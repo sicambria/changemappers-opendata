@@ -5,8 +5,8 @@ metadata:
   source: changemappers:src/lib/taxonomy/index.ts + docs/data/<locale>/causes.json
   description: 'Regenerative Developmental Goals: 5 domains (D1-D5) and 30 goals (RDG01-RDG30), plus the
     open list of social causes and topics mapped to one primary RDG and optional cross-RDGs. Official
-    titles come from the canonical taxonomy module. content_titles carry the localized titles currently
-    used in the upstream content catalog, which still follows an older naming set.'
+    titles are the published RDG titles, carried by the app''s taxonomy module. content_titles carry the
+    localized titles used in the upstream content catalog.'
 domains:
 - id: D1
   name: Human Development & Inner Capacity
@@ -19,7 +19,7 @@ domains:
     title: Universal Developmental Foundations
     legacy_slug: rdg-1-foundations-of-human-development
     content_titles:
-      en: 'RDG 1: Foundations of Human Development'
+      en: 'RDG 1: Universal Developmental Foundations'
       es: 'RDG 1: Fundamentos del Desarrollo Humano'
       hu: 'RDG 1: Az emberi fejlődés alapjai'
     description: Long-term societal resilience requires guaranteeing conditions for optimal physical,
@@ -44,36 +44,46 @@ domains:
     solutions: SAMHSA principles in public policy; trauma-informed justice; community-level trauma processing.
   - id: RDG03
     number: 3
-    slug: psychological-sovereignty
-    title: Psychological Sovereignty
+    slug: inner-and-relational-maturation
+    title: Inner and Relational Maturation
     legacy_slug: rdg-3-inner-development-competencies
     content_titles:
-      en: 'RDG 3: Inner Development Competencies'
-      es: 'RDG 3: Competencias de Desarrollo Interior'
-      hu: 'RDG 3: Belső fejlődési kompetenciák'
-    description: 'The IDG framework institutionalises 23 core skills into global education and corporate
-      training systems: Being, Thinking, Relating, Collaborating, Acting.'
-    problems: Education neglects inner development skills, leading to tribal polarisation.
-    solutions: IDG framework institutionalisation; competency-based assessment; self-awareness and collaboration
-      skills in curricula.
+      en: 'RDG 3: Inner and Relational Maturation'
+      es: 'RDG 3: Maduración Interior y Relacional'
+      hu: 'RDG 3: Belső és kapcsolati érés'
+    description: Growth in the inner and relational capacities that let people and groups meet complexity,
+      conflict and uncertainty with care, honesty and shared responsibility, understood through several
+      traditions of human development rather than one. The Inner Development Goals (IDG) framework is
+      one welcome lens among several, alongside contemplative and Indigenous traditions held by their
+      own communities.
+    problems: Education and work seldom make room for inner and relational growth, and when they do, it
+      is often reduced to a checklist of individual skills, which leaves polarisation and the risk of
+      inner-washing unaddressed.
+    solutions: Learning settings that join inner growth with relational practice; several developmental
+      lenses used side by side (for example IDG, Buddhist contemplative practice, Buen Vivir and Ubuntu),
+      with a community's own tradition leading where it has one; support for reflection, dialogue and
+      repair in groups.
   - id: RDG04
     number: 4
-    slug: meaning-purpose-infrastructure
-    title: Meaning & Purpose Infrastructure
+    slug: developmental-and-distributed-leadership
+    title: Developmental and Distributed Leadership
     legacy_slug: rdg-4-leadership-maturity-standards
     content_titles:
-      en: 'RDG 4: Leadership Maturity Standards'
-      es: 'RDG 4: Estándares de Madurez en el Liderazgo'
-      hu: 'RDG 4: Vezetői érettségi sztenderdek'
-    description: Public-sector and corporate leadership must be evaluated based on vertical development,
-      cultivating leaders who operate from post-conventional, regenerative action logics.
-    problems: Current leaders act from short-term thinking, unable to dissolve their own immunity to change.
-    solutions: Vertically-developmental leadership programmes; maturity assessments; post-conventional
-      logic development.
+      en: 'RDG 4: Developmental and Distributed Leadership'
+      es: 'RDG 4: Liderazgo Evolutivo y Distribuido'
+      hu: 'RDG 4: Fejlődésközpontú és megosztott vezetés'
+    description: Leadership understood as a developmental capacity that is shared across a community,
+      with elders, stewards and emerging leaders holding it together, rather than a credential held by
+      a few.
+    problems: Leadership is often concentrated in a few people and rewarded for short-term results, which
+      keeps communities dependent and leaves leaders unable to grow beyond their own blind spots.
+    solutions: Developmental leadership learning paths; distributed and rotating leadership roles; mentoring
+      between elders and emerging leaders; accountability practices that keep leadership in service of
+      the community.
   - id: RDG05
     number: 5
-    slug: relational-competence
-    title: Relational Competence
+    slug: epistemic-integrity-and-sensemaking
+    title: Epistemic Integrity and Sensemaking
     legacy_slug: rdg-5-epistemic-integrity-and-sensemaking
     content_titles:
       en: 'RDG 5: Epistemic Integrity and Sensemaking'
@@ -86,11 +96,11 @@ domains:
       commons.
   - id: RDG06
     number: 6
-    slug: developmental-leadership
-    title: Developmental Leadership
+    slug: cultural-narratives-for-regeneration
+    title: Cultural Narratives for Regeneration
     legacy_slug: rdg-6-regenerative-cultural-narratives
     content_titles:
-      en: 'RDG 6: Regenerative Cultural Narratives'
+      en: 'RDG 6: Cultural Narratives for Regeneration'
       es: 'RDG 6: Narrativas Culturales Regenerativas'
       hu: 'RDG 6: Regeneratív kulturális narratívák'
     description: Systemic transformation is preceded by cultural transformation. Active movement away
@@ -105,11 +115,11 @@ domains:
   rdgs:
   - id: RDG07
     number: 7
-    slug: soil-land-regeneration
-    title: Soil & Land Regeneration
+    slug: climate-stabilization-and-adaptation
+    title: Climate Stabilization and Adaptation
     legacy_slug: rdg-7-climate-stabilisation-and-adaptation
     content_titles:
-      en: 'RDG 7: Climate Stabilisation and Adaptation'
+      en: 'RDG 7: Climate Stabilization and Adaptation'
       es: 'RDG 7: Estabilización y Adaptación Climática'
       hu: 'RDG 7: Klímastabilizáció és alkalmazkodás'
     description: 'Going beyond simple emissions reduction: massive atmospheric carbon drawdown and radical
@@ -120,8 +130,8 @@ domains:
       infrastructure adaptation.
   - id: RDG08
     number: 8
-    slug: water-cycle-restoration
-    title: Water Cycle Restoration
+    slug: biodiversity-and-habitat-restoration
+    title: Biodiversity and Habitat Restoration
     legacy_slug: rdg-8-biodiversity-and-habitat-restoration
     content_titles:
       en: 'RDG 8: Biodiversity and Habitat Restoration'
@@ -135,8 +145,8 @@ domains:
       land and ocean.
   - id: RDG09
     number: 9
-    slug: biodiversity-ecosystem-function
-    title: Biodiversity & Ecosystem Function
+    slug: regenerative-food-and-soil-systems
+    title: Regenerative Food and Soil Systems
     legacy_slug: rdg-9-regenerative-food-and-soil-systems
     content_titles:
       en: 'RDG 9: Regenerative Food and Soil Systems'
@@ -150,8 +160,8 @@ domains:
       measurement systems.
   - id: RDG10
     number: 10
-    slug: atmospheric-climate-stability
-    title: Atmospheric & Climate Stability
+    slug: water-cycle-and-watershed-integrity
+    title: Water Cycle and Watershed Integrity
     legacy_slug: rdg-10-water-cycle-and-watershed-integrity
     content_titles:
       en: 'RDG 10: Water Cycle and Watershed Integrity'
@@ -164,8 +174,8 @@ domains:
     solutions: Watershed-level governance; groundwater recharge zone restoration; river renaturalisation.
   - id: RDG11
     number: 11
-    slug: urban-ecological-integration
-    title: Urban-Ecological Integration
+    slug: bioregional-governance
+    title: Bioregional Governance
     legacy_slug: rdg-11-bioregional-governance
     content_titles:
       en: 'RDG 11: Bioregional Governance'
@@ -178,8 +188,8 @@ domains:
       ecological partnerships.
   - id: RDG12
     number: 12
-    slug: food-system-regeneration
-    title: Food System Regeneration
+    slug: urban-rural-ecological-integration
+    title: Urban-Rural Ecological Integration
     legacy_slug: rdg-12-urban-rural-ecological-integration
     content_titles:
       en: 'RDG 12: Urban-Rural Ecological Integration'
@@ -197,11 +207,11 @@ domains:
   rdgs:
   - id: RDG13
     number: 13
-    slug: regenerative-enterprise
-    title: Regenerative Enterprise
+    slug: universal-basic-needs-security
+    title: Universal Basic Needs Security
     legacy_slug: rdg-13-basic-needs-security
     content_titles:
-      en: 'RDG 13: Basic Needs Security'
+      en: 'RDG 13: Universal Basic Needs Security'
       es: 'RDG 13: Seguridad de las Necesidades Básicas'
       hu: 'RDG 13: Alapvető szükségletek biztonsága'
     description: Guaranteeing absolute baseline security — access to clean water, housing, healthcare,
@@ -212,8 +222,8 @@ domains:
       energy provision.
   - id: RDG14
     number: 14
-    slug: commons-shared-wealth
-    title: Commons & Shared Wealth
+    slug: regenerative-and-circular-economy
+    title: Regenerative and Circular Economy
     legacy_slug: rdg-14-regenerative-and-circular-economy
     content_titles:
       en: 'RDG 14: Regenerative and Circular Economy'
@@ -227,8 +237,8 @@ domains:
       Doughnut Economics.
   - id: RDG15
     number: 15
-    slug: circular-material-flows
-    title: Circular Material Flows
+    slug: inclusive-livelihoods-and-meaningful-work
+    title: Inclusive Livelihoods and Meaningful Work
     legacy_slug: rdg-15-inclusive-livelihoods-and-meaningful-work
     content_titles:
       en: 'RDG 15: Inclusive Livelihoods and Meaningful Work'
@@ -240,8 +250,8 @@ domains:
     solutions: Social enterprises; worker ownership models; fair wage standards; retraining programmes.
   - id: RDG16
     number: 16
-    slug: distributed-energy-systems
-    title: Distributed Energy Systems
+    slug: resilient-infrastructure-and-engineering
+    title: Resilient Infrastructure and Engineering
     legacy_slug: rdg-16-resilient-infrastructure-and-engineering
     content_titles:
       en: 'RDG 16: Resilient Infrastructure and Engineering'
@@ -254,8 +264,8 @@ domains:
       systems; climate-volatility-ready design.
   - id: RDG17
     number: 17
-    slug: regenerative-finance
-    title: Regenerative Finance
+    slug: responsible-technology-governance
+    title: Responsible Technology Governance
     legacy_slug: rdg-17-responsible-technology-governance
     content_titles:
       en: 'RDG 17: Responsible Technology Governance'
@@ -268,8 +278,8 @@ domains:
     solutions: Participatory AI regulation; data sovereignty; open-source ecosystems; ethical AI safeguards.
   - id: RDG18
     number: 18
-    slug: place-based-infrastructure
-    title: Place-Based Infrastructure
+    slug: distributed-renewable-energy-systems
+    title: Distributed Renewable Energy Systems
     legacy_slug: rdg-18-distributed-renewable-energy-systems
     content_titles:
       en: 'RDG 18: Distributed Renewable Energy Systems'
@@ -288,8 +298,8 @@ domains:
   rdgs:
   - id: RDG19
     number: 19
-    slug: participatory-governance
-    title: Participatory Governance
+    slug: transparent-and-accountable-institutions
+    title: Transparent and Accountable Institutions
     legacy_slug: rdg-19-transparent-and-accountable-institutions
     content_titles:
       en: 'RDG 19: Transparent and Accountable Institutions'
@@ -303,8 +313,8 @@ domains:
       in oversight.
   - id: RDG20
     number: 20
-    slug: collective-intelligence
-    title: Collective Intelligence
+    slug: polycentric-and-participatory-governance
+    title: Polycentric and Participatory Governance
     legacy_slug: rdg-20-polycentric-and-participatory-governance
     content_titles:
       en: 'RDG 20: Polycentric and Participatory Governance'
@@ -317,11 +327,11 @@ domains:
       rules.
   - id: RDG21
     number: 21
-    slug: systems-literacy-civic-sense-making
-    title: Systems Literacy & Civic Sense-Making
+    slug: equality-and-structural-inclusion
+    title: Equality and Structural Inclusion
     legacy_slug: rdg-21-equity-and-structural-inclusion
     content_titles:
-      en: 'RDG 21: Equity and Structural Inclusion'
+      en: 'RDG 21: Equality and Structural Inclusion'
       es: 'RDG 21: Equidad e Inclusión Estructural'
       hu: 'RDG 21: Méltányosság és strukturális befogadás'
     description: Addressing the deeper causes of social marginalisation by dismantling systemic inequalities
@@ -330,8 +340,8 @@ domains:
     solutions: Targeted equity policies; redistribution of economic power; strong social floor standards.
   - id: RDG22
     number: 22
-    slug: conflict-transformation
-    title: Conflict Transformation
+    slug: peacebuilding-and-conflict-transformation
+    title: Peacebuilding and Conflict Transformation
     legacy_slug: rdg-22-peacebuilding-and-conflict-transformation
     content_titles:
       en: 'RDG 22: Peacebuilding and Conflict Transformation'
@@ -343,11 +353,11 @@ domains:
     solutions: Restorative justice systems; community mediation; prevention-focused conflict management.
   - id: RDG23
     number: 23
-    slug: distributed-power-anti-capture
-    title: Distributed Power & Anti-Capture
+    slug: open-science-and-knowledge-commons
+    title: Open Science and Knowledge Commons
     legacy_slug: rdg-23-open-science-and-the-knowledge-commons
     content_titles:
-      en: 'RDG 23: Open Science and the Knowledge Commons'
+      en: 'RDG 23: Open Science and Knowledge Commons'
       es: 'RDG 23: Ciencia Abierta y el Pro-común del Conocimiento'
       hu: 'RDG 23: Nyílt tudomány és a közös tudáskincs'
     description: Defining critical scientific knowledge, environmental data and technological innovations
@@ -357,11 +367,11 @@ domains:
       to the Global South.
   - id: RDG24
     number: 24
-    slug: intercultural-interspiritual-governance
-    title: Intercultural & Interspiritual Governance
+    slug: feedback-driven-policy-learning
+    title: Feedback-Driven Policy Learning
     legacy_slug: rdg-24-feedback-based-policy-learning
     content_titles:
-      en: 'RDG 24: Feedback-Based Policy Learning'
+      en: 'RDG 24: Feedback-Driven Policy Learning'
       es: 'RDG 24: Aprendizaje de Políticas Basado en la Retroalimentación'
       hu: 'RDG 24: Visszacsatolás-alapú szakpolitikai tanulás'
     description: Introducing robust "anticipatory governance" models across all levels of the public sector.
@@ -376,11 +386,11 @@ domains:
   rdgs:
   - id: RDG25
     number: 25
-    slug: intergenerational-thinking
-    title: Intergenerational Thinking
+    slug: existential-risk-mitigation
+    title: Existential Risk Mitigation
     legacy_slug: rdg-25-existential-risk-reduction
     content_titles:
-      en: 'RDG 25: Existential Risk Reduction'
+      en: 'RDG 25: Existential Risk Mitigation'
       es: 'RDG 25: Reducción del Riesgo Existencial'
       hu: 'RDG 25: Egzisztenciális kockázatok csökkentése'
     description: Integrating global catastrophic risk (GCR) reduction into development frameworks. Coordinated
@@ -389,8 +399,8 @@ domains:
     solutions: Global existential risk monitoring systems; proactive AI safety protocols; biosafety frameworks.
   - id: RDG26
     number: 26
-    slug: cultural-memory-living-heritage
-    title: Cultural Memory & Living Heritage
+    slug: intergenerational-representation
+    title: Intergenerational Representation
     legacy_slug: rdg-26-intergenerational-representation
     content_titles:
       en: 'RDG 26: Intergenerational Representation'
@@ -405,11 +415,11 @@ domains:
       legal representation of children.
   - id: RDG27
     number: 27
-    slug: epistemic-diversity
-    title: Epistemic Diversity
+    slug: global-early-warning-and-foresight-systems
+    title: Global Early-Warning and Foresight Systems
     legacy_slug: rdg-27-global-early-warning-and-foresight-systems
     content_titles:
-      en: 'RDG 27: Global Early Warning and Foresight Systems'
+      en: 'RDG 27: Global Early-Warning and Foresight Systems'
       es: 'RDG 27: Sistemas Globales de Alerta Temprana y Prospectiva'
       hu: 'RDG 27: Globális korai riasztási és előrejelző rendszerek'
     description: Integrated satellite and field monitoring networks capable of identifying non-linear
@@ -420,8 +430,8 @@ domains:
       global tipping-point dashboard.
   - id: RDG28
     number: 28
-    slug: technology-stewardship
-    title: Technology Stewardship
+    slug: integrated-inner-outer-metrics
+    title: Integrated Inner-Outer Metrics
     legacy_slug: rdg-28-integrated-inner-outer-metrics
     content_titles:
       en: 'RDG 28: Integrated Inner-Outer Metrics'
@@ -434,11 +444,11 @@ domains:
       wellbeing dashboards.
   - id: RDG29
     number: 29
-    slug: civilizational-resilience
-    title: Civilizational Resilience
+    slug: civilization-scale-transition-strategy
+    title: Civilization-Scale Transition Strategy
     legacy_slug: rdg-29-civilisational-scale-transition-strategy
     content_titles:
-      en: 'RDG 29: Civilisational-Scale Transition Strategy'
+      en: 'RDG 29: Civilization-Scale Transition Strategy'
       es: 'RDG 29: Estrategia de Transición a Escala Civilizatoria'
       hu: 'RDG 29: Civilizációs léptékű átmeneti stratégia'
     description: Exiting the fossil, hyper-extractive era requires coordinated, gradual and conscious
@@ -580,61 +590,61 @@ social_causes:
   - RDG22
   - RDG13
 legacy_key_aliases:
-  FOOD_SOVEREIGNTY: RDG12
-  LAND_RESTORATION: RDG07
-  BIODIVERSITY: RDG09
-  WATER_SECURITY: RDG08
-  CLIMATE_ADAPTATION: RDG10
-  REGENERATIVE_AGRICULTURE: RDG12
-  ECOSYSTEM_RESTORATION: RDG09
+  FOOD_SOVEREIGNTY: RDG09
+  LAND_RESTORATION: RDG08
+  BIODIVERSITY: RDG08
+  WATER_SECURITY: RDG10
+  CLIMATE_ADAPTATION: RDG07
+  REGENERATIVE_AGRICULTURE: RDG09
+  ECOSYSTEM_RESTORATION: RDG08
   COMMUNITY_RESILIENCE: RDG20
-  DEMOCRATIC_PARTICIPATION: RDG19
-  EDUCATION_ACCESS: RDG03
+  DEMOCRATIC_PARTICIPATION: RDG20
+  EDUCATION_ACCESS: RDG01
   HEALTH_WELLBEING: RDG01
   SOCIAL_JUSTICE: RDG21
-  INTERGENERATIONAL_EQUITY: RDG25
-  CULTURAL_HERITAGE: RDG26
+  INTERGENERATIONAL_EQUITY: RDG26
+  CULTURAL_HERITAGE: RDG06
   LOCAL_ECONOMY: RDG14
-  CIRCULAR_ECONOMY: RDG15
+  CIRCULAR_ECONOMY: RDG14
   FAIR_TRADE: RDG14
-  SOCIAL_ENTERPRISE: RDG13
+  SOCIAL_ENTERPRISE: RDG14
   COOPERATIVE_MODELS: RDG14
-  ETHICAL_INVESTMENT: RDG17
-  DEGROWTH: RDG29
+  ETHICAL_INVESTMENT: RDG14
+  DEGROWTH: RDG14
   INSTITUTIONAL_TRANSFORMATION: RDG19
-  PARTICIPATORY_GOVERNANCE: RDG19
+  PARTICIPATORY_GOVERNANCE: RDG20
   TRANSPARENCY_ACCOUNTABILITY: RDG19
   POLICY_REFORM: RDG24
-  INDIGENOUS_RIGHTS: RDG24
+  INDIGENOUS_RIGHTS: RDG21
   CLIMATE_JUSTICE: RDG21
-  COMMONS_GOVERNANCE: RDG14
-  1_CLIMATE_RESILIENCE: RDG10
-  2_REGENERATIVE_AGRI: RDG12
+  COMMONS_GOVERNANCE: RDG20
+  1_CLIMATE_RESILIENCE: RDG07
+  2_REGENERATIVE_AGRI: RDG09
   3_LOCAL_ECONOMY: RDG14
   4_INNER_DEVELOPMENT: RDG03
   5_HOLISTIC_HEALTH: RDG01
   6_COMMUNITY_GOVERNANCE: RDG20
-  7_NATURE_CONNECTION: RDG09
-  8_SUSTAINABLE_HOUSING: RDG18
-  9_OPEN_EDUCATION: RDG03
+  7_NATURE_CONNECTION: RDG30
+  8_SUSTAINABLE_HOUSING: RDG16
+  9_OPEN_EDUCATION: RDG23
   10_PEACEFUL_TRANSITION: RDG22
-  11_CLEAN_WATER: RDG08
-  12_BIODIVERSITY: RDG09
+  11_CLEAN_WATER: RDG10
+  12_BIODIVERSITY: RDG08
   13_MENTAL_HEALTH: RDG02
   14_INTEGRAL_EDUCATION: RDG03
   15_CHILDRENS_RIGHTS: RDG01
-  16_ELDER_DIGNITY: RDG25
-  17_CLEAN_ENERGY: RDG16
+  16_ELDER_DIGNITY: RDG26
+  17_CLEAN_ENERGY: RDG18
   18_EQUITY: RDG21
-  19_SAFE_HOUSING: RDG18
-  20_MEANINGFUL_WORK: RDG13
-  21_TECH_ETHICS: RDG28
+  19_SAFE_HOUSING: RDG13
+  20_MEANINGFUL_WORK: RDG15
+  21_TECH_ETHICS: RDG17
   22_PEACEBUILDING: RDG22
-  23_ANIMAL_WELFARE: RDG09
-  24_OPEN_SCIENCE: RDG27
-  25_CULTURAL_HERITAGE: RDG26
-  26_DISASTER_RESILIENCE: RDG29
-  27_EXISTENTIAL_RISK: RDG29
+  23_ANIMAL_WELFARE: RDG08
+  24_OPEN_SCIENCE: RDG23
+  25_CULTURAL_HERITAGE: RDG06
+  26_DISASTER_RESILIENCE: RDG27
+  27_EXISTENTIAL_RISK: RDG25
   28_PLANETARY_AWARENESS: RDG30
   29_COMMUNITY_ECONOMICS: RDG14
   30_DIGITAL_COMMONS: RDG23

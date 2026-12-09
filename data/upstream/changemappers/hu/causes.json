@@ -34,12 +34,12 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 3: Belső fejlődési kompetenciák",
+    "title": "RDG 3: Belső és kapcsolati érés",
     "slug": "rdg-3-inner-development-competencies",
-    "description": "Az IDG keretrendszer 23 alapvető készséget intézményesít a globális oktatási és vállalati képzési rendszerekben: Létezés, Gondolkodás, Kapcsolódás, Együttműködés, Cselekvés.",
+    "description": "Azoknak a belső és kapcsolati képességeknek a növekedése, amelyek révén emberek és közösségek gondoskodással, őszinteséggel és közös felelősségvállalással tudnak szembenézni az összetettséggel, a konfliktusokkal és a bizonytalansággal, az emberi fejlődés több hagyományán keresztül értelmezve, nem pedig egyetlen hagyomány szerint. A Belső Fejlődési Célok (IDG) keretrendszere szívesen látott nézőpont a sok közül, a saját közösségeik által őrzött kontemplatív és őslakos hagyományok mellett.",
     "coverImage": null,
-    "problems": "Az oktatás elhanyagolja a belső fejlődési készségeket, ami törzsi polarizációhoz vezet.",
-    "solutions": "Az IDG keretrendszer intézményesítése; kompetencia-alapú értékelés; önismereti és együttműködési készségek a tantervekben.",
+    "problems": "Az oktatás és a munka világa ritkán ad teret a belső és kapcsolati fejlődésnek, és ha mégis, gyakran egyéni készségek listájára szűkíti, így a polarizáció és az „inner-washing” (a belső fejlődéssel való látszatkeltés) kockázata kezeletlen marad.",
+    "solutions": "A belső fejlődést kapcsolati gyakorlattal összekötő tanulási terek; több fejlődési nézőpont egymás mellett (például IDG, buddhista kontemplatív gyakorlat, Buen Vivir és Ubuntu), és ahol a közösségnek saját hagyománya van, ott az vezet; a csoportos reflexió, párbeszéd és helyreállítás támogatása.",
     "websites": "domain:1|rdg:3",
     "rdgDomains": [
       "D1"
@@ -51,12 +51,12 @@
     "crossRdgIds": []
   },
   {
-    "title": "RDG 4: Vezetői érettségi sztenderdek",
+    "title": "RDG 4: Fejlődésközpontú és megosztott vezetés",
     "slug": "rdg-4-leadership-maturity-standards",
-    "description": "A közszféra és a vállalati vezetés értékelését a vertikális fejlődésre kell alapozni, olyan vezetőket nevelve, akik poszt-konvencionális, regeneratív cselekvési logikák szerint működnek.",
+    "description": "A vezetés mint fejlődő képesség, amely megoszlik a közösségben, és amelyet a közösség bölcs idősei, gondnokai és feltörekvő vezetői együtt hordoznak, nem pedig kevesek kezében lévő képesítés.",
     "coverImage": null,
-    "problems": "A jelenlegi vezetők rövid távú gondolkodás szerint cselekszenek, képtelenek feloldani saját változással szembeni immunitásukat.",
-    "solutions": "Vertikálisan fejlesztő vezetői programok; érettségi felmérések; poszt-konvencionális logika fejlesztése.",
+    "problems": "A vezetés gyakran kevesek kezében összpontosul, és a rövid távú eredményeket jutalmazza, ami függőségben tartja a közösségeket, a vezetőket pedig megakadályozza abban, hogy túlnőjenek saját vakfoltjaikon.",
+    "solutions": "Fejlődésközpontú vezetői tanulási utak; megosztott és rotáló vezetői szerepek; mentorálás a közösség bölcs idősei és a feltörekvő vezetők között; elszámoltathatósági gyakorlatok, amelyek a vezetést a közösség szolgálatában tartják.",
     "websites": "domain:1|rdg:4",
     "rdgDomains": [
       "D1"

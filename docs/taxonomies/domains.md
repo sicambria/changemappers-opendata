@@ -7,7 +7,9 @@ list; each maps to one primary RDG and optional cross-RDGs. Always store the sta
 
 Machine-readable forms: [`ontology/taxonomies/domains.yml`](../../ontology/taxonomies/domains.yml) and the SKOS
 concept schemes in [`ontology/taxonomies/rdg.skos.jsonld`](../../ontology/taxonomies/rdg.skos.jsonld).
-The canonical source is the Changemappers application (`src/lib/taxonomy/index.ts`).
+The canonical goal list is the published RDG set (RDG Framework v0.3, Part III), as harmonized in
+[`docs/rdg/DECISIONS-2026-12-harmonization.md`](../rdg/DECISIONS-2026-12-harmonization.md); this table is
+mirrored from the Changemappers application, which carries it in `src/lib/taxonomy/index.ts`.
 
 ## D1 - Human Development & Inner Capacity
 
@@ -15,54 +17,71 @@ The canonical source is the Changemappers application (`src/lib/taxonomy/index.t
 |---|---|---|
 | `RDG01` | Universal Developmental Foundations | `universal-developmental-foundations` |
 | `RDG02` | Trauma-Informed Societies | `trauma-informed-societies` |
-| `RDG03` | Psychological Sovereignty | `psychological-sovereignty` |
-| `RDG04` | Meaning & Purpose Infrastructure | `meaning-purpose-infrastructure` |
-| `RDG05` | Relational Competence | `relational-competence` |
-| `RDG06` | Developmental Leadership | `developmental-leadership` |
+| `RDG03` | Inner and Relational Maturation | `inner-and-relational-maturation` |
+| `RDG04` | Developmental and Distributed Leadership | `developmental-and-distributed-leadership` |
+| `RDG05` | Epistemic Integrity and Sensemaking | `epistemic-integrity-and-sensemaking` |
+| `RDG06` | Cultural Narratives for Regeneration | `cultural-narratives-for-regeneration` |
 
 ## D2 - Living Systems Regeneration
 
 | Id | Goal | Slug |
 |---|---|---|
-| `RDG07` | Soil & Land Regeneration | `soil-land-regeneration` |
-| `RDG08` | Water Cycle Restoration | `water-cycle-restoration` |
-| `RDG09` | Biodiversity & Ecosystem Function | `biodiversity-ecosystem-function` |
-| `RDG10` | Atmospheric & Climate Stability | `atmospheric-climate-stability` |
-| `RDG11` | Urban-Ecological Integration | `urban-ecological-integration` |
-| `RDG12` | Food System Regeneration | `food-system-regeneration` |
+| `RDG07` | Climate Stabilization and Adaptation | `climate-stabilization-and-adaptation` |
+| `RDG08` | Biodiversity and Habitat Restoration | `biodiversity-and-habitat-restoration` |
+| `RDG09` | Regenerative Food and Soil Systems | `regenerative-food-and-soil-systems` |
+| `RDG10` | Water Cycle and Watershed Integrity | `water-cycle-and-watershed-integrity` |
+| `RDG11` | Bioregional Governance | `bioregional-governance` |
+| `RDG12` | Urban-Rural Ecological Integration | `urban-rural-ecological-integration` |
 
 ## D3 - Regenerative Economy & Infrastructure
 
 | Id | Goal | Slug |
 |---|---|---|
-| `RDG13` | Regenerative Enterprise | `regenerative-enterprise` |
-| `RDG14` | Commons & Shared Wealth | `commons-shared-wealth` |
-| `RDG15` | Circular Material Flows | `circular-material-flows` |
-| `RDG16` | Distributed Energy Systems | `distributed-energy-systems` |
-| `RDG17` | Regenerative Finance | `regenerative-finance` |
-| `RDG18` | Place-Based Infrastructure | `place-based-infrastructure` |
+| `RDG13` | Universal Basic Needs Security | `universal-basic-needs-security` |
+| `RDG14` | Regenerative and Circular Economy | `regenerative-and-circular-economy` |
+| `RDG15` | Inclusive Livelihoods and Meaningful Work | `inclusive-livelihoods-and-meaningful-work` |
+| `RDG16` | Resilient Infrastructure and Engineering | `resilient-infrastructure-and-engineering` |
+| `RDG17` | Responsible Technology Governance | `responsible-technology-governance` |
+| `RDG18` | Distributed Renewable Energy Systems | `distributed-renewable-energy-systems` |
 
 ## D4 - Governance & Collective Intelligence
 
 | Id | Goal | Slug |
 |---|---|---|
-| `RDG19` | Participatory Governance | `participatory-governance` |
-| `RDG20` | Collective Intelligence | `collective-intelligence` |
-| `RDG21` | Systems Literacy & Civic Sense-Making | `systems-literacy-civic-sense-making` |
-| `RDG22` | Conflict Transformation | `conflict-transformation` |
-| `RDG23` | Distributed Power & Anti-Capture | `distributed-power-anti-capture` |
-| `RDG24` | Intercultural & Interspiritual Governance | `intercultural-interspiritual-governance` |
+| `RDG19` | Transparent and Accountable Institutions | `transparent-and-accountable-institutions` |
+| `RDG20` | Polycentric and Participatory Governance | `polycentric-and-participatory-governance` |
+| `RDG21` | Equality and Structural Inclusion | `equality-and-structural-inclusion` |
+| `RDG22` | Peacebuilding and Conflict Transformation | `peacebuilding-and-conflict-transformation` |
+| `RDG23` | Open Science and Knowledge Commons | `open-science-and-knowledge-commons` |
+| `RDG24` | Feedback-Driven Policy Learning | `feedback-driven-policy-learning` |
 
 ## D5 - Long-Term Stewardship & Civilizational Resilience
 
 | Id | Goal | Slug |
 |---|---|---|
-| `RDG25` | Intergenerational Thinking | `intergenerational-thinking` |
-| `RDG26` | Cultural Memory & Living Heritage | `cultural-memory-living-heritage` |
-| `RDG27` | Epistemic Diversity | `epistemic-diversity` |
-| `RDG28` | Technology Stewardship | `technology-stewardship` |
-| `RDG29` | Civilizational Resilience | `civilizational-resilience` |
+| `RDG25` | Existential Risk Mitigation | `existential-risk-mitigation` |
+| `RDG26` | Intergenerational Representation | `intergenerational-representation` |
+| `RDG27` | Global Early-Warning and Foresight Systems | `global-early-warning-and-foresight-systems` |
+| `RDG28` | Integrated Inner-Outer Metrics | `integrated-inner-outer-metrics` |
+| `RDG29` | Civilization-Scale Transition Strategy | `civilization-scale-transition-strategy` |
 | `RDG30` | Planetary Stewardship Identity | `planetary-stewardship-identity` |
+
+## RDG v0.4 candidate concepts
+
+Sub-themes of published goals, open to community deliberation toward a future v0.4. They are not goals.
+Source: [`ontology/taxonomies/rdg-v04-candidates.yml`](../../ontology/taxonomies/rdg-v04-candidates.yml).
+
+| Concept | Sub-theme of | Note |
+|---|---|---|
+| Psychological Sovereignty | `RDG05`, `RDG17` |  |
+| Meaning & Purpose Infrastructure | `RDG06`, `RDG15` |  |
+| Relational Competence | `RDG03` |  |
+| Commons & Shared Wealth | `RDG14`, `RDG15`, `RDG23` |  |
+| Distributed Power & Anti-Capture | `RDG19`, `RDG20` |  |
+| Intercultural & Interspiritual Governance | `RDG20`, `RDG22`, `RDG06` |  |
+| Cultural Memory & Living Heritage | `RDG06`, `RDG26`, `RDG30` |  |
+| Epistemic Diversity | `RDG05`, `RDG23` |  |
+| Regenerative Finance | - | Not a goal. Regenerative finance is the cross-cutting financing architecture described in Part V of the RDG Framework v0.3, serving all thirty goals. |
 
 ## Social causes and topics
 

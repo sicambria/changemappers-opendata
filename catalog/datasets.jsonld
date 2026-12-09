@@ -295,11 +295,11 @@
       "dct:title": "causes.json (en)",
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
-      "dct:modified": "2026-05-29T00:40:28+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/causes.json",
+      "dct:modified": "2026-12-09T18:30:17+01:00",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/causes.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
-        "spdx:checksumValue": "6d495c3bea35fa64ff7880611a0f7bb1f5757ee3dccaf4f1a37beaf9062e53d4"
+        "spdx:checksumValue": "82b63c14b0e507ca28687b02202dc19dce555d745d1f12263f39d3a24aacf776"
       },
       "dcat:distribution": {
         "@type": "dcat:Distribution",
@@ -316,7 +316,7 @@
       "dct:language": "en",
       "dct:description": "Application content (UI copy for the connecting guide); mirrored for completeness, not modelled as entities.",
       "dct:modified": "2026-12-08T00:12:05+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/connection-guide.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/connection-guide.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "c1f8d5bb0783ab1fc98c395dbf06f5614c9ec043f4aa70533ab0eaddff3431eb"
@@ -336,7 +336,7 @@
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-04-28T03:06:14+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/grassroots-change-patterns.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/grassroots-change-patterns.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "0b81b93f367bd0d0a998fd39146a41952c924a58d325f96e1078e9246550922b"
@@ -356,7 +356,7 @@
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-05-08T21:21:43+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/initiatives.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/initiatives.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "6256b5dd1e3de12e3e78a80ec1870dbdc831a727d0efd241c7c6476905b319d3"
@@ -376,7 +376,7 @@
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-03-16T15:36:23+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/learning-programs.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/learning-programs.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "767532c166cfa5ae2adcbf6c68bb849a3d6238cca063a7ea56b7fb36a0ccde68"
@@ -396,7 +396,7 @@
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-03-16T15:36:23+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/metamodels.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/metamodels.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "cb0dd1604590c509ca978cf39283bbddd4a86566a064e77732544e054ccb66dc"
@@ -416,7 +416,7 @@
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-04-16T11:13:07+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/power-patterns.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/power-patterns.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "3867e7f8d4dfc3f638c184477f04b407fc58a3848917adf1f97092251591c885"
@@ -436,7 +436,7 @@
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-06T01:24:26+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/practice-cards.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/practice-cards.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "8bfa78045e184c4b35cf60d87d8f87556089046a8153f7e1036ea77c61c84172"
@@ -456,7 +456,7 @@
       "dct:language": "en",
       "dct:description": "Application content (UI copy for the pre-meeting audit tool); mirrored for completeness, not modelled as entities.",
       "dct:modified": "2026-04-11T22:29:49+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/pre-meeting-audit.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/pre-meeting-audit.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "8dd3ec7877d0d51eca81806f8f1420f9a8a65d5cbb186f7d534e14b03306544c"
@@ -476,7 +476,7 @@
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-04-28T03:06:14+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/regenerative-skills.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/regenerative-skills.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "b6cf073783c27c98bc2c069359e74ec2edd2d2c867f484cc79e99fab1793f03c"
@@ -496,7 +496,7 @@
       "dct:language": "en",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T00:15:45+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/en/traditions.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/en/traditions.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "8fd940f926073985983edc1950c1f32733124c10d4cb678ece72854da21e435f"
@@ -515,11 +515,11 @@
       "dct:title": "causes.json (es)",
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
-      "dct:modified": "2026-05-29T00:40:28+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/causes.json",
+      "dct:modified": "2026-12-09T18:30:22+01:00",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/causes.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
-        "spdx:checksumValue": "c9dd42f17f058d1208a352337e62699e24947dc56b0178865abf1379060f5c61"
+        "spdx:checksumValue": "afb106f27b368bc6f18431fa57745845ac844fd301ca1732cc1084b79a078c40"
       },
       "dcat:distribution": {
         "@type": "dcat:Distribution",
@@ -536,7 +536,7 @@
       "dct:language": "es",
       "dct:description": "Application content (UI copy for the connecting guide); mirrored for completeness, not modelled as entities.",
       "dct:modified": "2026-12-08T00:12:05+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/connection-guide.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/connection-guide.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "aba3cb97fcb1004b8bb39563ed88557d8b8eb53f09fe7af2f1c6789940a0df2c"
@@ -556,7 +556,7 @@
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T16:39:05+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/grassroots-change-patterns.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/grassroots-change-patterns.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "bf0fdfab85f0532580ed49a69e8e17412a1197422422b9ed3e3e61abc96c7b8e"
@@ -576,7 +576,7 @@
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-05-08T21:21:43+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/initiatives.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/initiatives.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "910e9d3b8e942a2c3f5c44321ae9c35e2d061d40d2d35a1ab378e1a9203c3c20"
@@ -596,7 +596,7 @@
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T16:39:05+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/learning-programs.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/learning-programs.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "02334da788334c6a3faf777866a28183908cc34c2909a385a3b1898a25bff3e5"
@@ -616,7 +616,7 @@
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T16:39:05+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/metamodels.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/metamodels.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "836eed3b6ee206f39fbfc8674ca834598092a8b2f0139cafe523c069ae26b0aa"
@@ -636,7 +636,7 @@
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-04-16T11:13:07+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/power-patterns.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/power-patterns.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "f93a472193307b63e7ff7b3d397787fb6f154a9bb19912f350113541aca01b95"
@@ -656,7 +656,7 @@
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-06T01:24:26+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/practice-cards.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/practice-cards.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "0b6b779f75de0acfa578ef1291e65294e044f4c4b2ff885540debce51f7c8192"
@@ -676,7 +676,7 @@
       "dct:language": "es",
       "dct:description": "Application content (UI copy for the pre-meeting audit tool); mirrored for completeness, not modelled as entities.",
       "dct:modified": "2026-04-11T22:29:49+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/pre-meeting-audit.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/pre-meeting-audit.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "c787eb85f2a9dbb6b7d68d404ff6c1dd1fee87d13c843a3f8f62ff5ea627dccc"
@@ -696,7 +696,7 @@
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T16:39:05+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/regenerative-skills.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/regenerative-skills.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "2cf6939b309f8df9575b4ade9fd3d2d6f818903075d9f03ee4f7251959e374b8"
@@ -716,7 +716,7 @@
       "dct:language": "es",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T00:15:45+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/es/traditions.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/es/traditions.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "ebe783937537c774e7e7d73db58a1dba404b3ad4e978a1e7a17fcb8c109ffeaa"
@@ -735,11 +735,11 @@
       "dct:title": "causes.json (hu)",
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
-      "dct:modified": "2026-05-29T00:40:28+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/causes.json",
+      "dct:modified": "2026-12-09T18:30:22+01:00",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/causes.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
-        "spdx:checksumValue": "b9a58950a54d56aad438267b22012dfbdba41b6d8d43274c0611ad9a477b9833"
+        "spdx:checksumValue": "a605cbaf49a6db0ec1bfa1345f8e47e56907ef53dc5402197869c4f7cf742b7f"
       },
       "dcat:distribution": {
         "@type": "dcat:Distribution",
@@ -756,7 +756,7 @@
       "dct:language": "hu",
       "dct:description": "Application content (UI copy for the connecting guide); mirrored for completeness, not modelled as entities.",
       "dct:modified": "2026-12-08T00:12:05+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/connection-guide.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/connection-guide.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "894c9c86b8839709b9d0ac9c9e2ce5dffd964a279a15c5275beed8c98522e9a3"
@@ -776,7 +776,7 @@
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T16:38:28+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/grassroots-change-patterns.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/grassroots-change-patterns.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "4a49c58702ac45dabce7c24c8a10ac5dd38777a65a418b40900ca55fd0650e36"
@@ -796,7 +796,7 @@
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-06-23T00:14:36+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/initiatives.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/initiatives.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "55291db1e274e2dfa1abe6d2397d7d2ba78593d11972716f2ada1b055c5a8175"
@@ -816,7 +816,7 @@
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T16:38:28+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/learning-programs.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/learning-programs.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "bdf4e5d45a68173886227a03fbb2563083e87843f666a6ea63501a40024d05f4"
@@ -836,7 +836,7 @@
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T16:38:28+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/metamodels.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/metamodels.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "17f77a94e8f3567d2bbf02c26007ba320dfd201072054125795b16a586618ac7"
@@ -856,7 +856,7 @@
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-06-03T15:44:09+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/power-patterns.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/power-patterns.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "4357cb810177d1ed80db2b4daf4202a762488b85cc0b056693d3b8307d82e863"
@@ -876,7 +876,7 @@
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-06T01:24:26+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/practice-cards.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/practice-cards.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "24f323f058ffe09c6fecea51a9ab2cdb3bc7cf6ff50425861506e02317974e04"
@@ -896,7 +896,7 @@
       "dct:language": "hu",
       "dct:description": "Application content (UI copy for the pre-meeting audit tool); mirrored for completeness, not modelled as entities.",
       "dct:modified": "2026-06-03T15:44:09+02:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/pre-meeting-audit.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/pre-meeting-audit.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "99e1fe5eed0f197f6b21525df12c5cafdeefd9b3c45549b962988a49342f019d"
@@ -916,7 +916,7 @@
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T16:38:28+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/regenerative-skills.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/regenerative-skills.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "a29260c521d8dbdb732475f3c336aaafd0860da66ea15098b50f77ae323c9423"
@@ -936,7 +936,7 @@
       "dct:language": "hu",
       "dct:description": "Upstream source dataset, byte-identical mirror.",
       "dct:modified": "2026-12-04T00:15:45+01:00",
-      "prov:wasDerivedFrom": "changemappers@a8bdfdb993e7d16b4e8e21d6d1d56f85c0456fe3:docs/data/hu/traditions.json",
+      "prov:wasDerivedFrom": "changemappers@700c91acbb2033886454c4fc876f6f2a3325fb9e:docs/data/hu/traditions.json",
       "spdx:checksum": {
         "spdx:algorithm": "sha256",
         "spdx:checksumValue": "7b259e8173722f68532c84c59436cc6cc13f296373f291f245c30668e884bd98"

@@ -10,7 +10,10 @@ Derived, never hand-edited:
   - ontology/taxonomies/rdg.skos.jsonld  SKOS concept schemes for the same
   - docs/taxonomies/domains.md           human-readable table
   - ontology/schema/rdg.yaml             LinkML enums of RDG ids, imported by the ontology
-  - docs/upstream/rdg-title-drift.md     goals whose app content still uses an older title (a proposal for upstream)
+  - docs/upstream/rdg-title-drift.md     goals whose app content title differs from the canonical one (a proposal for upstream)
+
+Hand-maintained input:
+  - ontology/taxonomies/rdg-v04-candidates.yml  RDG v0.4 candidate concepts, published in rdg.skos.jsonld
 
 Usage:
   python scripts/sync_upstream.py --upstream ../changemappers   # pull from upstream HEAD
@@ -37,6 +40,7 @@ SKOS_JSONLD = ROOT / "ontology" / "taxonomies" / "rdg.skos.jsonld"
 DOMAINS_MD = ROOT / "docs" / "taxonomies" / "domains.md"
 DRIFT_MD = ROOT / "docs" / "upstream" / "rdg-title-drift.md"
 RDG_LINKML = ROOT / "ontology" / "schema" / "rdg.yaml"
+CANDIDATES_YML = ROOT / "ontology" / "taxonomies" / "rdg-v04-candidates.yml"
 
 DATA_PREFIX = "docs/data/"
 TAXONOMY_TS = "src/lib/taxonomy/index.ts"
@@ -147,8 +151,8 @@ def build_domains_yml(tax: dict, causes: dict) -> str:
             "description": (
                 "Regenerative Developmental Goals: 5 domains (D1-D5) and 30 goals (RDG01-RDG30), plus the "
                 "open list of social causes and topics mapped to one primary RDG and optional cross-RDGs. "
-                "Official titles come from the canonical taxonomy module. content_titles carry the localized "
-                "titles currently used in the upstream content catalog, which still follows an older naming set."
+                "Official titles are the published RDG titles, carried by the app's taxonomy module. content_titles "
+                "carry the localized titles used in the upstream content catalog."
             ),
         },
         "domains": out_domains,
@@ -180,6 +184,20 @@ def build_skos(tax: dict, causes: dict) -> str:
         if g["id"] in by_rdg["en"]:
             node["skos:definition"] = {"@language": "en", "@value": by_rdg["en"][g["id"]]["description"]}
         graph.append(node)
+    cand = yaml.safe_load(CANDIDATES_YML.read_text(encoding="utf-8"))
+    cand_scheme = BASE_IRI + cand["scheme"]["id"]
+    graph.append({"@id": cand_scheme, "@type": "skos:ConceptScheme",
+                  "skos:prefLabel": {"@language": "en", "@value": cand["scheme"]["label"]},
+                  "skos:definition": {"@language": "en", "@value": cand["scheme"]["definition"]}})
+    for c in cand["concepts"]:
+        node = {"@id": f"{cand_scheme}/{c['slug']}", "@type": "skos:Concept", "skos:notation": c["slug"],
+                "skos:prefLabel": {"@language": "en", "@value": c["label"]}, "skos:inScheme": {"@id": cand_scheme},
+                "skos:topConceptOf": {"@id": cand_scheme},
+                "skos:broader": [{"@id": f"{rdg_scheme}/{x}"} for x in c.get("narrower", [])],
+                "skos:related": [{"@id": f"{rdg_scheme}/{x}"} for x in c.get("related", [])]}
+        if c.get("scope_note"):
+            node["skos:scopeNote"] = {"@language": "en", "@value": c["scope_note"]}
+        graph.append(node)
     for c in tax["social_causes"]:
         labels = [{"@language": loc, "@value": by_slug[loc][c["slug"]]["title"]} for loc in LOCALES if c["slug"] in by_slug[loc]]
         graph.append({"@id": f"{cause_scheme}/{c['slug']}", "@type": "skos:Concept", "skos:notation": c["slug"],
@@ -202,13 +220,23 @@ def build_domains_md(tax: dict) -> str:
         "",
         "Machine-readable forms: [`ontology/taxonomies/domains.yml`](../../ontology/taxonomies/domains.yml) and the SKOS",
         "concept schemes in [`ontology/taxonomies/rdg.skos.jsonld`](../../ontology/taxonomies/rdg.skos.jsonld).",
-        "The canonical source is the Changemappers application (`src/lib/taxonomy/index.ts`).",
+        "The canonical goal list is the published RDG set (RDG Framework v0.3, Part III), as harmonized in",
+        "[`docs/rdg/DECISIONS-2026-12-harmonization.md`](../rdg/DECISIONS-2026-12-harmonization.md); this table is",
+        "mirrored from the Changemappers application, which carries it in `src/lib/taxonomy/index.ts`.",
         "",
     ]
     for d in tax["domains"]:
         lines += [f"## {d['id']} - {d['name']}", "", "| Id | Goal | Slug |", "|---|---|---|"]
         lines += [f"| `{g['id']}` | {g['official_title']} | `{g['slug']}` |" for g in goals[d["id"]]]
         lines.append("")
+    cand = yaml.safe_load(CANDIDATES_YML.read_text(encoding="utf-8"))
+    lines += ["## RDG v0.4 candidate concepts", "",
+              "Sub-themes of published goals, open to community deliberation toward a future v0.4. They are not goals.",
+              "Source: [`ontology/taxonomies/rdg-v04-candidates.yml`](../../ontology/taxonomies/rdg-v04-candidates.yml).",
+              "", "| Concept | Sub-theme of | Note |", "|---|---|---|"]
+    lines += [f"| {c['label']} | {', '.join(f'`{x}`' for x in c.get('narrower', [])) or '-'} | {c.get('scope_note', '')} |"
+              for c in cand["concepts"]]
+    lines.append("")
     lines += ["## Social causes and topics", "", "| Slug | Title | Kind | Primary RDG | Cross RDGs |", "|---|---|---|---|---|"]
     lines += [f"| `{c['slug']}` | {c['title']} | {c['kind']} | `{c['primary_rdg_id']}` | {', '.join(c['cross_rdg_ids'])} |"
               for c in tax["social_causes"]]
@@ -250,16 +278,13 @@ def build_drift_md(tax: dict) -> str:
         "# Proposal for the Changemappers app: align RDG content titles",
         "",
         f"In the app's content catalog (`docs/data/<locale>/causes.json`), {len(rows)} of {len(tax['goals'])} RDG goal "
-        "records still carry the older title set, while the app's taxonomy module (`src/lib/taxonomy/index.ts`) has "
-        "the canonical titles. The difference is one of substance, not wording: for most ids the content record "
-        "describes a different goal than the canonical one (for example, content `RDG07` is about climate, canonical "
-        "`RDG07` about soil and land). Causes are mapped to goals by these ids, so the same id can mean two things.",
+        "records carry an English title that differs from the canonical one in the app's taxonomy module "
+        "(`src/lib/taxonomy/index.ts`). The canonical list is the published RDG set, as decided in "
+        "[`docs/rdg/DECISIONS-2026-12-harmonization.md`](../rdg/DECISIONS-2026-12-harmonization.md).",
         "",
-        "Suggested next step for the app maintainers: decide, id by id, which description is authoritative. Where the "
-        "canonical set wins, rewrite the content record (title, description, problems, solutions) for the canonical "
-        "goal, and re-check every cause whose `primaryRdgId` or `crossRdgIds` points at it. The canonical titles exist "
-        "only in English, so Spanish and Hungarian need a translator. This table regenerates on every sync and "
-        "empties itself once upstream is aligned.",
+        "Suggested next step for the app maintainers: align each content title listed below to the canonical title. "
+        "Spanish and Hungarian titles are shown for reference; where the English change is more than wording, they "
+        "need a translator's review. This table regenerates on every sync and empties itself once upstream is aligned.",
         "",
         "| Id | Current content title (en) | Canonical title | Current es | Current hu |",
         "|---|---|---|---|---|",
