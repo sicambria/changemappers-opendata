@@ -29,7 +29,7 @@
 ## Data Quality Checklist
 <!-- If this PR includes data changes, complete the following -->
 
-- [ ] Data follows the correct JSON schema
+- [ ] I edited the source (`data/sources/`, `ontology/schema/`), not generated files, and re-ran the build
 - [ ] All required fields are present and validated
 - [ ] No duplicate entries introduced
 - [ ] Links/URLs are valid and accessible
@@ -44,8 +44,7 @@
 - [ ] I have commented my code, particularly in hard-to-understand areas
 - [ ] I have made corresponding changes to the documentation
 - [ ] My changes generate no new warnings
-- [ ] I have added tests that prove my fix is effective or that my feature works
-- [ ] New and existing unit tests pass locally with my changes
+- [ ] `validate.py`, `check_shacl.py` and `check_competency.py` pass locally
 
 ---
 

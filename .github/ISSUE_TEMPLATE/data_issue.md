@@ -12,7 +12,7 @@ assignees: ''
 ## Affected Entity
 <!-- Provide details about the affected data entity -->
 
-- **Entity Type:** [e.g. Cause, Solution, Organization, Resource]
+- **Entity Type:** [e.g. Cause, Pattern, Story, Skill, Initiative]
 - **Entity Slug/ID:** 
 - **File Location:** 
 

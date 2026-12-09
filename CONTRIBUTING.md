@@ -115,15 +115,13 @@ We welcome code contributions for data processing, API development, and tooling.
 1. **Create an issue** — Discuss your proposed changes before starting work
 2. **Fork and branch** — Create a feature branch from `main`
 3. **Write code** — Follow our style guides below
-4. **Write tests** — Add tests for new functionality
-5. **Run tests** — Ensure all tests pass
+4. **Check your work** — Run `validate.py`, `check_shacl.py` and `check_competency.py`; add a check there if you add behaviour
 6. **Submit PR** — Create a pull request with clear description
 
 #### Code Style
 
-- Python: Follow PEP 8, use `black` for formatting
-- JavaScript: Follow ESLint configuration
-- JSON: 2-space indentation, trailing newlines
+- Python: follow PEP 8; scripts target Python 3.10 to 3.13
+- JSON: 2-space indentation, UTF-8, trailing newline (the build writes generated files this way)
 
 ---
 
@@ -142,7 +140,7 @@ Documentation improvements are always welcome!
 
 ### Confidence Scoring
 
-We use confidence scores to indicate data quality:
+Relationships, metrics and impacts can carry an optional `confidence` score between 0 and 1. Current data leaves it unset; when you set it, use this scale:
 
 | Score | Description | Criteria |
 |-------|-------------|----------|
@@ -202,7 +200,7 @@ python scripts/check_competency.py
 - [ ] Self-review completed
 - [ ] Comments added for complex logic
 - [ ] Documentation updated
-- [ ] Tests added/updated and passing
+- [ ] Generated files rebuilt and all CI checks passing
 - [ ] No new warnings introduced
 
 ---
@@ -234,7 +232,6 @@ Closes #42
 ### JSON Formatting
 
 - 2-space indentation
-- Keys in alphabetical order (except id, type, name first)
 - Trailing newline
 - No trailing commas
 - Use UTF-8 encoding
@@ -253,7 +250,7 @@ Closes #42
 ## Recognition
 
 Contributors are recognized in:
-- Our contributor list (updated automatically)
+- The commit history
 - Release notes for significant contributions
 - Special recognition for major data contributions
 
