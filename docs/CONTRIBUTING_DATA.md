@@ -27,243 +27,60 @@ All contributions must meet these standards:
 | Consistent | Follow existing naming conventions |
 | Relevant | Must relate to change-making activities |
 
-## Contribution Process
+## Where your change goes
 
-### Step 1: Prepare Your Data
+Published records in `data/entities/` and `data/relationships/` are generated, so a pull request edits their source instead. Run the build afterwards. [CONTRIBUTING.md](../CONTRIBUTING.md#where-to-make-a-change) has the full table. In short:
 
-1. **Identify the entity type** you're contributing
-2. **Review the type** in the [class reference](ontology/README.md) (the JSON Schema is `schemas/entities/[entity].schema.json`)
-3. **Check existing data** to avoid duplicates
-4. **Gather required information** for all required fields
+| Your content | Edit | Then run |
+|---|---|---|
+| Patterns and tactics, stories, open-source tools | the matching file in `data/sources/` (see its [README](../data/sources/README.md)) | `python scripts/build_entities.py` |
+| Causes, skills, initiatives, events, programs, traditions, frameworks, practices | the Changemappers app, which is the upstream source; open an issue here if you cannot reach it | `python scripts/sync_upstream.py`, then `build_entities.py` |
+| A new field, class or relationship type | the LinkML modules in `ontology/schema/` | `python scripts/generate_artifacts.py`, then `build_entities.py` |
+| Functions or scales | `ontology/taxonomies/functions.yml` or `scales.yml` | `python scripts/generate_artifacts.py` |
 
-### Step 2: Format Your Data
+Never edit generated files by hand. CI rebuilds them and fails when they differ.
 
-#### JSON Format
+## Contribution process
 
-Each record should be a valid JSON file following the schema:
+### 1. Prepare
 
-```json
-{
-  "id": "550e8400-e29b-41d4-a716-446655440000",
-  "slug": "unique-slug",
-  "name": "Entity Name",
-  "type": "valid_enum_value",
-  "description": "Full description...",
-  "created_at": "2024-01-15T10:30:00Z"
-}
-```
+1. Find the type in the [class reference](ontology/README.md) and note its required fields and enumerations. The JSON Schema is `schemas/entities/<type>.schema.json`.
+2. Search the existing records for duplicates (by name and by slug).
+3. Keep your source for every fact. Prefer primary sources and permanent URLs.
 
-#### Field Guidelines
+### 2. Format
 
-| Field | Guidelines |
-|-------|------------|
-| `id` | Generate a new UUID v4 |
-| `slug` | Lowercase, hyphens only, unique |
-| `name` | Official or commonly used name |
-| `description` | Clear, objective, informative |
-| `tags` | Use existing tags when possible |
+Follow the shape of the neighbouring records in the source file:
 
-### Step 3: Validate Your Data
+- English text in the main fields, other languages under `translations` (`es`, `hu`).
+- `slug`: lowercase letters, digits and hyphens, unique within the type.
+- Classification fields hold concept ids, not free text: `primary_rdg_id` and `cross_rdg_ids` (`RDG01` to `RDG30`), `domain_ids` (`D1` to `D5`), `scale_id`, `function_ids`. See the [taxonomies](taxonomies/domains.md).
+- Do not write `id`, `created_at` or `updated_at`. The build derives the UUID (a deterministic UUIDv5) and the timestamps, so that a rebuild with unchanged inputs gives byte-identical files.
+- Fields the ontology does not model yet are kept under `extensions` by the build.
 
-#### Using the repository validator
+Relationships are records of their own in `data/relationships/<type>.json`, with `source_id`, `source_type`, `target_id` and `target_type`. Each relationship type allows only certain classes, which the validator enforces. Today the `uses` links come from the stories dataset; ask in an issue before adding a new relationship source.
+
+### 3. Validate
 
 ```bash
 pip install -r requirements.txt
-python scripts/validate.py   # data/ and examples/
+python scripts/build_entities.py
+python scripts/validate.py          # schemas, references, domain and range, duplicates
+python scripts/check_shacl.py       # RDF export against the SHACL shapes
+python scripts/check_competency.py  # competency questions
 ```
 
-New records belong in a source dataset (`data/sources/`, or upstream in the Changemappers app), not directly in the generated `data/entities/` files. See [CONTRIBUTING.md](../CONTRIBUTING.md#where-to-make-a-change).
+| Error | Fix |
+|---|---|
+| Missing required field | Add it; the class reference lists required fields |
+| Invalid enum value | Use the exact value from the class reference |
+| Unresolved reference | The id or tactic number must exist; the build stops on unknown story tactics |
+| Pattern mismatch | Lowercase letters, digits and hyphens in slugs |
+| Relationship domain or range | The source or target class is not allowed for that type |
 
-#### Common Validation Errors
+### 4. Submit
 
-| Error | Solution |
-|-------|----------|
-| Missing required field | Add all required fields |
-| Invalid enum value | Use exact enum values from schema |
-| Invalid format | Check UUID, email, date formats |
-| Pattern mismatch | Fix slug pattern (lowercase + hyphens) |
-
-### Step 4: Submit Your Contribution
-
-#### Via GitHub Pull Request
-
-1. Fork the repository
-2. Add your data file to the appropriate directory
-3. Validate locally
-4. Submit a pull request with description
-5. Respond to review feedback
-
-#### Via Issue
-
-1. Create a new issue
-2. Use the data contribution template
-3. Provide all data in the issue
-4. Wait for maintainer review
-
-## Entity-Specific Guidelines
-
-### Actors
-
-**Required Fields:**
-- `id`, `slug`, `name`, `type`
-
-**Best Practices:**
-- Use public information only
-- Include bio with consent when possible
-- Link to existing organizations
-- Use appropriate expertise enums
-
-**Avoid:**
-- Private contact information without consent
-- Unverified biographical claims
-- Duplicate actors
-
-### Organizations
-
-**Required Fields:**
-- `id`, `slug`, `name`, `type`
-
-**Best Practices:**
-- Use official organization name
-- Include founded_date when known
-- Link to parent/child organizations
-- Use standardized sector enums
-
-**Avoid:**
-- Outdated information
-- Unofficial names as primary
-- Missing geographic context
-
-### Initiatives
-
-**Required Fields:**
-- `id`, `slug`, `name`, `status`
-
-**Best Practices:**
-- Provide clear description of goals
-- Link to lead organizations
-- Include timeline with milestones
-- Connect to relevant causes
-
-**Avoid:**
-- Vague descriptions
-- Missing status updates
-- Unlinked relationships
-
-### Causes
-
-**Required Fields:**
-- `id`, `slug`, `name`
-
-**Best Practices:**
-- Use widely recognized names
-- Link to parent causes appropriately
-- Set urgency based on evidence
-- Connect to affected domains
-
-**Avoid:**
-- Overlapping duplicate causes
-- Subjective urgency ratings
-- Missing scope information
-
-### Patterns
-
-**Required Fields:**
-- `id`, `slug`, `name`, `category`
-
-**Best Practices:**
-- Clear problem statement
-- Actionable solution description
-- Include implementation steps
-- Link to supporting evidence
-
-**Avoid:**
-- Vague problem statements
-- Theoretical solutions without evidence
-- Missing context information
-
-### Stories
-
-**Required Fields:**
-- `id`, `slug`, `title`, `type`
-
-**Best Practices:**
-- Get consent from author
-- Include key lessons learned
-- Link to relevant entities
-- Use appropriate visibility setting
-
-**Avoid:**
-- Publishing without consent
-- Identifiable private individuals
-- Unverified claims as fact
-
-### Skills
-
-**Required Fields:**
-- `id`, `slug`, `name`, `category`
-
-**Best Practices:**
-- Use clear, recognizable names
-- Define all skill levels
-- Link to related skills
-- Connect to learning resources
-
-**Avoid:**
-- Overlapping duplicate skills
-- Undefined skill levels
-- Missing assessment criteria
-
-### Tools
-
-**Required Fields:**
-- `id`, `slug`, `name`, `type`
-
-**Best Practices:**
-- Include website/documentation URLs
-- List required skills
-- Describe features and limitations
-- Link to related patterns
-
-**Avoid:**
-- Promotional language
-- Missing license information
-- Incomplete platform support
-
-### Locations
-
-**Required Fields:**
-- `id`, `slug`, `name`, `type`
-
-**Best Practices:**
-- Use official place names
-- Include coordinates when possible
-- Link to parent locations
-- Document indigenous territories
-
-**Avoid:**
-- Duplicate locations
-- Missing country context
-- Inaccurate coordinates
-
-## Data Relationships
-
-### Creating Relationships
-
-When linking entities:
-1. Use the UUID of the related entity
-2. Verify the related entity exists
-3. Include appropriate context
-4. Update both sides of the relationship
-
-### Relationship Types
-
-| Source | Target | Field |
-|--------|--------|-------|
-| Actor | Organization | `affiliations[].organization_id` |
-| Organization | Initiative | `initiatives[]` |
-| Initiative | Cause | `causes[]` |
-| Location | Actor | `actors[]` |
+Open a pull request with the source change and the regenerated files (CI checks both). If you cannot run the tooling, open an issue with the [data issue](../.github/ISSUE_TEMPLATE/data_issue.md) or [new entity](../.github/ISSUE_TEMPLATE/new_entity.md) template and a maintainer will help.
 
 ## Ethical Guidelines
 
@@ -331,7 +148,6 @@ When linking entities:
 
 Contributors are acknowledged in:
 - Commit history
-- Release notes
-- Contributors file
+- Release notes (`CHANGELOG.md`)
 
 Thank you for contributing to open knowledge about social change!

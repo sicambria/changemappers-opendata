@@ -10,43 +10,37 @@ ChangeMappers Open Data provides structured data about social change actors, org
 
 ## Data Overview
 
-### Core Entities
+### Entity types with data
 
-| Entity | What It Represents | Example Use |
-|--------|-------------------|-------------|
-| Actor | Individuals and groups driving change | Find experts, partners |
-| Organization | NGOs, foundations, corporations | Identify collaborators |
-| Initiative | Coordinated change efforts | Discover campaigns |
-| Cause | Issues being addressed | Explore problem areas |
-| Pattern | Proven approaches | Learn what works |
-| Story | Narrative documentation | Read case studies |
-| Skill | Capabilities needed | Assess competencies |
-| Tool | Resources for change | Find helpful tools |
-| Location | Geographic context | Map activities |
+| Entity | Records | What it represents |
+|---|---|---|
+| Cause | 50 | Social and ecological problems, mapped to RDG goals |
+| Pattern | 271 | Change patterns and nonviolent tactics |
+| Story | 47 | Historical campaigns and the tactics they used |
+| Skill | 300 | Capabilities change-makers need |
+| Tool | 48 | Open-source tools for knowledge, privacy and collaboration |
+| Initiative | 83 | Coordinated change efforts, including a Hungarian ecovillage catalog |
+| Event | 41 | Gatherings and trainings |
+| Program | 63 | Courses and programs |
+| Tradition | 35 | Wisdom and practice traditions |
+| Framework | 16 | Organizing frameworks |
+| Practice | 8 | Reusable practices |
 
-### How Entities Connect
+The ontology defines 28 entity types in all; the [class reference](ontology/README.md) describes every one, including those that await data (Actor, Organization, Location and others). Classifications (RDG goals and domains, functions, scales) are SKOS concept schemes, not entity types.
 
-```mermaid
-graph LR
-    Actor --> Organization
-    Actor --> Initiative
-    Organization --> Initiative
-    Initiative --> Cause
-    Initiative --> Project
-    Pattern --> Tool
-    Skill --> Pattern
-    Location --> Actor
-    Location --> Organization
-```
+### How entities connect
+
+Relationships are separate records in `data/relationships/`, each with `source_type` and `target_type`. Two types carry data today: `uses` (146 links from stories to the tactics they used) and `relates_to` (3 links between related patterns). The other 18 types are defined in the ontology and wait for data. See [COMPETENCY_QUESTIONS.md](COMPETENCY_QUESTIONS.md) for which questions the graph can answer now.
 
 ## Getting Data
 
-### Download Options
+### Options
 
-1. **Full Dataset**: Download complete JSON/CSV exports
-2. **Entity-Specific**: Download individual entity types
-3. **API Access**: Query data programmatically
-4. **Schema Files**: Access JSON Schema definitions
+1. **Records as JSON**: `data/entities/<type>.json` and `data/relationships/<type>.json`
+2. **Linked data**: `data/rdf/changemappers.nt` (N-Triples) or the JSON-LD context in `ontology/generated/context.jsonld`
+3. **Catalog**: `catalog/datasets.jsonld` (DCAT) and `datapackage.json` (Frictionless Data Package)
+4. **Schemas**: JSON Schema in `schemas/`, SHACL shapes in `ontology/generated/shapes.shacl.ttl`, OWL in `ontology/generated/changemappers.owl.ttl`
+5. **API**: a local read-only REST API, see [api/README.md](../api/README.md)
 
 ### File Structure
 
@@ -126,68 +120,16 @@ See [CONTRIBUTING_DATA.md](CONTRIBUTING_DATA.md) for guidelines on contributing.
 
 ## Tools for Working with Data
 
-### Command Line
+### Command line and libraries
 
-- `jq` - JSON processor
-- `csvkit` - CSV toolkit
-- `sqlite3` - SQLite database
-
-### Programming Languages
-
-- Python: `json`, `pandas`
-- JavaScript: `JSON.parse()`
+- `jq` for JSON
+- Python: `json`, `rdflib` (RDF and SPARQL), `pandas`
+- JavaScript: `JSON.parse()`, or any JSON-LD library
 - R: `jsonlite`
-
-### Visualization
-
-- Tableau
-- Power BI
-- Observable
-- D3.js
-
-## Example Workflows
-
-### Research Workflow
-
-1. Download relevant entity data
-2. Filter by domain/location of interest
-3. Identify key actors and organizations
-4. Examine patterns they use
-5. Read related stories
-
-### Analysis Workflow
-
-1. Load data into analysis tool
-2. Create relationship mappings
-3. Analyze network structures
-4. Identify patterns and gaps
-5. Visualize findings
-
-### Application Development
-
-1. Review schema definitions
-2. Design data integration
-3. Implement API queries
-4. Build user interface
-5. Add visualization features
 
 ## Getting Help
 
-### Documentation
-
-- [Data Dictionary](DATA_DICTIONARY.md)
-- [Entity Documentation](entities/)
-- [Taxonomy Documentation](taxonomies/)
-
-### Community
-
-- GitHub Discussions
-- Issue Tracker
-- Community Chat
-
-## Next Steps
-
-1. Explore the [Data Dictionary](DATA_DICTIONARY.md)
-2. Review specific [Entity Documentation](entities/)
-3. Check the [Taxonomies](taxonomies/)
-4. Start using the data!
+- [Data dictionary](DATA_DICTIONARY.md)
+- [Class reference](ontology/README.md)
+- [Taxonomies](taxonomies/domains.md)
+- [Issues](https://github.com/sicambria/changemappers-opendata/issues): bug reports, data corrections, new entity requests and feature ideas each have a template.
