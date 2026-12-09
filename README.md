@@ -126,7 +126,7 @@ The model lives in [`ontology/schema/`](ontology/schema/) as LinkML and reuses e
 
 **Translations:** records keep English values in their fields and other languages under `translations` (`{"hu": {"name": …}}`); in RDF these become language-tagged literals.
 
-**Competency questions:** [docs/COMPETENCY_QUESTIONS.md](docs/COMPETENCY_QUESTIONS.md) lists the questions the graph should answer and which ones still lack data. For the review behind this design, see [docs/ONTOLOGY_REVIEW.md](docs/ONTOLOGY_REVIEW.md).
+**Competency questions:** [docs/COMPETENCY_QUESTIONS.md](docs/COMPETENCY_QUESTIONS.md) lists the questions the graph should answer and which ones still lack data.
 
 ---
 
